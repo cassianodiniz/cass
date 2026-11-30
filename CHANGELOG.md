@@ -2,6 +2,8 @@
 
 ## Não lançado
 
+- Sincroniza `spec-plan` e `implementar` com as versões de 30/11/2026 do repositório skills-cassiano: o registro de decisões volta a ter o filtro de três condições (difícil de desfazer, surpreende sem contexto, fruto de escolha real) e a seção `## Superseded`; o valor que o dono aprova para uma tela e que sai do manual de design é escrito no critério daquela tela no plano, nunca no manual, e o revisor confere a tela contra esse critério; o plano de consertos ganha a coluna `Breaks`.
+
 - Sincroniza `spec-plan`, `implementar`, `build-review`, `gpt-implementar`, `ask-me`, `auto-think`, `gpt-optimizer`, `writin-skills`, `otimizar-arquitetura` e `aprender-com-a-sessao` com as versões de 26/11/2026 do repositório skills-cassiano. Na `spec-plan`: protótipo HTML com fotos a 375, 768 e 1280 px antes do 1º sim (sem protótipo para troca de texto ou cor, esconder algo ou conserto visual); tarefas (`tasks.md`) com 2º sim; regras de segurança pela OWASP ASVS 5.0; novo script `validate_tasks.py`.
 - Adiciona `issue` (salva trabalho para depois como issue e quebra planos em tarefas) e `oq` (reformula a última resposta em palavras simples). O plugin passa a ter 15 skills.
 - README refeito do zero, com o fluxograma da `spec-plan` e o da construção e revisão (Mermaid, que o GitHub desenha) e a tabela do que cada script confere. Os desenhos antigos de `docs/*.svg` saem.
