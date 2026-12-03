@@ -12,14 +12,28 @@ Two things outlive a session under `.specs/`: decisions that constrain future fe
 | ID | Decision | Rationale | Status | Date |
 | --- | --- | --- | --- | --- |
 | AD-001 | Webhook ingest is idempotent on provider delivery id | replays are routine and cheap to dedup at the edge | active | 2026-02-14 |
-| AD-002 | Money is stored in integer cents | superseded by AD-007 | superseded by AD-007 | 2026-03-02 |
+| AD-007 | Money is stored as numeric(12,2) | user, 2026-05-10: "cents broke the tax report" | active | 2026-05-10 |
+
+## Superseded
+
+| ID | Decision | Rationale | Status | Date |
+| --- | --- | --- | --- | --- |
+| AD-002 | Money is stored in integer cents | one integer type for every amount | superseded by AD-007 | 2026-03-02 |
 ```
 
-Edit only the body of `## Decisions`; overwriting the file loses the log. Where the repo already keeps ADRs or a decision log, append there instead and do not start a second one.
+Edit only the bodies of `## Decisions` and `## Superseded`; overwriting the file loses the log. Where the repo already keeps ADRs or a decision log, append there instead and do not start a second one; when its `AGENTS.md` names the log and its entry format, use exactly that one.
 
-A decision belongs here when a future feature has to conform to it: a convention, a pattern, a constraint. Write it when the choice is made. An answer that departs from a binding source is one too: the Decision says what the product shows instead, the Rationale quotes the question and the option chosen, and the plan's `## Differences from the source` rows cite the id. A `Landing` door that reaches past the feature gets a row in each place: the shape in `Landing`, the constraint here.
+A decision belongs here when a future feature has to conform to it: a convention, a pattern, a constraint. Before writing one, answer: does work on **another** screen or **another** feature have to obey this? Yes: it can be an `AD-NNN`, when the three conditions below also hold. No: it stays in the feature's plan. "Calories follow rule X" changes every screen that computes calories, so it is a decision; "the diet table row is 32 px" holds for that screen only, so it stays in the plan. Write it when the choice is made. An answer that departs from a binding source is one too: the Decision says what the product shows instead, the Rationale quotes the question and the option chosen, and the plan's `## Differences from the source` rows cite the id. A `Landing` door that reaches past the feature gets a row in each place: the shape in `Landing`, the constraint here.
 
-Every `active` `AD-NNN` constrains the work. Conform, or append an entry that supersedes it (set the old row's status to `superseded by AD-NNN`) and say why.
+**Record sparingly - the log stays useful only by staying small.** Even a project-level decision earns an `AD-NNN` entry only when all three hold:
+
+1. **Hard to reverse** - changing course later carries real cost.
+2. **Surprising without context** - a future reader will look at the result and wonder "why did they do it this way?"
+3. **The product of a real trade-off** - there were genuine alternatives and you chose one for specific reasons.
+
+If any one is missing, skip it: an easily-reversed choice you will just reverse; an unsurprising one nobody questions; a no-alternative choice records nothing beyond "we did the obvious thing." What typically qualifies: architectural shape, integration patterns between areas, technology choices that carry lock-in, boundary and ownership decisions, and deliberate deviations from the obvious path. A choice that clears all three but is only feature-local still stays in the feature's plan, or in the Tech Decisions table of its `design.md`.
+
+Every `active` `AD-NNN` constrains the work. Conform, or append an entry that supersedes it (set the old row's status to `superseded by AD-NNN`) and say why. An accepted entry is never rewritten: a changed decision is a new entry with the date and the words of who decided. When an entry is superseded in full, move it under a `## Superseded` heading at the end of the file, so the top of the file holds only what applies today; an entry superseded in part stays and its status names the part.
 
 ## Resuming work - a new session, or after a compaction
 

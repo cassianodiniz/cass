@@ -22,6 +22,8 @@ Each kind of surface carries the same decisions every time. Walk the row for eve
 
 Identify the pieces: before you draw a screen or write its criteria, read in full the design manual's list of existing pieces (the file `AGENTS.md` or `CLAUDE.md` names for screens, or a `DESIGN.md`). What existing piece can each element of the screen use? Write it on the screen's `**Pieces:**` line: the element, the piece and its variant, and the location of the piece's file. An element with no existing piece is a new piece, a gray area of [investigate.md](investigate.md). Once approved, the new piece is built once as a shared piece and added to the manual before any screen uses it. A reference from another product, sent for its look, uses the pieces the same way; its elements are never rebuilt by hand inside the screen, and its code is never copied.
 
+Walk the controls: a state shows what the screen holds, and a control is where it changes. For every control, settle the keyboard: how the keyboard alone uses it, and where the focus goes afterwards. For each control that saves, sends or deletes, settle five more. The request fails before it saves. The request saves and its answer never comes. The same gesture arrives twice. Another account uses it: a team member, a patient. The user comes back from another tab or window with data read before the change. Write it on the screen's `**Controls:**` line: the control, and where each of these lands - a criterion number, an existing behaviour with its file, or `nothing to decide - <why>`. Answer from the code what the code settles. Ask the user only what is a product choice; when the same answer serves several controls, ask it once and name the controls.
+
 | Surface | The decisions it always has |
 | --- | --- |
 | a screen or view | each account that opens it - owner, team member without the permission, patient - and what each one sees while the data is in each of its states, such as work another account has not saved yet or data saved before the current rule (who?); empty, loading, error and unauthorised states; the largest value and the longest text each field takes (how much?); ordering of content; the window widths it must work at - the references' sizes, or asked when no reference settles it; what a long list or a wide table does - what scrolls and what stays in view; what a destructive action confirms; what each control does when used - who acts, which control, what the page shows afterwards; data saved before the current rule (when?); two tabs or two clicks at once (at the same time?) |
@@ -58,7 +60,7 @@ The builder matches the image for composition and look. Do not retype the screen
 
 **What binds.** The prototype's photos bind: they are the captures, in `captures/` ([prototype.md](prototype.md)). A capture, screenshot, design frame or live site that comes with the request is a reference: the prototype follows it, held to the project's design manual. Export each frame or state of it, open ones included, to `.specs/features/<f>/references/`, keep the link in `Sources` with the date, show it there, `![<name>](references/<file>)`, and ask for the files as a `blocks` question when you cannot reach it. Each capture's `Sources` line shows the image, so whoever approves the plan sees the screen beside the criteria.
 
-**A screen change gets a prototype**, as [prototype.md](prototype.md) says. A change with no prototype gets outcomes, not layout: say what a user can see and do, never where things sit. Layout is held to the project's design manual: the file `AGENTS.md` or `CLAUDE.md` names for screens, or a `DESIGN.md`. When the project has one, add one criterion per changed screen, `The <screen> SHALL follow <manual path>: <rules>`, quoting the manual's rules, with their values, for the pieces that screen uses: space between rows, row height, text styles, control sizes. A value a screen needs and the manual does not have is a gray area.
+**A screen change gets a prototype**, as [prototype.md](prototype.md) says. A change with no prototype gets outcomes, not layout: say what a user can see and do, never where things sit. Layout is held to the project's design manual: the file `AGENTS.md` or `CLAUDE.md` names for screens, or a `DESIGN.md`. When the project has one, add one criterion per changed screen, `The <screen> SHALL follow <manual path>: <rules>`, quoting the manual's rules, with their values, for the pieces that screen uses: space between rows, row height, text styles, control sizes. A value a screen needs and the manual does not have is a gray area. The user's answer, and any value the user approves that departs from the manual, is written in that screen's criterion, never in the manual.
 
 **A backend criterion is a rule with examples under it.** One example is the strong case - the boundary, or the input where an implementation fitted to the obvious sample breaks.
 
@@ -237,6 +239,8 @@ stateDiagram-v2
 
 **Prototype:** `prototype/<screen>.html`, or none - <element> edited in place
 
+**Controls:** <control> - keyboard: <...>; fails: <criterion n>; answer lost: <...>; twice: `<existing behaviour>` (`<file>`); other account: <...>; stale data: nothing to decide - <why>
+
 | State | Account, data and width | Criterion |
 | --- | --- | --- |
 | <state from the walk> | <who opens it, the data that reaches it, the width> | <criterion number, or `nothing to decide - <why>`> |
@@ -303,6 +307,7 @@ approved by the user.>
 | coding-principles.md | |
 | Surfaces walked | |
 | Pieces, and each new piece | |
+| Controls walked | |
 | Window widths | |
 | 1 input validation | |
 | 2 failure modes | |
