@@ -22,6 +22,8 @@ Each kind of surface carries the same decisions every time. Walk the row for eve
 
 Identify the pieces: before you draw a screen or write its criteria, read in full the design manual's list of existing pieces (the file `AGENTS.md` or `CLAUDE.md` names for screens, or a `DESIGN.md`). What existing piece can each element of the screen use? Write it on the screen's `**Pieces:**` line: the element, the piece and its variant, and the location of the piece's file. An element with no existing piece is a new piece, a gray area of [investigate.md](investigate.md). Once approved, the new piece is built once as a shared piece and added to the manual before any screen uses it. A reference from another product, sent for its look, uses the pieces the same way; its elements are never rebuilt by hand inside the screen, and its code is never copied.
 
+Walk the controls: a state shows what the screen holds, and a control is where it changes. For every control, settle the keyboard: how the keyboard alone uses it, and where the focus goes afterwards. For each control that saves, sends or deletes, settle five more. The request fails before it saves. The request saves and its answer never comes. The same gesture arrives twice. Another account uses it: a team member, a patient. The user comes back from another tab or window with data read before the change. Write it on the screen's `**Controls:**` line: the control, and where each of these lands - a criterion number, an existing behaviour with its file, or `nothing to decide - <why>`. Answer from the code what the code settles. Ask the user only what is a product choice; when the same answer serves several controls, ask it once and name the controls.
+
 | Surface | The decisions it always has |
 | --- | --- |
 | a screen or view | each account that opens it - owner, team member without the permission, patient - and what each one sees while the data is in each of its states, such as work another account has not saved yet or data saved before the current rule (who?); empty, loading, error and unauthorised states; the largest value and the longest text each field takes (how much?); ordering of content; the window widths it must work at - the references' sizes, or asked when no reference settles it; what a long list or a wide table does - what scrolls and what stays in view; what a destructive action confirms; what each control does when used - who acts, which control, what the page shows afterwards; data saved before the current rule (when?); two tabs or two clicks at once (at the same time?) |
@@ -237,6 +239,8 @@ stateDiagram-v2
 
 **Prototype:** `prototype/<screen>.html`, or none - <element> edited in place
 
+**Controls:** <control> - keyboard: <...>; fails: <criterion n>; answer lost: <...>; twice: `<existing behaviour>` (`<file>`); other account: <...>; stale data: nothing to decide - <why>
+
 | State | Account, data and width | Criterion |
 | --- | --- | --- |
 | <state from the walk> | <who opens it, the data that reaches it, the width> | <criterion number, or `nothing to decide - <why>`> |
@@ -303,6 +307,7 @@ approved by the user.>
 | coding-principles.md | |
 | Surfaces walked | |
 | Pieces, and each new piece | |
+| Controls walked | |
 | Window widths | |
 | 1 input validation | |
 | 2 failure modes | |

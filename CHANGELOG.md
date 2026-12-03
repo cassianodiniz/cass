@@ -2,6 +2,8 @@
 
 ## Não lançado
 
+- Sincroniza com as versões de 02/12/2026 do repositório skills-cassiano: `spec-plan` passa a percorrer os controles de cada tela (teclado, falha antes de salvar, resposta perdida, gesto duplo, outra conta e dado velho) e registra isso na linha `Controls` do plano; `oq` fica com o texto curto; `aprender-com-a-sessao` ganha o padrão de pedido ao agente (escopo, objetivo, limites e saída esperada). `search` continua na versão anterior.
+
 - Sincroniza `spec-plan` e `implementar` com as versões de 30/11/2026 do repositório skills-cassiano: o registro de decisões volta a ter o filtro de três condições (difícil de desfazer, surpreende sem contexto, fruto de escolha real) e a seção `## Superseded`; o valor que o dono aprova para uma tela e que sai do manual de design é escrito no critério daquela tela no plano, nunca no manual, e o revisor confere a tela contra esse critério; o plano de consertos ganha a coluna `Breaks`.
 
 - Sincroniza `spec-plan`, `implementar`, `build-review`, `gpt-implementar`, `ask-me`, `auto-think`, `gpt-optimizer`, `writin-skills`, `otimizar-arquitetura` e `aprender-com-a-sessao` com as versões de 26/11/2026 do repositório skills-cassiano. Na `spec-plan`: protótipo HTML com fotos a 375, 768 e 1280 px antes do 1º sim (sem protótipo para troca de texto ou cor, esconder algo ou conserto visual); tarefas (`tasks.md`) com 2º sim; regras de segurança pela OWASP ASVS 5.0; novo script `validate_tasks.py`.
