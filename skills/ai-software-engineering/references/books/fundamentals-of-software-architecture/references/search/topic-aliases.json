@@ -1,0 +1,395 @@
+{
+  "topics": [
+    {
+      "canonical": "architectural_thinking",
+      "label": "Architectural Thinking",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Architectural Thinking",
+        "pensamento arquitetural",
+        "architecture versus design"
+      ]
+    },
+    {
+      "canonical": "architecture_trade_offs",
+      "label": "Architecture Trade-offs",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Architecture Trade-offs",
+        "trade-offs arquiteturais",
+        "compromissos de arquitetura",
+        "trade-offs"
+      ]
+    },
+    {
+      "canonical": "afferent_coupling",
+      "label": "Afferent Coupling",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Afferent Coupling",
+        "acoplamento aferente"
+      ]
+    },
+    {
+      "canonical": "efferent_coupling",
+      "label": "Efferent Coupling",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Efferent Coupling",
+        "acoplamento eferente"
+      ]
+    },
+    {
+      "canonical": "abstractness",
+      "label": "Abstractness",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Abstractness",
+        "abstração"
+      ]
+    },
+    {
+      "canonical": "instability",
+      "label": "Instability",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Instability",
+        "instabilidade"
+      ]
+    },
+    {
+      "canonical": "connascence",
+      "label": "Connascence",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Connascence",
+        "conascência"
+      ]
+    },
+    {
+      "canonical": "architecture_characteristics",
+      "label": "Architecture Characteristics",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Architecture Characteristics",
+        "características arquiteturais",
+        "atributos de qualidade"
+      ]
+    },
+    {
+      "canonical": "cyclomatic_complexity",
+      "label": "Cyclomatic Complexity",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Cyclomatic Complexity",
+        "complexidade ciclomática"
+      ]
+    },
+    {
+      "canonical": "fitness_functions",
+      "label": "Fitness Functions",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Fitness Functions",
+        "funções de aptidão",
+        "função de aptidão",
+        "fitness function"
+      ]
+    },
+    {
+      "canonical": "architecture_quantum",
+      "label": "Architecture Quantum",
+      "home_chapter": "ch07",
+      "aliases": [
+        "Architecture Quantum",
+        "quantum arquitetural",
+        "quantum de arquitetura",
+        "architecture quanta"
+      ]
+    },
+    {
+      "canonical": "component_based_thinking",
+      "label": "Component-Based Thinking",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Component-Based Thinking",
+        "design de componentes"
+      ]
+    },
+    {
+      "canonical": "technical_partitioning",
+      "label": "Technical Partitioning",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Technical Partitioning",
+        "particionamento técnico"
+      ]
+    },
+    {
+      "canonical": "domain_partitioning",
+      "label": "Domain Partitioning",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Domain Partitioning",
+        "particionamento por domínio"
+      ]
+    },
+    {
+      "canonical": "fallacies_of_distributed_computing",
+      "label": "Fallacies of Distributed Computing",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Fallacies of Distributed Computing",
+        "falácias da computação distribuída"
+      ]
+    },
+    {
+      "canonical": "layered_architecture",
+      "label": "Layered Architecture",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Layered Architecture",
+        "arquitetura em camadas"
+      ]
+    },
+    {
+      "canonical": "modular_monolith",
+      "label": "Modular Monolith",
+      "home_chapter": "ch11",
+      "aliases": [
+        "Modular Monolith",
+        "monólito modular"
+      ]
+    },
+    {
+      "canonical": "pipeline_architecture",
+      "label": "Pipeline Architecture",
+      "home_chapter": "ch12",
+      "aliases": [
+        "Pipeline Architecture",
+        "arquitetura pipeline",
+        "pipes and filters"
+      ]
+    },
+    {
+      "canonical": "microkernel_architecture",
+      "label": "Microkernel Architecture",
+      "home_chapter": "ch13",
+      "aliases": [
+        "Microkernel Architecture",
+        "arquitetura microkernel",
+        "plug-in architecture"
+      ]
+    },
+    {
+      "canonical": "service_based_architecture",
+      "label": "Service-Based Architecture",
+      "home_chapter": "ch14",
+      "aliases": [
+        "Service-Based Architecture",
+        "arquitetura baseada em serviços"
+      ]
+    },
+    {
+      "canonical": "event_driven_architecture",
+      "label": "Event-Driven Architecture",
+      "home_chapter": "ch15",
+      "aliases": [
+        "Event-Driven Architecture",
+        "arquitetura orientada a eventos",
+        "EDA"
+      ]
+    },
+    {
+      "canonical": "broker_topology",
+      "label": "Broker Topology",
+      "home_chapter": "ch15",
+      "aliases": [
+        "Broker Topology",
+        "topologia broker"
+      ]
+    },
+    {
+      "canonical": "mediator_topology",
+      "label": "Mediator Topology",
+      "home_chapter": "ch15",
+      "aliases": [
+        "Mediator Topology",
+        "topologia mediadora"
+      ]
+    },
+    {
+      "canonical": "event_payloads",
+      "label": "Event Payloads",
+      "home_chapter": "ch15",
+      "aliases": [
+        "Event Payloads",
+        "payload de eventos",
+        "event payload"
+      ]
+    },
+    {
+      "canonical": "space_based_architecture",
+      "label": "Space-Based Architecture",
+      "home_chapter": "ch16",
+      "aliases": [
+        "Space-Based Architecture",
+        "arquitetura baseada em espaço"
+      ]
+    },
+    {
+      "canonical": "replicated_cache",
+      "label": "Replicated Cache",
+      "home_chapter": "ch16",
+      "aliases": [
+        "Replicated Cache",
+        "replicated caching",
+        "cache replicado"
+      ]
+    },
+    {
+      "canonical": "orchestration_driven_service_oriented_architecture",
+      "label": "Orchestration-Driven Service-Oriented Architecture",
+      "home_chapter": "ch17",
+      "aliases": [
+        "Orchestration-Driven Service-Oriented Architecture",
+        "arquitetura orientada a serviços",
+        "SOA"
+      ]
+    },
+    {
+      "canonical": "microservices",
+      "label": "Microservices",
+      "home_chapter": "ch18",
+      "aliases": [
+        "Microservices",
+        "microsserviços"
+      ]
+    },
+    {
+      "canonical": "service_mesh",
+      "label": "Service Mesh",
+      "home_chapter": "ch18",
+      "aliases": [
+        "Service Mesh",
+        "malha de serviços"
+      ]
+    },
+    {
+      "canonical": "choreography",
+      "label": "Choreography",
+      "home_chapter": "ch18",
+      "aliases": [
+        "Choreography",
+        "coreografia de serviços"
+      ]
+    },
+    {
+      "canonical": "orchestration",
+      "label": "Orchestration",
+      "home_chapter": "ch18",
+      "aliases": [
+        "Orchestration",
+        "orquestração de serviços"
+      ]
+    },
+    {
+      "canonical": "architecture_style_selection",
+      "label": "Architecture Style Selection",
+      "home_chapter": "ch19",
+      "aliases": [
+        "Architecture Style Selection",
+        "escolha de estilo arquitetural"
+      ]
+    },
+    {
+      "canonical": "architecture_patterns",
+      "label": "Architecture Patterns",
+      "home_chapter": "ch20",
+      "aliases": [
+        "Architecture Patterns",
+        "padrões arquiteturais"
+      ]
+    },
+    {
+      "canonical": "architectural_decision_records",
+      "label": "Architectural Decision Records",
+      "home_chapter": "ch21",
+      "aliases": [
+        "Architectural Decision Records",
+        "architecture decision records",
+        "ADR",
+        "ADRs",
+        "registro de decisão arquitetural"
+      ]
+    },
+    {
+      "canonical": "risk_storming",
+      "label": "Risk Storming",
+      "home_chapter": "ch22",
+      "aliases": [
+        "Risk Storming",
+        "avaliação colaborativa de riscos"
+      ]
+    },
+    {
+      "canonical": "c4_model",
+      "label": "C4 Model",
+      "home_chapter": "ch23",
+      "aliases": [
+        "C4 Model",
+        "C4",
+        "modelo C4",
+        "diagramas C4"
+      ]
+    },
+    {
+      "canonical": "architecture_team",
+      "label": "Architecture Team",
+      "home_chapter": "ch24",
+      "aliases": [
+        "Architecture Team",
+        "envolvimento das equipes"
+      ]
+    },
+    {
+      "canonical": "nines_of_availability",
+      "label": "Nines of Availability",
+      "home_chapter": "ch25",
+      "aliases": [
+        "Nines of Availability",
+        "noves de disponibilidade",
+        "nove noves",
+        "tempo de indisponibilidade"
+      ]
+    },
+    {
+      "canonical": "architecture_intersections",
+      "label": "Architecture Intersections",
+      "home_chapter": "ch26",
+      "aliases": [
+        "Architecture Intersections",
+        "interseções da arquitetura"
+      ]
+    },
+    {
+      "canonical": "first_law_of_software_architecture",
+      "label": "First Law of Software Architecture",
+      "home_chapter": "ch27",
+      "aliases": [
+        "First Law of Software Architecture",
+        "primeira lei da arquitetura de software"
+      ]
+    },
+    {
+      "canonical": "reuse_trade_offs",
+      "label": "Reuse Trade-offs",
+      "home_chapter": "ch27",
+      "aliases": [
+        "Reuse Trade-offs",
+        "trade-offs de reuso",
+        "reuso compartilhado"
+      ]
+    }
+  ]
+}

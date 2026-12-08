@@ -1,0 +1,148 @@
+{
+  "chapter_lines": {
+    "ch01-source.md": 400,
+    "ch02-source.md": 704,
+    "ch03-source.md": 889,
+    "ch04-source.md": 687,
+    "ch05-source.md": 527,
+    "ch06-source.md": 579,
+    "ch07-source.md": 422,
+    "ch08-source.md": 892,
+    "ch09-source.md": 818,
+    "ch10-source.md": 626,
+    "ch11-source.md": 876,
+    "ch12-source.md": 646,
+    "ch13-source.md": 740,
+    "ch14-source.md": 594,
+    "ch15-source.md": 2399,
+    "ch16-source.md": 1483,
+    "ch17-source.md": 678,
+    "ch18-source.md": 1138,
+    "ch19-source.md": 435,
+    "ch20-source.md": 458,
+    "ch21-source.md": 791,
+    "ch22-source.md": 717,
+    "ch23-source.md": 279,
+    "ch24-source.md": 881,
+    "ch25-source.md": 726,
+    "ch26-source.md": 646,
+    "ch27-source.md": 503
+  },
+  "diagnostics": {
+    "node_count": 807,
+    "unverified_node_count": 0,
+    "raw_edge_count": 1144,
+    "non_object_edges": 0,
+    "missing_endpoint_edges": 0,
+    "dangling_endpoint_edges": 0,
+    "external_reference_edges": 0,
+    "self_loop_edges": 0,
+    "valid_candidate_edges": 1144,
+    "exact_duplicate_edges": 0,
+    "directed_unique_endpoint_pairs": 1144,
+    "directed_same_endpoint_collapsed_edges": 0,
+    "undirected_unique_endpoint_pairs": 1144,
+    "undirected_same_endpoint_collapsed_edges": 0,
+    "same_endpoint_group_count": 0,
+    "relation_variant_groups": 0,
+    "source_file_variant_groups": 0,
+    "source_location_variant_groups": 0,
+    "context_variant_groups": 0,
+    "post_build_graph_type": "DiGraph",
+    "post_build_node_count": 807,
+    "post_build_edge_count": 1144,
+    "post_build_error": "",
+    "producer_suppression": {
+      "path": "graphify/extract.py",
+      "total_sites": 13,
+      "sites": [
+        {
+          "line": 2089,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids = {n[\"id\"] for n in nodes}"
+        },
+        {
+          "line": 2787,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids = {n[\"id\"] for n in nodes}"
+        },
+        {
+          "line": 2789,
+          "name": "seen_doc_refs",
+          "tuple_arity": 0,
+          "sample": "seen_doc_refs: set[str] = set()"
+        },
+        {
+          "line": 3415,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids: set[str] = {n[\"id\"] for n in nodes}"
+        },
+        {
+          "line": 3562,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids = {n.get(\"id\") for n in nodes}"
+        },
+        {
+          "line": 6034,
+          "name": "seen_keys",
+          "tuple_arity": 0,
+          "sample": "seen_keys: set[tuple] = set()"
+        },
+        {
+          "line": 6220,
+          "name": "seen_keys",
+          "tuple_arity": 0,
+          "sample": "seen_keys: set[tuple] = set()"
+        },
+        {
+          "line": 6328,
+          "name": "seen_bases",
+          "tuple_arity": 3,
+          "sample": "seen_bases: set[tuple[str, str, str]] = set()"
+        },
+        {
+          "line": 11305,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids: set[str] = set()"
+        },
+        {
+          "line": 11413,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids: set[str] = set()"
+        },
+        {
+          "line": 11492,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids: set[str] = set()"
+        },
+        {
+          "line": 12017,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids: set[str] = set()"
+        },
+        {
+          "line": 12018,
+          "name": "seen_edges",
+          "tuple_arity": 4,
+          "sample": "seen_edges: set[tuple[str, str, str, str | None]] = set()"
+        }
+      ],
+      "error": ""
+    },
+    "examples": []
+  },
+  "nodes": 807,
+  "edges": 1144,
+  "reported_tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

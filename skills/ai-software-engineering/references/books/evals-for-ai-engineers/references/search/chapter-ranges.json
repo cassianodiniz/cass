@@ -1,0 +1,118 @@
+{
+  "ranges": [
+    {
+      "chapter": "front-matter-source",
+      "title": "Cover, contents and preface",
+      "start_page": 1,
+      "end_page": 16
+    },
+    {
+      "chapter": "part-i-source",
+      "title": "I. Foundations",
+      "start_page": 17,
+      "end_page": 17
+    },
+    {
+      "chapter": "ch01",
+      "title": "Introduction",
+      "start_page": 18,
+      "end_page": 39
+    },
+    {
+      "chapter": "ch02",
+      "title": "LLMs and Evaluation Basics",
+      "start_page": 40,
+      "end_page": 66
+    },
+    {
+      "chapter": "part-ii-source",
+      "title": "II. The Analyze Phase",
+      "start_page": 67,
+      "end_page": 67
+    },
+    {
+      "chapter": "ch03",
+      "title": "Error Analysis",
+      "start_page": 68,
+      "end_page": 96
+    },
+    {
+      "chapter": "ch04",
+      "title": "Collaborative Evaluation Practices",
+      "start_page": 97,
+      "end_page": 127
+    },
+    {
+      "chapter": "part-iii-source",
+      "title": "III. The Measure Phase",
+      "start_page": 128,
+      "end_page": 128
+    },
+    {
+      "chapter": "ch05",
+      "title": "Implementing Automated Evaluators",
+      "start_page": 129,
+      "end_page": 161
+    },
+    {
+      "chapter": "ch06",
+      "title": "Evaluating Multi-Turn Conversations",
+      "start_page": 162,
+      "end_page": 177
+    },
+    {
+      "chapter": "ch07",
+      "title": "Evaluating Retrieval-Augmented Generation",
+      "start_page": 178,
+      "end_page": 199
+    },
+    {
+      "chapter": "ch08",
+      "title": "Evaluating Tool Use and Complex Agents",
+      "start_page": 200,
+      "end_page": 223
+    },
+    {
+      "chapter": "part-iv-source",
+      "title": "IV. Production and Improvement",
+      "start_page": 224,
+      "end_page": 224
+    },
+    {
+      "chapter": "ch09",
+      "title": "Continuous Integration and Deployment for LLM Agents",
+      "start_page": 225,
+      "end_page": 247
+    },
+    {
+      "chapter": "ch10",
+      "title": "Interfaces for Human Review",
+      "start_page": 248,
+      "end_page": 276
+    },
+    {
+      "chapter": "ch11",
+      "title": "Data Analysis for Traces",
+      "start_page": 277,
+      "end_page": 286
+    },
+    {
+      "chapter": "ch12",
+      "title": "Improving LLM Agents",
+      "start_page": 287,
+      "end_page": 316
+    },
+    {
+      "chapter": "bibliography-source",
+      "title": "Bibliography",
+      "start_page": 317,
+      "end_page": 336
+    },
+    {
+      "chapter": "index-source",
+      "title": "Index",
+      "start_page": 337,
+      "end_page": 387
+    }
+  ]
+}

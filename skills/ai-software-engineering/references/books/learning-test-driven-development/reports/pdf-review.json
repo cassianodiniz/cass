@@ -1,0 +1,2067 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 1,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0001.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 2,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0002.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 5,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0005.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 6,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0006.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 12,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0012.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 20,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0020.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 21,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0021.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 22,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0022.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 26,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0026.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 28,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0028.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 30,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0030.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 33,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0033.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 34,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0034.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 36,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0036.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 37,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0037.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 38,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0038.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 39,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0039.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 40,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0040.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 42,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0042.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 44,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0044.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "page": 46,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0046.md"
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 47,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0047.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 48,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0048.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 49,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0049.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "page": 50,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0050.md"
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 51,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0051.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 52,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0052.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "page": 53,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Checked the original rendered page and recovered the visible content as needed. Decoded the flagged source line from the same original PDF page.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0053.md"
+    },
+    {
+      "page": 54,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0054.md"
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 55,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0055.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 57,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0057.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 58,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0058.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 59,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0059.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend. Retained the original text layer with visible line and column layout to recover omissions."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 60,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0060.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 62,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0062.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 63,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0063.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 64,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0064.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 65,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0065.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "page": 66,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0066.md"
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 67,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0067.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 68,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0068.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 69,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0069.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 70,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0070.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 71,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0071.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 72,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0072.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 73,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0073.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 74,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0074.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 76,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0076.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend. Decoded the flagged source line from the same original PDF page."
+    },
+    {
+      "page": 77,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0077.md"
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 79,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0079.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 80,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0080.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 81,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0081.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 83,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0083.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 84,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0084.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 86,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0086.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 88,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0088.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 89,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0089.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 90,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0090.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 91,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0091.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 92,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0092.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 94,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0094.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 96,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0096.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 97,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0097.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend. Decoded the flagged source line from the same original PDF page."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 98,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0098.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 99,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0099.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 101,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0101.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 102,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0102.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 103,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0103.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 104,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0104.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 107,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0107.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 108,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0108.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 115,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0115.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 116,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0116.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 117,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0117.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 119,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0119.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 120,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0120.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 123,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0123.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 124,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0124.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 126,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0126.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "page": 128,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0128.md"
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 130,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0130.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 132,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0132.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 133,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0133.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 134,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0134.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 135,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0135.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 136,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0136.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 139,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0139.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 141,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0141.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 142,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0142.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 143,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0143.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 144,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0144.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 145,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0145.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 146,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0146.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 148,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0148.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 149,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0149.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 150,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0150.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 152,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0152.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 153,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0153.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 154,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0154.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 156,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0156.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 159,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0159.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 160,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0160.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 162,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0162.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 163,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0163.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 164,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0164.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 165,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0165.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 166,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0166.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 169,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0169.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 171,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0171.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 172,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0172.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 174,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0174.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 176,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0176.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 177,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0177.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 178,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0178.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 179,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0179.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 182,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0182.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 183,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0183.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 184,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0184.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 185,
+      "visible_chars": 19,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0185.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 186,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0186.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "page": 188,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0188.md"
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 190,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0190.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 191,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0191.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 194,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0194.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 195,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0195.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 196,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0196.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 197,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0197.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 198,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0198.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 200,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0200.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 201,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0201.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 204,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0204.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 205,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0205.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 206,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0206.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 207,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0207.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 208,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0208.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 209,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0209.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 210,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0210.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Retained the original text layer with visible line and column layout to recover omissions."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 211,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0211.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 212,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0212.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 213,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0213.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 214,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0214.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "page": 215,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Checked the original rendered page and recovered the visible content as needed. Retained the original text layer with visible line and column layout to recover omissions.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0215.md"
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 216,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0216.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 217,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0217.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 218,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0218.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend. Retained the original text layer with visible line and column layout to recover omissions."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 219,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0219.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 220,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0220.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 221,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0221.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Retained the original text layer with visible line and column layout to recover omissions."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 223,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0223.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 224,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0224.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 227,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0227.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 228,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0228.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "page": 232,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0232.md"
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 234,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0234.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "page": 235,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Checked the original rendered page and recovered the visible content as needed. Decoded the flagged source line from the same original PDF page.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0235.md"
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 236,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0236.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 237,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0237.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 240,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0240.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 241,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0241.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 242,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0242.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "page": 245,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Checked the original rendered page and recovered the visible content as needed. Decoded the flagged source line from the same original PDF page.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0245.md"
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 248,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0248.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 251,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0251.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 252,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0252.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 253,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0253.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 254,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0254.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 255,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0255.md",
+      "notes": "Reviewed the original images and text. Saved original figure crops with searchable figure notes."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 257,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0257.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 258,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0258.md",
+      "notes": "Reviewed the original images and text. Matched repeated icon bytes to the visually reviewed preface legend."
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 266,
+      "visible_chars": 0,
+      "reasons": [
+        "low_text"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0266.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    },
+    {
+      "page": 270,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Checked the original rendered page and recovered the visible content as needed. Retained the original text layer with visible line and column layout to recover omissions.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0270.md"
+    },
+    {
+      "page": 277,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "notes": "Reviewed the original images and text. Checked the original rendered page and recovered the visible content as needed. Retained the original text layer with visible line and column layout to recover omissions.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0277.md"
+    },
+    {
+      "source_file": "../references/source/learning-test-driven-development-en.pdf",
+      "filename": "learning-test-driven-development-en.pdf",
+      "page": 280,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0280.md",
+      "notes": "Reviewed the original PDF page. Preserved the cover, publisher matter, or section divider in the original; there is no technical content to recover from the image."
+    }
+  ]
+}

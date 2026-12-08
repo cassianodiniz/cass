@@ -1,0 +1,178 @@
+{
+  "ranges": [
+    {
+      "chapter": "front-matter",
+      "title": "Front Matter",
+      "start_page": 1,
+      "end_page": 5
+    },
+    {
+      "chapter": "foreword",
+      "title": "Foreword",
+      "start_page": 6,
+      "end_page": 7
+    },
+    {
+      "chapter": "preface",
+      "title": "Preface",
+      "start_page": 8,
+      "end_page": 23
+    },
+    {
+      "chapter": "introduction",
+      "title": "Introduction",
+      "start_page": 24,
+      "end_page": 26
+    },
+    {
+      "chapter": "i-strategic-design",
+      "title": "I. Strategic Design",
+      "start_page": 27,
+      "end_page": 28
+    },
+    {
+      "chapter": "ch01",
+      "title": "Analyzing Business Domains",
+      "start_page": 29,
+      "end_page": 55
+    },
+    {
+      "chapter": "ch02",
+      "title": "Discovering Domain Knowledge",
+      "start_page": 56,
+      "end_page": 78
+    },
+    {
+      "chapter": "ch03",
+      "title": "Managing Domain Complexity",
+      "start_page": 79,
+      "end_page": 108
+    },
+    {
+      "chapter": "ch04",
+      "title": "Integrating Bounded Contexts",
+      "start_page": 109,
+      "end_page": 133
+    },
+    {
+      "chapter": "ii-tactical-design",
+      "title": "II. Tactical Design",
+      "start_page": 134,
+      "end_page": 135
+    },
+    {
+      "chapter": "ch05",
+      "title": "Implementing Simple Business Logic",
+      "start_page": 136,
+      "end_page": 154
+    },
+    {
+      "chapter": "ch06",
+      "title": "Tackling Complex Business Logic",
+      "start_page": 155,
+      "end_page": 189
+    },
+    {
+      "chapter": "ch07",
+      "title": "Modeling the Dimension of Time",
+      "start_page": 190,
+      "end_page": 218
+    },
+    {
+      "chapter": "ch08",
+      "title": "Architectural Patterns",
+      "start_page": 219,
+      "end_page": 257
+    },
+    {
+      "chapter": "ch09",
+      "title": "Communication Patterns",
+      "start_page": 258,
+      "end_page": 286
+    },
+    {
+      "chapter": "iii-applying-domain-driven-design-in-practice",
+      "title": "III. Applying Domain-Driven Design in Practice",
+      "start_page": 287,
+      "end_page": 287
+    },
+    {
+      "chapter": "ch10",
+      "title": "Design Heuristics",
+      "start_page": 288,
+      "end_page": 305
+    },
+    {
+      "chapter": "ch11",
+      "title": "Evolving Design Decisions",
+      "start_page": 306,
+      "end_page": 339
+    },
+    {
+      "chapter": "ch12",
+      "title": "EventStorming",
+      "start_page": 340,
+      "end_page": 367
+    },
+    {
+      "chapter": "ch13",
+      "title": "Domain-Driven Design in the Real World",
+      "start_page": 368,
+      "end_page": 393
+    },
+    {
+      "chapter": "iv-relationships-to-other-methodologies-and-patterns",
+      "title": "IV. Relationships to Other Methodologies and Patterns",
+      "start_page": 394,
+      "end_page": 395
+    },
+    {
+      "chapter": "ch14",
+      "title": "Microservices",
+      "start_page": 396,
+      "end_page": 424
+    },
+    {
+      "chapter": "ch15",
+      "title": "Event-Driven Architecture",
+      "start_page": 425,
+      "end_page": 452
+    },
+    {
+      "chapter": "ch16",
+      "title": "Data Mesh",
+      "start_page": 453,
+      "end_page": 484
+    },
+    {
+      "chapter": "closing-words",
+      "title": "Closing Words",
+      "start_page": 485,
+      "end_page": 496
+    },
+    {
+      "chapter": "appendix-a-applying-ddd-a-case-study",
+      "title": "A. Applying DDD: A Case Study",
+      "start_page": 497,
+      "end_page": 525
+    },
+    {
+      "chapter": "appendix-b-answers-to-exercise-questions",
+      "title": "B. Answers to Exercise Questions",
+      "start_page": 526,
+      "end_page": 543
+    },
+    {
+      "chapter": "references",
+      "title": "References",
+      "start_page": 544,
+      "end_page": 546
+    },
+    {
+      "chapter": "index",
+      "title": "Index",
+      "start_page": 547,
+      "end_page": 611
+    }
+  ]
+}

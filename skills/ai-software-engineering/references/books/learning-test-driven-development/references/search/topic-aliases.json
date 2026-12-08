@@ -1,0 +1,249 @@
+{
+  "topics": [
+    {
+      "canonical": "test_driven_development",
+      "label": "Test-driven development",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Test-driven development",
+        "TDD",
+        "test driven development",
+        "desenvolvimento guiado por testes"
+      ]
+    },
+    {
+      "canonical": "red_green_refactor",
+      "label": "Red-Green-Refactor",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Red-Green-Refactor",
+        "red green refactor",
+        "redgreenrefactor"
+      ]
+    },
+    {
+      "canonical": "the_money_problem",
+      "label": "The Money Problem",
+      "home_chapter": "ch01",
+      "aliases": [
+        "The Money Problem",
+        "Money problem"
+      ]
+    },
+    {
+      "canonical": "multicurrency_money",
+      "label": "Multicurrency Money",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Multicurrency Money",
+        "multiple currencies",
+        "moedas múltiplas"
+      ]
+    },
+    {
+      "canonical": "portfolio",
+      "label": "Portfolio",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Portfolio",
+        "Portfolio entity"
+      ]
+    },
+    {
+      "canonical": "separation_of_concerns",
+      "label": "Separation of concerns",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Separation of concerns",
+        "separação de responsabilidades"
+      ]
+    },
+    {
+      "canonical": "production_code",
+      "label": "Production code",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Production code",
+        "código de produção"
+      ]
+    },
+    {
+      "canonical": "test_code",
+      "label": "Test code",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Test code",
+        "código de teste"
+      ]
+    },
+    {
+      "canonical": "go_packages",
+      "label": "Go packages",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Go packages",
+        "Go package",
+        "pacotes no Go"
+      ]
+    },
+    {
+      "canonical": "go_modules",
+      "label": "Go modules",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Go modules",
+        "Go module",
+        "go.mod"
+      ]
+    },
+    {
+      "canonical": "javascript_modules",
+      "label": "JavaScript modules",
+      "home_chapter": "ch06",
+      "aliases": [
+        "JavaScript modules",
+        "JavaScript module",
+        "módulos JavaScript"
+      ]
+    },
+    {
+      "canonical": "es_modules",
+      "label": "ES modules",
+      "home_chapter": "ch06",
+      "aliases": [
+        "ES modules",
+        "ES module",
+        "ECMAScript modules"
+      ]
+    },
+    {
+      "canonical": "commonjs",
+      "label": "CommonJS",
+      "home_chapter": "ch06",
+      "aliases": [
+        "CommonJS",
+        "CommonJS modules",
+        "CommonJS module"
+      ]
+    },
+    {
+      "canonical": "python_modules",
+      "label": "Python modules",
+      "home_chapter": "ch07",
+      "aliases": [
+        "Python modules",
+        "Python module",
+        "módulos Python"
+      ]
+    },
+    {
+      "canonical": "evaluating_a_portfolio",
+      "label": "Evaluating a Portfolio",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Evaluating a Portfolio",
+        "evaluating portfolio",
+        "evaluate portfolio"
+      ]
+    },
+    {
+      "canonical": "exchange_rates",
+      "label": "Exchange rates",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Exchange rates",
+        "exchange rate",
+        "taxa de câmbio",
+        "taxas de câmbio"
+      ]
+    },
+    {
+      "canonical": "missing_exchange_rates",
+      "label": "Missing exchange rates",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Missing exchange rates",
+        "missing exchange rate",
+        "taxa de câmbio ausente"
+      ]
+    },
+    {
+      "canonical": "error_handling",
+      "label": "Error handling",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Error handling",
+        "tratamento de erros"
+      ]
+    },
+    {
+      "canonical": "bank_entity",
+      "label": "Bank entity",
+      "home_chapter": "ch11",
+      "aliases": [
+        "Bank entity",
+        "bank class",
+        "bank abstraction"
+      ]
+    },
+    {
+      "canonical": "test_order",
+      "label": "Test order",
+      "home_chapter": "ch12",
+      "aliases": [
+        "Test order",
+        "test execution order",
+        "ordem dos testes"
+      ]
+    },
+    {
+      "canonical": "test_isolation",
+      "label": "Test isolation",
+      "home_chapter": "ch12",
+      "aliases": [
+        "Test isolation",
+        "isolamento dos testes",
+        "independent tests"
+      ]
+    },
+    {
+      "canonical": "continuous_integration",
+      "label": "Continuous integration",
+      "home_chapter": "ch13",
+      "aliases": [
+        "Continuous integration",
+        "CI",
+        "integração contínua"
+      ]
+    },
+    {
+      "canonical": "build_matrix",
+      "label": "Build matrix",
+      "home_chapter": "ch13",
+      "aliases": [
+        "Build matrix",
+        "matrix strategy",
+        "test matrix",
+        "matriz de jobs"
+      ]
+    },
+    {
+      "canonical": "github_actions",
+      "label": "GitHub Actions",
+      "home_chapter": "ch13",
+      "aliases": [
+        "GitHub Actions",
+        "GitHub workflow"
+      ]
+    },
+    {
+      "canonical": "retrospective",
+      "label": "Retrospective",
+      "home_chapter": "ch14",
+      "aliases": [
+        "Retrospective",
+        "retrospectiva"
+      ]
+    }
+  ]
+}

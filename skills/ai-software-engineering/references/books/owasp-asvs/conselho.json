@@ -1,0 +1,30 @@
+{
+  "skill": "owasp-asvs",
+  "fonte": {
+    "tipo": "padrão de verificação",
+    "titulo": "OWASP Application Security Verification Standard",
+    "autor": "OWASP Foundation",
+    "referencia": "references/INDEX.md"
+  },
+  "dominio": [
+    "segurança defensiva",
+    "engenharia de software",
+    "gestão de riscos"
+  ],
+  "intended_use": [
+    "Selecionar requisitos de segurança de aplicações e APIs pelo ID, nível e escopo.",
+    "Definir controles defensivos e a evidência necessária para verificar o atendimento."
+  ],
+  "out_of_scope_uses": [
+    "Certificar conformidade global com base em um requisito isolado."
+  ],
+  "verificavel": true,
+  "knowledge_cutoff": "2025-05",
+  "provenance": {
+    "papel": "Padrão de requisitos verificáveis de segurança de aplicações.",
+    "edicao": "OWASP ASVS 5.0.0, maio de 2025, cópia local em Markdown."
+  },
+  "limitations": [
+    "A consulta cita o requisito e o trecho local da versão 5.0.0."
+  ]
+}

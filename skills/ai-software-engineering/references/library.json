@@ -1,0 +1,93 @@
+[
+  {
+    "id": "ai-engineering",
+    "title": "AI Engineering",
+    "author": "Chip Huyen",
+    "edition": "1ª edição em inglês (dezembro de 2024), 991 páginas físicas e 10 capítulos numerados.",
+    "index": "references/INDEX.md",
+    "pdf_rel": "references/source/ai-engineering-en.pdf",
+    "root": "references/books/ai-engineering",
+    "guide": "GUIA.md"
+  },
+  {
+    "id": "evals-for-ai-engineers",
+    "title": "Evals for AI Engineers",
+    "author": "Shreya Shankar e Hamel Husain",
+    "edition": "Edição em inglês, 387 páginas físicas e 12 capítulos numerados.",
+    "index": "references/INDEX.md",
+    "pdf_rel": "references/source/evals-for-ai-engineers-en.pdf",
+    "root": "references/books/evals-for-ai-engineers",
+    "guide": "GUIA.md"
+  },
+  {
+    "id": "designing-data-intensive-applications",
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "edition": "1ª edição em inglês (2017), 906 páginas físicas e 12 capítulos numerados.",
+    "index": "references/INDEX.md",
+    "pdf_rel": "references/source/designing-data-intensive-applications-en.pdf",
+    "root": "references/books/designing-data-intensive-applications",
+    "guide": "GUIA.md"
+  },
+  {
+    "id": "computer-security",
+    "title": "Computer Security: Principles and Practice",
+    "author": "William Stallings e Lawrie Brown",
+    "edition": "5ª edição em inglês (copyright 2024), 1641 páginas físicas e 24 capítulos numerados.",
+    "pdf_rel": "references/source/computer-security-en.pdf",
+    "index": "references/INDEX.md",
+    "root": "references/books/computer-security",
+    "guide": "GUIA.md"
+  },
+  {
+    "id": "fundamentals-of-software-architecture",
+    "title": "Fundamentals of Software Architecture",
+    "author": "Mark Richards e Neal Ford",
+    "edition": "2ª edição em inglês (março de 2025), 981 páginas físicas e 27 capítulos numerados.",
+    "index": "references/INDEX.md",
+    "root": "references/books/fundamentals-of-software-architecture",
+    "guide": "GUIA.md",
+    "pdf_rel": "references/source/fundamentals-of-software-architecture-en.pdf"
+  },
+  {
+    "id": "learning-domain-driven-design",
+    "title": "Learning Domain-Driven Design",
+    "author": "Vlad Khononov",
+    "edition": "1ª edição em inglês (outubro de 2021), 611 páginas físicas e 16 capítulos numerados.",
+    "index": "references/INDEX.md",
+    "root": "references/books/learning-domain-driven-design",
+    "guide": "GUIA.md",
+    "pdf_rel": "references/source/learning-domain-driven-design-en.pdf"
+  },
+  {
+    "id": "learning-test-driven-development",
+    "title": "Learning Test-Driven Development",
+    "author": "Saleem Siddiqui",
+    "edition": "Edição em inglês, 280 páginas físicas e 15 capítulos numerados.",
+    "index": "references/INDEX.md",
+    "pdf_rel": "references/source/learning-test-driven-development-en.pdf",
+    "root": "references/books/learning-test-driven-development",
+    "guide": "GUIA.md"
+  },
+  {
+    "id": "ai-agents-definitive-guide",
+    "title": "AI Agents: The Definitive Guide",
+    "author": "Nicole Koenigstein",
+    "edition": "Edição completa em inglês, 602 páginas físicas e 12 capítulos.",
+    "index": "references/INDEX.md",
+    "root": "references/books/ai-agents-definitive-guide",
+    "guide": "GUIA.md",
+    "pdf_rel": "references/source/ai-agents-definitive-guide-en.pdf"
+  },
+  {
+    "id": "owasp-asvs",
+    "title": "OWASP Application Security Verification Standard",
+    "author": "OWASP Foundation",
+    "edition": "5.0.0, maio de 2025. 17 capítulos, 80 seções e 345 requisitos na cópia local.",
+    "root": "references/books/owasp-asvs",
+    "guide": "GUIA.md",
+    "index": "references/INDEX.md",
+    "pdf_rel": null,
+    "format": "markdown"
+  }
+]

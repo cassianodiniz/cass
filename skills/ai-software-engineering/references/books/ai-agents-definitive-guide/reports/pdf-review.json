@@ -1,0 +1,943 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 1,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "non_content",
+      "resolution_file": "../references/pages/page-0001.md",
+      "notes": "Verified cover or publisher logo. Bibliographic text retained, with the original PDF preserved."
+    },
+    {
+      "page": 4,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0004.md",
+      "status": "non_content",
+      "notes": "Verified cover or publisher logo. Bibliographic text retained, with the original PDF preserved."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 23,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0023.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 29,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0029.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 31,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0031.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 37,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0037.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 39,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0039.md",
+      "status": "recovered",
+      "notes": "Verified missing code, labels, prose or sidebar against the original PDF and restored the lines."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 42,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0042.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 52,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0052.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 57,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0057.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 66,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0066.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 68,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0068.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 85,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0085.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 86,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0086.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 92,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0092.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 94,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0094.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 104,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0104.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 105,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0105.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 109,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0109.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 112,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0112.md",
+      "status": "recovered",
+      "notes": "Reconstructed the displayed equation from the original PDF."
+    },
+    {
+      "page": 113,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0113.md",
+      "status": "recovered",
+      "notes": "Reconstructed the displayed equation from the original PDF."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 114,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0114.md",
+      "notes": "Checked the original figure and decoded the equation from the PDF, with image and text retained."
+    },
+    {
+      "page": 115,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0115.md",
+      "status": "recovered",
+      "notes": "Reconstructed the displayed equation from the original PDF."
+    },
+    {
+      "page": 119,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0119.md",
+      "status": "recovered",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 133,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0133.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 134,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0134.md",
+      "status": "recovered",
+      "notes": "Reconstructed the displayed equation from the original PDF."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 135,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0135.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 136,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0136.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 137,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0137.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 138,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0138.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 151,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0151.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 152,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0152.md",
+      "status": "recovered",
+      "notes": "Reconstructed the displayed equation from the original PDF."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 160,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0160.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 163,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0163.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 165,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0165.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 167,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0167.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 174,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0174.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 186,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0186.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 189,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0189.md",
+      "status": "recovered",
+      "notes": "Reconstructed the displayed equation from the original PDF."
+    },
+    {
+      "page": 190,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0190.md",
+      "status": "recovered",
+      "notes": "Compared table cells and caption against the original; restored the caption and accompanying callout."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 203,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0203.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 210,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0210.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 215,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0215.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 216,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0216.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 224,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0224.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 233,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0233.md",
+      "status": "recovered",
+      "notes": "Verified missing code, labels, prose or sidebar against the original PDF and restored the lines."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 236,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0236.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 237,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0237.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 242,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0242.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 255,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0255.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 260,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0260.md",
+      "status": "recovered",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 262,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0262.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 268,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0268.md",
+      "status": "recovered",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 276,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0276.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 288,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0288.md",
+      "status": "recovered",
+      "notes": "Recovered four complete columns and the visible first glyph of each clipped cell. The supplied PDF does not contain the remainder of the clipped table."
+    },
+    {
+      "page": 299,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0299.md",
+      "status": "recovered",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 304,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0304.md",
+      "status": "recovered",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 309,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0309.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 312,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0312.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 313,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0313.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 323,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0323.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 333,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0333.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 349,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0349.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 366,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0366.md",
+      "status": "recovered",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 382,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0382.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 386,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0386.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 402,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0402.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 412,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0412.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 428,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0428.md",
+      "status": "recovered",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 432,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0432.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 434,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0434.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 435,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0435.md",
+      "status": "recovered",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 436,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0436.md",
+      "status": "recovered",
+      "notes": "Reconstructed the displayed equation from the original PDF."
+    },
+    {
+      "page": 447,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0447.md",
+      "status": "recovered",
+      "notes": "Verified missing code, labels, prose or sidebar against the original PDF and restored the lines."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 453,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0453.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 461,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0461.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 466,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0466.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 471,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0471.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "page": 474,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0474.md",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    },
+    {
+      "page": 477,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
+      "filename": "ai-agents-definitive-guide-en.pdf",
+      "resolution_file": "../references/pages/page-0477.md",
+      "status": "recovered",
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "topics": [
+    {
+      "canonical": "core_subdomains",
+      "label": "Core Subdomains",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Core Subdomains",
+        "subdomínios centrais",
+        "subdomínio central",
+        "core subdomain"
+      ]
+    },
+    {
+      "canonical": "generic_subdomains",
+      "label": "Generic Subdomains",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Generic Subdomains",
+        "subdomínios genéricos",
+        "subdomínio genérico",
+        "generic subdomain"
+      ]
+    },
+    {
+      "canonical": "supporting_subdomains",
+      "label": "Supporting Subdomains",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Supporting Subdomains",
+        "subdomínios de suporte",
+        "subdomínio de suporte",
+        "supporting subdomain"
+      ]
+    },
+    {
+      "canonical": "types_of_subdomains",
+      "label": "Types of Subdomains",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Types of Subdomains",
+        "tipos de subdomínio",
+        "category of subdomain"
+      ]
+    },
+    {
+      "canonical": "ubiquitous_language",
+      "label": "Ubiquitous Language",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Ubiquitous Language",
+        "linguagem ubíqua"
+      ]
+    },
+    {
+      "canonical": "domain_knowledge",
+      "label": "Domain Knowledge",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Domain Knowledge",
+        "conhecimento do domínio"
+      ]
+    },
+    {
+      "canonical": "bounded_contexts",
+      "label": "Bounded Contexts",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Bounded Contexts",
+        "contexto delimitado",
+        "contextos delimitados",
+        "bounded context"
+      ]
+    },
+    {
+      "canonical": "model_boundaries",
+      "label": "Model Boundaries",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Model Boundaries",
+        "limites do modelo"
+      ]
+    },
+    {
+      "canonical": "granularity",
+      "label": "Granularity",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Granularity",
+        "granularidade"
+      ]
+    },
+    {
+      "canonical": "partnership",
+      "label": "Partnership",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Partnership",
+        "parceria entre contextos"
+      ]
+    },
+    {
+      "canonical": "shared_kernel",
+      "label": "Shared Kernel",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Shared Kernel",
+        "núcleo compartilhado"
+      ]
+    },
+    {
+      "canonical": "conformist",
+      "label": "Conformist",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Conformist",
+        "conformista"
+      ]
+    },
+    {
+      "canonical": "anticorruption_layer",
+      "label": "Anticorruption Layer",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Anticorruption Layer",
+        "ACL",
+        "anti-corruption layer",
+        "camada anticorrupção",
+        "camada anti corrupção"
+      ]
+    },
+    {
+      "canonical": "open_host_service",
+      "label": "Open-Host Service",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Open-Host Service",
+        "OHS",
+        "serviço open host"
+      ]
+    },
+    {
+      "canonical": "published_language",
+      "label": "Published Language",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Published Language",
+        "linguagem publicada"
+      ]
+    },
+    {
+      "canonical": "context_map",
+      "label": "Context Map",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Context Map",
+        "context mapping",
+        "mapa de contextos"
+      ]
+    },
+    {
+      "canonical": "transaction_script",
+      "label": "Transaction Script",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Transaction Script",
+        "script de transação"
+      ]
+    },
+    {
+      "canonical": "active_record",
+      "label": "Active Record",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Active Record",
+        "registro ativo"
+      ]
+    },
+    {
+      "canonical": "domain_model",
+      "label": "Domain Model",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Domain Model",
+        "modelo de domínio"
+      ]
+    },
+    {
+      "canonical": "value_objects",
+      "label": "Value Objects",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Value Objects",
+        "value object",
+        "objeto de valor",
+        "objetos de valor"
+      ]
+    },
+    {
+      "canonical": "entities",
+      "label": "Entities",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Entities",
+        "entidade de domínio"
+      ]
+    },
+    {
+      "canonical": "aggregates",
+      "label": "Aggregates",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Aggregates",
+        "aggregate",
+        "agregado",
+        "agregados"
+      ]
+    },
+    {
+      "canonical": "domain_events",
+      "label": "Domain Events",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Domain Events",
+        "domain event",
+        "evento de domínio",
+        "eventos de domínio"
+      ]
+    },
+    {
+      "canonical": "aggregate_root",
+      "label": "Aggregate Root",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Aggregate Root",
+        "raiz do agregado"
+      ]
+    },
+    {
+      "canonical": "event_sourcing",
+      "label": "Event Sourcing",
+      "home_chapter": "ch07",
+      "aliases": [
+        "Event Sourcing",
+        "histórico de eventos"
+      ]
+    },
+    {
+      "canonical": "rehydrating_the_state",
+      "label": "Rehydrating the State",
+      "home_chapter": "ch07",
+      "aliases": [
+        "Rehydrating the State",
+        "reidratação do estado",
+        "rehydrate"
+      ]
+    },
+    {
+      "canonical": "event_store",
+      "label": "Event Store",
+      "home_chapter": "ch07",
+      "aliases": [
+        "Event Store",
+        "armazenamento de eventos"
+      ]
+    },
+    {
+      "canonical": "layered_architecture",
+      "label": "Layered Architecture",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Layered Architecture",
+        "arquitetura em camadas"
+      ]
+    },
+    {
+      "canonical": "ports_adapters",
+      "label": "Ports & Adapters",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Ports & Adapters",
+        "ports and adapters",
+        "portas e adaptadores",
+        "arquitetura hexagonal",
+        "hexagonal architecture"
+      ]
+    },
+    {
+      "canonical": "command_query_responsibility_segregation",
+      "label": "Command-Query Responsibility Segregation",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Command-Query Responsibility Segregation",
+        "CQRS",
+        "separação entre comandos e consultas"
+      ]
+    },
+    {
+      "canonical": "projection_engine",
+      "label": "Projection Engine",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Projection Engine",
+        "motor de projeção"
+      ]
+    },
+    {
+      "canonical": "outbox",
+      "label": "Outbox",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Outbox",
+        "caixa de saída transacional",
+        "transactional outbox"
+      ]
+    },
+    {
+      "canonical": "process_manager",
+      "label": "Process Manager",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Process Manager",
+        "gerenciador de processo",
+        "gerenciador de processos"
+      ]
+    },
+    {
+      "canonical": "saga",
+      "label": "Saga",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Saga",
+        "sagas"
+      ]
+    },
+    {
+      "canonical": "model_translation",
+      "label": "Model Translation",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Model Translation",
+        "tradução de modelos"
+      ]
+    },
+    {
+      "canonical": "design_heuristics",
+      "label": "Design Heuristics",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Design Heuristics",
+        "heurísticas de design",
+        "heurísticas de projeto"
+      ]
+    },
+    {
+      "canonical": "testing_pyramid",
+      "label": "Testing Pyramid",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Testing Pyramid",
+        "pirâmide de testes"
+      ]
+    },
+    {
+      "canonical": "testing_diamond",
+      "label": "Testing Diamond",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Testing Diamond",
+        "diamante de testes"
+      ]
+    },
+    {
+      "canonical": "reversed_testing_pyramid",
+      "label": "Reversed Testing Pyramid",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Reversed Testing Pyramid",
+        "pirâmide de testes invertida"
+      ]
+    },
+    {
+      "canonical": "subdomain_evolution",
+      "label": "Subdomain Evolution",
+      "home_chapter": "ch11",
+      "aliases": [
+        "Subdomain Evolution",
+        "evolução de subdomínios"
+      ]
+    },
+    {
+      "canonical": "generating_past_transitions",
+      "label": "Generating Past Transitions",
+      "home_chapter": "ch11",
+      "aliases": [
+        "Generating Past Transitions",
+        "gerar transições passadas"
+      ]
+    },
+    {
+      "canonical": "striving_for_consistency",
+      "label": "Striving for Consistency",
+      "home_chapter": "ch11",
+      "aliases": [
+        "Striving for Consistency",
+        "migrar para event sourcing"
+      ]
+    },
+    {
+      "canonical": "eventstorming",
+      "label": "EventStorming",
+      "home_chapter": "ch12",
+      "aliases": [
+        "EventStorming",
+        "event storming",
+        "workshop de eventos"
+      ]
+    },
+    {
+      "canonical": "pivotal_events",
+      "label": "Pivotal Events",
+      "home_chapter": "ch12",
+      "aliases": [
+        "Pivotal Events",
+        "eventos pivotais"
+      ]
+    },
+    {
+      "canonical": "pain_points",
+      "label": "Pain Points",
+      "home_chapter": "ch12",
+      "aliases": [
+        "Pain Points",
+        "pontos de dor"
+      ]
+    },
+    {
+      "canonical": "brownfield_projects",
+      "label": "Brownfield Projects",
+      "home_chapter": "ch13",
+      "aliases": [
+        "Brownfield Projects",
+        "projetos legados",
+        "brownfield"
+      ]
+    },
+    {
+      "canonical": "strangler_fig",
+      "label": "Strangler Fig",
+      "home_chapter": "ch13",
+      "aliases": [
+        "Strangler Fig",
+        "estrangulamento do legado",
+        "strangler pattern"
+      ]
+    },
+    {
+      "canonical": "microservices",
+      "label": "Microservices",
+      "home_chapter": "ch14",
+      "aliases": [
+        "Microservices",
+        "microsserviços",
+        "microserviços"
+      ]
+    },
+    {
+      "canonical": "local_and_global_complexity",
+      "label": "Local and Global Complexity",
+      "home_chapter": "ch14",
+      "aliases": [
+        "Local and Global Complexity",
+        "complexidade local e global"
+      ]
+    },
+    {
+      "canonical": "deep_modules",
+      "label": "Deep Modules",
+      "home_chapter": "ch14",
+      "aliases": [
+        "Deep Modules",
+        "módulos profundos"
+      ]
+    },
+    {
+      "canonical": "event_carried_state_transfer",
+      "label": "Event-Carried State Transfer",
+      "home_chapter": "ch15",
+      "aliases": [
+        "Event-Carried State Transfer",
+        "ECST",
+        "transferência de estado por eventos"
+      ]
+    },
+    {
+      "canonical": "event_notification",
+      "label": "Event Notification",
+      "home_chapter": "ch15",
+      "aliases": [
+        "Event Notification",
+        "notificação de evento"
+      ]
+    },
+    {
+      "canonical": "temporal_coupling",
+      "label": "Temporal Coupling",
+      "home_chapter": "ch15",
+      "aliases": [
+        "Temporal Coupling",
+        "acoplamento temporal"
+      ]
+    },
+    {
+      "canonical": "functional_coupling",
+      "label": "Functional Coupling",
+      "home_chapter": "ch15",
+      "aliases": [
+        "Functional Coupling",
+        "acoplamento funcional"
+      ]
+    },
+    {
+      "canonical": "implementation_coupling",
+      "label": "Implementation Coupling",
+      "home_chapter": "ch15",
+      "aliases": [
+        "Implementation Coupling",
+        "acoplamento de implementação"
+      ]
+    },
+    {
+      "canonical": "data_mesh",
+      "label": "Data Mesh",
+      "home_chapter": "ch16",
+      "aliases": [
+        "Data Mesh",
+        "malha de dados"
+      ]
+    },
+    {
+      "canonical": "data_as_a_product",
+      "label": "Data as a Product",
+      "home_chapter": "ch16",
+      "aliases": [
+        "Data as a Product",
+        "dados como produto",
+        "data product",
+        "produto de dados"
+      ]
+    },
+    {
+      "canonical": "domain_ownership",
+      "label": "Domain Ownership",
+      "home_chapter": "ch16",
+      "aliases": [
+        "Domain Ownership",
+        "propriedade por domínio"
+      ]
+    },
+    {
+      "canonical": "federated_computational_governance",
+      "label": "Federated Computational Governance",
+      "home_chapter": "ch16",
+      "aliases": [
+        "Federated Computational Governance",
+        "governança computacional federada"
+      ]
+    }
+  ]
+}

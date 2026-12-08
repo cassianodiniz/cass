@@ -1,0 +1,34 @@
+{
+  "skill": "ai-engineering",
+  "fonte": {
+    "tipo": "livro",
+    "titulo": "AI Engineering",
+    "autor": "Chip Huyen",
+    "referencia": "references/INDEX.md"
+  },
+  "dominio": [
+    "engenharia-de-ia",
+    "modelos-fundacionais",
+    "avaliacao",
+    "rag",
+    "agentes",
+    "inferencia"
+  ],
+  "intended_use": [
+    "Projetar e avaliar aplicações com foundation models",
+    "Escolher entre prompting, RAG e finetuning",
+    "Otimizar custo e latência de inferência",
+    "Incorporar feedback dos usuários à arquitetura"
+  ],
+  "out_of_scope_uses": [
+    "Estado atual de APIs e ferramentas citadas no livro"
+  ],
+  "verificavel": true,
+  "provenance": {
+    "papel": "avaliação de sistemas com modelos fundacionais, prompt engineering, RAG e agentes, finetuning, preparação de dados, inferência, arquitetura e feedback",
+    "edicao": "1ª edição em inglês (dezembro de 2024), 991 páginas físicas."
+  },
+  "limitations": [
+    "Parte das tabelas e amostras de código já está cortada à direita no PDF inglês. As transcrições indicam os fragmentos visíveis, com imagens e páginas para conferência."
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "references/source/ASVS/V1.1.md": {
+    "mtime": 1796758139.2381356,
+    "seen": 1796758541.209922,
+    "ast_hash": "6c1c74c2536fda41a87ea6d148720eaa",
+    "semantic_hash": "6c1c74c2536fda41a87ea6d148720eaa"
+  },
+  "references/source/ASVS/V1.2.md": {
+    "mtime": 1796758139.232155,
+    "seen": 1796758541.2099252,
+    "ast_hash": "a327b19a306cb0dff85ea816a51feefd",
+    "semantic_hash": "a327b19a306cb0dff85ea816a51feefd"
+  },
+  "references/source/ASVS/V1.3.md": {
+    "mtime": 1796758139.2331383,
+    "seen": 1796758541.209926,
+    "ast_hash": "358b63ef535948e3e6caf47d34bc5b36",
+    "semantic_hash": "358b63ef535948e3e6caf47d34bc5b36"
+  },
+  "references/source/ASVS/V1.4.md": {
+    "mtime": 1796758139.2363577,
+    "seen": 1796758541.2099268,
+    "ast_hash": "7a673d6d897f7c1147fc517b24b090a2",
+    "semantic_hash": "7a673d6d897f7c1147fc517b24b090a2"
+  },
+  "references/source/ASVS/V1.5.md": {
+    "mtime": 1796758139.237393,
+    "seen": 1796758541.2099268,
+    "ast_hash": "b622d65c3b84a98b3b9b0125925d9495",
+    "semantic_hash": "b622d65c3b84a98b3b9b0125925d9495"
+  },
+  "references/source/ASVS/V10.1.md": {
+    "mtime": 1796758139.236838,
+    "seen": 1796758541.2099268,
+    "ast_hash": "9ba51aca35888ca0d3309abbc818c2d1",
+    "semantic_hash": "9ba51aca35888ca0d3309abbc818c2d1"
+  },
+  "references/source/ASVS/V10.2.md": {
+    "mtime": 1796758139.2309275,
+    "seen": 1796758541.209928,
+    "ast_hash": "1cf6186a17d8677a2feaedf7c2d95225",
+    "semantic_hash": "1cf6186a17d8677a2feaedf7c2d95225"
+  },
+  "references/source/ASVS/V10.3.md": {
+    "mtime": 1796758139.2339551,
+    "seen": 1796758541.209928,
+    "ast_hash": "5c8d973498e8c0e38614a8902092ff7a",
+    "semantic_hash": "5c8d973498e8c0e38614a8902092ff7a"
+  },
+  "references/source/ASVS/V10.4.md": {
+    "mtime": 1796758139.2352412,
+    "seen": 1796758541.209929,
+    "ast_hash": "40e859d5f2c889ea18bfb09cc3681146",
+    "semantic_hash": "40e859d5f2c889ea18bfb09cc3681146"
+  },
+  "references/source/ASVS/V10.5.md": {
+    "mtime": 1796758139.237758,
+    "seen": 1796758541.209929,
+    "ast_hash": "03a2ea08914af3bdeca0a46b5b70dc8f",
+    "semantic_hash": "03a2ea08914af3bdeca0a46b5b70dc8f"
+  },
+  "references/source/ASVS/V10.6.md": {
+    "mtime": 1796758139.2317169,
+    "seen": 1796758541.20993,
+    "ast_hash": "d9cde69d095a084abfe29ec62f1f5c1c",
+    "semantic_hash": "d9cde69d095a084abfe29ec62f1f5c1c"
+  },
+  "references/source/ASVS/V10.7.md": {
+    "mtime": 1796758139.232543,
+    "seen": 1796758541.20993,
+    "ast_hash": "0c1b92663836880584da4efb7acbae5e",
+    "semantic_hash": "0c1b92663836880584da4efb7acbae5e"
+  },
+  "references/source/ASVS/V11.1.md": {
+    "mtime": 1796758139.236601,
+    "seen": 1796758541.20993,
+    "ast_hash": "0c6aa4fb182add0bcfe58ebae9122fb3",
+    "semantic_hash": "0c6aa4fb182add0bcfe58ebae9122fb3"
+  },
+  "references/source/ASVS/V11.2.md": {
+    "mtime": 1796758139.2348053,
+    "seen": 1796758541.209931,
+    "ast_hash": "3f9285e97821d114cb8f993974726f2d",
+    "semantic_hash": "3f9285e97821d114cb8f993974726f2d"
+  },
+  "references/source/ASVS/V11.3.md": {
+    "mtime": 1796758139.2313209,
+    "seen": 1796758541.209931,
+    "ast_hash": "43da40d6ed93cd51dcfd786b66b27c10",
+    "semantic_hash": "43da40d6ed93cd51dcfd786b66b27c10"
+  },
+  "references/source/ASVS/V11.4.md": {
+    "mtime": 1796758139.2383468,
+    "seen": 1796758541.209931,
+    "ast_hash": "32f5a46403e41cdbdac0fe75defa5a8a",
+    "semantic_hash": "32f5a46403e41cdbdac0fe75defa5a8a"
+  },
+  "references/source/ASVS/V11.5.md": {
+    "mtime": 1796758139.23561,
+    "seen": 1796758541.209932,
+    "ast_hash": "c296c49de97a67bfbc1fb322e4cb8886",
+    "semantic_hash": "c296c49de97a67bfbc1fb322e4cb8886"
+  },
+  "references/source/ASVS/V11.6.md": {
+    "mtime": 1796758139.2335536,
+    "seen": 1796758541.209932,
+    "ast_hash": "6095aafacaabf13eba47ff40d4740a99",
+    "semantic_hash": "6095aafacaabf13eba47ff40d4740a99"
+  },
+  "references/source/ASVS/V11.7.md": {
+    "mtime": 1796758139.2323508,
+    "seen": 1796758541.209932,
+    "ast_hash": "0e5c7d41632609e77972e2b08bad07bc",
+    "semantic_hash": "0e5c7d41632609e77972e2b08bad07bc"
+  },
+  "references/source/ASVS/V12.1.md": {
+    "mtime": 1796758139.2337565,
+    "seen": 1796758541.209933,
+    "ast_hash": "fde765401ce78473c9802adcf68f094c",
+    "semantic_hash": "fde765401ce78473c9802adcf68f094c"
+  },
+  "references/source/ASVS/V12.2.md": {
+    "mtime": 1796758139.2358024,
+    "seen": 1796758541.209933,
+    "ast_hash": "39edf5fafdc926e0720691812cffc1a0",
+    "semantic_hash": "39edf5fafdc926e0720691812cffc1a0"
+  },
+  "references/source/ASVS/V12.3.md": {
+    "mtime": 1796758139.2385323,
+    "seen": 1796758541.209934,
+    "ast_hash": "266f8b6a33713d9d6898d9659a89493f",
+    "semantic_hash": "266f8b6a33713d9d6898d9659a89493f"
+  },
+  "references/source/ASVS/V13.1.md": {
+    "mtime": 1796758139.231515,
+    "seen": 1796758541.209934,
+    "ast_hash": "36849fd07b4e717dac2626267a137176",
+    "semantic_hash": "36849fd07b4e717dac2626267a137176"
+  },
+  "references/source/ASVS/V13.2.md": {
+    "mtime": 1796758139.2375784,
+    "seen": 1796758541.209934,
+    "ast_hash": "b6287b535a86c3b70559d5ed039be616",
+    "semantic_hash": "b6287b535a86c3b70559d5ed039be616"
+  },
+  "references/source/ASVS/V13.3.md": {
+    "mtime": 1796758139.2350013,
+    "seen": 1796758541.2099352,
+    "ast_hash": "cd92b6f754fb38ba050eea0b387b8ae1",
+    "semantic_hash": "cd92b6f754fb38ba050eea0b387b8ae1"
+  },
+  "references/source/ASVS/V13.4.md": {
+    "mtime": 1796758139.2341595,
+    "seen": 1796758541.2099352,
+    "ast_hash": "5ee241c81ba69e2410918ee391c9224b",
+    "semantic_hash": "5ee241c81ba69e2410918ee391c9224b"
+  },
+  "references/source/ASVS/V14.1.md": {
+    "mtime": 1796758139.2307143,
+    "seen": 1796758541.2099352,
+    "ast_hash": "278e5bf3e3448d4884e1773e18c6d2cb",
+    "semantic_hash": "278e5bf3e3448d4884e1773e18c6d2cb"
+  },
+  "references/source/ASVS/V14.2.md": {
+    "mtime": 1796758139.2406023,
+    "seen": 1796758541.209936,
+    "ast_hash": "578418fcdb1a55424a9a02568a210f96",
+    "semantic_hash": "578418fcdb1a55424a9a02568a210f96"
+  },
+  "references/source/ASVS/V14.3.md": {
+    "mtime": 1796758139.2415264,
+    "seen": 1796758541.209936,
+    "ast_hash": "602693dfa577f5cb70f226ba7044edb8",
+    "semantic_hash": "602693dfa577f5cb70f226ba7044edb8"
+  },
+  "references/source/ASVS/V15.1.md": {
+    "mtime": 1796758139.226376,
+    "seen": 1796758541.2099369,
+    "ast_hash": "47de7170f4279d1bbab668326ec6e625",
+    "semantic_hash": "47de7170f4279d1bbab668326ec6e625"
+  },
+  "references/source/ASVS/V15.2.md": {
+    "mtime": 1796758139.2407873,
+    "seen": 1796758541.2099369,
+    "ast_hash": "c5a202770e1e955684d093e4d8772476",
+    "semantic_hash": "c5a202770e1e955684d093e4d8772476"
+  },
+  "references/source/ASVS/V15.3.md": {
+    "mtime": 1796758139.2396889,
+    "seen": 1796758541.2099369,
+    "ast_hash": "5264118697eedf5df6096f7b9be0cd2e",
+    "semantic_hash": "5264118697eedf5df6096f7b9be0cd2e"
+  },
+  "references/source/ASVS/V15.4.md": {
+    "mtime": 1796758139.2288363,
+    "seen": 1796758541.2099378,
+    "ast_hash": "8279809084e92d8ee4c2fb88cb37a7b0",
+    "semantic_hash": "8279809084e92d8ee4c2fb88cb37a7b0"
+  },
+  "references/source/ASVS/V16.1.md": {
+    "mtime": 1796758139.2417147,
+    "seen": 1796758541.2099378,
+    "ast_hash": "e826e045da901fdc46a16240f318b546",
+    "semantic_hash": "e826e045da901fdc46a16240f318b546"
+  },
+  "references/source/ASVS/V16.2.md": {
+    "mtime": 1796758139.227559,
+    "seen": 1796758541.2099378,
+    "ast_hash": "52b079e0c9860068315be65abb7becea",
+    "semantic_hash": "52b079e0c9860068315be65abb7becea"
+  },
+  "references/source/ASVS/V16.3.md": {
+    "mtime": 1796758139.2286355,
+    "seen": 1796758541.209939,
+    "ast_hash": "4d8dd0c2413badfe9aab11afc834c292",
+    "semantic_hash": "4d8dd0c2413badfe9aab11afc834c292"
+  },
+  "references/source/ASVS/V16.4.md": {
+    "mtime": 1796758139.23987,
+    "seen": 1796758541.209939,
+    "ast_hash": "bc714c056c309403e90e94dfc0800e49",
+    "semantic_hash": "bc714c056c309403e90e94dfc0800e49"
+  },
+  "references/source/ASVS/V16.5.md": {
+    "mtime": 1796758139.2409747,
+    "seen": 1796758541.209939,
+    "ast_hash": "3f9677d03446db52e7fe89d97a144be7",
+    "semantic_hash": "3f9677d03446db52e7fe89d97a144be7"
+  },
+  "references/source/ASVS/V17.1.md": {
+    "mtime": 1796758139.2394989,
+    "seen": 1796758541.20994,
+    "ast_hash": "be74f396b6be05b21ecab59b127d730b",
+    "semantic_hash": "be74f396b6be05b21ecab59b127d730b"
+  },
+  "references/source/ASVS/V17.2.md": {
+    "mtime": 1796758139.2296715,
+    "seen": 1796758541.20994,
+    "ast_hash": "612bbaeec62eabac1db1ab0a9450461d",
+    "semantic_hash": "612bbaeec62eabac1db1ab0a9450461d"
+  },
+  "references/source/ASVS/V17.3.md": {
+    "mtime": 1796758139.2284164,
+    "seen": 1796758541.20994,
+    "ast_hash": "8863a1a896a73fdc3061d00b4e68e3bf",
+    "semantic_hash": "8863a1a896a73fdc3061d00b4e68e3bf"
+  },
+  "references/source/ASVS/V2.1.md": {
+    "mtime": 1796758139.2311308,
+    "seen": 1796758541.209941,
+    "ast_hash": "e52f454a50073cd831483b54689e2b97",
+    "semantic_hash": "e52f454a50073cd831483b54689e2b97"
+  },
+  "references/source/ASVS/V2.2.md": {
+    "mtime": 1796758139.2372074,
+    "seen": 1796758541.209941,
+    "ast_hash": "d603e663ef8ad956f1b943d1ff99bfc6",
+    "semantic_hash": "d603e663ef8ad956f1b943d1ff99bfc6"
+  },
+  "references/source/ASVS/V2.3.md": {
+    "mtime": 1796758139.2361724,
+    "seen": 1796758541.209942,
+    "ast_hash": "09e5c66752e2de17541c825a90862b00",
+    "semantic_hash": "09e5c66752e2de17541c825a90862b00"
+  },
+  "references/source/ASVS/V2.4.md": {
+    "mtime": 1796758139.2333508,
+    "seen": 1796758541.209942,
+    "ast_hash": "07b9f95acaf6ff8225b48d5b77267a85",
+    "semantic_hash": "07b9f95acaf6ff8225b48d5b77267a85"
+  },
+  "references/source/ASVS/V3.1.md": {
+    "mtime": 1796758139.2346041,
+    "seen": 1796758541.209942,
+    "ast_hash": "1a4a33371468d688d58657c16be77eff",
+    "semantic_hash": "1a4a33371468d688d58657c16be77eff"
+  },
+  "references/source/ASVS/V3.2.md": {
+    "mtime": 1796758139.235988,
+    "seen": 1796758541.209943,
+    "ast_hash": "2d4a177403136c6d4dd3370d16c1e387",
+    "semantic_hash": "2d4a177403136c6d4dd3370d16c1e387"
+  },
+  "references/source/ASVS/V3.3.md": {
+    "mtime": 1796758139.2370226,
+    "seen": 1796758541.209943,
+    "ast_hash": "7b88d13cb2d578e320b670154e5b176a",
+    "semantic_hash": "7b88d13cb2d578e320b670154e5b176a"
+  },
+  "references/source/ASVS/V3.4.md": {
+    "mtime": 1796758139.2319133,
+    "seen": 1796758541.209943,
+    "ast_hash": "d4ead2a3315ed7c65dc9379488aa5479",
+    "semantic_hash": "d4ead2a3315ed7c65dc9379488aa5479"
+  },
+  "references/source/ASVS/V3.5.md": {
+    "mtime": 1796758139.2328987,
+    "seen": 1796758541.209944,
+    "ast_hash": "0f185dfd23d27a2a2c05ab10ae62742b",
+    "semantic_hash": "0f185dfd23d27a2a2c05ab10ae62742b"
+  },
+  "references/source/ASVS/V3.6.md": {
+    "mtime": 1796758139.2354224,
+    "seen": 1796758541.209944,
+    "ast_hash": "4f0113e7e38047a65c3f078cb2dfb2bd",
+    "semantic_hash": "4f0113e7e38047a65c3f078cb2dfb2bd"
+  },
+  "references/source/ASVS/V3.7.md": {
+    "mtime": 1796758139.2379475,
+    "seen": 1796758541.2099452,
+    "ast_hash": "77a760ee07b9ea266667223081f83693",
+    "semantic_hash": "77a760ee07b9ea266667223081f83693"
+  },
+  "references/source/ASVS/V4.1.md": {
+    "mtime": 1796758139.227986,
+    "seen": 1796758541.2099452,
+    "ast_hash": "de2a97014282b49c2d034d779047dbbf",
+    "semantic_hash": "de2a97014282b49c2d034d779047dbbf"
+  },
+  "references/source/ASVS/V4.2.md": {
+    "mtime": 1796758139.2422378,
+    "seen": 1796758541.2099462,
+    "ast_hash": "ab71b7d583234502930e17351e6c3977",
+    "semantic_hash": "ab71b7d583234502930e17351e6c3977"
+  },
+  "references/source/ASVS/V4.3.md": {
+    "mtime": 1796758139.2391272,
+    "seen": 1796758541.2099462,
+    "ast_hash": "10fc7c12b5ba6afb747ab30b08fafd31",
+    "semantic_hash": "10fc7c12b5ba6afb747ab30b08fafd31"
+  },
+  "references/source/ASVS/V4.4.md": {
+    "mtime": 1796758139.2305145,
+    "seen": 1796758541.2099462,
+    "ast_hash": "7297a13fc5446f1fa038928e5fa8921a",
+    "semantic_hash": "7297a13fc5446f1fa038928e5fa8921a"
+  },
+  "references/source/ASVS/V5.1.md": {
+    "mtime": 1796758139.2292306,
+    "seen": 1796758541.2099469,
+    "ast_hash": "d9e8a56c571f6a6b22ad5e10a2bbda05",
+    "semantic_hash": "d9e8a56c571f6a6b22ad5e10a2bbda05"
+  },
+  "references/source/ASVS/V5.2.md": {
+    "mtime": 1796758139.2389426,
+    "seen": 1796758541.2099469,
+    "ast_hash": "1b8492fd19c857e20d7de38d99d00175",
+    "semantic_hash": "1b8492fd19c857e20d7de38d99d00175"
+  },
+  "references/source/ASVS/V5.3.md": {
+    "mtime": 1796758139.2420688,
+    "seen": 1796758541.2099469,
+    "ast_hash": "1c12c2d689100c99709820623f79446b",
+    "semantic_hash": "1c12c2d689100c99709820623f79446b"
+  },
+  "references/source/ASVS/V5.4.md": {
+    "mtime": 1796758139.2266161,
+    "seen": 1796758541.2099478,
+    "ast_hash": "bbe6705343ec4021006b2b9080bfefce",
+    "semantic_hash": "bbe6705343ec4021006b2b9080bfefce"
+  },
+  "references/source/ASVS/V6.1.md": {
+    "mtime": 1796758139.2400494,
+    "seen": 1796758541.2099478,
+    "ast_hash": "127d2e4946d17489d5435f3f5fc35227",
+    "semantic_hash": "127d2e4946d17489d5435f3f5fc35227"
+  },
+  "references/source/ASVS/V6.2.md": {
+    "mtime": 1796758139.229884,
+    "seen": 1796758541.2099478,
+    "ast_hash": "5bfc57566f9fbae3169ffba0d2da2114",
+    "semantic_hash": "5bfc57566f9fbae3169ffba0d2da2114"
+  },
+  "references/source/ASVS/V6.3.md": {
+    "mtime": 1796758139.226886,
+    "seen": 1796758541.209949,
+    "ast_hash": "c50ccb414a3bd5d8a6e921171a95dd7e",
+    "semantic_hash": "c50ccb414a3bd5d8a6e921171a95dd7e"
+  },
+  "references/source/ASVS/V6.4.md": {
+    "mtime": 1796758139.2418985,
+    "seen": 1796758541.209949,
+    "ast_hash": "03d41ff7acc18ef4b49bcbf9518860af",
+    "semantic_hash": "03d41ff7acc18ef4b49bcbf9518860af"
+  },
+  "references/source/ASVS/V6.5.md": {
+    "mtime": 1796758139.238757,
+    "seen": 1796758541.209949,
+    "ast_hash": "f248dd38fcf19690984943b06506fd6d",
+    "semantic_hash": "f248dd38fcf19690984943b06506fd6d"
+  },
+  "references/source/ASVS/V6.6.md": {
+    "mtime": 1796758139.2290347,
+    "seen": 1796758541.20995,
+    "ast_hash": "b4791a28903527a1224783a7ab4e08d9",
+    "semantic_hash": "b4791a28903527a1224783a7ab4e08d9"
+  },
+  "references/source/ASVS/V6.7.md": {
+    "mtime": 1796758139.2277715,
+    "seen": 1796758541.20995,
+    "ast_hash": "8a079df83e64f463d097eedb8cad104f",
+    "semantic_hash": "8a079df83e64f463d097eedb8cad104f"
+  },
+  "references/source/ASVS/V6.8.md": {
+    "mtime": 1796758139.2344127,
+    "seen": 1796758541.209951,
+    "ast_hash": "296f52cfade4b3a85c360dfe3c3c00bd",
+    "semantic_hash": "296f52cfade4b3a85c360dfe3c3c00bd"
+  },
+  "references/source/ASVS/V7.1.md": {
+    "mtime": 1796758139.2411594,
+    "seen": 1796758541.209951,
+    "ast_hash": "3c7cd0c122da4b54120fc35e2aea2bcd",
+    "semantic_hash": "3c7cd0c122da4b54120fc35e2aea2bcd"
+  },
+  "references/source/ASVS/V7.2.md": {
+    "mtime": 1796758139.2270997,
+    "seen": 1796758541.209951,
+    "ast_hash": "9ad028795118baac8a813df6b904c0ef",
+    "semantic_hash": "9ad028795118baac8a813df6b904c0ef"
+  },
+  "references/source/ASVS/V7.3.md": {
+    "mtime": 1796758139.2303114,
+    "seen": 1796758541.209952,
+    "ast_hash": "ccd8c26572c98097ac9ddb30485a8316",
+    "semantic_hash": "ccd8c26572c98097ac9ddb30485a8316"
+  },
+  "references/source/ASVS/V7.4.md": {
+    "mtime": 1796758139.2393112,
+    "seen": 1796758541.209952,
+    "ast_hash": "cfb4b200c9ae13d2ffe785ac07c17baa",
+    "semantic_hash": "cfb4b200c9ae13d2ffe785ac07c17baa"
+  },
+  "references/source/ASVS/V7.5.md": {
+    "mtime": 1796758139.2424085,
+    "seen": 1796758541.209953,
+    "ast_hash": "968599daf77795b562c701efdc32997e",
+    "semantic_hash": "968599daf77795b562c701efdc32997e"
+  },
+  "references/source/ASVS/V7.6.md": {
+    "mtime": 1796758139.2281964,
+    "seen": 1796758541.209953,
+    "ast_hash": "42d34877ab06791c2da53cce9192b24c",
+    "semantic_hash": "42d34877ab06791c2da53cce9192b24c"
+  },
+  "references/source/ASVS/V8.1.md": {
+    "mtime": 1796758139.227338,
+    "seen": 1796758541.209953,
+    "ast_hash": "a7240ea88ed9a5ec087f2f1d384c21b3",
+    "semantic_hash": "a7240ea88ed9a5ec087f2f1d384c21b3"
+  },
+  "references/source/ASVS/V8.2.md": {
+    "mtime": 1796758139.2413409,
+    "seen": 1796758541.209954,
+    "ast_hash": "5c13a7fb2b7911a2b899b60ab69f68a6",
+    "semantic_hash": "5c13a7fb2b7911a2b899b60ab69f68a6"
+  },
+  "references/source/ASVS/V8.3.md": {
+    "mtime": 1796758139.240414,
+    "seen": 1796758541.209954,
+    "ast_hash": "865c68138f8e5873e291a5889527b90c",
+    "semantic_hash": "865c68138f8e5873e291a5889527b90c"
+  },
+  "references/source/ASVS/V8.4.md": {
+    "mtime": 1796758139.2294266,
+    "seen": 1796758541.209954,
+    "ast_hash": "192fdbbe966b32b0fe2d83de79b961e7",
+    "semantic_hash": "192fdbbe966b32b0fe2d83de79b961e7"
+  },
+  "references/source/ASVS/V9.1.md": {
+    "mtime": 1796758139.2300951,
+    "seen": 1796758541.209955,
+    "ast_hash": "1ded5bab9f71dc803817a4db6da9d4d7",
+    "semantic_hash": "1ded5bab9f71dc803817a4db6da9d4d7"
+  },
+  "references/source/ASVS/V9.2.md": {
+    "mtime": 1796758139.2402306,
+    "seen": 1796758541.209955,
+    "ast_hash": "1ac8052297f5368fb58ea2b3b043c37f",
+    "semantic_hash": "1ac8052297f5368fb58ea2b3b043c37f"
+  }
+}

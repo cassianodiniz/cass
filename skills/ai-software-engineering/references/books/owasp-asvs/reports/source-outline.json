@@ -1,0 +1,1108 @@
+{
+  "chapters": [
+    {
+      "title": "V1 Encoding and Sanitization",
+      "path": "references/source/ASVS/V1.1.md",
+      "line": 15,
+      "sections": [
+        {
+          "title": "V1.1 Encoding and Sanitization Architecture",
+          "path": "references/source/ASVS/V1.1.md",
+          "line": 25,
+          "section_id": "V1.1",
+          "controls": [
+            "1.1.1",
+            "1.1.2"
+          ]
+        },
+        {
+          "title": "V1.2 Injection Prevention",
+          "path": "references/source/ASVS/V1.2.md",
+          "line": 26,
+          "section_id": "V1.2",
+          "controls": [
+            "1.2.1",
+            "1.2.2",
+            "1.2.3",
+            "1.2.4",
+            "1.2.5",
+            "1.2.6",
+            "1.2.7",
+            "1.2.8",
+            "1.2.9",
+            "1.2.10"
+          ]
+        },
+        {
+          "title": "V1.3 Sanitization",
+          "path": "references/source/ASVS/V1.3.md",
+          "line": 16,
+          "section_id": "V1.3",
+          "controls": [
+            "1.3.1",
+            "1.3.2",
+            "1.3.3",
+            "1.3.4",
+            "1.3.5",
+            "1.3.6",
+            "1.3.7",
+            "1.3.8",
+            "1.3.9",
+            "1.3.10",
+            "1.3.11",
+            "1.3.12"
+          ]
+        },
+        {
+          "title": "V1.4 Memory, String, and Unmanaged Code",
+          "path": "references/source/ASVS/V1.4.md",
+          "line": 18,
+          "section_id": "V1.4",
+          "controls": [
+            "1.4.1",
+            "1.4.2",
+            "1.4.3"
+          ]
+        },
+        {
+          "title": "V1.5 Safe Deserialization",
+          "path": "references/source/ASVS/V1.5.md",
+          "line": 16,
+          "section_id": "V1.5",
+          "controls": [
+            "1.5.1",
+            "1.5.2",
+            "1.5.3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V2 Validation and Business Logic",
+      "path": "references/source/ASVS/V2.1.md",
+      "line": 13,
+      "sections": [
+        {
+          "title": "V2.1 Validation and Business Logic Documentation",
+          "path": "references/source/ASVS/V2.1.md",
+          "line": 24,
+          "section_id": "V2.1",
+          "controls": [
+            "2.1.1",
+            "2.1.2",
+            "2.1.3"
+          ]
+        },
+        {
+          "title": "V2.2 Input Validation",
+          "path": "references/source/ASVS/V2.2.md",
+          "line": 16,
+          "section_id": "V2.2",
+          "controls": [
+            "2.2.1",
+            "2.2.2",
+            "2.2.3"
+          ]
+        },
+        {
+          "title": "V2.3 Business Logic Security",
+          "path": "references/source/ASVS/V2.3.md",
+          "line": 18,
+          "section_id": "V2.3",
+          "controls": [
+            "2.3.1",
+            "2.3.2",
+            "2.3.3",
+            "2.3.4",
+            "2.3.5"
+          ]
+        },
+        {
+          "title": "V2.4 Anti-automation",
+          "path": "references/source/ASVS/V2.4.md",
+          "line": 17,
+          "section_id": "V2.4",
+          "controls": [
+            "2.4.1",
+            "2.4.2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V3 Web Frontend Security",
+      "path": "references/source/ASVS/V3.1.md",
+      "line": 12,
+      "sections": [
+        {
+          "title": "V3.1 Web Frontend Security Documentation",
+          "path": "references/source/ASVS/V3.1.md",
+          "line": 18,
+          "section_id": "V3.1",
+          "controls": [
+            "3.1.1"
+          ]
+        },
+        {
+          "title": "V3.2 Unintended Content Interpretation",
+          "path": "references/source/ASVS/V3.2.md",
+          "line": 16,
+          "section_id": "V3.2",
+          "controls": [
+            "3.2.1",
+            "3.2.2",
+            "3.2.3"
+          ]
+        },
+        {
+          "title": "V3.3 Cookie Setup",
+          "path": "references/source/ASVS/V3.3.md",
+          "line": 15,
+          "section_id": "V3.3",
+          "controls": [
+            "3.3.1",
+            "3.3.2",
+            "3.3.3",
+            "3.3.4",
+            "3.3.5"
+          ]
+        },
+        {
+          "title": "V3.4 Browser Security Mechanism Headers",
+          "path": "references/source/ASVS/V3.4.md",
+          "line": 16,
+          "section_id": "V3.4",
+          "controls": [
+            "3.4.1",
+            "3.4.2",
+            "3.4.3",
+            "3.4.4",
+            "3.4.5",
+            "3.4.6",
+            "3.4.7",
+            "3.4.8"
+          ]
+        },
+        {
+          "title": "V3.5 Browser Origin Separation",
+          "path": "references/source/ASVS/V3.5.md",
+          "line": 17,
+          "section_id": "V3.5",
+          "controls": [
+            "3.5.1",
+            "3.5.2",
+            "3.5.3",
+            "3.5.4",
+            "3.5.5",
+            "3.5.6",
+            "3.5.7",
+            "3.5.8"
+          ]
+        },
+        {
+          "title": "V3.6 External Resource Integrity",
+          "path": "references/source/ASVS/V3.6.md",
+          "line": 14,
+          "section_id": "V3.6",
+          "controls": [
+            "3.6.1"
+          ]
+        },
+        {
+          "title": "V3.7 Other Browser Security Considerations",
+          "path": "references/source/ASVS/V3.7.md",
+          "line": 15,
+          "section_id": "V3.7",
+          "controls": [
+            "3.7.1",
+            "3.7.2",
+            "3.7.3",
+            "3.7.4",
+            "3.7.5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V4 API and Web Service",
+      "path": "references/source/ASVS/V4.1.md",
+      "line": 15,
+      "sections": [
+        {
+          "title": "V4.1 Generic Web Service Security",
+          "path": "references/source/ASVS/V4.1.md",
+          "line": 23,
+          "section_id": "V4.1",
+          "controls": [
+            "4.1.1",
+            "4.1.2",
+            "4.1.3",
+            "4.1.4",
+            "4.1.5"
+          ]
+        },
+        {
+          "title": "V4.2 HTTP Message Structure Validation",
+          "path": "references/source/ASVS/V4.2.md",
+          "line": 16,
+          "section_id": "V4.2",
+          "controls": [
+            "4.2.1",
+            "4.2.2",
+            "4.2.3",
+            "4.2.4",
+            "4.2.5"
+          ]
+        },
+        {
+          "title": "V4.3 GraphQL",
+          "path": "references/source/ASVS/V4.3.md",
+          "line": 17,
+          "section_id": "V4.3",
+          "controls": [
+            "4.3.1",
+            "4.3.2"
+          ]
+        },
+        {
+          "title": "V4.4 WebSocket",
+          "path": "references/source/ASVS/V4.4.md",
+          "line": 16,
+          "section_id": "V4.4",
+          "controls": [
+            "4.4.1",
+            "4.4.2",
+            "4.4.3",
+            "4.4.4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V5 File Handling",
+      "path": "references/source/ASVS/V5.1.md",
+      "line": 12,
+      "sections": [
+        {
+          "title": "V5.1 File Handling Documentation",
+          "path": "references/source/ASVS/V5.1.md",
+          "line": 18,
+          "section_id": "V5.1",
+          "controls": [
+            "5.1.1"
+          ]
+        },
+        {
+          "title": "V5.2 File Upload and Content",
+          "path": "references/source/ASVS/V5.2.md",
+          "line": 18,
+          "section_id": "V5.2",
+          "controls": [
+            "5.2.1",
+            "5.2.2",
+            "5.2.3",
+            "5.2.4",
+            "5.2.5",
+            "5.2.6"
+          ]
+        },
+        {
+          "title": "V5.3 File Storage",
+          "path": "references/source/ASVS/V5.3.md",
+          "line": 18,
+          "section_id": "V5.3",
+          "controls": [
+            "5.3.1",
+            "5.3.2",
+            "5.3.3"
+          ]
+        },
+        {
+          "title": "V5.4 File Download",
+          "path": "references/source/ASVS/V5.4.md",
+          "line": 16,
+          "section_id": "V5.4",
+          "controls": [
+            "5.4.1",
+            "5.4.2",
+            "5.4.3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V6 Authentication",
+      "path": "references/source/ASVS/V6.1.md",
+      "line": 12,
+      "sections": [
+        {
+          "title": "V6.1 Authentication Documentation",
+          "path": "references/source/ASVS/V6.1.md",
+          "line": 26,
+          "section_id": "V6.1",
+          "controls": [
+            "6.1.1",
+            "6.1.2",
+            "6.1.3"
+          ]
+        },
+        {
+          "title": "V6.2 Password Security",
+          "path": "references/source/ASVS/V6.2.md",
+          "line": 17,
+          "section_id": "V6.2",
+          "controls": [
+            "6.2.1",
+            "6.2.2",
+            "6.2.3",
+            "6.2.4",
+            "6.2.5",
+            "6.2.6",
+            "6.2.7",
+            "6.2.8",
+            "6.2.9",
+            "6.2.10",
+            "6.2.11",
+            "6.2.12"
+          ]
+        },
+        {
+          "title": "V6.3 General Authentication Security",
+          "path": "references/source/ASVS/V6.3.md",
+          "line": 16,
+          "section_id": "V6.3",
+          "controls": [
+            "6.3.1",
+            "6.3.2",
+            "6.3.3",
+            "6.3.4",
+            "6.3.5",
+            "6.3.6",
+            "6.3.7",
+            "6.3.8"
+          ]
+        },
+        {
+          "title": "V6.4 Authentication Factor Lifecycle and Recovery",
+          "path": "references/source/ASVS/V6.4.md",
+          "line": 16,
+          "section_id": "V6.4",
+          "controls": [
+            "6.4.1",
+            "6.4.2",
+            "6.4.3",
+            "6.4.4",
+            "6.4.5",
+            "6.4.6"
+          ]
+        },
+        {
+          "title": "V6.5 General Multi-factor authentication requirements",
+          "path": "references/source/ASVS/V6.5.md",
+          "line": 16,
+          "section_id": "V6.5",
+          "controls": [
+            "6.5.1",
+            "6.5.2",
+            "6.5.3",
+            "6.5.4",
+            "6.5.5",
+            "6.5.6",
+            "6.5.7",
+            "6.5.8"
+          ]
+        },
+        {
+          "title": "V6.6 Out-of-Band authentication mechanisms",
+          "path": "references/source/ASVS/V6.6.md",
+          "line": 15,
+          "section_id": "V6.6",
+          "controls": [
+            "6.6.1",
+            "6.6.2",
+            "6.6.3",
+            "6.6.4"
+          ]
+        },
+        {
+          "title": "V6.7 Cryptographic authentication mechanism",
+          "path": "references/source/ASVS/V6.7.md",
+          "line": 16,
+          "section_id": "V6.7",
+          "controls": [
+            "6.7.1",
+            "6.7.2"
+          ]
+        },
+        {
+          "title": "V6.8 Authentication with an Identity Provider",
+          "path": "references/source/ASVS/V6.8.md",
+          "line": 16,
+          "section_id": "V6.8",
+          "controls": [
+            "6.8.1",
+            "6.8.2",
+            "6.8.3",
+            "6.8.4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V7 Session Management",
+      "path": "references/source/ASVS/V7.1.md",
+      "line": 12,
+      "sections": [
+        {
+          "title": "V7.1 Session Management Documentation",
+          "path": "references/source/ASVS/V7.1.md",
+          "line": 28,
+          "section_id": "V7.1",
+          "controls": [
+            "7.1.1",
+            "7.1.2",
+            "7.1.3"
+          ]
+        },
+        {
+          "title": "V7.2 Fundamental Session Management Security",
+          "path": "references/source/ASVS/V7.2.md",
+          "line": 15,
+          "section_id": "V7.2",
+          "controls": [
+            "7.2.1",
+            "7.2.2",
+            "7.2.3",
+            "7.2.4"
+          ]
+        },
+        {
+          "title": "V7.3 Session Timeout",
+          "path": "references/source/ASVS/V7.3.md",
+          "line": 14,
+          "section_id": "V7.3",
+          "controls": [
+            "7.3.1",
+            "7.3.2"
+          ]
+        },
+        {
+          "title": "V7.4 Session Termination",
+          "path": "references/source/ASVS/V7.4.md",
+          "line": 15,
+          "section_id": "V7.4",
+          "controls": [
+            "7.4.1",
+            "7.4.2",
+            "7.4.3",
+            "7.4.4",
+            "7.4.5"
+          ]
+        },
+        {
+          "title": "V7.5 Defenses Against Session Abuse",
+          "path": "references/source/ASVS/V7.5.md",
+          "line": 16,
+          "section_id": "V7.5",
+          "controls": [
+            "7.5.1",
+            "7.5.2",
+            "7.5.3"
+          ]
+        },
+        {
+          "title": "V7.6 Federated Re-authentication",
+          "path": "references/source/ASVS/V7.6.md",
+          "line": 15,
+          "section_id": "V7.6",
+          "controls": [
+            "7.6.1",
+            "7.6.2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V8 Authorization",
+      "path": "references/source/ASVS/V8.1.md",
+      "line": 12,
+      "sections": [
+        {
+          "title": "V8.1 Authorization Documentation",
+          "path": "references/source/ASVS/V8.1.md",
+          "line": 21,
+          "section_id": "V8.1",
+          "controls": [
+            "8.1.1",
+            "8.1.2",
+            "8.1.3",
+            "8.1.4"
+          ]
+        },
+        {
+          "title": "V8.2 General Authorization Design",
+          "path": "references/source/ASVS/V8.2.md",
+          "line": 18,
+          "section_id": "V8.2",
+          "controls": [
+            "8.2.1",
+            "8.2.2",
+            "8.2.3",
+            "8.2.4"
+          ]
+        },
+        {
+          "title": "V8.3 Operation Level Authorization",
+          "path": "references/source/ASVS/V8.3.md",
+          "line": 15,
+          "section_id": "V8.3",
+          "controls": [
+            "8.3.1",
+            "8.3.2",
+            "8.3.3"
+          ]
+        },
+        {
+          "title": "V8.4 Other Authorization Considerations",
+          "path": "references/source/ASVS/V8.4.md",
+          "line": 15,
+          "section_id": "V8.4",
+          "controls": [
+            "8.4.1",
+            "8.4.2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V9 Self-contained Tokens",
+      "path": "references/source/ASVS/V9.1.md",
+      "line": 15,
+      "sections": [
+        {
+          "title": "V9.1 Token source and integrity",
+          "path": "references/source/ASVS/V9.1.md",
+          "line": 23,
+          "section_id": "V9.1",
+          "controls": [
+            "9.1.1",
+            "9.1.2",
+            "9.1.3"
+          ]
+        },
+        {
+          "title": "V9.2 Token content",
+          "path": "references/source/ASVS/V9.2.md",
+          "line": 16,
+          "section_id": "V9.2",
+          "controls": [
+            "9.2.1",
+            "9.2.2",
+            "9.2.3",
+            "9.2.4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V10 OAuth and OIDC",
+      "path": "references/source/ASVS/V10.1.md",
+      "line": 14,
+      "sections": [
+        {
+          "title": "V10.1 Generic OAuth and OIDC Security",
+          "path": "references/source/ASVS/V10.1.md",
+          "line": 56,
+          "section_id": "V10.1",
+          "controls": [
+            "10.1.1",
+            "10.1.2"
+          ]
+        },
+        {
+          "title": "V10.2 OAuth Client",
+          "path": "references/source/ASVS/V10.2.md",
+          "line": 16,
+          "section_id": "V10.2",
+          "controls": [
+            "10.2.1",
+            "10.2.2",
+            "10.2.3"
+          ]
+        },
+        {
+          "title": "V10.3 OAuth Resource Server",
+          "path": "references/source/ASVS/V10.3.md",
+          "line": 16,
+          "section_id": "V10.3",
+          "controls": [
+            "10.3.1",
+            "10.3.2",
+            "10.3.3",
+            "10.3.4",
+            "10.3.5"
+          ]
+        },
+        {
+          "title": "V10.4 OAuth Authorization Server",
+          "path": "references/source/ASVS/V10.4.md",
+          "line": 16,
+          "section_id": "V10.4",
+          "controls": [
+            "10.4.1",
+            "10.4.2",
+            "10.4.3",
+            "10.4.4",
+            "10.4.5",
+            "10.4.6",
+            "10.4.7",
+            "10.4.8",
+            "10.4.9",
+            "10.4.10",
+            "10.4.11",
+            "10.4.12",
+            "10.4.13",
+            "10.4.14",
+            "10.4.15",
+            "10.4.16"
+          ]
+        },
+        {
+          "title": "V10.5 OIDC Client",
+          "path": "references/source/ASVS/V10.5.md",
+          "line": 16,
+          "section_id": "V10.5",
+          "controls": [
+            "10.5.1",
+            "10.5.2",
+            "10.5.3",
+            "10.5.4",
+            "10.5.5"
+          ]
+        },
+        {
+          "title": "V10.6 OpenID Provider",
+          "path": "references/source/ASVS/V10.6.md",
+          "line": 15,
+          "section_id": "V10.6",
+          "controls": [
+            "10.6.1",
+            "10.6.2"
+          ]
+        },
+        {
+          "title": "V10.7 Consent Management",
+          "path": "references/source/ASVS/V10.7.md",
+          "line": 15,
+          "section_id": "V10.7",
+          "controls": [
+            "10.7.1",
+            "10.7.2",
+            "10.7.3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V11 Cryptography",
+      "path": "references/source/ASVS/V11.1.md",
+      "line": 14,
+      "sections": [
+        {
+          "title": "V11.1 Cryptographic Inventory and Documentation",
+          "path": "references/source/ASVS/V11.1.md",
+          "line": 30,
+          "section_id": "V11.1",
+          "controls": [
+            "11.1.1",
+            "11.1.2",
+            "11.1.3",
+            "11.1.4"
+          ]
+        },
+        {
+          "title": "V11.2 Secure Cryptography Implementation",
+          "path": "references/source/ASVS/V11.2.md",
+          "line": 16,
+          "section_id": "V11.2",
+          "controls": [
+            "11.2.1",
+            "11.2.2",
+            "11.2.3",
+            "11.2.4",
+            "11.2.5"
+          ]
+        },
+        {
+          "title": "V11.3 Encryption Algorithms",
+          "path": "references/source/ASVS/V11.3.md",
+          "line": 16,
+          "section_id": "V11.3",
+          "controls": [
+            "11.3.1",
+            "11.3.2",
+            "11.3.3",
+            "11.3.4",
+            "11.3.5"
+          ]
+        },
+        {
+          "title": "V11.4 Hashing and Hash-based Functions",
+          "path": "references/source/ASVS/V11.4.md",
+          "line": 15,
+          "section_id": "V11.4",
+          "controls": [
+            "11.4.1",
+            "11.4.2",
+            "11.4.3",
+            "11.4.4"
+          ]
+        },
+        {
+          "title": "V11.5 Random Values",
+          "path": "references/source/ASVS/V11.5.md",
+          "line": 15,
+          "section_id": "V11.5",
+          "controls": [
+            "11.5.1",
+            "11.5.2"
+          ]
+        },
+        {
+          "title": "V11.6 Public Key Cryptography",
+          "path": "references/source/ASVS/V11.6.md",
+          "line": 17,
+          "section_id": "V11.6",
+          "controls": [
+            "11.6.1",
+            "11.6.2"
+          ]
+        },
+        {
+          "title": "V11.7 In-Use Data Cryptography",
+          "path": "references/source/ASVS/V11.7.md",
+          "line": 15,
+          "section_id": "V11.7",
+          "controls": [
+            "11.7.1",
+            "11.7.2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V12 Secure Communication",
+      "path": "references/source/ASVS/V12.1.md",
+      "line": 16,
+      "sections": [
+        {
+          "title": "V12.1 General TLS Security Guidance",
+          "path": "references/source/ASVS/V12.1.md",
+          "line": 30,
+          "section_id": "V12.1",
+          "controls": [
+            "12.1.1",
+            "12.1.2",
+            "12.1.3",
+            "12.1.4",
+            "12.1.5"
+          ]
+        },
+        {
+          "title": "V12.2 HTTPS Communication with External Facing Services",
+          "path": "references/source/ASVS/V12.2.md",
+          "line": 15,
+          "section_id": "V12.2",
+          "controls": [
+            "12.2.1",
+            "12.2.2"
+          ]
+        },
+        {
+          "title": "V12.3 General Service to Service Communication Security",
+          "path": "references/source/ASVS/V12.3.md",
+          "line": 17,
+          "section_id": "V12.3",
+          "controls": [
+            "12.3.1",
+            "12.3.2",
+            "12.3.3",
+            "12.3.4",
+            "12.3.5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V13 Configuration",
+      "path": "references/source/ASVS/V13.1.md",
+      "line": 12,
+      "sections": [
+        {
+          "title": "V13.1 Configuration Documentation",
+          "path": "references/source/ASVS/V13.1.md",
+          "line": 22,
+          "section_id": "V13.1",
+          "controls": [
+            "13.1.1",
+            "13.1.2",
+            "13.1.3",
+            "13.1.4"
+          ]
+        },
+        {
+          "title": "V13.2 Backend Communication Configuration",
+          "path": "references/source/ASVS/V13.2.md",
+          "line": 14,
+          "section_id": "V13.2",
+          "controls": [
+            "13.2.1",
+            "13.2.2",
+            "13.2.3",
+            "13.2.4",
+            "13.2.5",
+            "13.2.6"
+          ]
+        },
+        {
+          "title": "V13.3 Secret Management",
+          "path": "references/source/ASVS/V13.3.md",
+          "line": 16,
+          "section_id": "V13.3",
+          "controls": [
+            "13.3.1",
+            "13.3.2",
+            "13.3.3",
+            "13.3.4"
+          ]
+        },
+        {
+          "title": "V13.4 Unintended Information Leakage",
+          "path": "references/source/ASVS/V13.4.md",
+          "line": 16,
+          "section_id": "V13.4",
+          "controls": [
+            "13.4.1",
+            "13.4.2",
+            "13.4.3",
+            "13.4.4",
+            "13.4.5",
+            "13.4.6",
+            "13.4.7"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V14 Data Protection",
+      "path": "references/source/ASVS/V14.1.md",
+      "line": 14,
+      "sections": [
+        {
+          "title": "V14.1 Data Protection Documentation",
+          "path": "references/source/ASVS/V14.1.md",
+          "line": 24,
+          "section_id": "V14.1",
+          "controls": [
+            "14.1.1",
+            "14.1.2"
+          ]
+        },
+        {
+          "title": "V14.2 General Data Protection",
+          "path": "references/source/ASVS/V14.2.md",
+          "line": 17,
+          "section_id": "V14.2",
+          "controls": [
+            "14.2.1",
+            "14.2.2",
+            "14.2.3",
+            "14.2.4",
+            "14.2.5",
+            "14.2.6",
+            "14.2.7",
+            "14.2.8"
+          ]
+        },
+        {
+          "title": "V14.3 Client-side Data Protection",
+          "path": "references/source/ASVS/V14.3.md",
+          "line": 15,
+          "section_id": "V14.3",
+          "controls": [
+            "14.3.1",
+            "14.3.2",
+            "14.3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V15 Secure Coding and Architecture",
+      "path": "references/source/ASVS/V15.1.md",
+      "line": 14,
+      "sections": [
+        {
+          "title": "V15.1 Secure Coding and Architecture Documentation",
+          "path": "references/source/ASVS/V15.1.md",
+          "line": 22,
+          "section_id": "V15.1",
+          "controls": [
+            "15.1.1",
+            "15.1.2",
+            "15.1.3",
+            "15.1.4",
+            "15.1.5"
+          ]
+        },
+        {
+          "title": "V15.2 Security Architecture and Dependencies",
+          "path": "references/source/ASVS/V15.2.md",
+          "line": 17,
+          "section_id": "V15.2",
+          "controls": [
+            "15.2.1",
+            "15.2.2",
+            "15.2.3",
+            "15.2.4",
+            "15.2.5"
+          ]
+        },
+        {
+          "title": "V15.3 Defensive Coding",
+          "path": "references/source/ASVS/V15.3.md",
+          "line": 17,
+          "section_id": "V15.3",
+          "controls": [
+            "15.3.1",
+            "15.3.2",
+            "15.3.3",
+            "15.3.4",
+            "15.3.5",
+            "15.3.6",
+            "15.3.7"
+          ]
+        },
+        {
+          "title": "V15.4 Safe Concurrency",
+          "path": "references/source/ASVS/V15.4.md",
+          "line": 17,
+          "section_id": "V15.4",
+          "controls": [
+            "15.4.1",
+            "15.4.2",
+            "15.4.3",
+            "15.4.4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V16 Security Logging and Error Handling",
+      "path": "references/source/ASVS/V16.1.md",
+      "line": 12,
+      "sections": [
+        {
+          "title": "V16.1 Security Logging Documentation",
+          "path": "references/source/ASVS/V16.1.md",
+          "line": 22,
+          "section_id": "V16.1",
+          "controls": [
+            "16.1.1"
+          ]
+        },
+        {
+          "title": "V16.2 General Logging",
+          "path": "references/source/ASVS/V16.2.md",
+          "line": 15,
+          "section_id": "V16.2",
+          "controls": [
+            "16.2.1",
+            "16.2.2",
+            "16.2.3",
+            "16.2.4",
+            "16.2.5"
+          ]
+        },
+        {
+          "title": "V16.3 Security Events",
+          "path": "references/source/ASVS/V16.3.md",
+          "line": 16,
+          "section_id": "V16.3",
+          "controls": [
+            "16.3.1",
+            "16.3.2",
+            "16.3.3",
+            "16.3.4"
+          ]
+        },
+        {
+          "title": "V16.4 Log Protection",
+          "path": "references/source/ASVS/V16.4.md",
+          "line": 15,
+          "section_id": "V16.4",
+          "controls": [
+            "16.4.1",
+            "16.4.2",
+            "16.4.3"
+          ]
+        },
+        {
+          "title": "V16.5 Error Handling",
+          "path": "references/source/ASVS/V16.5.md",
+          "line": 15,
+          "section_id": "V16.5",
+          "controls": [
+            "16.5.1",
+            "16.5.2",
+            "16.5.3",
+            "16.5.4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V17 WebRTC",
+      "path": "references/source/ASVS/V17.1.md",
+      "line": 13,
+      "sections": [
+        {
+          "title": "V17.1 TURN Server",
+          "path": "references/source/ASVS/V17.1.md",
+          "line": 35,
+          "section_id": "V17.1",
+          "controls": [
+            "17.1.1",
+            "17.1.2"
+          ]
+        },
+        {
+          "title": "V17.2 Media",
+          "path": "references/source/ASVS/V17.2.md",
+          "line": 16,
+          "section_id": "V17.2",
+          "controls": [
+            "17.2.1",
+            "17.2.2",
+            "17.2.3",
+            "17.2.4",
+            "17.2.5",
+            "17.2.6",
+            "17.2.7",
+            "17.2.8"
+          ]
+        },
+        {
+          "title": "V17.3 Signaling",
+          "path": "references/source/ASVS/V17.3.md",
+          "line": 15,
+          "section_id": "V17.3",
+          "controls": [
+            "17.3.1",
+            "17.3.2"
+          ]
+        }
+      ]
+    }
+  ]
+}

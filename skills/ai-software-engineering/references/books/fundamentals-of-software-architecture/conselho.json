@@ -1,0 +1,31 @@
+{
+  "skill": "fundamentals-of-software-architecture",
+  "fonte": {
+    "tipo": "livro",
+    "titulo": "Fundamentals of Software Architecture",
+    "autor": "Mark Richards e Neal Ford",
+    "referencia": "references/INDEX.md"
+  },
+  "dominio": [
+    "arquitetura de software",
+    "projeto de sistemas",
+    "engenharia de software",
+    "sistemas distribuídos"
+  ],
+  "intended_use": [
+    "Identificar e medir características arquiteturais a partir de requisitos de negócio.",
+    "Comparar estilos, padrões e topologias e avaliar decisões e riscos com evidências."
+  ],
+  "out_of_scope_uses": [
+    "Estado atual de APIs e ferramentas citadas no livro"
+  ],
+  "verificavel": true,
+  "provenance": {
+    "papel": "Características arquiteturais, modularidade, estilos arquiteturais, decisões, riscos e alinhamento entre arquitetura, dados, equipe e infraestrutura.",
+    "edicao": "2ª edição em inglês (março de 2025), 981 páginas físicas."
+  },
+  "limitations": [
+    "As referências usam a página física do PDF inglês.",
+    "A classificação por estrelas é uma comparação dos autores em contextos específicos. Os quadros e ressalvas fazem parte da evidência."
+  ]
+}

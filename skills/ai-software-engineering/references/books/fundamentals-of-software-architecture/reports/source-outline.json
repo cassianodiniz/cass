@@ -1,0 +1,2235 @@
+{
+  "toc": [
+    [
+      1,
+      "Preface",
+      9
+    ],
+    [
+      2,
+      "Preface to the Second Edition",
+      9
+    ],
+    [
+      2,
+      "Preface to the First Edition",
+      10
+    ],
+    [
+      2,
+      "Conventions Used in This Book",
+      13
+    ],
+    [
+      2,
+      "Supplemental Material",
+      14
+    ],
+    [
+      2,
+      "O’Reilly Online Learning",
+      15
+    ],
+    [
+      2,
+      "How to Contact Us",
+      15
+    ],
+    [
+      2,
+      "Acknowledgments",
+      16
+    ],
+    [
+      3,
+      "Acknowledgments from Mark Richards",
+      17
+    ],
+    [
+      3,
+      "Acknowledgments from Neal Ford",
+      17
+    ],
+    [
+      1,
+      "1. Introduction",
+      19
+    ],
+    [
+      2,
+      "Defining Software Architecture",
+      20
+    ],
+    [
+      2,
+      "Laws of Software Architecture",
+      25
+    ],
+    [
+      2,
+      "Expectations of an Architect",
+      28
+    ],
+    [
+      3,
+      "Make Architecture Decisions",
+      29
+    ],
+    [
+      3,
+      "Continually Analyze the Architecture",
+      30
+    ],
+    [
+      3,
+      "Keep Current with Latest Trends",
+      31
+    ],
+    [
+      3,
+      "Ensure Compliance with Decisions",
+      32
+    ],
+    [
+      3,
+      "Understand Diverse Technologies",
+      33
+    ],
+    [
+      3,
+      "Know the Business Domain",
+      34
+    ],
+    [
+      3,
+      "Possess Interpersonal Skills",
+      34
+    ],
+    [
+      3,
+      "Understand and Navigate Politics",
+      35
+    ],
+    [
+      2,
+      "Roadmap",
+      37
+    ],
+    [
+      1,
+      "I. Foundations",
+      39
+    ],
+    [
+      1,
+      "2. Architectural Thinking",
+      40
+    ],
+    [
+      2,
+      "Architecture Versus Design",
+      40
+    ],
+    [
+      3,
+      "Strategic Versus Tactical Decisions",
+      42
+    ],
+    [
+      3,
+      "Level of Effort",
+      44
+    ],
+    [
+      3,
+      "The Significance of Trade-Offs",
+      44
+    ],
+    [
+      2,
+      "Technical Breadth",
+      45
+    ],
+    [
+      3,
+      "The 20-Minute Rule",
+      53
+    ],
+    [
+      3,
+      "Developing a Personal Radar",
+      55
+    ],
+    [
+      2,
+      "Analyzing Trade-Offs",
+      62
+    ],
+    [
+      2,
+      "Understanding Business Drivers",
+      69
+    ],
+    [
+      2,
+      "Balancing Architecture and Hands-On Coding",
+      69
+    ],
+    [
+      2,
+      "There’s More to Architectural Thinking",
+      73
+    ],
+    [
+      1,
+      "3. Modularity",
+      75
+    ],
+    [
+      2,
+      "Modularity Versus Granularity",
+      76
+    ],
+    [
+      2,
+      "Defining Modularity",
+      77
+    ],
+    [
+      2,
+      "Measuring Modularity",
+      83
+    ],
+    [
+      3,
+      "Cohesion",
+      83
+    ],
+    [
+      3,
+      "Coupling",
+      90
+    ],
+    [
+      3,
+      "Core Metrics",
+      91
+    ],
+    [
+      3,
+      "Distance from the Main Sequence",
+      93
+    ],
+    [
+      3,
+      "Connascence",
+      98
+    ],
+    [
+      2,
+      "From Modules to Components",
+      107
+    ],
+    [
+      1,
+      "4. Architectural Characteristics Defined",
+      109
+    ],
+    [
+      2,
+      "Architectural Characteristics and System Design",
+      112
+    ],
+    [
+      2,
+      "Architectural Characteristics (Partially) Listed",
+      117
+    ],
+    [
+      3,
+      "Operational Architectural Characteristics",
+      117
+    ],
+    [
+      3,
+      "Structural Architectural Characteristics",
+      119
+    ],
+    [
+      3,
+      "Cloud Characteristics",
+      121
+    ],
+    [
+      3,
+      "Cross-Cutting Architectural Characteristics",
+      122
+    ],
+    [
+      2,
+      "Trade-Offs and Least Worst Architecture",
+      130
+    ],
+    [
+      1,
+      "5. Identifying Architectural Characteristics",
+      134
+    ],
+    [
+      2,
+      "Extracting Architectural Characteristics from Domain Concerns",
+      135
+    ],
+    [
+      2,
+      "Composite Architectural Characteristics",
+      136
+    ],
+    [
+      2,
+      "Extracting Architectural Characteristics",
+      138
+    ],
+    [
+      3,
+      "Working with Katas",
+      140
+    ],
+    [
+      2,
+      "Kata: Silicon Sandwiches",
+      141
+    ],
+    [
+      3,
+      "Explicit Characteristics",
+      143
+    ],
+    [
+      3,
+      "Implicit Characteristics",
+      149
+    ],
+    [
+      2,
+      "Limiting and Prioritizing Architectural Characteristics",
+      154
+    ],
+    [
+      1,
+      "6. Measuring and Governing Architecture Characteristics",
+      159
+    ],
+    [
+      2,
+      "Measuring Architecture Characteristics",
+      159
+    ],
+    [
+      3,
+      "Operational Measures",
+      161
+    ],
+    [
+      3,
+      "Structural Measures",
+      164
+    ],
+    [
+      3,
+      "Process Measures",
+      169
+    ],
+    [
+      2,
+      "Governance and Fitness Functions",
+      170
+    ],
+    [
+      3,
+      "Governing Architecture Characteristics",
+      170
+    ],
+    [
+      3,
+      "Fitness Functions",
+      171
+    ],
+    [
+      1,
+      "7. The Scope of Architectural Characteristics",
+      185
+    ],
+    [
+      2,
+      "Architectural Quanta and Granularity",
+      186
+    ],
+    [
+      2,
+      "Synchronous Communication",
+      193
+    ],
+    [
+      2,
+      "The Impact of Scoping",
+      194
+    ],
+    [
+      3,
+      "Scoping and Architectural Style",
+      196
+    ],
+    [
+      3,
+      "Kata: Going Green",
+      198
+    ],
+    [
+      2,
+      "Scoping and the Cloud",
+      201
+    ],
+    [
+      1,
+      "8. Component-Based Thinking",
+      204
+    ],
+    [
+      2,
+      "Defining Logical Components",
+      204
+    ],
+    [
+      2,
+      "Logical Versus Physical Architecture",
+      207
+    ],
+    [
+      2,
+      "Creating a Logical Architecture",
+      211
+    ],
+    [
+      3,
+      "Identifying Core Components",
+      213
+    ],
+    [
+      3,
+      "Assigning User Stories to Components",
+      220
+    ],
+    [
+      3,
+      "Analyzing Roles and Responsibilities",
+      224
+    ],
+    [
+      3,
+      "Analyzing Architectural Characteristics",
+      227
+    ],
+    [
+      3,
+      "Restructuring Components",
+      228
+    ],
+    [
+      2,
+      "Component Coupling",
+      229
+    ],
+    [
+      3,
+      "Static Coupling",
+      230
+    ],
+    [
+      3,
+      "Temporal Coupling",
+      232
+    ],
+    [
+      3,
+      "The Law of Demeter",
+      233
+    ],
+    [
+      2,
+      "Case Study: Going, Going, Gone—Discovering Components",
+      236
+    ],
+    [
+      1,
+      "II. Architecture Styles",
+      243
+    ],
+    [
+      1,
+      "9. Foundations",
+      244
+    ],
+    [
+      2,
+      "Styles Versus Patterns",
+      244
+    ],
+    [
+      2,
+      "Fundamental Patterns",
+      248
+    ],
+    [
+      3,
+      "Big Ball of Mud",
+      248
+    ],
+    [
+      3,
+      "Unitary Architecture",
+      252
+    ],
+    [
+      3,
+      "Client/Server",
+      252
+    ],
+    [
+      2,
+      "Architecture Partitioning",
+      257
+    ],
+    [
+      3,
+      "Kata: Silicon Sandwiches—Partitioning",
+      264
+    ],
+    [
+      2,
+      "Monolithic Versus Distributed Architectures",
+      267
+    ],
+    [
+      3,
+      "Fallacy #1: The Network Is Reliable",
+      269
+    ],
+    [
+      3,
+      "Fallacy #2: Latency Is Zero",
+      270
+    ],
+    [
+      3,
+      "Fallacy #3: Bandwidth Is Infinite",
+      271
+    ],
+    [
+      3,
+      "Fallacy #4: The Network Is Secure",
+      273
+    ],
+    [
+      3,
+      "Fallacy #5: The Topology Never Changes",
+      274
+    ],
+    [
+      3,
+      "Fallacy #6: There Is Only One Administrator",
+      276
+    ],
+    [
+      3,
+      "Fallacy #7: Transport Cost Is Zero",
+      277
+    ],
+    [
+      3,
+      "Fallacy #8: The Network Is Homogeneous",
+      278
+    ],
+    [
+      3,
+      "The Other Fallacies",
+      279
+    ],
+    [
+      2,
+      "Team Topologies and Architecture",
+      281
+    ],
+    [
+      2,
+      "On to Specific Styles",
+      283
+    ],
+    [
+      1,
+      "10. Layered Architecture Style",
+      284
+    ],
+    [
+      2,
+      "Topology",
+      284
+    ],
+    [
+      2,
+      "Style Specifics",
+      288
+    ],
+    [
+      3,
+      "Layers of Isolation",
+      288
+    ],
+    [
+      3,
+      "Adding Layers",
+      290
+    ],
+    [
+      2,
+      "Data Topologies",
+      294
+    ],
+    [
+      2,
+      "Cloud Considerations",
+      294
+    ],
+    [
+      2,
+      "Common Risks",
+      294
+    ],
+    [
+      2,
+      "Governance",
+      295
+    ],
+    [
+      2,
+      "Team Topology Considerations",
+      296
+    ],
+    [
+      2,
+      "Style Characteristics",
+      298
+    ],
+    [
+      3,
+      "When to Use",
+      301
+    ],
+    [
+      3,
+      "When Not to Use",
+      302
+    ],
+    [
+      2,
+      "Examples and Use Cases",
+      302
+    ],
+    [
+      1,
+      "11. The Modular Monolith Architecture Style",
+      305
+    ],
+    [
+      2,
+      "Topology",
+      305
+    ],
+    [
+      2,
+      "Style Specifics",
+      307
+    ],
+    [
+      3,
+      "Monolithic Structure",
+      307
+    ],
+    [
+      3,
+      "Modular Structure",
+      309
+    ],
+    [
+      3,
+      "Module Communication",
+      310
+    ],
+    [
+      2,
+      "Data Topologies",
+      313
+    ],
+    [
+      2,
+      "Cloud Considerations",
+      314
+    ],
+    [
+      2,
+      "Common Risks",
+      315
+    ],
+    [
+      2,
+      "Governance",
+      316
+    ],
+    [
+      2,
+      "Team Topology Considerations",
+      321
+    ],
+    [
+      2,
+      "Style Characteristics",
+      322
+    ],
+    [
+      3,
+      "When to Use",
+      325
+    ],
+    [
+      3,
+      "When Not to Use",
+      326
+    ],
+    [
+      2,
+      "Examples and Use Cases",
+      326
+    ],
+    [
+      1,
+      "12. Pipeline Architecture Style",
+      333
+    ],
+    [
+      2,
+      "Topology",
+      333
+    ],
+    [
+      2,
+      "Style Specifics",
+      334
+    ],
+    [
+      3,
+      "Filters",
+      334
+    ],
+    [
+      3,
+      "Pipes",
+      337
+    ],
+    [
+      2,
+      "Data Topologies",
+      338
+    ],
+    [
+      2,
+      "Cloud Considerations",
+      339
+    ],
+    [
+      2,
+      "Common Risks",
+      341
+    ],
+    [
+      2,
+      "Governance",
+      342
+    ],
+    [
+      2,
+      "Team Topology Considerations",
+      346
+    ],
+    [
+      2,
+      "Style Characteristics",
+      348
+    ],
+    [
+      3,
+      "When to Use",
+      351
+    ],
+    [
+      3,
+      "When Not to Use",
+      351
+    ],
+    [
+      2,
+      "Examples and Use Cases",
+      353
+    ],
+    [
+      1,
+      "13. Microkernel Architecture Style",
+      356
+    ],
+    [
+      2,
+      "Topology",
+      356
+    ],
+    [
+      2,
+      "Style Specifics",
+      357
+    ],
+    [
+      3,
+      "Core System",
+      357
+    ],
+    [
+      3,
+      "Plug-In Components",
+      364
+    ],
+    [
+      3,
+      "The Spectrum of “Microkern-ality”",
+      368
+    ],
+    [
+      3,
+      "Registry",
+      369
+    ],
+    [
+      3,
+      "Contracts",
+      370
+    ],
+    [
+      2,
+      "Data Topologies",
+      372
+    ],
+    [
+      2,
+      "Cloud Considerations",
+      373
+    ],
+    [
+      2,
+      "Common Risks",
+      374
+    ],
+    [
+      3,
+      "Volatile Core",
+      374
+    ],
+    [
+      3,
+      "Plug-In Dependencies",
+      375
+    ],
+    [
+      2,
+      "Governance",
+      376
+    ],
+    [
+      2,
+      "Team Topology Considerations",
+      376
+    ],
+    [
+      2,
+      "Architecture Characteristics Ratings",
+      377
+    ],
+    [
+      2,
+      "Examples and Use Cases",
+      381
+    ],
+    [
+      1,
+      "14. Service-Based Architecture Style",
+      384
+    ],
+    [
+      2,
+      "Topology",
+      384
+    ],
+    [
+      2,
+      "Style Specifics",
+      386
+    ],
+    [
+      3,
+      "Service Design and Granularity",
+      390
+    ],
+    [
+      3,
+      "User Interface Options",
+      390
+    ],
+    [
+      3,
+      "API Gateway Options",
+      392
+    ],
+    [
+      2,
+      "Data Topologies",
+      393
+    ],
+    [
+      2,
+      "Cloud Considerations",
+      399
+    ],
+    [
+      2,
+      "Common Risks",
+      399
+    ],
+    [
+      2,
+      "Governance",
+      400
+    ],
+    [
+      2,
+      "Team Topology Considerations",
+      401
+    ],
+    [
+      2,
+      "Style Characteristics",
+      403
+    ],
+    [
+      2,
+      "Examples and Use Cases",
+      409
+    ],
+    [
+      1,
+      "15. Event-Driven Architecture Style",
+      414
+    ],
+    [
+      2,
+      "Topology",
+      416
+    ],
+    [
+      2,
+      "Style Specifics",
+      422
+    ],
+    [
+      3,
+      "Events Versus Messages",
+      422
+    ],
+    [
+      3,
+      "Derived Events",
+      425
+    ],
+    [
+      3,
+      "Triggering Extensible Events",
+      427
+    ],
+    [
+      3,
+      "Asynchronous Capabilities",
+      429
+    ],
+    [
+      3,
+      "Broadcast Capabilities",
+      435
+    ],
+    [
+      3,
+      "Event Payload",
+      436
+    ],
+    [
+      3,
+      "The Swarm of Gnats Antipattern",
+      449
+    ],
+    [
+      3,
+      "Error Handling",
+      454
+    ],
+    [
+      3,
+      "Preventing Data Loss",
+      461
+    ],
+    [
+      3,
+      "Request-Reply Processing",
+      465
+    ],
+    [
+      3,
+      "Mediated Event-Driven Architecture",
+      470
+    ],
+    [
+      2,
+      "Data Topologies",
+      488
+    ],
+    [
+      3,
+      "Monolithic Database Topology",
+      490
+    ],
+    [
+      3,
+      "Domain Database Topology",
+      492
+    ],
+    [
+      3,
+      "Dedicated Data Topology",
+      496
+    ],
+    [
+      2,
+      "Cloud Considerations",
+      499
+    ],
+    [
+      2,
+      "Common Risks",
+      499
+    ],
+    [
+      2,
+      "Governance",
+      501
+    ],
+    [
+      2,
+      "Team Topology Considerations",
+      502
+    ],
+    [
+      2,
+      "Style Characteristics",
+      504
+    ],
+    [
+      3,
+      "Choosing Between Request-Based and Event-Based Models",
+      510
+    ],
+    [
+      2,
+      "Examples and Use Cases",
+      511
+    ],
+    [
+      1,
+      "16. Space-Based Architecture Style",
+      515
+    ],
+    [
+      2,
+      "Topology",
+      517
+    ],
+    [
+      2,
+      "Style Specifics",
+      520
+    ],
+    [
+      3,
+      "Processing Unit",
+      520
+    ],
+    [
+      3,
+      "Virtualized Middleware",
+      521
+    ],
+    [
+      3,
+      "Messaging Grid",
+      522
+    ],
+    [
+      3,
+      "Data Grid",
+      523
+    ],
+    [
+      3,
+      "Processing Grid",
+      536
+    ],
+    [
+      3,
+      "Deployment Manager",
+      538
+    ],
+    [
+      3,
+      "Data Pumps",
+      539
+    ],
+    [
+      3,
+      "Data Writers",
+      541
+    ],
+    [
+      3,
+      "Data Readers",
+      545
+    ],
+    [
+      2,
+      "Data Topologies",
+      547
+    ],
+    [
+      2,
+      "Cloud Considerations",
+      548
+    ],
+    [
+      2,
+      "Common Risks",
+      550
+    ],
+    [
+      3,
+      "Frequent Reads from the Database",
+      550
+    ],
+    [
+      3,
+      "Data Synchronization and Consistency",
+      551
+    ],
+    [
+      3,
+      "High Data Volumes",
+      552
+    ],
+    [
+      3,
+      "Data Collisions",
+      552
+    ],
+    [
+      2,
+      "Governance",
+      557
+    ],
+    [
+      2,
+      "Team Topology Considerations",
+      562
+    ],
+    [
+      2,
+      "Style Characteristics",
+      564
+    ],
+    [
+      2,
+      "Examples and Use Cases",
+      567
+    ],
+    [
+      3,
+      "Concert Ticketing System",
+      568
+    ],
+    [
+      3,
+      "Online Auction System",
+      569
+    ],
+    [
+      1,
+      "17. Orchestration-Driven Service-Oriented Architecture",
+      571
+    ],
+    [
+      2,
+      "Topology",
+      571
+    ],
+    [
+      2,
+      "Style Specifics",
+      572
+    ],
+    [
+      3,
+      "Taxonomy",
+      574
+    ],
+    [
+      3,
+      "Reuse…and Coupling",
+      581
+    ],
+    [
+      2,
+      "Data Topologies",
+      584
+    ],
+    [
+      2,
+      "Cloud Considerations",
+      586
+    ],
+    [
+      2,
+      "Common Risks",
+      586
+    ],
+    [
+      2,
+      "Governance",
+      587
+    ],
+    [
+      2,
+      "Team Topology Considerations",
+      589
+    ],
+    [
+      2,
+      "Style Characteristics",
+      590
+    ],
+    [
+      2,
+      "Examples and Use Cases",
+      593
+    ],
+    [
+      1,
+      "18. Microservices Architecture",
+      598
+    ],
+    [
+      2,
+      "Topology",
+      600
+    ],
+    [
+      2,
+      "Style Specifics",
+      602
+    ],
+    [
+      3,
+      "Bounded Context",
+      602
+    ],
+    [
+      3,
+      "Granularity",
+      603
+    ],
+    [
+      3,
+      "Data Isolation",
+      605
+    ],
+    [
+      3,
+      "API Layer",
+      606
+    ],
+    [
+      3,
+      "Operational Reuse",
+      607
+    ],
+    [
+      3,
+      "Frontends",
+      611
+    ],
+    [
+      3,
+      "Communication",
+      614
+    ],
+    [
+      3,
+      "Choreography and Orchestration",
+      617
+    ],
+    [
+      3,
+      "Transactions and Sagas",
+      622
+    ],
+    [
+      2,
+      "Data Topologies",
+      626
+    ],
+    [
+      2,
+      "Cloud Considerations",
+      632
+    ],
+    [
+      2,
+      "Common Risks",
+      634
+    ],
+    [
+      2,
+      "Governance",
+      635
+    ],
+    [
+      2,
+      "Team Topology Considerations",
+      637
+    ],
+    [
+      2,
+      "Style Characteristics",
+      640
+    ],
+    [
+      2,
+      "Examples and Use Cases",
+      643
+    ],
+    [
+      1,
+      "19. Choosing the Appropriate Architecture Style",
+      647
+    ],
+    [
+      2,
+      "Shifting “Fashion” in Architecture",
+      647
+    ],
+    [
+      2,
+      "Decision Criteria",
+      650
+    ],
+    [
+      2,
+      "Monolith Case Study: Silicon Sandwiches",
+      657
+    ],
+    [
+      3,
+      "Modular Monolith",
+      658
+    ],
+    [
+      3,
+      "Microkernel",
+      660
+    ],
+    [
+      2,
+      "Distributed Case Study: Going, Going, Gone",
+      663
+    ],
+    [
+      1,
+      "20. Architectural Patterns",
+      670
+    ],
+    [
+      2,
+      "Reuse",
+      671
+    ],
+    [
+      3,
+      "Separating Domain and Operational Coupling",
+      671
+    ],
+    [
+      2,
+      "Communication",
+      677
+    ],
+    [
+      3,
+      "Orchestration Versus Choreography",
+      677
+    ],
+    [
+      2,
+      "CQRS",
+      683
+    ],
+    [
+      2,
+      "Infrastructure",
+      684
+    ],
+    [
+      3,
+      "Broker-Domain Pattern",
+      685
+    ],
+    [
+      1,
+      "III. Techniques and Soft Skills",
+      691
+    ],
+    [
+      1,
+      "21. Architectural Decisions",
+      692
+    ],
+    [
+      2,
+      "Architectural Decision Antipatterns",
+      692
+    ],
+    [
+      3,
+      "The Covering Your Assets Antipattern",
+      693
+    ],
+    [
+      3,
+      "Groundhog Day Antipattern",
+      695
+    ],
+    [
+      3,
+      "Email-Driven Architecture Antipattern",
+      697
+    ],
+    [
+      2,
+      "Architectural Significance",
+      698
+    ],
+    [
+      2,
+      "Architectural Decision Records",
+      700
+    ],
+    [
+      3,
+      "Basic Structure",
+      701
+    ],
+    [
+      3,
+      "Example",
+      712
+    ],
+    [
+      3,
+      "Storing ADRs",
+      716
+    ],
+    [
+      3,
+      "ADRs as Documentation",
+      720
+    ],
+    [
+      3,
+      "Using ADRs for Standards",
+      721
+    ],
+    [
+      3,
+      "Using ADRs with Existing Systems",
+      722
+    ],
+    [
+      3,
+      "Leveraging Generative AI and LLMs in Architectural Decisions",
+      723
+    ],
+    [
+      1,
+      "22. Analyzing Architecture Risk",
+      726
+    ],
+    [
+      2,
+      "Risk Matrix",
+      726
+    ],
+    [
+      2,
+      "Risk Assessments",
+      728
+    ],
+    [
+      2,
+      "Risk Storming",
+      734
+    ],
+    [
+      3,
+      "Phase 1: Identification",
+      736
+    ],
+    [
+      3,
+      "Phase 2: Consensus",
+      738
+    ],
+    [
+      3,
+      "Phase 3: Risk Mitigation",
+      742
+    ],
+    [
+      2,
+      "User-Story Risk Analysis",
+      744
+    ],
+    [
+      2,
+      "Risk-Storming Use Case",
+      744
+    ],
+    [
+      3,
+      "Availability",
+      747
+    ],
+    [
+      3,
+      "Elasticity",
+      750
+    ],
+    [
+      3,
+      "Security",
+      752
+    ],
+    [
+      2,
+      "Summary",
+      754
+    ],
+    [
+      1,
+      "23. Diagramming Architecture",
+      755
+    ],
+    [
+      2,
+      "Diagramming",
+      757
+    ],
+    [
+      3,
+      "Tools",
+      757
+    ],
+    [
+      3,
+      "Diagramming Standards: UML, C4, and ArchiMate",
+      761
+    ],
+    [
+      3,
+      "Diagram Guidelines",
+      765
+    ],
+    [
+      2,
+      "Summary",
+      768
+    ],
+    [
+      1,
+      "24. Making Teams Effective",
+      769
+    ],
+    [
+      2,
+      "Collaboration",
+      769
+    ],
+    [
+      2,
+      "Constraints and Boundaries",
+      772
+    ],
+    [
+      2,
+      "Architect Personalities",
+      774
+    ],
+    [
+      3,
+      "The Control-Freak Architect",
+      774
+    ],
+    [
+      3,
+      "The Armchair Architect",
+      776
+    ],
+    [
+      3,
+      "The Effective Architect",
+      778
+    ],
+    [
+      2,
+      "How Much Involvement?",
+      779
+    ],
+    [
+      2,
+      "Team Warning Signs",
+      787
+    ],
+    [
+      3,
+      "Process Loss",
+      787
+    ],
+    [
+      3,
+      "Pluralistic Ignorance",
+      789
+    ],
+    [
+      2,
+      "Leveraging Checklists",
+      792
+    ],
+    [
+      3,
+      "Developer Code-Completion Checklist",
+      796
+    ],
+    [
+      3,
+      "Unit and Functional Testing Checklist",
+      798
+    ],
+    [
+      3,
+      "Software-Release Checklist",
+      799
+    ],
+    [
+      2,
+      "Providing Guidance",
+      800
+    ],
+    [
+      2,
+      "Summary",
+      805
+    ],
+    [
+      1,
+      "25. Negotiation and Leadership Skills",
+      806
+    ],
+    [
+      2,
+      "Negotiation and Facilitation",
+      806
+    ],
+    [
+      3,
+      "Negotiating with Business Stakeholders",
+      807
+    ],
+    [
+      3,
+      "Negotiating with Other Architects",
+      811
+    ],
+    [
+      3,
+      "Negotiating with Developers",
+      813
+    ],
+    [
+      2,
+      "The Software Architect as a Leader",
+      817
+    ],
+    [
+      3,
+      "The 4 Cs of Architecture",
+      817
+    ],
+    [
+      3,
+      "Be Pragmatic, Yet Visionary",
+      820
+    ],
+    [
+      3,
+      "Leading Teams by Example",
+      824
+    ],
+    [
+      2,
+      "Integrating with the Development Team",
+      831
+    ],
+    [
+      2,
+      "Summary",
+      836
+    ],
+    [
+      1,
+      "26. Architectural Intersections",
+      837
+    ],
+    [
+      2,
+      "Architecture and Implementation",
+      839
+    ],
+    [
+      3,
+      "Operational Concerns",
+      840
+    ],
+    [
+      3,
+      "Structural Integrity",
+      843
+    ],
+    [
+      3,
+      "Architectural Constraints",
+      846
+    ],
+    [
+      2,
+      "Architecture and Infrastructure",
+      848
+    ],
+    [
+      2,
+      "Architecture and Data Topologies",
+      852
+    ],
+    [
+      3,
+      "Database Topology",
+      852
+    ],
+    [
+      3,
+      "Architectural Characteristics",
+      854
+    ],
+    [
+      3,
+      "Data Structure",
+      855
+    ],
+    [
+      3,
+      "Read/Write Priority",
+      855
+    ],
+    [
+      2,
+      "Architecture and Engineering Practices",
+      856
+    ],
+    [
+      2,
+      "Architecture and Team Topologies",
+      859
+    ],
+    [
+      2,
+      "Architecture and Systems Integration",
+      860
+    ],
+    [
+      2,
+      "Architecture and the Enterprise",
+      861
+    ],
+    [
+      2,
+      "Architecture and the Business Environment",
+      862
+    ],
+    [
+      2,
+      "Architecture and Generative AI",
+      864
+    ],
+    [
+      3,
+      "Incorporating Generative AI into Architecture",
+      865
+    ],
+    [
+      3,
+      "Generative AI as an Architect Assistant",
+      865
+    ],
+    [
+      2,
+      "Summary",
+      867
+    ],
+    [
+      1,
+      "27. The Laws of Software Architecture, Revisited",
+      868
+    ],
+    [
+      2,
+      "First Law: Everything in Software Architecture Is a Trade-Off",
+      869
+    ],
+    [
+      3,
+      "Shared Library Versus Shared Service",
+      870
+    ],
+    [
+      3,
+      "Synchronous Versus Asynchronous Messaging",
+      875
+    ],
+    [
+      3,
+      "First Corollary: Missing Trade-Offs",
+      879
+    ],
+    [
+      3,
+      "Second Corollary: You Can’t Do It Just Once",
+      882
+    ],
+    [
+      2,
+      "Second Law: Why Is More Important Than How",
+      882
+    ],
+    [
+      3,
+      "Out of Context Antipattern",
+      883
+    ],
+    [
+      2,
+      "The Spectrum Between Extremes",
+      884
+    ],
+    [
+      2,
+      "Parting Words of Advice",
+      886
+    ],
+    [
+      1,
+      "Discussion Questions",
+      888
+    ],
+    [
+      2,
+      "Chapter 1: Introduction",
+      888
+    ],
+    [
+      2,
+      "Chapter 2: Architectural Thinking",
+      889
+    ],
+    [
+      2,
+      "Chapter 3: Modularity",
+      890
+    ],
+    [
+      2,
+      "Chapter 4: Architecture Characteristics Defined",
+      891
+    ],
+    [
+      2,
+      "Chapter 5: Identifying Architectural Characteristics",
+      892
+    ],
+    [
+      2,
+      "Chapter 6: Measuring and Governing Architecture Characteristics",
+      893
+    ],
+    [
+      2,
+      "Chapter 7: The Scope of Architectural Characteristics",
+      894
+    ],
+    [
+      2,
+      "Chapter 8: Component-Based Thinking",
+      895
+    ],
+    [
+      2,
+      "Chapter 9: Foundations",
+      896
+    ],
+    [
+      2,
+      "Chapter 10: Layered Architecture Style",
+      897
+    ],
+    [
+      2,
+      "Chapter 11: Modular Monolith Architecture Style",
+      898
+    ],
+    [
+      2,
+      "Chapter 12: Pipeline Architecture Style",
+      899
+    ],
+    [
+      2,
+      "Chapter 13: Microkernel Architecture Style",
+      900
+    ],
+    [
+      2,
+      "Chapter 14: Service-Based Architecture Style",
+      901
+    ],
+    [
+      2,
+      "Chapter 15: Event-Driven Architecture Style",
+      902
+    ],
+    [
+      2,
+      "Chapter 16: Space-Based Architecture Style",
+      903
+    ],
+    [
+      2,
+      "Chapter 17: Orchestration-Driven Service-Oriented Architecture",
+      904
+    ],
+    [
+      2,
+      "Chapter 18: Microservices Architecture",
+      905
+    ],
+    [
+      2,
+      "Chapter 19: Choosing the Appropriate Architecture Style",
+      906
+    ],
+    [
+      2,
+      "Chapter 20: Architectural Patterns",
+      907
+    ],
+    [
+      2,
+      "Chapter 21: Architectural Decisions",
+      908
+    ],
+    [
+      2,
+      "Chapter 22: Analyzing Architecture Risk",
+      909
+    ],
+    [
+      2,
+      "Chapter 23: Diagramming Architecture",
+      910
+    ],
+    [
+      2,
+      "Chapter 24: Making Teams Effective",
+      911
+    ],
+    [
+      2,
+      "Chapter 25: Negotiation and Leadership Skills",
+      912
+    ],
+    [
+      2,
+      "Chapter 26: Architectural Intersections",
+      913
+    ],
+    [
+      2,
+      "Chapter 27: The Laws of Software Architecture, Revisited",
+      914
+    ],
+    [
+      1,
+      "Index",
+      916
+    ],
+    [
+      1,
+      "About the Authors",
+      979
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Introduction",
+      "page": 19
+    },
+    {
+      "id": "ch02",
+      "title": "Architectural Thinking",
+      "page": 40,
+      "author_description_page": 40,
+      "author_description": "Being able to think like an architect first involves understanding what software architecture is and the differences between architecture and design. It then involves having a wide breadth of knowledge to see solutions and possibilities that others do not see; understanding the importance of business drivers and how they translate to architectural concerns; and understanding, analyzing, and reconciling trade-offs between various solutions and technologies. In this chapter, we explore these aspects of thinking like an architect."
+    },
+    {
+      "id": "ch03",
+      "title": "Modularity",
+      "page": 75
+    },
+    {
+      "id": "ch04",
+      "title": "Architectural Characteristics Defined",
+      "page": 109,
+      "author_description_page": 109,
+      "author_description": "In this chapter we’ll dive deeper into defining that term, as well as specific architectural characteristics."
+    },
+    {
+      "id": "ch05",
+      "title": "Identifying Architectural Characteristics",
+      "page": 134
+    },
+    {
+      "id": "ch06",
+      "title": "Measuring and Governing Architecture Characteristics",
+      "page": 159,
+      "author_description_page": 159,
+      "author_description": "This chapter focuses on concretely defining some of the more common architecture characteristics and discusses how to build governance mechanisms for them."
+    },
+    {
+      "id": "ch07",
+      "title": "The Scope of Architectural Characteristics",
+      "page": 185
+    },
+    {
+      "id": "ch08",
+      "title": "Component-Based Thinking",
+      "page": 204,
+      "author_description_page": 204,
+      "author_description": "In this chapter, we define logical components within software architecture, how to identify them, and how to arrive at an appropriate level of granularity through analyzing what’s known as cohesion (we define what that means a little later on in this chapter)."
+    },
+    {
+      "id": "ch09",
+      "title": "Foundations",
+      "page": 244,
+      "author_description_page": 244,
+      "author_description": "We know you are anxious to get to the details of architecture styles and patterns, but first we must cover some fundamental and definitional material to set the proper context for later chapters."
+    },
+    {
+      "id": "ch10",
+      "title": "Layered Architecture Style",
+      "page": 284
+    },
+    {
+      "id": "ch11",
+      "title": "The Modular Monolith Architecture Style",
+      "page": 305,
+      "author_description_page": 305,
+      "author_description": "Thanks to the widespread adoption of domain-driven design (DDD), as well as increased focus on domain partitioning, the modular monolith architectural style has gained so much popularity since we wrote the first edition of this book in 2020 that we decided to add a chapter to the second edition describing (and rating) it."
+    },
+    {
+      "id": "ch12",
+      "title": "Pipeline Architecture Style",
+      "page": 333,
+      "author_description_page": 333,
+      "author_description": "While the examples in this chapter show low-level implementations of the pipeline architecture style, it can also be used for higher-level business applications."
+    },
+    {
+      "id": "ch13",
+      "title": "Microkernel Architecture Style",
+      "page": 356
+    },
+    {
+      "id": "ch14",
+      "title": "Service-Based Architecture Style",
+      "page": 384,
+      "author_description_page": 384,
+      "author_description": "Although Figure 14-1 illustrates the basic topology of this style, it can vary greatly, including using separate UIs and separate databases. This chapter will describe these topology variants in detail."
+    },
+    {
+      "id": "ch15",
+      "title": "Event-Driven Architecture Style",
+      "page": 414
+    },
+    {
+      "id": "ch16",
+      "title": "Space-Based Architecture Style",
+      "page": 515
+    },
+    {
+      "id": "ch17",
+      "title": "Orchestration-Driven Service-Oriented Architecture",
+      "page": 571
+    },
+    {
+      "id": "ch18",
+      "title": "Microservices Architecture",
+      "page": 598,
+      "author_description_page": 598,
+      "author_description": "In this chapter, we provide an overview of the important characteristics that set this architecture apart, both topologically and philosophically."
+    },
+    {
+      "id": "ch19",
+      "title": "Choosing the Appropriate Architecture Style",
+      "page": 647,
+      "author_description_page": 647,
+      "author_description": "However contextual the decision is, this chapter offers some general advice around choosing an appropriate architecture style."
+    },
+    {
+      "id": "ch20",
+      "title": "Architectural Patterns",
+      "page": 670,
+      "author_description_page": 671,
+      "author_description": "We provide a smattering of representative patterns in this chapter to contrast and provide context for the styles we’ve introduced in Part II of this book."
+    },
+    {
+      "id": "ch21",
+      "title": "Architectural Decisions",
+      "page": 692
+    },
+    {
+      "id": "ch22",
+      "title": "Analyzing Architecture Risk",
+      "page": 726,
+      "author_description_page": 726,
+      "author_description": "In this chapter, we show you some key techniques and practices for quantifying, assessing, and identifying risk, and introduce an activity called risk storming."
+    },
+    {
+      "id": "ch23",
+      "title": "Diagramming Architecture",
+      "page": 755
+    },
+    {
+      "id": "ch24",
+      "title": "Making Teams Effective",
+      "page": 769,
+      "author_description_page": 769,
+      "author_description": "In this chapter, we introduce some basic techniques for improving development teams’ effectiveness."
+    },
+    {
+      "id": "ch25",
+      "title": "Negotiation and Leadership Skills",
+      "page": 806,
+      "author_description_page": 806,
+      "author_description": "This book can’t make anyone an expert in negotiation and leadership overnight, but the techniques we introduce in this chapter are a good starting point."
+    },
+    {
+      "id": "ch26",
+      "title": "Architectural Intersections",
+      "page": 837,
+      "author_description_page": 837,
+      "author_description": "So far in this book, we’ve shown how to identify the critical characteristics an architecture must support, how to select the most appropriate architectural style for those characteristics and for the business problem, how to make effective architecture decisions, and how to lead and guide development teams through implementing the architecture. However, for an architecture to work, it must also be aligned with other facets of the technical and business environment. We call these alignments the intersections of architecture."
+    },
+    {
+      "id": "ch27",
+      "title": "The Laws of Software Architecture, Revisited",
+      "page": 868,
+      "author_description_page": 868,
+      "author_description": "In this brief chapter, we’ll revisit these laws in light of the examples we’ve shown and point out some nuances about trade-off analysis."
+    }
+  ],
+  "extra_sections": [
+    [
+      "front-matter",
+      "Front Matter",
+      1
+    ],
+    [
+      "preface",
+      "Preface",
+      9
+    ],
+    [
+      "i-foundations",
+      "I. Foundations",
+      39
+    ],
+    [
+      "ii-architecture-styles",
+      "II. Architecture Styles",
+      243
+    ],
+    [
+      "iii-techniques-and-soft-skills",
+      "III. Techniques and Soft Skills",
+      691
+    ],
+    [
+      "discussion-questions",
+      "Discussion Questions",
+      888
+    ],
+    [
+      "index",
+      "Index",
+      916
+    ],
+    [
+      "about-the-authors",
+      "About the Authors",
+      979
+    ]
+  ]
+}

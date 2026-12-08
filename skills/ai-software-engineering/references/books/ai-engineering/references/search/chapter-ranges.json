@@ -1,0 +1,94 @@
+{
+  "ranges": [
+    {
+      "chapter": "front-matter-source",
+      "title": "Cover, endorsements and publication data",
+      "start_page": 1,
+      "end_page": 8
+    },
+    {
+      "chapter": "preface-source",
+      "title": "Preface",
+      "start_page": 9,
+      "end_page": 31
+    },
+    {
+      "chapter": "ch01",
+      "title": "Introduction to Building AI Applications with Foundation Models",
+      "start_page": 32,
+      "end_page": 118
+    },
+    {
+      "chapter": "ch02",
+      "title": "Understanding Foundation Models",
+      "start_page": 119,
+      "end_page": 231
+    },
+    {
+      "chapter": "ch03",
+      "title": "Evaluation Methodology",
+      "start_page": 232,
+      "end_page": 314
+    },
+    {
+      "chapter": "ch04",
+      "title": "Evaluate AI Systems",
+      "start_page": 315,
+      "end_page": 415
+    },
+    {
+      "chapter": "ch05",
+      "title": "Prompt Engineering",
+      "start_page": 416,
+      "end_page": 493
+    },
+    {
+      "chapter": "ch06",
+      "title": "RAG and Agents",
+      "start_page": 494,
+      "end_page": 593
+    },
+    {
+      "chapter": "ch07",
+      "title": "Finetuning",
+      "start_page": 594,
+      "end_page": 693
+    },
+    {
+      "chapter": "ch08",
+      "title": "Dataset Engineering",
+      "start_page": 694,
+      "end_page": 772
+    },
+    {
+      "chapter": "ch09",
+      "title": "Inference Optimization",
+      "start_page": 773,
+      "end_page": 851
+    },
+    {
+      "chapter": "ch10",
+      "title": "AI Engineering Architecture and User Feedback",
+      "start_page": 852,
+      "end_page": 929
+    },
+    {
+      "chapter": "epilogue-source",
+      "title": "Epilogue",
+      "start_page": 930,
+      "end_page": 931
+    },
+    {
+      "chapter": "index-source",
+      "title": "Index",
+      "start_page": 932,
+      "end_page": 988
+    },
+    {
+      "chapter": "about-the-author-source",
+      "title": "About the Author",
+      "start_page": 989,
+      "end_page": 991
+    }
+  ]
+}

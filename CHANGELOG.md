@@ -1,6 +1,8 @@
 # Changelog — cass (antigo Titan)
 
-## Não lançado
+## 4.10.0 — 2026-12-08
+
+- Adiciona `ai-software-engineering`, com oito livros técnicos em inglês, OWASP ASVS e busca local por SQLite e Graphify.
 
 - Sincroniza com as versões de 02/12/2026 do repositório skills-cassiano: `spec-plan` passa a percorrer os controles de cada tela (teclado, falha antes de salvar, resposta perdida, gesto duplo, outra conta e dado velho) e registra isso na linha `Controls` do plano; `oq` fica com o texto curto; `aprender-com-a-sessao` ganha o padrão de pedido ao agente (escopo, objetivo, limites e saída esperada). `search` continua na versão anterior.
 

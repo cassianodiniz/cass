@@ -1,0 +1,31 @@
+{
+  "skill": "computer-security",
+  "fonte": {
+    "tipo": "livro",
+    "titulo": "Computer Security: Principles and Practice",
+    "autor": "William Stallings e Lawrie Brown",
+    "referencia": "references/INDEX.md"
+  },
+  "dominio": [
+    "segurança defensiva",
+    "engenharia de software",
+    "gestão de riscos"
+  ],
+  "intended_use": [
+    "Consultar controles de prevenção, detecção, verificação defensiva e resposta.",
+    "Avaliar riscos e reunir evidências para decisões de segurança."
+  ],
+  "out_of_scope_uses": [
+    "Estado atual de APIs e ferramentas citadas no livro"
+  ],
+  "verificavel": true,
+  "provenance": {
+    "papel": "Princípios, seleção de controles, verificação defensiva, autenticação, segurança de software, auditoria e resposta a incidentes.",
+    "edicao": "5ª edição em inglês (copyright 2024), 1641 páginas físicas."
+  },
+  "limitations": [
+    "A edição imprime números de páginas físicas. Duas aberturas compartilham a página com o fim do capítulo anterior.",
+    "Alguns trechos operacionais de exploração são representados na busca por notas defensivas. O PDF original permanece íntegro e privado.",
+    "Recomendações normativas e criptográficas refletem a época da edição."
+  ]
+}

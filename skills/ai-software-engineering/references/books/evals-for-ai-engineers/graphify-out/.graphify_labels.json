@@ -1,0 +1,17 @@
+{
+  "0": "Improving LLM Agents",
+  "1": "LLMs and Evaluation Basics",
+  "2": "Introduction",
+  "3": "Data Analysis for Traces",
+  "4": "Collaborative Evaluation Practices",
+  "5": "Implementing Automated Evaluators",
+  "6": "Evaluating Retrieval-Augmented Generation",
+  "7": "Continuous Integration and Deployment for",
+  "8": "Interfaces for Human Review",
+  "9": "Error Analysis",
+  "10": "Evaluating Multi-Turn Conversations",
+  "11": "Evaluating Tool Use and Complex",
+  "12": "Implementing Automated Evaluators 2",
+  "13": "Evaluating Retrieval-Augmented Generation 2",
+  "14": "Evaluating Retrieval-Augmented Generation 3"
+}

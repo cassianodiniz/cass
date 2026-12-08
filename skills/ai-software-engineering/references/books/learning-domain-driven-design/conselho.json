@@ -1,0 +1,31 @@
+{
+  "skill": "learning-domain-driven-design",
+  "fonte": {
+    "tipo": "livro",
+    "titulo": "Learning Domain-Driven Design",
+    "autor": "Vlad Khononov",
+    "referencia": "references/INDEX.md"
+  },
+  "dominio": [
+    "arquitetura de software",
+    "desenvolvimento de software",
+    "domain-driven design",
+    "engenharia de dados"
+  ],
+  "intended_use": [
+    "Entender e modelar a complexidade do domínio e seus limites.",
+    "Escolher padrões de modelagem, integração e comunicação em função do domínio e dos requisitos operacionais."
+  ],
+  "out_of_scope_uses": [
+    "Estado atual de APIs e ferramentas citadas no livro"
+  ],
+  "verificavel": true,
+  "provenance": {
+    "papel": "Domain-driven design estratégico e tático, bounded contexts, integrações, evolução do domínio, EventStorming, microsserviços e data mesh.",
+    "edicao": "1ª edição em inglês (outubro de 2021), 611 páginas físicas."
+  },
+  "limitations": [
+    "As referências usam a página física do PDF inglês.",
+    "A obra usa a empresa fictícia WolfDesk para exercícios e estudo de caso."
+  ]
+}

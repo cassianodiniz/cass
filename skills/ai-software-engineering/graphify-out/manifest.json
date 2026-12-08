@@ -1,0 +1,2282 @@
+{
+  "agents/openai.yaml": {
+    "mtime": 1796648031.384373,
+    "seen": 1796648074.911681,
+    "ast_hash": "94ad58e4094ddfdeed6ccb1599d35b51",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/conselho.json": {
+    "mtime": 1796418566.4827018,
+    "seen": 1796419585.470953,
+    "ast_hash": "578fce27fbf474f39fd2dcc0485743dd",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/references/search/chapter-ranges.json": {
+    "mtime": 1796410794.348262,
+    "seen": 1796419585.470955,
+    "ast_hash": "b5976b317320bd3a3f5d6474c8e8efcc",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/references/search/topic-aliases.json": {
+    "mtime": 1796412450.3450532,
+    "seen": 1796419585.470955,
+    "ast_hash": "8abb0e9cf47a3eec87db0f58b92899ed",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/scripts/build_search_index.py": {
+    "mtime": 1796405778.5956266,
+    "seen": 1796419585.470956,
+    "ast_hash": "6793d70d8e1dd1c697f295b6502d5cd1",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/scripts/graph_book.py": {
+    "mtime": 1796405801.1804078,
+    "seen": 1796419585.470956,
+    "ast_hash": "66c6919656d0575dee29d9c2ca814383",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/scripts/search_book.py": {
+    "mtime": 1796405801.1811025,
+    "seen": 1796419585.470957,
+    "ast_hash": "202b7c5e48d3101cd452215235e947c8",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/agents/openai.yaml": {
+    "mtime": 1795737559.3007553,
+    "seen": 1796419585.470957,
+    "ast_hash": "359e16b4952242967252dce428de1994",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/conselho.json": {
+    "mtime": 1796418566.4826117,
+    "seen": 1796419585.470958,
+    "ast_hash": "2fff73f3919bf028cd2a231cf5e38718",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/search/chapter-ranges.json": {
+    "mtime": 1795737559.427265,
+    "seen": 1796419585.470958,
+    "ast_hash": "55b0c10670267caef72860c30aacf1cb",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/search/topic-aliases.json": {
+    "mtime": 1795737559.4274013,
+    "seen": 1796419585.4709592,
+    "ast_hash": "066326cfa6f92e3c2da2db68802dc138",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/scripts/build_search_index.py": {
+    "mtime": 1795737559.5573,
+    "seen": 1796419585.4709592,
+    "ast_hash": "b0f884dc5c516222a044a046d5d26e3b",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/scripts/search_book.py": {
+    "mtime": 1795895893.8124368,
+    "seen": 1796419585.4709592,
+    "ast_hash": "619f1eead49a8214fd067f77868c0e37",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/conselho.json": {
+    "mtime": 1796418566.4827912,
+    "seen": 1796419585.4709601,
+    "ast_hash": "864f06d8eb34b238c1f518add558ed91",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/search/chapter-ranges.json": {
+    "mtime": 1789052367.2580154,
+    "seen": 1796419585.4709601,
+    "ast_hash": "bcb60f344685ca347c7fd644ec2ff989",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/search/topic-aliases.json": {
+    "mtime": 1796416022.1317809,
+    "seen": 1796419585.4709609,
+    "ast_hash": "f36832ba15793dc272a9c63eb8e3221d",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/scripts/build_search_index.py": {
+    "mtime": 1789053597.7023587,
+    "seen": 1796419585.4709609,
+    "ast_hash": "5b25ca88f2e65d4dc188d1f35e1e5828",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/scripts/graph_book.py": {
+    "mtime": 1796415935.5901163,
+    "seen": 1796419585.4709609,
+    "ast_hash": "66c6919656d0575dee29d9c2ca814383",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/scripts/search_book.py": {
+    "mtime": 1796415930.3348744,
+    "seen": 1796419585.4709618,
+    "ast_hash": "596d6886967e12b2b3d6fa992086ab86",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/agents/openai.yaml": {
+    "mtime": 1795892874.274065,
+    "seen": 1796419585.4709618,
+    "ast_hash": "cacc3630d4d12b75b64fe5bac528e2d0",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/conselho.json": {
+    "mtime": 1796418566.4828594,
+    "seen": 1796419585.470963,
+    "ast_hash": "997c1c2e9dcfd90319c573b2f7947646",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/search/chapter-ranges.json": {
+    "mtime": 1795892932.9898455,
+    "seen": 1796419585.470963,
+    "ast_hash": "0ae57e5144f396e466f33a70db3c2bb4",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/search/topic-aliases.json": {
+    "mtime": 1795893230.0892127,
+    "seen": 1796419585.470963,
+    "ast_hash": "b8bade9a04dd0ea79fe7615108544adc",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/scripts/build_search_index.py": {
+    "mtime": 1795893190.1640646,
+    "seen": 1796419585.470964,
+    "ast_hash": "754bd34ffc3eda2a1726796b61f49ed0",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/scripts/search_book.py": {
+    "mtime": 1795895894.0373585,
+    "seen": 1796419585.470964,
+    "ast_hash": "619f1eead49a8214fd067f77868c0e37",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/conselho.json": {
+    "mtime": 1796418566.4829652,
+    "seen": 1796419585.470965,
+    "ast_hash": "0fba46c6c794c77afcf3654304bc65e8",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/search/chapter-ranges.json": {
+    "mtime": 1796412682.22268,
+    "seen": 1796419585.470965,
+    "ast_hash": "b72e3988ee3e80de36be1a5fa9001dfd",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/search/topic-aliases.json": {
+    "mtime": 1796412682.2239413,
+    "seen": 1796419585.470965,
+    "ast_hash": "2d3751a67dc3ef6db2671094636274c6",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/scripts/build_search_index.py": {
+    "mtime": 1796405778.5956266,
+    "seen": 1796419585.470966,
+    "ast_hash": "6793d70d8e1dd1c697f295b6502d5cd1",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/scripts/graph_book.py": {
+    "mtime": 1796405801.1804078,
+    "seen": 1796419585.470966,
+    "ast_hash": "66c6919656d0575dee29d9c2ca814383",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/scripts/search_book.py": {
+    "mtime": 1796405801.1811025,
+    "seen": 1796419585.470967,
+    "ast_hash": "202b7c5e48d3101cd452215235e947c8",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/conselho.json": {
+    "mtime": 1796418566.4830399,
+    "seen": 1796419585.470967,
+    "ast_hash": "4a370eba603828c292fba6bb41ae7e8e",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/search/chapter-ranges.json": {
+    "mtime": 1796411445.839307,
+    "seen": 1796419585.470967,
+    "ast_hash": "8ed8ea2ead26f236e653bbf0a1144413",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/search/topic-aliases.json": {
+    "mtime": 1796411445.839863,
+    "seen": 1796419585.470968,
+    "ast_hash": "1a528dc856226e5db5a597da42a1b0e7",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/scripts/build_search_index.py": {
+    "mtime": 1796405778.5956266,
+    "seen": 1796419585.470968,
+    "ast_hash": "6793d70d8e1dd1c697f295b6502d5cd1",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/scripts/graph_book.py": {
+    "mtime": 1796405801.1804078,
+    "seen": 1796419585.4709692,
+    "ast_hash": "66c6919656d0575dee29d9c2ca814383",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/scripts/search_book.py": {
+    "mtime": 1796405801.1811025,
+    "seen": 1796419585.4709692,
+    "ast_hash": "202b7c5e48d3101cd452215235e947c8",
+    "semantic_hash": ""
+  },
+  "references/fontes.json": {
+    "mtime": 1796652390.3864677,
+    "seen": 1796652391.417016,
+    "ast_hash": "b8cebba7cc1af52a1b95b1d015fb216d",
+    "semantic_hash": ""
+  },
+  "references/library.json": {
+    "mtime": 1796652390.3863666,
+    "seen": 1796652391.417016,
+    "ast_hash": "fb235024b80f5c4723b846442941b2b9",
+    "semantic_hash": ""
+  },
+  "scripts/search_library.py": {
+    "mtime": 1796419464.6845477,
+    "seen": 1796419585.4709702,
+    "ast_hash": "ad84887824b4c683a936373b555360ce",
+    "semantic_hash": ""
+  },
+  "GUIA.md": {
+    "mtime": 1796648031.384278,
+    "seen": 1796648074.9117079,
+    "ast_hash": "07a491bea687c127cb12b957fb419b23",
+    "semantic_hash": ""
+  },
+  "SKILL.md": {
+    "mtime": 1796652390.386547,
+    "seen": 1796652391.4170182,
+    "ast_hash": "bad6f6492c0cc963eff31a58eb0bc8fb",
+    "semantic_hash": ""
+  },
+  "references/acervo-tecnico.md": {
+    "mtime": 1796652390.386673,
+    "seen": 1796652391.4170182,
+    "ast_hash": "f435e6af1d24bb6a770a2d50851d30ab",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/GUIA.md": {
+    "mtime": 1796419422.3264325,
+    "seen": 1796419585.4709718,
+    "ast_hash": "0dd8a33f06f8aad4893cbb95a30c4412",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/chapters/ch01.md": {
+    "mtime": 1796410794.347998,
+    "seen": 1796419585.4709718,
+    "ast_hash": "dd9fb3209c63a607760f164d4ac3b04e",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/chapters/ch02.md": {
+    "mtime": 1796410794.34807,
+    "seen": 1796419585.470973,
+    "ast_hash": "09f879078e7db9068ea24631a1bef98c",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/cheatsheet.md": {
+    "mtime": 1796410794.3486025,
+    "seen": 1796419585.470973,
+    "ast_hash": "08911369e61832cd550755fb452a2deb",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/facts/exemplos.md": {
+    "mtime": 1796410794.348707,
+    "seen": 1796419585.470973,
+    "ast_hash": "f4f88da30a4f66632fc85acc85ec4040",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/glossary.md": {
+    "mtime": 1796410794.348453,
+    "seen": 1796419585.470974,
+    "ast_hash": "f53d9ec4085dfbcc0a19fd2d3b8f7187",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/patterns.md": {
+    "mtime": 1796410794.3485334,
+    "seen": 1796419585.470974,
+    "ast_hash": "462309d4426d26e44f5440747a13dc20",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/references/INDEX.md": {
+    "mtime": 1796410794.3481388,
+    "seen": 1796419585.470974,
+    "ast_hash": "fd2178d9aeca039172d8779b2cb60a83",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/references/chapters/abertura-source.md": {
+    "mtime": 1796410794.3465297,
+    "seen": 1796419585.470975,
+    "ast_hash": "3d4c3b0fd76d495f8c8090c028b9da3d",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/references/chapters/ch01-source.md": {
+    "mtime": 1796410794.3466372,
+    "seen": 1796419585.470975,
+    "ast_hash": "5cdde4b264f34fdc909622cb4ca7dfa3",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/references/chapters/ch02-source.md": {
+    "mtime": 1796410794.3467379,
+    "seen": 1796419585.470976,
+    "ast_hash": "102e2dbf0e956358b171897d75a24ac9",
+    "semantic_hash": ""
+  },
+  "references/books/ai-agents-definitive-guide/references/chapters/final-source.md": {
+    "mtime": 1796410794.3477929,
+    "seen": 1796419585.470976,
+    "ast_hash": "4f211ea5f75e22c75fa7ed2b7d4d222c",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/GUIA.md": {
+    "mtime": 1796648031.3840563,
+    "seen": 1796648074.911714,
+    "ast_hash": "d96b9b019164eaff25ab5bb45d64beb0",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/chapters/ch01.md": {
+    "mtime": 1795737559.3011694,
+    "seen": 1796419585.470977,
+    "ast_hash": "67e9157954f9a6641d0e84f12a5a500f",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/chapters/ch02.md": {
+    "mtime": 1795737559.3013737,
+    "seen": 1796419585.470977,
+    "ast_hash": "490573bccbae4288b4c61b1fd32fab7c",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/chapters/ch03.md": {
+    "mtime": 1795737559.3015344,
+    "seen": 1796419585.470977,
+    "ast_hash": "d0b5e55a35fa8c7aa757112682673ba2",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/chapters/ch04.md": {
+    "mtime": 1795737559.3019702,
+    "seen": 1796419585.470978,
+    "ast_hash": "71b206fa602ab806b62a620606379ef1",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/chapters/ch05.md": {
+    "mtime": 1795737559.3022013,
+    "seen": 1796419585.470978,
+    "ast_hash": "59fdc3fdf4c2afe38a5a7faabdb5cfb5",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/chapters/ch06.md": {
+    "mtime": 1795737559.3023682,
+    "seen": 1796419585.470979,
+    "ast_hash": "3c6e34313405e679447e50bee5fe5b90",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/chapters/ch07.md": {
+    "mtime": 1795737559.3025584,
+    "seen": 1796419585.470979,
+    "ast_hash": "9550910ab92334f68ba1f7ba65cba6d4",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/chapters/ch08.md": {
+    "mtime": 1795737559.3026931,
+    "seen": 1796419585.470979,
+    "ast_hash": "86ef56579fdaf18d87f89c4d42bd09dc",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/chapters/ch09.md": {
+    "mtime": 1795737559.3028202,
+    "seen": 1796419585.4709802,
+    "ast_hash": "214716410c6d1cfc8a26748f229592c8",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/chapters/ch10.md": {
+    "mtime": 1795737559.3029578,
+    "seen": 1796419585.4709802,
+    "ast_hash": "9dd7812c0e88d3b86883b2bd31a5eb70",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/cheatsheet.md": {
+    "mtime": 1795737559.3030775,
+    "seen": 1796419585.4709802,
+    "ast_hash": "fa648e1b073f91a19518a2f52eb88700",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/facts/medidas-e-formulas.md": {
+    "mtime": 1795737559.303435,
+    "seen": 1796419585.4709811,
+    "ast_hash": "132098bfa5fd3df0a531c70ea971649e",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/glossary.md": {
+    "mtime": 1795737559.3036232,
+    "seen": 1796419585.4709811,
+    "ast_hash": "91b2dcfde4dd22434c8c8913f2387cbe",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/patterns.md": {
+    "mtime": 1795737559.3074906,
+    "seen": 1796419585.4709811,
+    "ast_hash": "f126eca9b5c0f41c180c38b830983004",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/INDEX.md": {
+    "mtime": 1795737559.3085566,
+    "seen": 1796419585.4709818,
+    "ast_hash": "ddaf163d2e77c886d3b76608db131c30",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/UPDATING.md": {
+    "mtime": 1795737559.3086965,
+    "seen": 1796419585.4709818,
+    "ast_hash": "095fb12a45fe749f1e8c7661f589fde1",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/auditoria.md": {
+    "mtime": 1795737559.3088427,
+    "seen": 1796419585.470983,
+    "ast_hash": "77d54dcf85bc63fab43dceec540a01bb",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/catalogo-visual.md": {
+    "mtime": 1795737559.309003,
+    "seen": 1796419585.470983,
+    "ast_hash": "2b6ef5270d2048afb72e655b0edf1af0",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/abertura-source.md": {
+    "mtime": 1795737559.3096209,
+    "seen": 1796419585.470983,
+    "ast_hash": "a9ab215982d975feb4045c9105a4e2b5",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/autora-source.md": {
+    "mtime": 1795737559.3100157,
+    "seen": 1796419585.470984,
+    "ast_hash": "fb202e303c649b6845281627a2988d84",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/ch01-source.md": {
+    "mtime": 1795737559.3104045,
+    "seen": 1796419585.470984,
+    "ast_hash": "a1001ec9d6a81b1a52d559c3ec329a08",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/ch02-source.md": {
+    "mtime": 1795737559.3109798,
+    "seen": 1796419585.470985,
+    "ast_hash": "483d9fe803b3d6099ed34c8535bb286b",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/ch03-source.md": {
+    "mtime": 1795737559.3113317,
+    "seen": 1796419585.470985,
+    "ast_hash": "9738255db42f214494fa38587e542bf4",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/ch04-source.md": {
+    "mtime": 1795737559.3121638,
+    "seen": 1796419585.470985,
+    "ast_hash": "09b4400c7f13684bd3f0f77a583a560e",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/ch05-source.md": {
+    "mtime": 1795737559.3127153,
+    "seen": 1796419585.470986,
+    "ast_hash": "d533c7e57d2b1948898577ad2e28f0d7",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/ch06-source.md": {
+    "mtime": 1795737559.3131614,
+    "seen": 1796419585.470986,
+    "ast_hash": "3bab192ad2630249bc4a1d08ba2d704f",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/ch07-source.md": {
+    "mtime": 1795737559.3138769,
+    "seen": 1796419585.470987,
+    "ast_hash": "ced729313ace5022864e241a44e109f0",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/ch08-source.md": {
+    "mtime": 1795737559.3142064,
+    "seen": 1796419585.470987,
+    "ast_hash": "1e525804bc40692305402ea5eb58f6c1",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/ch09-source.md": {
+    "mtime": 1795737559.3145418,
+    "seen": 1796419585.470987,
+    "ast_hash": "07678e35f989a42e816cfb07f35a1d42",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/ch10-source.md": {
+    "mtime": 1795737559.3151782,
+    "seen": 1796419585.470988,
+    "ast_hash": "2b212a737e481dd0753280d78c435077",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/colofao-source.md": {
+    "mtime": 1795737559.3153107,
+    "seen": 1796419585.470988,
+    "ast_hash": "550991521b3da21387cea3bf8a359361",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/epilogo-source.md": {
+    "mtime": 1795737559.3154135,
+    "seen": 1796419585.470989,
+    "ast_hash": "2c25fd511ebf728013c4e7b92dcdc9a4",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/chapters/indice-source.md": {
+    "mtime": 1795737559.3158832,
+    "seen": 1796419585.470989,
+    "ast_hash": "6fd58b70240260a1b54617e0e2e4f137",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/fontes-locais.md": {
+    "mtime": 1796419635.910702,
+    "seen": 1796648074.9117289,
+    "ast_hash": "78ab129543bd09e3942e38836dc6ac75",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/sumario.md": {
+    "mtime": 1795737559.5565808,
+    "seen": 1796419585.4709902,
+    "ast_hash": "dc985fe79db99e5d6eba7625ae480812",
+    "semantic_hash": ""
+  },
+  "references/books/ai-engineering/references/visuais.md": {
+    "mtime": 1795737559.556679,
+    "seen": 1796419585.4709902,
+    "ast_hash": "1ec7e613994101346918f2d3db71d351",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/GUIA.md": {
+    "mtime": 1796419422.3228588,
+    "seen": 1796419585.4709911,
+    "ast_hash": "726d74d63bef2e9246a3a17f187f53ee",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch01-overview.md": {
+    "mtime": 1789052367.000552,
+    "seen": 1796419585.4709911,
+    "ast_hash": "03acc6165657592c4ae0e6ceb388ee2a",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch02-cryptographic-tools.md": {
+    "mtime": 1789052367.0008533,
+    "seen": 1796419585.4709911,
+    "ast_hash": "36f79416819a6ead1f9519064a833e57",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch03-user-authentication.md": {
+    "mtime": 1789052367.0011175,
+    "seen": 1796419585.4709918,
+    "ast_hash": "51692f40a1fe4f1abad0edaf5ce718c6",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch04-access-control.md": {
+    "mtime": 1789052367.0013795,
+    "seen": 1796419585.4709918,
+    "ast_hash": "11e1ff538555515714eb6bb4d2be4d9d",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch05-database-data-center-security.md": {
+    "mtime": 1789052367.0016494,
+    "seen": 1796419585.4709918,
+    "ast_hash": "e296f4009bcfc1723b417d8a3829802e",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch06-malicious-software.md": {
+    "mtime": 1789052367.0019484,
+    "seen": 1796419585.4709928,
+    "ast_hash": "eb9f66bae51fba5793799ab3e5a4323d",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch07-denial-of-service.md": {
+    "mtime": 1789052367.002203,
+    "seen": 1796419585.4709928,
+    "ast_hash": "3ae29e493e83dbbbb49f5ab73febab7a",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch08-intrusion-detection.md": {
+    "mtime": 1789052367.0024655,
+    "seen": 1796419585.470994,
+    "ast_hash": "65045585c43f8659775ddae7c6bfae98",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch09-firewalls-ips.md": {
+    "mtime": 1789052367.0027263,
+    "seen": 1796419585.470994,
+    "ast_hash": "fc47905d63c021fc0ff7c62bd1a0a881",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch10-buffer-overflow.md": {
+    "mtime": 1789052367.0030808,
+    "seen": 1796419585.470994,
+    "ast_hash": "02d5bfd7edb04a344b86c1dc4fd7dea8",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch11-software-security.md": {
+    "mtime": 1789052367.0033484,
+    "seen": 1796419585.470995,
+    "ast_hash": "878c96476eb03df2b088e37d17749042",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch12-operating-system-security.md": {
+    "mtime": 1789052367.0036108,
+    "seen": 1796419585.470995,
+    "ast_hash": "08bebcbb171dff1c3715326a0f96f4f5",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch13-cloud-iot-security.md": {
+    "mtime": 1789052367.0038683,
+    "seen": 1796419585.470995,
+    "ast_hash": "cdf65ce7e3656e273a33870e9bbe4323",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch14-risk-assessment.md": {
+    "mtime": 1789052367.0041697,
+    "seen": 1796419585.470996,
+    "ast_hash": "cb33a2ff4a5af39ba55ae2f37ddca007",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch15-controls-plans-procedures.md": {
+    "mtime": 1789052367.0044367,
+    "seen": 1796419585.470996,
+    "ast_hash": "10a66e8a99787dc1050dc2472955d3e2",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch16-physical-infrastructure-security.md": {
+    "mtime": 1789052367.0046997,
+    "seen": 1796419585.470997,
+    "ast_hash": "857d178c781ec2d6237b0695a7dd571e",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch17-human-resources-security.md": {
+    "mtime": 1789052367.0049736,
+    "seen": 1796419585.470997,
+    "ast_hash": "090736070dc76f3744131f680d1473a2",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch18-security-auditing.md": {
+    "mtime": 1789052367.005285,
+    "seen": 1796419585.470997,
+    "ast_hash": "e2901b7d3f4e04fe61dad4e557c8f423",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch19-legal-ethical-aspects.md": {
+    "mtime": 1789052367.0056634,
+    "seen": 1796419585.470998,
+    "ast_hash": "1c54e367bf08e477e6f822e49ab0dff6",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch20-symmetric-encryption.md": {
+    "mtime": 1789052367.0059996,
+    "seen": 1796419585.470998,
+    "ast_hash": "643a53bcf60e74e28091c4a5533b9dec",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch21-public-key-message-authentication.md": {
+    "mtime": 1789052367.0063343,
+    "seen": 1796419585.470998,
+    "ast_hash": "8682d3078cfc9b3bbb37056dfc8f4e79",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch22-internet-security-protocols.md": {
+    "mtime": 1789052367.0066571,
+    "seen": 1796419585.470999,
+    "ast_hash": "fd3f70de919d91f1225f74047e387f64",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch23-internet-authentication-applications.md": {
+    "mtime": 1789052367.006969,
+    "seen": 1796419585.470999,
+    "ast_hash": "a4f008518a60dd7c91b69ce79d4c239d",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/chapters/ch24-wireless-network-security.md": {
+    "mtime": 1789052367.0072541,
+    "seen": 1796419585.471,
+    "ast_hash": "4d722bea0c217fa10ce93c08b3db0c59",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/cheatsheet.md": {
+    "mtime": 1789052367.0073729,
+    "seen": 1796419585.471,
+    "ast_hash": "1911bb43487464a23b2ddd5ea2dd2256",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/facts/cryptography.md": {
+    "mtime": 1789052367.0075715,
+    "seen": 1796419585.471,
+    "ast_hash": "0d937a53b6f5f90189304cf5debfc9e2",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/facts/network-defense.md": {
+    "mtime": 1789052367.0077076,
+    "seen": 1796419585.4710011,
+    "ast_hash": "23a6d8ca86b24cb7408d2aca57ac6015",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/facts/security-and-risk.md": {
+    "mtime": 1789052367.007825,
+    "seen": 1796419585.4710011,
+    "ast_hash": "d4f5ed9ffa5823ac21bd89e833e6a87c",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/glossary.md": {
+    "mtime": 1789052367.0079343,
+    "seen": 1796419585.4710011,
+    "ast_hash": "8028fcc7fca6369a2f5cd3ad11165f3f",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/patterns.md": {
+    "mtime": 1789052367.0080864,
+    "seen": 1796419585.471002,
+    "ast_hash": "02efa23bf53a08d363dd372f06f4b344",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/INDEX.md": {
+    "mtime": 1789052367.0084116,
+    "seen": 1796419585.471002,
+    "ast_hash": "7b3de910ae719b3c886ee49d790aa4b9",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch01-overview-source.md": {
+    "mtime": 1789052367.0088303,
+    "seen": 1796419585.4710028,
+    "ast_hash": "f7600f1bd14a3a95c07ae614caa26f2a",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch02-cryptographic-tools-source.md": {
+    "mtime": 1789052367.0093105,
+    "seen": 1796419585.4710028,
+    "ast_hash": "92e70efde4b4554e658cdc9e5b802749",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch03-user-authentication-source.md": {
+    "mtime": 1789052367.0098348,
+    "seen": 1796419585.4710028,
+    "ast_hash": "ca6578fb876a1e63e471897e32220857",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch04-access-control-source.md": {
+    "mtime": 1789052367.01032,
+    "seen": 1796419585.471004,
+    "ast_hash": "ff6afb56dd04c6b071702de80f75b495",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch05-database-data-center-security-source.md": {
+    "mtime": 1789052367.0107381,
+    "seen": 1796419585.471004,
+    "ast_hash": "a4ab4f3acdc50d0d02707e966a3bbcdd",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch06-malicious-software-source.md": {
+    "mtime": 1789052367.011469,
+    "seen": 1796419585.471004,
+    "ast_hash": "906f5b96c2ff656bb5f03a148d7ccf4c",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch07-denial-of-service-source.md": {
+    "mtime": 1789052367.011901,
+    "seen": 1796419585.471005,
+    "ast_hash": "039993c05e216b0e7b0ec937f83a1e92",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch08-intrusion-detection-source.md": {
+    "mtime": 1789052367.0123796,
+    "seen": 1796419585.471005,
+    "ast_hash": "19ff869d5538c8011a32fbca7f440c85",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch09-firewalls-ips-source.md": {
+    "mtime": 1789052367.012757,
+    "seen": 1796419585.471006,
+    "ast_hash": "1e2edf8ff89c949849de7b529236725c",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch10-buffer-overflow-source.md": {
+    "mtime": 1789052367.0132196,
+    "seen": 1796419585.471006,
+    "ast_hash": "2a0e9037f033c196d3f6d3a629b75331",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch11-software-security-source.md": {
+    "mtime": 1789052367.0138268,
+    "seen": 1796419585.471006,
+    "ast_hash": "802dcac8bf64b9b6572f2542dc8730ba",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch12-operating-system-security-source.md": {
+    "mtime": 1789052367.0155077,
+    "seen": 1796419585.4710069,
+    "ast_hash": "e3349b7bebeef34ad3d6978d55f8c230",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch13-cloud-iot-security-source.md": {
+    "mtime": 1789052367.0160217,
+    "seen": 1796419585.4710069,
+    "ast_hash": "0417fe0ec90167fb6e1f25fa13574065",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch14-risk-assessment-source.md": {
+    "mtime": 1789052367.016546,
+    "seen": 1796419585.4710069,
+    "ast_hash": "b9ebf1869a1045b75b5ee46747e19843",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch15-controls-plans-procedures-source.md": {
+    "mtime": 1789052367.016974,
+    "seen": 1796419585.471008,
+    "ast_hash": "113de6497855ab0d350cf3724d179157",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch16-physical-infrastructure-security-source.md": {
+    "mtime": 1789052367.0173285,
+    "seen": 1796419585.471008,
+    "ast_hash": "8f8abd2892c8c8adc32f4d48354240d4",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch17-human-resources-security-source.md": {
+    "mtime": 1789052367.0176795,
+    "seen": 1796419585.471009,
+    "ast_hash": "ea3460d7f7e956fc292115a71814dfc5",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch18-security-auditing-source.md": {
+    "mtime": 1789052367.0180569,
+    "seen": 1796419585.471009,
+    "ast_hash": "7381fd857134e84f3026588f635990bf",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch19-legal-ethical-aspects-source.md": {
+    "mtime": 1789052367.0184298,
+    "seen": 1796419585.471009,
+    "ast_hash": "62d703a2682d8711c1b8df83f7c4ec39",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch20-symmetric-encryption-source.md": {
+    "mtime": 1789052367.018779,
+    "seen": 1796419585.47101,
+    "ast_hash": "51228c13ec5d08a9a62e3b564c91ff24",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch21-public-key-message-authentication-source.md": {
+    "mtime": 1789052367.0191293,
+    "seen": 1796419585.47101,
+    "ast_hash": "26782dec48b9626f0c8660a0a210a24e",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch22-internet-security-protocols-source.md": {
+    "mtime": 1789052367.0194783,
+    "seen": 1796419585.47101,
+    "ast_hash": "0bc90fa468c196d5e827dc4f0dddd031",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch23-internet-authentication-applications-source.md": {
+    "mtime": 1789052367.0196996,
+    "seen": 1796419585.4710112,
+    "ast_hash": "0f897061f5e9ec0713040c4adad37429",
+    "semantic_hash": ""
+  },
+  "references/books/computer-security/references/chapters/ch24-wireless-network-security-source.md": {
+    "mtime": 1789052367.0200539,
+    "seen": 1796419585.4710112,
+    "ast_hash": "744c2766d373b8ee82863b7444d0c7bf",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/GUIA.md": {
+    "mtime": 1796419422.3226027,
+    "seen": 1796419585.471012,
+    "ast_hash": "f362eb0da2f38ed6c05d6236b8ffc096",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/chapters/ch01.md": {
+    "mtime": 1795893106.4089406,
+    "seen": 1796419585.471012,
+    "ast_hash": "52139275611fed2c5877ba034517c194",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/chapters/ch02.md": {
+    "mtime": 1795893106.4095097,
+    "seen": 1796419585.471012,
+    "ast_hash": "e40a397628a0d056c5b692af996b1157",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/chapters/ch03.md": {
+    "mtime": 1795893106.4098687,
+    "seen": 1796419585.471013,
+    "ast_hash": "1b9b937e114634015126a5deb035efd3",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/chapters/ch04.md": {
+    "mtime": 1795892811.4134111,
+    "seen": 1796419585.471013,
+    "ast_hash": "fb3953d137115f249087177e70db301f",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/chapters/ch05.md": {
+    "mtime": 1795892903.5071871,
+    "seen": 1796419585.4710138,
+    "ast_hash": "a62f6f5d2cabec44eb2b03c243ed0ab9",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/chapters/ch06.md": {
+    "mtime": 1795892972.6292899,
+    "seen": 1796419585.4710138,
+    "ast_hash": "d95670c68eb10ec23625877008bd532d",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/chapters/ch07.md": {
+    "mtime": 1795892791.6914928,
+    "seen": 1796419585.4710138,
+    "ast_hash": "6938ecd05fb215e395858eb316fa54fe",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/chapters/ch08.md": {
+    "mtime": 1795892879.2730043,
+    "seen": 1796419585.471015,
+    "ast_hash": "a2e1556dd68db00d5f8390a0d658312d",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/chapters/ch09.md": {
+    "mtime": 1795892969.411263,
+    "seen": 1796419585.471015,
+    "ast_hash": "ebbe19bdc0ca8138bbe4588903a7bfcf",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/chapters/ch10.md": {
+    "mtime": 1795893106.410169,
+    "seen": 1796419585.471015,
+    "ast_hash": "ae81bc48c413d48754d452f9d9fc22d0",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/chapters/ch11.md": {
+    "mtime": 1795893060.1291158,
+    "seen": 1796419585.471016,
+    "ast_hash": "3ef41ad8611486a5ccaa08b7edf9d98f",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/chapters/ch12.md": {
+    "mtime": 1795892999.1933925,
+    "seen": 1796419585.471016,
+    "ast_hash": "f4895ba8f2897d901ec02fb86b216200",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/cheatsheet.md": {
+    "mtime": 1795892999.198877,
+    "seen": 1796419585.471017,
+    "ast_hash": "2b34c834e0af5083bca02858cd529565",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/facts/referencias-exatas.md": {
+    "mtime": 1795892874.2819595,
+    "seen": 1796419585.471017,
+    "ast_hash": "1c89dc98dea5a0458fb2af9a2faa9943",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/glossary.md": {
+    "mtime": 1795892999.1953003,
+    "seen": 1796419585.471017,
+    "ast_hash": "bfc30d8fd9d164a1b7bab82c786b73e3",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/patterns.md": {
+    "mtime": 1795893267.119098,
+    "seen": 1796419585.471018,
+    "ast_hash": "0218bcaa1a671265da45f323318f4af0",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/INDEX.md": {
+    "mtime": 1795892933.0878906,
+    "seen": 1796419585.471018,
+    "ast_hash": "8e6f0ea02dffd4069cfc69c857ce52b7",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/auditoria.md": {
+    "mtime": 1795892874.278029,
+    "seen": 1796419585.471018,
+    "ast_hash": "143cc77d7849aad5520abbc09f86e9fa",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/catalogo-visual.md": {
+    "mtime": 1796043857.1336265,
+    "seen": 1796419585.471019,
+    "ast_hash": "81a6f83e6cbc7d897eb58c6b8d78e574",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/abertura-source.md": {
+    "mtime": 1796043857.1339834,
+    "seen": 1796419585.471019,
+    "ast_hash": "15fb1415b483179a7cc443326aeee8b1",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/autor-source.md": {
+    "mtime": 1796043857.13549,
+    "seen": 1796419585.47102,
+    "ast_hash": "17a86a5a6f4a4dca6d7cf5135603ec9a",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/ch01-source.md": {
+    "mtime": 1796043857.1358342,
+    "seen": 1796419585.47102,
+    "ast_hash": "920716bddee5b3c00f0e0a48e39963b9",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/ch02-source.md": {
+    "mtime": 1796043857.136409,
+    "seen": 1796419585.471021,
+    "ast_hash": "aa2b46bb93d8d9bda48aebfc7df218a1",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/ch03-source.md": {
+    "mtime": 1796043857.1370065,
+    "seen": 1796419585.471021,
+    "ast_hash": "d8c9b5be7d8d9a221974e31d168c8546",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/ch04-source.md": {
+    "mtime": 1796043857.1375802,
+    "seen": 1796419585.4710221,
+    "ast_hash": "80473213dfbbe84183b368cd962ed6c2",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/ch05-source.md": {
+    "mtime": 1796043857.1382463,
+    "seen": 1796419585.4710221,
+    "ast_hash": "6b3c44f5b22d995c3aebe1e5fe5f093f",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/ch06-source.md": {
+    "mtime": 1796043857.1387322,
+    "seen": 1796419585.4710221,
+    "ast_hash": "88ddaddf5ed1c5b31d778f1fed5faf1d",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/ch07-source.md": {
+    "mtime": 1796043857.1392224,
+    "seen": 1796419585.471023,
+    "ast_hash": "b7382b562404ae2b116fb5edbb4aa580",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/ch08-source.md": {
+    "mtime": 1796043857.1397026,
+    "seen": 1796419585.471023,
+    "ast_hash": "a1506650350a6ed39fba04613e7b0c21",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/ch09-source.md": {
+    "mtime": 1796043857.1404257,
+    "seen": 1796419585.471023,
+    "ast_hash": "a6c439b33187378b58d49698992d9ad3",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/ch10-source.md": {
+    "mtime": 1796043857.1412354,
+    "seen": 1796419585.471024,
+    "ast_hash": "27ff7e0226a4f015d9fa97ed943ba1cc",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/ch11-source.md": {
+    "mtime": 1796043857.1420527,
+    "seen": 1796419585.471024,
+    "ast_hash": "09e15f7039e7e7e1f7d6ffb2135dcfd1",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/ch12-source.md": {
+    "mtime": 1796043857.1429725,
+    "seen": 1796419585.471025,
+    "ast_hash": "50e50a0b411aa099a5856f8fa31e4cdb",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/colofao-source.md": {
+    "mtime": 1796043857.1431208,
+    "seen": 1796419585.471025,
+    "ast_hash": "2479969b5fc1c553ef8fd9bf4180c3ff",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/glossario-source.md": {
+    "mtime": 1796043857.1434302,
+    "seen": 1796419585.471025,
+    "ast_hash": "c0f4f6f6be799b376efd1fa0fdda3269",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/indice-source.md": {
+    "mtime": 1796043857.1440687,
+    "seen": 1796419585.471026,
+    "ast_hash": "5e79f78ebf1abbae1db537ed4357caaa",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/parte-i-source.md": {
+    "mtime": 1796043857.1442943,
+    "seen": 1796419585.471026,
+    "ast_hash": "c76fb20a69e700aa3c7e1d28f58a420d",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/parte-ii-source.md": {
+    "mtime": 1796043857.1455274,
+    "seen": 1796419585.471026,
+    "ast_hash": "f301733974ce2c545aad7b9bd1b02e33",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/chapters/parte-iii-source.md": {
+    "mtime": 1796043857.1457024,
+    "seen": 1796419585.471027,
+    "ast_hash": "771431953da9d8216529bd71502e3974",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/fontes-locais.md": {
+    "mtime": 1796043857.1457741,
+    "seen": 1796419585.471027,
+    "ast_hash": "f82295ee27fb97513cb957efaa1186ed",
+    "semantic_hash": ""
+  },
+  "references/books/designing-data-intensive-applications/references/sumario.md": {
+    "mtime": 1796043857.3376255,
+    "seen": 1796419585.4710279,
+    "ast_hash": "ba5a7c5f7d26f79a2cc2976282e9cd22",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/GUIA.md": {
+    "mtime": 1796419422.3231702,
+    "seen": 1796419585.4710279,
+    "ast_hash": "8d3f2c45f248b9fe5aab12564cce926c",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch01.md": {
+    "mtime": 1796412682.2208624,
+    "seen": 1796419585.4710279,
+    "ast_hash": "a62eb17f0f6b200996773611dcb6f1ad",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch02.md": {
+    "mtime": 1796412682.2209592,
+    "seen": 1796419585.471029,
+    "ast_hash": "38028ae5c55f378322f8e27b4624df42",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch03.md": {
+    "mtime": 1796412682.2210264,
+    "seen": 1796419585.471029,
+    "ast_hash": "194e4dfdf63636cfdbc16ba7e3bdb49d",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch04.md": {
+    "mtime": 1796412682.2211013,
+    "seen": 1796419585.47103,
+    "ast_hash": "3c753fa38307e351dda2e981c762bd00",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch05.md": {
+    "mtime": 1796412682.2211618,
+    "seen": 1796419585.47103,
+    "ast_hash": "f586eb742f1ae2e6db226ef4732d9e4a",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch06.md": {
+    "mtime": 1796412682.2212214,
+    "seen": 1796419585.47103,
+    "ast_hash": "4a61376b324bb5f668f8445178830ea7",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch07.md": {
+    "mtime": 1796412682.2212796,
+    "seen": 1796419585.471031,
+    "ast_hash": "25f6e5aeaf6c39011fc6c155a197a7af",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch08.md": {
+    "mtime": 1796412682.2213383,
+    "seen": 1796419585.471031,
+    "ast_hash": "323b9bf7c2ef409593032b8e0ee86148",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch09.md": {
+    "mtime": 1796412682.2213986,
+    "seen": 1796419585.471031,
+    "ast_hash": "1d1948ca044aaab6f82c9a2f61292b68",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch10.md": {
+    "mtime": 1796412682.2214568,
+    "seen": 1796419585.4710321,
+    "ast_hash": "0a08cb043c4db4a454d3c604221d9a59",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch11.md": {
+    "mtime": 1796412682.2215147,
+    "seen": 1796419585.4710321,
+    "ast_hash": "fbecc7da4b045ab10c481d946ba4e018",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch12.md": {
+    "mtime": 1796412682.2215722,
+    "seen": 1796419585.4710321,
+    "ast_hash": "b97fbe34c147060dd87d9d1a1f5c23ea",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch13.md": {
+    "mtime": 1796412682.2216327,
+    "seen": 1796419585.471033,
+    "ast_hash": "61eaba57ad6b19d8f331c930aa26ac9c",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch14.md": {
+    "mtime": 1796412682.2216897,
+    "seen": 1796419585.471033,
+    "ast_hash": "b7572130256387924dba02a956da4348",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch15.md": {
+    "mtime": 1796412682.2217474,
+    "seen": 1796419585.471034,
+    "ast_hash": "53abedb48d13c9fd59744bfde1bc3b0e",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch16.md": {
+    "mtime": 1796412682.2218044,
+    "seen": 1796419585.471034,
+    "ast_hash": "504a08617710fb2e4a435e3c42b4500a",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch17.md": {
+    "mtime": 1796412682.2218614,
+    "seen": 1796419585.471034,
+    "ast_hash": "586b8a3219953ff3a87e080bc86df1f4",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch18.md": {
+    "mtime": 1796412682.2219195,
+    "seen": 1796419585.4710348,
+    "ast_hash": "4568c1eb696bc32193c6beb80d89ed6f",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch19.md": {
+    "mtime": 1796412682.2219768,
+    "seen": 1796419585.4710348,
+    "ast_hash": "5ed6220a28b5cc16f4a8dc7350a9ce09",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch20.md": {
+    "mtime": 1796412682.2220337,
+    "seen": 1796419585.4710348,
+    "ast_hash": "86b10ef658834bdb67faceb187accfdd",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch21.md": {
+    "mtime": 1796412682.222092,
+    "seen": 1796419585.471036,
+    "ast_hash": "cc5613bcd35703c78adb0d2e37230c1f",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch22.md": {
+    "mtime": 1796412682.2221475,
+    "seen": 1796419585.471036,
+    "ast_hash": "ed4b4d83b31027a07590a81044d42f30",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch23.md": {
+    "mtime": 1796412682.2222083,
+    "seen": 1796419585.471036,
+    "ast_hash": "ab2bfa349ab4533acc55efd95b1b30fb",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch24.md": {
+    "mtime": 1796412682.2222648,
+    "seen": 1796419585.471037,
+    "ast_hash": "906cfe87286ef55976f17a44ead63fa6",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch25.md": {
+    "mtime": 1796412682.2223206,
+    "seen": 1796419585.471037,
+    "ast_hash": "ba60a2daebe1fce4561c11c7a56905b4",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch26.md": {
+    "mtime": 1796412682.2223797,
+    "seen": 1796419585.4710379,
+    "ast_hash": "1db12d095d0e821f841dbe0fe62c3874",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/chapters/ch27.md": {
+    "mtime": 1796412682.2224393,
+    "seen": 1796419585.4710379,
+    "ast_hash": "8965ec829837bba316f707a593f646f1",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/cheatsheet.md": {
+    "mtime": 1796412682.2243593,
+    "seen": 1796419585.4710379,
+    "ast_hash": "a41e7c450c4a5d8655b4ce31e8551cc6",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/facts/exemplos.md": {
+    "mtime": 1796412682.224527,
+    "seen": 1796419585.471039,
+    "ast_hash": "041c97c80fda370fb8880640e1ae8222",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/glossary.md": {
+    "mtime": 1796412682.2241158,
+    "seen": 1796419585.471039,
+    "ast_hash": "7bc54bde8b88e5984a07b9494576db45",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/patterns.md": {
+    "mtime": 1796412682.2242708,
+    "seen": 1796419585.471039,
+    "ast_hash": "f2afd3b2413537e33c1776b2384f4709",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/INDEX.md": {
+    "mtime": 1796412682.2225208,
+    "seen": 1796419585.47104,
+    "ast_hash": "1fa3e35e52d7219fb60b5ecd6e5f2b78",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/abertura-source.md": {
+    "mtime": 1796412682.2180243,
+    "seen": 1796419585.47104,
+    "ast_hash": "0ac99bd6fe882c913c19e6535dc98b22",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch01-source.md": {
+    "mtime": 1796412682.2181208,
+    "seen": 1796419585.471041,
+    "ast_hash": "6fc523d2a46a829f3530279f8bdf3c1a",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch02-source.md": {
+    "mtime": 1796412682.2182372,
+    "seen": 1796419585.471041,
+    "ast_hash": "e0dad29a318b860198e6f549534fda49",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch03-source.md": {
+    "mtime": 1796412682.218331,
+    "seen": 1796419585.471041,
+    "ast_hash": "3095707099e91a3e08acda84500d4ded",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch04-source.md": {
+    "mtime": 1796412682.2184188,
+    "seen": 1796419585.4710422,
+    "ast_hash": "bd6de51a38f85bd165abeaf23eab6fdc",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch05-source.md": {
+    "mtime": 1796412682.218511,
+    "seen": 1796419585.4710422,
+    "ast_hash": "577d162e74f5d93083bb8ed0677b011f",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch06-source.md": {
+    "mtime": 1796412682.2186148,
+    "seen": 1796419585.4710422,
+    "ast_hash": "5220b3c3bfb60f225d204f6f815291b3",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch07-source.md": {
+    "mtime": 1796412682.2187073,
+    "seen": 1796419585.471043,
+    "ast_hash": "ed1f1226731c5410f932813b802f4904",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch08-source.md": {
+    "mtime": 1796412682.2188113,
+    "seen": 1796419585.471043,
+    "ast_hash": "0b9a8cb0f3727b2c198ab8793bffad7c",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch09-source.md": {
+    "mtime": 1796412682.218902,
+    "seen": 1796419585.471044,
+    "ast_hash": "413cb3bc63412414f1a402474c823ff6",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch10-source.md": {
+    "mtime": 1796412682.2189958,
+    "seen": 1796419585.471044,
+    "ast_hash": "55cc81dba20aabe1e6d6e342282f8565",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch11-source.md": {
+    "mtime": 1796412682.2191026,
+    "seen": 1796419585.471044,
+    "ast_hash": "46fb78780b6423670ae5d9d94cb7e557",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch12-source.md": {
+    "mtime": 1796412682.219201,
+    "seen": 1796419585.471045,
+    "ast_hash": "5c614e6e769154458992712ca720b182",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch13-source.md": {
+    "mtime": 1796412682.2192905,
+    "seen": 1796419585.471045,
+    "ast_hash": "82e0c9313ad4642f076f6edf01a46b7c",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch14-source.md": {
+    "mtime": 1796412682.2193947,
+    "seen": 1796419585.471045,
+    "ast_hash": "047f02aa7f55984b008bcdee4929c208",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch15-source.md": {
+    "mtime": 1796412682.219531,
+    "seen": 1796419585.471046,
+    "ast_hash": "9b251ab56f9bf8db388f09e765fb9d3a",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch16-source.md": {
+    "mtime": 1796412682.2196367,
+    "seen": 1796419585.471046,
+    "ast_hash": "4631e43a51acbb53c579d66aa56f3427",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch17-source.md": {
+    "mtime": 1796412682.219721,
+    "seen": 1796419585.471047,
+    "ast_hash": "7798a5ae0213fa19e3f4754d046fa2cf",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch18-source.md": {
+    "mtime": 1796412682.2198293,
+    "seen": 1796419585.471047,
+    "ast_hash": "ea70596297b9639c087c96529b93adbb",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch19-source.md": {
+    "mtime": 1796412682.21991,
+    "seen": 1796419585.471047,
+    "ast_hash": "e9b62cf52e412e64bc748083dda9a643",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch20-source.md": {
+    "mtime": 1796412682.2200017,
+    "seen": 1796419585.4710479,
+    "ast_hash": "38b4e9aede5e43e4a9d813a784f29e94",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch21-source.md": {
+    "mtime": 1796412682.220102,
+    "seen": 1796419585.4710479,
+    "ast_hash": "d368241a4d04eece1bbeb6fffdf46575",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch22-source.md": {
+    "mtime": 1796412682.220197,
+    "seen": 1796419585.4710479,
+    "ast_hash": "6b3814021c9e331fa54171f77eab81a9",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch23-source.md": {
+    "mtime": 1796412682.220281,
+    "seen": 1796419585.471049,
+    "ast_hash": "ef4bc1ff878a39d889b4c8a74031faa1",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch24-source.md": {
+    "mtime": 1796412682.2203867,
+    "seen": 1796419585.471049,
+    "ast_hash": "10091bd2c080c06c3b5ae304668a5f75",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch25-source.md": {
+    "mtime": 1796412682.220471,
+    "seen": 1796419585.47105,
+    "ast_hash": "f4a584cc40e213c5bae31a12a0ba6700",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch26-source.md": {
+    "mtime": 1796412682.2205546,
+    "seen": 1796419585.47105,
+    "ast_hash": "c104b241bad2b82df5c862e55993cbb7",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/ch27-source.md": {
+    "mtime": 1796412682.220635,
+    "seen": 1796419585.47105,
+    "ast_hash": "5a419a860b741d5bc02a3c5394513a7d",
+    "semantic_hash": ""
+  },
+  "references/books/fundamentals-of-software-architecture/references/chapters/final-source.md": {
+    "mtime": 1796412682.2207625,
+    "seen": 1796419585.471051,
+    "ast_hash": "b64aa7b326ad074dc48d1b4669b51769",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/GUIA.md": {
+    "mtime": 1796419422.3261538,
+    "seen": 1796419585.471051,
+    "ast_hash": "7a3cead70c94a9d11c1a5f796cd32914",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch01.md": {
+    "mtime": 1796411445.8381546,
+    "seen": 1796419585.471051,
+    "ast_hash": "490bd0c3607dfa5f97f2bcd000807ec6",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch02.md": {
+    "mtime": 1796411445.8382156,
+    "seen": 1796419585.471052,
+    "ast_hash": "20d755b124c35d1e2aabf73d80aa9f2f",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch03.md": {
+    "mtime": 1796411445.8382778,
+    "seen": 1796419585.471052,
+    "ast_hash": "a21fa6b741e26afde5d4e612d3f42203",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch04.md": {
+    "mtime": 1796411445.8383398,
+    "seen": 1796419585.4710531,
+    "ast_hash": "e78c37d001dab816fb6724c875226413",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch05.md": {
+    "mtime": 1796411445.8383977,
+    "seen": 1796419585.4710531,
+    "ast_hash": "a8d49f7e205ab0865af0219d8f0a8e74",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch06.md": {
+    "mtime": 1796411445.838454,
+    "seen": 1796419585.4710531,
+    "ast_hash": "e222b1a02a60498144ac9046a74b7077",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch07.md": {
+    "mtime": 1796411445.8385112,
+    "seen": 1796419585.471054,
+    "ast_hash": "fb04a048ecb6e11c463c233b45a291d6",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch08.md": {
+    "mtime": 1796411445.8385687,
+    "seen": 1796419585.471054,
+    "ast_hash": "757e934a5b78f36c653b7503f86e0800",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch09.md": {
+    "mtime": 1796411445.838629,
+    "seen": 1796419585.471054,
+    "ast_hash": "2fe09a5b49687a18d465ee09c40db850",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch10.md": {
+    "mtime": 1796411445.8386917,
+    "seen": 1796419585.471055,
+    "ast_hash": "2ab8ec04e064004232dc43d348d840aa",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch11.md": {
+    "mtime": 1796411445.8387485,
+    "seen": 1796419585.471055,
+    "ast_hash": "e239448fa8bf57f9a8a819cb21a914b1",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch12.md": {
+    "mtime": 1796411445.8388088,
+    "seen": 1796419585.471055,
+    "ast_hash": "c556de44f3a936a0e4d20230cb43ab7f",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch13.md": {
+    "mtime": 1796411445.8388739,
+    "seen": 1796419585.471056,
+    "ast_hash": "dfad2bb951e30c5380aca1fcc383ec64",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch14.md": {
+    "mtime": 1796411445.8389318,
+    "seen": 1796419585.471056,
+    "ast_hash": "bbc9a34740fc6f3bea5c5c2711de081f",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch15.md": {
+    "mtime": 1796411445.8389904,
+    "seen": 1796419585.471057,
+    "ast_hash": "599d8c48c544eaf6db04db98eb2732f3",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/chapters/ch16.md": {
+    "mtime": 1796411445.8390503,
+    "seen": 1796419585.471057,
+    "ast_hash": "2e3460dda77fe917d9b905a1337c9ba2",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/cheatsheet.md": {
+    "mtime": 1796411445.8402107,
+    "seen": 1796419585.471057,
+    "ast_hash": "3b668ebde13ac361083b769aedd10bab",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/facts/exemplos.md": {
+    "mtime": 1796411445.840371,
+    "seen": 1796419585.471058,
+    "ast_hash": "da164580ef67792d63bb2bcaa7f890ac",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/glossary.md": {
+    "mtime": 1796411445.8399916,
+    "seen": 1796419585.471058,
+    "ast_hash": "6ca3086ae4edd4738c0c4c23f2a16f3a",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/patterns.md": {
+    "mtime": 1796411445.8401394,
+    "seen": 1796419585.4710588,
+    "ast_hash": "b195dc12e027aeb14775b198ce12daa3",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/INDEX.md": {
+    "mtime": 1796411445.8391256,
+    "seen": 1796419585.4710588,
+    "ast_hash": "54fc50d2c45e28d6529a7b57c1ba9ec4",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/abertura-source.md": {
+    "mtime": 1796411445.8364825,
+    "seen": 1796419585.4710588,
+    "ast_hash": "0b5ca000bb5f266b6b9af3e35750da6b",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch01-source.md": {
+    "mtime": 1796411445.8365731,
+    "seen": 1796419585.47106,
+    "ast_hash": "86ed6429f9a86c407c2248a2e92b1672",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch02-source.md": {
+    "mtime": 1796411445.836663,
+    "seen": 1796419585.47106,
+    "ast_hash": "e2bf2a2d603744c19a5c3e97a26bc427",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch03-source.md": {
+    "mtime": 1796411445.8367553,
+    "seen": 1796419585.47106,
+    "ast_hash": "9881f4f4ff41fe25ea201e63a8a265b2",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch04-source.md": {
+    "mtime": 1796411445.8368514,
+    "seen": 1796419585.471061,
+    "ast_hash": "23383dcecbba9dda560a220e25696c55",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch05-source.md": {
+    "mtime": 1796411445.836925,
+    "seen": 1796419585.471061,
+    "ast_hash": "c53598a78ca51c388168b36ee4ab1c42",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch06-source.md": {
+    "mtime": 1796411445.8370194,
+    "seen": 1796419585.471062,
+    "ast_hash": "6e9fa9f95183a6b29e0e76d06eb0e76b",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch07-source.md": {
+    "mtime": 1796411445.8371103,
+    "seen": 1796419585.471062,
+    "ast_hash": "63f87cfab0bcfa69fe4ce0b0cd35eef3",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch08-source.md": {
+    "mtime": 1796411445.8372068,
+    "seen": 1796419585.471062,
+    "ast_hash": "2bcb83304e1d9b742abedde61b664410",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch09-source.md": {
+    "mtime": 1796411445.837301,
+    "seen": 1796419585.4710631,
+    "ast_hash": "d7b194f8adea02ab6ac4c46c221309a5",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch10-source.md": {
+    "mtime": 1796411445.8373868,
+    "seen": 1796419585.4710631,
+    "ast_hash": "40a48e7ed8bdca9ff04f4fd16390993c",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch11-source.md": {
+    "mtime": 1796411445.837476,
+    "seen": 1796419585.4710631,
+    "ast_hash": "ca8673d5797cb80f267506a9a81160b0",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch12-source.md": {
+    "mtime": 1796411445.8375616,
+    "seen": 1796419585.471064,
+    "ast_hash": "a6d9ca2fb18420338e4b5b5a672db16e",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch13-source.md": {
+    "mtime": 1796411445.8376367,
+    "seen": 1796419585.471064,
+    "ast_hash": "bb3f3592686831c76892a5e663b18b93",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch14-source.md": {
+    "mtime": 1796411445.8377316,
+    "seen": 1796419585.471065,
+    "ast_hash": "9e785be47883a30fc74ca9c47504dde9",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch15-source.md": {
+    "mtime": 1796411445.8378131,
+    "seen": 1796419585.471065,
+    "ast_hash": "6469f059f4fbdf4043e4859ce00428b7",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/ch16-source.md": {
+    "mtime": 1796411445.8378932,
+    "seen": 1796419585.471065,
+    "ast_hash": "a8f2a0624611187e3132bc0840f191b2",
+    "semantic_hash": ""
+  },
+  "references/books/learning-domain-driven-design/references/chapters/final-source.md": {
+    "mtime": 1796411445.8380203,
+    "seen": 1796419585.471066,
+    "ast_hash": "8de6a7d4662c2ff2d17d71fd2cc00ee5",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/conselho.json": {
+    "mtime": 1796649637.8583682,
+    "seen": 1796650673.816869,
+    "ast_hash": "35ff29cac02a07899d9b759b63625c85",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/search/chapter-ranges.json": {
+    "mtime": 1796649422.3528085,
+    "seen": 1796650673.81687,
+    "ast_hash": "8ac1163b779a7dfdf32938f4350ab7a2",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/search/topic-aliases.json": {
+    "mtime": 1796649533.754407,
+    "seen": 1796650673.81687,
+    "ast_hash": "27ca6ac5c24aa987ec9b596ec875ed76",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/scripts/build_search_index.py": {
+    "mtime": 1796508136.5939639,
+    "seen": 1796648074.911699,
+    "ast_hash": "6793d70d8e1dd1c697f295b6502d5cd1",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/scripts/graph_book.py": {
+    "mtime": 1796416260.8397362,
+    "seen": 1796648074.9117,
+    "ast_hash": "dfbe9acc0a407302de533f05fab732f3",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/scripts/search_book.py": {
+    "mtime": 1796508136.5943506,
+    "seen": 1796648074.9117,
+    "ast_hash": "202b7c5e48d3101cd452215235e947c8",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/GUIA.md": {
+    "mtime": 1796650672.9070807,
+    "seen": 1796650673.8169541,
+    "ast_hash": "09fca2d558e54ad81dc65fefacb08b13",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/chapters/ch01.md": {
+    "mtime": 1796649606.7931511,
+    "seen": 1796650673.8169549,
+    "ast_hash": "43c9a78b68a3310cde6fb4b04d3d81f4",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/chapters/ch02.md": {
+    "mtime": 1796649532.3952215,
+    "seen": 1796650673.8169549,
+    "ast_hash": "f0698be3a344c41e9157f0651c45a7bb",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/chapters/ch03.md": {
+    "mtime": 1796649532.3989334,
+    "seen": 1796650673.8169549,
+    "ast_hash": "ee02af6262e8b32b3ca6c3fee1cee08a",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/chapters/ch04.md": {
+    "mtime": 1796649532.4015646,
+    "seen": 1796650673.8169558,
+    "ast_hash": "2b331581fa6d5cfa6aa89130294c08d0",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/chapters/ch05.md": {
+    "mtime": 1796649535.4146187,
+    "seen": 1796650673.8169558,
+    "ast_hash": "0888f7f3cfc2832d133278856a3b1e31",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/chapters/ch06.md": {
+    "mtime": 1796649535.4172742,
+    "seen": 1796650673.8169558,
+    "ast_hash": "c5c7defe4a19a259eeaf6b59359a4b94",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/chapters/ch07.md": {
+    "mtime": 1796649535.4217463,
+    "seen": 1796650673.816957,
+    "ast_hash": "6ba9ad29b2674e1acf0e198f10c6f816",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/chapters/ch08.md": {
+    "mtime": 1796649535.41993,
+    "seen": 1796650673.816957,
+    "ast_hash": "b6eff33b3f18bf72552d1a2f5bbaea84",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/chapters/ch09.md": {
+    "mtime": 1796649560.1459246,
+    "seen": 1796650673.816958,
+    "ast_hash": "69dd7e5195c5f9d25cc155057b05324d",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/chapters/ch10.md": {
+    "mtime": 1796649560.1487248,
+    "seen": 1796650673.816958,
+    "ast_hash": "a8b75e260bc5c3c4ae0064fce928bde6",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/chapters/ch11.md": {
+    "mtime": 1796649560.1521666,
+    "seen": 1796650673.816959,
+    "ast_hash": "f32eb9ffe435d0faf663cf0035316931",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/chapters/ch12.md": {
+    "mtime": 1796649646.0916638,
+    "seen": 1796650673.816959,
+    "ast_hash": "efb8b41ef56a0e437208c18070dd7839",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/cheatsheet.md": {
+    "mtime": 1796649422.3531451,
+    "seen": 1796650673.816959,
+    "ast_hash": "767704e8a5b1db567fcd2508fde808a9",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/facts/exemplos.md": {
+    "mtime": 1796649422.3532233,
+    "seen": 1796650673.816961,
+    "ast_hash": "70ddac4417e6eead4e1452124e5ba795",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/glossary.md": {
+    "mtime": 1796649422.3529756,
+    "seen": 1796650673.816962,
+    "ast_hash": "faa91cdd8af7c913000df6d98b2b2415",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/patterns.md": {
+    "mtime": 1796649422.353081,
+    "seen": 1796650673.816963,
+    "ast_hash": "d4afec51a09255322a80804c6cf9a8dd",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/INDEX.md": {
+    "mtime": 1796649422.7621446,
+    "seen": 1796650673.816963,
+    "ast_hash": "4de732d612f76fbebf20838b789222b6",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/abertura-source.md": {
+    "mtime": 1796650300.315293,
+    "seen": 1796650673.816963,
+    "ast_hash": "5d6c390caf2fa697bc600c6848142781",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/ch01-source.md": {
+    "mtime": 1796650300.3156152,
+    "seen": 1796650673.8169641,
+    "ast_hash": "6cbdf38915426c5c1ae04b71b5c9c351",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/ch02-source.md": {
+    "mtime": 1796650300.3158762,
+    "seen": 1796650673.8169641,
+    "ast_hash": "5adc6fdeb0231bc9ef7c6fbf1bdc2587",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/ch03-source.md": {
+    "mtime": 1796650300.316264,
+    "seen": 1796650673.816965,
+    "ast_hash": "75dd9182d888ffc4d39e4ff13668b21f",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/ch04-source.md": {
+    "mtime": 1796650300.3165603,
+    "seen": 1796650673.816965,
+    "ast_hash": "8d63d30aeaca1b47aa33671912e11a17",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/ch05-source.md": {
+    "mtime": 1796650300.3167388,
+    "seen": 1796650673.8169658,
+    "ast_hash": "544db38992979e10fac149ef5ef37602",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/ch06-source.md": {
+    "mtime": 1796650300.31706,
+    "seen": 1796650673.8169658,
+    "ast_hash": "b5b18cfa4de119e9f9a05a32a4ceffd7",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/ch07-source.md": {
+    "mtime": 1796650300.3173428,
+    "seen": 1796650673.8169658,
+    "ast_hash": "1dc096cc6155d8f190d0753bfb167b3b",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/ch08-source.md": {
+    "mtime": 1796650300.3175786,
+    "seen": 1796650673.816967,
+    "ast_hash": "12f40c54cfc6ac76450adb850476b422",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/ch09-source.md": {
+    "mtime": 1796650300.317678,
+    "seen": 1796650673.816967,
+    "ast_hash": "bed5026246c3029a2c6b21c35446d59c",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/ch10-source.md": {
+    "mtime": 1796650300.3180242,
+    "seen": 1796650673.816968,
+    "ast_hash": "04ff4542bcf91550f17c512c1b796908",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/ch11-source.md": {
+    "mtime": 1796650300.3183372,
+    "seen": 1796650673.816968,
+    "ast_hash": "04f933fe930e2fc6c3ac42b0882fa01e",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/ch12-source.md": {
+    "mtime": 1796650300.3186517,
+    "seen": 1796650673.816968,
+    "ast_hash": "20274abcbba4ec4bccb4865c66eec800",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/references/chapters/final-source.md": {
+    "mtime": 1796650300.3190084,
+    "seen": 1796650673.81702,
+    "ast_hash": "ff2e2ee214166fada7cd8af0ccd6884a",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/facts/codigo.md": {
+    "mtime": 1796649590.2689528,
+    "seen": 1796650673.81696,
+    "ast_hash": "939befdfb2e696760cc6662ecf49ed56",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/facts/formulas-e-figuras.md": {
+    "mtime": 1796650300.2074897,
+    "seen": 1796650673.816961,
+    "ast_hash": "1f88447afd2ae629dc1962122b9cc682",
+    "semantic_hash": ""
+  },
+  "references/books/evals-for-ai-engineers/facts/tabelas.md": {
+    "mtime": 1796650300.2073555,
+    "seen": 1796650673.816962,
+    "ast_hash": "fefaba28ea9e47366043ec73a7759eac",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/conselho.json": {
+    "mtime": 1796652390.386233,
+    "seen": 1796652391.4170089,
+    "ast_hash": "8da611328480f0086617d4359021a867",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/search/chapter-ranges.json": {
+    "mtime": 1796652242.502214,
+    "seen": 1796652391.4170098,
+    "ast_hash": "97d8a4b30484d8d534336fdf8bab1c8f",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/search/topic-aliases.json": {
+    "mtime": 1796652242.5024474,
+    "seen": 1796652391.4170141,
+    "ast_hash": "33c9dc421e7bcd051339623982fe5a8f",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/scripts/build_search_index.py": {
+    "mtime": 1796508136.5939639,
+    "seen": 1796652391.4170141,
+    "ast_hash": "6793d70d8e1dd1c697f295b6502d5cd1",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/scripts/graph_book.py": {
+    "mtime": 1796416260.8397362,
+    "seen": 1796652391.4170141,
+    "ast_hash": "dfbe9acc0a407302de533f05fab732f3",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/scripts/search_book.py": {
+    "mtime": 1796508136.5943506,
+    "seen": 1796652391.417015,
+    "ast_hash": "202b7c5e48d3101cd452215235e947c8",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/GUIA.md": {
+    "mtime": 1796652390.38608,
+    "seen": 1796652391.4171572,
+    "ast_hash": "9f86823d8e601e0d9e88425a18b2cc64",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch00.md": {
+    "mtime": 1796652476.2385244,
+    "seen": 1796652538.371226,
+    "ast_hash": "59a43ff3052e082d11394edb5182f8a4",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch01.md": {
+    "mtime": 1796652476.2390895,
+    "seen": 1796652538.3712268,
+    "ast_hash": "0331654323d9f91b7cc42b9caf2853ad",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch02.md": {
+    "mtime": 1796652476.239467,
+    "seen": 1796652538.3712268,
+    "ast_hash": "67e31d180eeddfb06ce7cbef4a2ac9d4",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch03.md": {
+    "mtime": 1796652476.2398736,
+    "seen": 1796652538.371228,
+    "ast_hash": "47c99843da1160a92db2d48c81c4c70a",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch04.md": {
+    "mtime": 1796652476.2403214,
+    "seen": 1796652538.371228,
+    "ast_hash": "6c123f709123281237bf57b15eb29a75",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch05.md": {
+    "mtime": 1796652506.9689355,
+    "seen": 1796652538.371229,
+    "ast_hash": "f0c48326e02223324c799b29c6c336fb",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch06.md": {
+    "mtime": 1796652506.969179,
+    "seen": 1796652538.371229,
+    "ast_hash": "c12c054ab70a45dc20c7d88344e79737",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch07.md": {
+    "mtime": 1796652506.9694023,
+    "seen": 1796652538.371229,
+    "ast_hash": "be179e41f0fd0e8626060b9d95a17ced",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch08.md": {
+    "mtime": 1796652506.9696298,
+    "seen": 1796652538.37123,
+    "ast_hash": "f816c6b6b09d0918444493f987a0df8d",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch09.md": {
+    "mtime": 1796652506.9698653,
+    "seen": 1796652538.37123,
+    "ast_hash": "108a9d80aefe7c29ea37b0a385507d8b",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch10.md": {
+    "mtime": 1796652506.9700875,
+    "seen": 1796652538.371231,
+    "ast_hash": "1877b8fd821c6d2c8614ac5e9f58e7cc",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch11.md": {
+    "mtime": 1796652506.9703448,
+    "seen": 1796652538.371231,
+    "ast_hash": "567c152b3a40322ae5f07415670f76a1",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch12.md": {
+    "mtime": 1796652506.9705846,
+    "seen": 1796652538.371231,
+    "ast_hash": "8fbb378155ccc38b5b87601576345b6f",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch13.md": {
+    "mtime": 1796652506.9708278,
+    "seen": 1796652538.371232,
+    "ast_hash": "bc5471b7011dd5a8ed29d88a78175bbb",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/chapters/ch14.md": {
+    "mtime": 1796652506.9710748,
+    "seen": 1796652538.371232,
+    "ast_hash": "da25aaa63ab6677d3ab53abc792fc9d1",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/cheatsheet.md": {
+    "mtime": 1796652242.502774,
+    "seen": 1796652391.417163,
+    "ast_hash": "dab9c304632b73b2e568b0692227dfb9",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/facts/codigo-fonte.md": {
+    "mtime": 1796652270.4221368,
+    "seen": 1796652391.417164,
+    "ast_hash": "3eecb7b33401c7bed1474e93458709e1",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/facts/exemplos.md": {
+    "mtime": 1796652242.5028489,
+    "seen": 1796652391.417164,
+    "ast_hash": "a2a863e0ed95c833bf6195fec8205843",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/facts/formulas-e-figuras.md": {
+    "mtime": 1796652064.312504,
+    "seen": 1796652391.417165,
+    "ast_hash": "21800a3c7bd5cd7c0dd0b4bbc6513646",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/facts/tabelas.md": {
+    "mtime": 1796652270.4224048,
+    "seen": 1796652391.417165,
+    "ast_hash": "40aa48f973261ca6dd2b1be815c98ecd",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/glossary.md": {
+    "mtime": 1796652242.5025685,
+    "seen": 1796652391.417165,
+    "ast_hash": "373f7a522eb987ff0841dbbee01679dd",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/patterns.md": {
+    "mtime": 1796652242.5027092,
+    "seen": 1796652391.417166,
+    "ast_hash": "8894e8fe6e89d83ba04f617a6d87d2c2",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/INDEX.md": {
+    "mtime": 1796652270.422767,
+    "seen": 1796652391.417166,
+    "ast_hash": "49538ef6b194e6d00f10d798986c31c6",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/abertura-source.md": {
+    "mtime": 1796652242.4985738,
+    "seen": 1796652391.4171672,
+    "ast_hash": "a90a429bd5da57db78a0a675fbc237c1",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch00-source.md": {
+    "mtime": 1796652242.4986916,
+    "seen": 1796652391.4171672,
+    "ast_hash": "429e7fa69ab1d1a51b739faa2ce0f15b",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch01-source.md": {
+    "mtime": 1796652242.4988885,
+    "seen": 1796652391.4171672,
+    "ast_hash": "c9fb7f8a9d09d002dbaffa104f57c5fa",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch02-source.md": {
+    "mtime": 1796652242.4990363,
+    "seen": 1796652391.417168,
+    "ast_hash": "d0370041c307eef17d30673baf660b6c",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch03-source.md": {
+    "mtime": 1796652242.4991794,
+    "seen": 1796652391.417168,
+    "ast_hash": "ddb1955eb3249caef69d00d8b74ab426",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch04-source.md": {
+    "mtime": 1796652242.499347,
+    "seen": 1796652391.417168,
+    "ast_hash": "7757db46259423264e72bbc09b7486b4",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch05-source.md": {
+    "mtime": 1796652242.499569,
+    "seen": 1796652391.4171689,
+    "ast_hash": "bcf752e00453abe9b16aa684eb1c77a0",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch06-source.md": {
+    "mtime": 1796652242.4997795,
+    "seen": 1796652391.4171689,
+    "ast_hash": "1280995d50f9893b3379d26677c310d0",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch07-source.md": {
+    "mtime": 1796652242.499862,
+    "seen": 1796652391.4171698,
+    "ast_hash": "ea5d904d4338e8c4e8bd28afc76c12ad",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch08-source.md": {
+    "mtime": 1796652242.5000021,
+    "seen": 1796652391.4171698,
+    "ast_hash": "087b2f3d0ffa81f05e2fe6765c06daa0",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch09-source.md": {
+    "mtime": 1796652242.50017,
+    "seen": 1796652391.4171698,
+    "ast_hash": "dcc8e66a25debaf18bca2c93418df535",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch10-source.md": {
+    "mtime": 1796652242.5003383,
+    "seen": 1796652391.417171,
+    "ast_hash": "78ea2e3392a0afac7c64460615e790ef",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch11-source.md": {
+    "mtime": 1796652242.5004416,
+    "seen": 1796652391.417171,
+    "ast_hash": "3950628ebee39d8db1a1d272e6f912e2",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch12-source.md": {
+    "mtime": 1796652242.5005217,
+    "seen": 1796652391.417172,
+    "ast_hash": "e3bbc85f244c1bfd9f0b7014281b79b8",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch13-source.md": {
+    "mtime": 1796652242.500623,
+    "seen": 1796652391.417172,
+    "ast_hash": "953a110148241e1a37d1b09d75e0d52a",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/ch14-source.md": {
+    "mtime": 1796652242.500724,
+    "seen": 1796652391.417172,
+    "ast_hash": "f0ccc36cfc106b56102245c9703d54b6",
+    "semantic_hash": ""
+  },
+  "references/books/learning-test-driven-development/references/chapters/final-source.md": {
+    "mtime": 1796652242.500822,
+    "seen": 1796652391.417173,
+    "ast_hash": "67d0c397183a2004319975c051e27b68",
+    "semantic_hash": ""
+  }
+}

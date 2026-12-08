@@ -1,0 +1,675 @@
+{
+  "topics": [
+    {
+      "canonical": "confidentiality_integrity_availability",
+      "label": "Confidentiality Integrity Availability",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Confidentiality Integrity Availability",
+        "CIA triad",
+        "confidentiality integrity and availability",
+        "tríade CIA",
+        "confidencialidade integridade disponibilidade"
+      ]
+    },
+    {
+      "canonical": "defense_in_depth",
+      "label": "Defense in Depth",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Defense in Depth",
+        "defesa em profundidade"
+      ]
+    },
+    {
+      "canonical": "attack_surface",
+      "label": "Attack Surface",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Attack Surface",
+        "superfície de ataque"
+      ]
+    },
+    {
+      "canonical": "least_privilege",
+      "label": "Least Privilege",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Least Privilege",
+        "princípio do menor privilégio",
+        "menor privilégio"
+      ]
+    },
+    {
+      "canonical": "symmetric_encryption",
+      "label": "Symmetric Encryption",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Symmetric Encryption",
+        "criptografia simétrica"
+      ]
+    },
+    {
+      "canonical": "public_key_encryption",
+      "label": "Public-Key Encryption",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Public-Key Encryption",
+        "public key cryptography",
+        "criptografia assimétrica",
+        "criptografia de chave pública"
+      ]
+    },
+    {
+      "canonical": "digital_signature",
+      "label": "Digital Signature",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Digital Signature",
+        "digital signatures",
+        "assinatura digital"
+      ]
+    },
+    {
+      "canonical": "message_authentication_code",
+      "label": "Message Authentication Code",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Message Authentication Code",
+        "MAC authentication",
+        "código de autenticação de mensagem"
+      ]
+    },
+    {
+      "canonical": "multifactor_authentication",
+      "label": "Multifactor Authentication",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Multifactor Authentication",
+        "MFA",
+        "autenticação multifator"
+      ]
+    },
+    {
+      "canonical": "hashed_passwords",
+      "label": "Hashed Passwords",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Hashed Passwords",
+        "password hashing",
+        "hash de senhas",
+        "salt de senha",
+        "armazenamento de senhas"
+      ]
+    },
+    {
+      "canonical": "assurance_levels",
+      "label": "Assurance Levels",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Assurance Levels",
+        "AAL",
+        "níveis de garantia de autenticação"
+      ]
+    },
+    {
+      "canonical": "time_based_one_time_password",
+      "label": "Time-Based One-Time Password",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Time-Based One-Time Password",
+        "TOTP",
+        "OTP de tempo"
+      ]
+    },
+    {
+      "canonical": "biometric_accuracy",
+      "label": "Biometric Accuracy",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Biometric Accuracy",
+        "precisão biométrica",
+        "taxa de falso aceite"
+      ]
+    },
+    {
+      "canonical": "access_control",
+      "label": "Access Control",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Access Control",
+        "controle de acesso"
+      ]
+    },
+    {
+      "canonical": "discretionary_access_control",
+      "label": "Discretionary Access Control",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Discretionary Access Control",
+        "DAC",
+        "controle de acesso discricionário"
+      ]
+    },
+    {
+      "canonical": "mandatory_access_control",
+      "label": "Mandatory Access Control",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Mandatory Access Control",
+        "MAC model",
+        "controle de acesso obrigatório"
+      ]
+    },
+    {
+      "canonical": "role_based_access_control",
+      "label": "Role-Based Access Control",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Role-Based Access Control",
+        "RBAC",
+        "controle de acesso baseado em papéis"
+      ]
+    },
+    {
+      "canonical": "attribute_based_access_control",
+      "label": "Attribute-Based Access Control",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Attribute-Based Access Control",
+        "ABAC",
+        "controle de acesso baseado em atributos"
+      ]
+    },
+    {
+      "canonical": "identity_federation",
+      "label": "Identity Federation",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Identity Federation",
+        "federação de identidade"
+      ]
+    },
+    {
+      "canonical": "sql_injection",
+      "label": "SQL Injection",
+      "home_chapter": "ch05",
+      "aliases": [
+        "SQL Injection",
+        "SQLi",
+        "injeção SQL",
+        "parametrização de consultas"
+      ]
+    },
+    {
+      "canonical": "database_access_control",
+      "label": "Database Access Control",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Database Access Control",
+        "controle de acesso ao banco"
+      ]
+    },
+    {
+      "canonical": "database_encryption",
+      "label": "Database Encryption",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Database Encryption",
+        "criptografia do banco"
+      ]
+    },
+    {
+      "canonical": "data_center_tiers",
+      "label": "Data Center Tiers",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Data Center Tiers",
+        "níveis de data center"
+      ]
+    },
+    {
+      "canonical": "malware_countermeasures",
+      "label": "Malware Countermeasures",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Malware Countermeasures",
+        "prevenção de malware",
+        "contra medidas de malware"
+      ]
+    },
+    {
+      "canonical": "denial_of_service_defenses",
+      "label": "Denial-of-Service Defenses",
+      "home_chapter": "ch07",
+      "aliases": [
+        "Denial-of-Service Defenses",
+        "defenses against denial-of-service",
+        "responding to a denial-of-service",
+        "defesas contra negação de serviço",
+        "mitigação de DDoS"
+      ]
+    },
+    {
+      "canonical": "intrusion_detection",
+      "label": "Intrusion Detection",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Intrusion Detection",
+        "IDS",
+        "detecção de intrusão"
+      ]
+    },
+    {
+      "canonical": "anomaly_detection",
+      "label": "Anomaly Detection",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Anomaly Detection",
+        "detecção de anomalias"
+      ]
+    },
+    {
+      "canonical": "host_based_intrusion_detection",
+      "label": "Host-Based Intrusion Detection",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Host-Based Intrusion Detection",
+        "HIDS",
+        "detecção no host"
+      ]
+    },
+    {
+      "canonical": "network_based_intrusion_detection",
+      "label": "Network-Based Intrusion Detection",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Network-Based Intrusion Detection",
+        "NIDS",
+        "detecção na rede"
+      ]
+    },
+    {
+      "canonical": "firewall_policy",
+      "label": "Firewall Policy",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Firewall Policy",
+        "firewall characteristics and access policy",
+        "política de firewall"
+      ]
+    },
+    {
+      "canonical": "stateful_inspection",
+      "label": "Stateful Inspection",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Stateful Inspection",
+        "inspeção com estado"
+      ]
+    },
+    {
+      "canonical": "intrusion_prevention_systems",
+      "label": "Intrusion Prevention Systems",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Intrusion Prevention Systems",
+        "IPS",
+        "prevenção de intrusão"
+      ]
+    },
+    {
+      "canonical": "buffer_overflow_defenses",
+      "label": "Buffer Overflow Defenses",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Buffer Overflow Defenses",
+        "Defending Against Buffer Overflows",
+        "defesa contra estouro de buffer"
+      ]
+    },
+    {
+      "canonical": "compile_time_defenses",
+      "label": "Compile-Time Defenses",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Compile-Time Defenses",
+        "compilação segura",
+        "proteções de compilação"
+      ]
+    },
+    {
+      "canonical": "run_time_defenses",
+      "label": "Run-Time Defenses",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Run-Time Defenses",
+        "proteções em tempo de execução"
+      ]
+    },
+    {
+      "canonical": "defensive_programming",
+      "label": "Defensive Programming",
+      "home_chapter": "ch11",
+      "aliases": [
+        "Defensive Programming",
+        "programação defensiva"
+      ]
+    },
+    {
+      "canonical": "validating_input_syntax",
+      "label": "Validating Input Syntax",
+      "home_chapter": "ch11",
+      "aliases": [
+        "Validating Input Syntax",
+        "input validation",
+        "validação de entrada"
+      ]
+    },
+    {
+      "canonical": "input_fuzzing",
+      "label": "Input Fuzzing",
+      "home_chapter": "ch11",
+      "aliases": [
+        "Input Fuzzing",
+        "fuzz testing",
+        "fuzzing defensivo"
+      ]
+    },
+    {
+      "canonical": "safe_temporary_file_use",
+      "label": "Safe Temporary File Use",
+      "home_chapter": "ch11",
+      "aliases": [
+        "Safe Temporary File Use",
+        "arquivos temporários seguros"
+      ]
+    },
+    {
+      "canonical": "handling_program_output",
+      "label": "Handling Program Output",
+      "home_chapter": "ch11",
+      "aliases": [
+        "Handling Program Output",
+        "output encoding",
+        "codificação de saída"
+      ]
+    },
+    {
+      "canonical": "operating_systems_hardening",
+      "label": "Operating Systems Hardening",
+      "home_chapter": "ch12",
+      "aliases": [
+        "Operating Systems Hardening",
+        "system hardening",
+        "hardening do sistema operacional"
+      ]
+    },
+    {
+      "canonical": "reference_monitor",
+      "label": "Reference Monitor",
+      "home_chapter": "ch12",
+      "aliases": [
+        "Reference Monitor",
+        "monitor de referência"
+      ]
+    },
+    {
+      "canonical": "trusted_platform_module",
+      "label": "Trusted Platform Module",
+      "home_chapter": "ch12",
+      "aliases": [
+        "Trusted Platform Module",
+        "TPM",
+        "módulo de plataforma confiável"
+      ]
+    },
+    {
+      "canonical": "cloud_service_models",
+      "label": "Cloud Service Models",
+      "home_chapter": "ch13",
+      "aliases": [
+        "Cloud Service Models",
+        "modelos de serviço em nuvem",
+        "SaaS PaaS IaaS"
+      ]
+    },
+    {
+      "canonical": "cloud_security",
+      "label": "Cloud Security",
+      "home_chapter": "ch13",
+      "aliases": [
+        "Cloud Security",
+        "segurança em nuvem"
+      ]
+    },
+    {
+      "canonical": "iot_security",
+      "label": "IoT Security",
+      "home_chapter": "ch13",
+      "aliases": [
+        "IoT Security",
+        "segurança de IoT"
+      ]
+    },
+    {
+      "canonical": "risk_assessment",
+      "label": "Risk Assessment",
+      "home_chapter": "ch14",
+      "aliases": [
+        "Risk Assessment",
+        "avaliação de riscos"
+      ]
+    },
+    {
+      "canonical": "security_policy",
+      "label": "Security Policy",
+      "home_chapter": "ch14",
+      "aliases": [
+        "Security Policy",
+        "política de segurança"
+      ]
+    },
+    {
+      "canonical": "security_controls",
+      "label": "Security Controls",
+      "home_chapter": "ch15",
+      "aliases": [
+        "Security Controls",
+        "controles de segurança"
+      ]
+    },
+    {
+      "canonical": "business_continuity",
+      "label": "Business Continuity",
+      "home_chapter": "ch15",
+      "aliases": [
+        "Business Continuity",
+        "continuidade de negócios"
+      ]
+    },
+    {
+      "canonical": "physical_security",
+      "label": "Physical Security",
+      "home_chapter": "ch16",
+      "aliases": [
+        "Physical Security",
+        "segurança física"
+      ]
+    },
+    {
+      "canonical": "security_awareness",
+      "label": "Security Awareness",
+      "home_chapter": "ch17",
+      "aliases": [
+        "Security Awareness",
+        "conscientização em segurança"
+      ]
+    },
+    {
+      "canonical": "incident_response",
+      "label": "Incident Response",
+      "home_chapter": "ch17",
+      "aliases": [
+        "Incident Response",
+        "resposta a incidentes"
+      ]
+    },
+    {
+      "canonical": "security_auditing",
+      "label": "Security Auditing",
+      "home_chapter": "ch18",
+      "aliases": [
+        "Security Auditing",
+        "auditoria de segurança"
+      ]
+    },
+    {
+      "canonical": "audit_trail",
+      "label": "Audit Trail",
+      "home_chapter": "ch18",
+      "aliases": [
+        "Audit Trail",
+        "trilha de auditoria"
+      ]
+    },
+    {
+      "canonical": "intellectual_property",
+      "label": "Intellectual Property",
+      "home_chapter": "ch19",
+      "aliases": [
+        "Intellectual Property",
+        "propriedade intelectual"
+      ]
+    },
+    {
+      "canonical": "advanced_encryption_standard",
+      "label": "Advanced Encryption Standard",
+      "home_chapter": "ch20",
+      "aliases": [
+        "Advanced Encryption Standard",
+        "AES"
+      ]
+    },
+    {
+      "canonical": "cipher_block_chaining",
+      "label": "Cipher Block Chaining",
+      "home_chapter": "ch20",
+      "aliases": [
+        "Cipher Block Chaining",
+        "CBC mode",
+        "modo CBC"
+      ]
+    },
+    {
+      "canonical": "counter_mode",
+      "label": "Counter Mode",
+      "home_chapter": "ch20",
+      "aliases": [
+        "Counter Mode",
+        "CTR mode",
+        "modo CTR"
+      ]
+    },
+    {
+      "canonical": "key_distribution",
+      "label": "Key Distribution",
+      "home_chapter": "ch20",
+      "aliases": [
+        "Key Distribution",
+        "distribuição de chaves"
+      ]
+    },
+    {
+      "canonical": "hmac",
+      "label": "HMAC",
+      "home_chapter": "ch21",
+      "aliases": [
+        "HMAC",
+        "hash-based message authentication"
+      ]
+    },
+    {
+      "canonical": "authenticated_encryption",
+      "label": "Authenticated Encryption",
+      "home_chapter": "ch21",
+      "aliases": [
+        "Authenticated Encryption",
+        "criptografia autenticada"
+      ]
+    },
+    {
+      "canonical": "diffie_hellman",
+      "label": "Diffie-Hellman",
+      "home_chapter": "ch21",
+      "aliases": [
+        "Diffie-Hellman",
+        "troca de chaves Diffie-Hellman"
+      ]
+    },
+    {
+      "canonical": "transport_layer_security",
+      "label": "Transport Layer Security",
+      "home_chapter": "ch22",
+      "aliases": [
+        "Transport Layer Security",
+        "TLS",
+        "segurança da camada de transporte"
+      ]
+    },
+    {
+      "canonical": "domainkeys_identified_mail",
+      "label": "DomainKeys Identified Mail",
+      "home_chapter": "ch22",
+      "aliases": [
+        "DomainKeys Identified Mail",
+        "DKIM"
+      ]
+    },
+    {
+      "canonical": "ip_security",
+      "label": "IP Security",
+      "home_chapter": "ch22",
+      "aliases": [
+        "IP Security",
+        "IPsec"
+      ]
+    },
+    {
+      "canonical": "kerberos",
+      "label": "Kerberos",
+      "home_chapter": "ch23",
+      "aliases": [
+        "Kerberos"
+      ]
+    },
+    {
+      "canonical": "public_key_infrastructure",
+      "label": "Public Key Infrastructure",
+      "home_chapter": "ch23",
+      "aliases": [
+        "Public Key Infrastructure",
+        "PKI",
+        "infraestrutura de chave pública"
+      ]
+    },
+    {
+      "canonical": "wireless_security",
+      "label": "Wireless Security",
+      "home_chapter": "ch24",
+      "aliases": [
+        "Wireless Security",
+        "segurança de redes sem fio"
+      ]
+    },
+    {
+      "canonical": "mobile_device_security",
+      "label": "Mobile Device Security",
+      "home_chapter": "ch24",
+      "aliases": [
+        "Mobile Device Security",
+        "segurança de dispositivos móveis"
+      ]
+    }
+  ]
+}

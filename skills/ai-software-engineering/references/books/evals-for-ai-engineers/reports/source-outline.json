@@ -1,0 +1,1202 @@
+{
+  "toc": [
+    [
+      1,
+      "Preface",
+      7
+    ],
+    [
+      2,
+      "What This Book Covers",
+      7
+    ],
+    [
+      2,
+      "Who Should Read This Book",
+      9
+    ],
+    [
+      2,
+      "A Note on the Pace of Change",
+      10
+    ],
+    [
+      2,
+      "What This Book Doesn’t Cover",
+      11
+    ],
+    [
+      2,
+      "How This Book Is Organized",
+      12
+    ],
+    [
+      2,
+      "Conventions Used in This Book",
+      14
+    ],
+    [
+      2,
+      "O’Reilly Online Learning",
+      15
+    ],
+    [
+      2,
+      "How to Contact Us",
+      15
+    ],
+    [
+      2,
+      "Acknowledgments",
+      16
+    ],
+    [
+      1,
+      "I. Foundations",
+      17
+    ],
+    [
+      1,
+      "1. Introduction",
+      18
+    ],
+    [
+      2,
+      "What Is Evaluation?",
+      21
+    ],
+    [
+      2,
+      "Evaluation Throughout the Lifecycle of an LLM",
+      22
+    ],
+    [
+      3,
+      "Pretraining",
+      23
+    ],
+    [
+      3,
+      "Post-training",
+      24
+    ],
+    [
+      3,
+      "Application",
+      25
+    ],
+    [
+      2,
+      "Evaluation in Applications",
+      25
+    ],
+    [
+      2,
+      "The Three Gulfs of LLM Application Development",
+      26
+    ],
+    [
+      3,
+      "The Gulf of Comprehension (Between the Developer and Data)",
+      29
+    ],
+    [
+      3,
+      "The Gulf of Specification (Between the Developer and the LLM Agent)",
+      30
+    ],
+    [
+      3,
+      "The Gulf of Generalization (Between the Data and the LLM Agent)",
+      31
+    ],
+    [
+      2,
+      "Why LLM Agent Evaluation Is Challenging",
+      32
+    ],
+    [
+      2,
+      "The LLM Evaluation Lifecycle: Bridging the Gulfs with Evaluation",
+      34
+    ],
+    [
+      3,
+      "Analyze",
+      35
+    ],
+    [
+      3,
+      "Measure",
+      36
+    ],
+    [
+      3,
+      "Improve",
+      37
+    ],
+    [
+      2,
+      "Putting It Together",
+      38
+    ],
+    [
+      1,
+      "2. LLMs and Evaluation Basics",
+      40
+    ],
+    [
+      2,
+      "Components of LLM Agents",
+      41
+    ],
+    [
+      3,
+      "Single LLM Call",
+      43
+    ],
+    [
+      3,
+      "Conversations",
+      44
+    ],
+    [
+      3,
+      "Retrieval",
+      46
+    ],
+    [
+      3,
+      "Tools",
+      48
+    ],
+    [
+      3,
+      "Agent Loops",
+      52
+    ],
+    [
+      2,
+      "Fundamentals of Prompting",
+      54
+    ],
+    [
+      3,
+      "Prompts for Single LLM Calls",
+      54
+    ],
+    [
+      3,
+      "Retrieval Fundamentals",
+      57
+    ],
+    [
+      3,
+      "Tools and Agents",
+      59
+    ],
+    [
+      2,
+      "Evaluation Setups",
+      62
+    ],
+    [
+      3,
+      "Absolute Evaluation",
+      62
+    ],
+    [
+      3,
+      "Comparative Evaluation",
+      64
+    ],
+    [
+      2,
+      "Putting It Together",
+      65
+    ],
+    [
+      1,
+      "II. The Analyze Phase",
+      67
+    ],
+    [
+      1,
+      "3. Error Analysis",
+      68
+    ],
+    [
+      2,
+      "Establishing Terminology",
+      73
+    ],
+    [
+      2,
+      "Creating a Starting Dataset of Traces",
+      74
+    ],
+    [
+      3,
+      "Defining Dimensions",
+      76
+    ],
+    [
+      3,
+      "Generating Tuples and Queries",
+      77
+    ],
+    [
+      2,
+      "Open Coding: Reading and Labeling Traces",
+      80
+    ],
+    [
+      2,
+      "Axial Coding: Structuring Failure Modes",
+      85
+    ],
+    [
+      2,
+      "Labeling Traces with Structured Failure Modes",
+      88
+    ],
+    [
+      2,
+      "Iteration and Refinement",
+      91
+    ],
+    [
+      2,
+      "Common Pitfalls",
+      93
+    ],
+    [
+      2,
+      "Putting It Together",
+      95
+    ],
+    [
+      1,
+      "4. Collaborative Evaluation Practices",
+      97
+    ],
+    [
+      2,
+      "When a Single Expert Is Enough",
+      98
+    ],
+    [
+      2,
+      "A Collaborative Annotation Workflow",
+      100
+    ],
+    [
+      2,
+      "Measuring Inter-Annotator Agreement",
+      105
+    ],
+    [
+      3,
+      "Percent Agreement: Simple but Misleading",
+      105
+    ],
+    [
+      3,
+      "Cohen’s Kappa: Adjusting for Chance",
+      106
+    ],
+    [
+      3,
+      "Interpreting Kappa Scores",
+      108
+    ],
+    [
+      3,
+      "Python Implementation",
+      110
+    ],
+    [
+      3,
+      "When to Use Other Metrics",
+      111
+    ],
+    [
+      4,
+      "More than two annotators",
+      111
+    ],
+    [
+      4,
+      "Ordinal ratings",
+      112
+    ],
+    [
+      4,
+      "Missing data",
+      113
+    ],
+    [
+      2,
+      "Facilitating Alignment Sessions",
+      115
+    ],
+    [
+      3,
+      "Preparing for the Session",
+      116
+    ],
+    [
+      3,
+      "Running the Session",
+      118
+    ],
+    [
+      3,
+      "Techniques for Improving the Rubric",
+      119
+    ],
+    [
+      3,
+      "What to Avoid",
+      122
+    ],
+    [
+      3,
+      "Escalation",
+      123
+    ],
+    [
+      3,
+      "Save Everything",
+      123
+    ],
+    [
+      2,
+      "Common Pitfalls",
+      124
+    ],
+    [
+      3,
+      "Skipping Independent Annotation",
+      124
+    ],
+    [
+      3,
+      "Starting with a Vague Rubric",
+      124
+    ],
+    [
+      3,
+      "Using Only Percent Agreement",
+      125
+    ],
+    [
+      3,
+      "Ignoring Temporal Drift",
+      125
+    ],
+    [
+      3,
+      "Synthetic-Annotator Collusion",
+      126
+    ],
+    [
+      3,
+      "Focusing on Past Labels Instead of Future Consistency",
+      126
+    ],
+    [
+      2,
+      "Putting It Together",
+      126
+    ],
+    [
+      1,
+      "III. The Measure Phase",
+      128
+    ],
+    [
+      1,
+      "5. Implementing Automated Evaluators",
+      129
+    ],
+    [
+      2,
+      "Defining the Right Metrics (What to Measure)",
+      130
+    ],
+    [
+      2,
+      "Implementing Metrics (How to Measure)",
+      134
+    ],
+    [
+      2,
+      "Writing LLM-as-Judge Prompts",
+      137
+    ],
+    [
+      2,
+      "Data Splits for Designing and Validating LLM-as-Judge",
+      140
+    ],
+    [
+      2,
+      "Iterative Prompt Refinement for the LLM-as-Judge",
+      141
+    ],
+    [
+      3,
+      "When to Stop Refining",
+      143
+    ],
+    [
+      3,
+      "If Alignment Stalls",
+      143
+    ],
+    [
+      2,
+      "Estimating True Success Rates with Imperfect Judges",
+      143
+    ],
+    [
+      3,
+      "Step 1: Measure Judge Accuracy",
+      145
+    ],
+    [
+      3,
+      "Step 2: Observe Raw Success Rate",
+      145
+    ],
+    [
+      3,
+      "Step 3: Correct the Observed Success Rate",
+      145
+    ],
+    [
+      3,
+      "Step 4: Quantify Uncertainty with a Bootstrap",
+      146
+    ],
+    [
+      2,
+      "Python Code for Estimating Success Rates",
+      149
+    ],
+    [
+      2,
+      "Optional: Group-wise Metrics for Evaluating Multiple Outputs",
+      156
+    ],
+    [
+      2,
+      "Common Pitfalls",
+      158
+    ],
+    [
+      2,
+      "Putting It Together",
+      159
+    ],
+    [
+      1,
+      "6. Evaluating Multi-Turn Conversations",
+      162
+    ],
+    [
+      2,
+      "Evaluating at Different Levels",
+      163
+    ],
+    [
+      3,
+      "Session Level",
+      164
+    ],
+    [
+      3,
+      "Turn Level",
+      165
+    ],
+    [
+      3,
+      "Conversational Coherence and Memory",
+      165
+    ],
+    [
+      2,
+      "Practical Strategies for Multi-Turn Evaluation",
+      168
+    ],
+    [
+      3,
+      "Collecting Traces",
+      169
+    ],
+    [
+      3,
+      "Isolating Failures",
+      169
+    ],
+    [
+      3,
+      "Operationalizing Session-Level Success",
+      171
+    ],
+    [
+      3,
+      "User Simulators for Generating Test Conversations",
+      171
+    ],
+    [
+      3,
+      "Stratifying by Conversation Length",
+      173
+    ],
+    [
+      3,
+      "Perturbation Testing",
+      173
+    ],
+    [
+      2,
+      "Automated Evaluation of Multi-Turn Traces",
+      175
+    ],
+    [
+      2,
+      "Common Pitfalls",
+      175
+    ],
+    [
+      2,
+      "Putting It Together",
+      176
+    ],
+    [
+      1,
+      "7. Evaluating Retrieval-Augmented Generation",
+      178
+    ],
+    [
+      2,
+      "Overview",
+      179
+    ],
+    [
+      2,
+      "Synthetically Generating Query-Answer Pairs",
+      182
+    ],
+    [
+      3,
+      "Creating Harder Synthetic Queries",
+      184
+    ],
+    [
+      3,
+      "Filtering Synthetic Questions",
+      185
+    ],
+    [
+      2,
+      "Metrics for Retrieval Quality",
+      186
+    ],
+    [
+      3,
+      "Precision@k and Recall@k",
+      186
+    ],
+    [
+      3,
+      "Mean Reciprocal Rank",
+      188
+    ],
+    [
+      3,
+      "Normalized Discounted Cumulative Gain (NDCG@k)",
+      189
+    ],
+    [
+      2,
+      "Evaluating and Optimizing Chunking Strategies",
+      192
+    ],
+    [
+      3,
+      "Tuning Chunk Size and Overlap",
+      193
+    ],
+    [
+      3,
+      "Other Chunking Approaches",
+      194
+    ],
+    [
+      2,
+      "Evaluating Generation Quality",
+      195
+    ],
+    [
+      2,
+      "Common Pitfalls",
+      197
+    ],
+    [
+      2,
+      "Putting It Together",
+      198
+    ],
+    [
+      1,
+      "8. Evaluating Tool Use and Complex Agents",
+      200
+    ],
+    [
+      2,
+      "What Are Tools and Why Do LLMs Use Them?",
+      200
+    ],
+    [
+      2,
+      "The Spectrum of Agency",
+      203
+    ],
+    [
+      2,
+      "Evaluating Tool Calls",
+      204
+    ],
+    [
+      3,
+      "Stage 1: Tool Selection",
+      205
+    ],
+    [
+      3,
+      "Stage 2: Argument Generation",
+      206
+    ],
+    [
+      3,
+      "Stage 3: Tool Execution",
+      207
+    ],
+    [
+      3,
+      "Stage 4: Output Handling",
+      208
+    ],
+    [
+      3,
+      "Why Evaluate Each Stage Separately",
+      209
+    ],
+    [
+      2,
+      "Debugging Multi-Step Traces",
+      211
+    ],
+    [
+      3,
+      "Traceability",
+      211
+    ],
+    [
+      3,
+      "From Traces to Systemic Patterns",
+      212
+    ],
+    [
+      3,
+      "The Transition Failure Heatmap",
+      213
+    ],
+    [
+      3,
+      "Investigating Hotspots",
+      215
+    ],
+    [
+      3,
+      "Evolving the Heatmap over Time",
+      215
+    ],
+    [
+      2,
+      "Handling Complex Input Data",
+      216
+    ],
+    [
+      3,
+      "Images",
+      216
+    ],
+    [
+      3,
+      "Long Documents",
+      217
+    ],
+    [
+      3,
+      "PDF Documents",
+      219
+    ],
+    [
+      2,
+      "Adversarial and Security Evaluation",
+      220
+    ],
+    [
+      2,
+      "Common Pitfalls",
+      221
+    ],
+    [
+      2,
+      "Putting It Together",
+      222
+    ],
+    [
+      1,
+      "IV. Production and Improvement",
+      224
+    ],
+    [
+      1,
+      "9. Continuous Integration and Deployment for LLM Agents",
+      225
+    ],
+    [
+      2,
+      "CI: Building a Safety Net Against Regressions",
+      231
+    ],
+    [
+      3,
+      "Common Mistakes with CI",
+      234
+    ],
+    [
+      3,
+      "Revisiting Prompts When Models Improve",
+      235
+    ],
+    [
+      2,
+      "CD and Online Monitoring",
+      237
+    ],
+    [
+      3,
+      "Observability",
+      238
+    ],
+    [
+      3,
+      "Running Automated Evaluators in Production",
+      239
+    ],
+    [
+      3,
+      "Guardrails",
+      239
+    ],
+    [
+      3,
+      "Judge Drift",
+      242
+    ],
+    [
+      2,
+      "The Continuous Improvement Flywheel",
+      243
+    ],
+    [
+      2,
+      "Common Pitfalls",
+      245
+    ],
+    [
+      2,
+      "Putting It Together",
+      246
+    ],
+    [
+      1,
+      "10. Interfaces for Human Review",
+      248
+    ],
+    [
+      2,
+      "The Case for Custom Review Interfaces",
+      249
+    ],
+    [
+      3,
+      "Essential Interface Elements",
+      252
+    ],
+    [
+      3,
+      "Features That Improve Review Speed and Quality",
+      252
+    ],
+    [
+      2,
+      "Case Study: EvalGen",
+      255
+    ],
+    [
+      2,
+      "Selecting Traces for Human Review",
+      256
+    ],
+    [
+      3,
+      "Random Sampling",
+      256
+    ],
+    [
+      3,
+      "Uncertainty Sampling",
+      257
+    ],
+    [
+      3,
+      "Failure-Driven Sampling",
+      258
+    ],
+    [
+      2,
+      "Navigating Trace Groups and Discovering Patterns",
+      259
+    ],
+    [
+      3,
+      "Clustering",
+      259
+    ],
+    [
+      3,
+      "Search and Similarity Tools",
+      260
+    ],
+    [
+      2,
+      "Integrating Human Review into Engineering Workflows",
+      260
+    ],
+    [
+      2,
+      "Example Walkthrough: Reviewing Real Estate Assistant Emails",
+      262
+    ],
+    [
+      3,
+      "Starting with a Spreadsheet",
+      262
+    ],
+    [
+      3,
+      "A Simple Custom UI",
+      263
+    ],
+    [
+      3,
+      "An Advanced Review Interface",
+      265
+    ],
+    [
+      2,
+      "Case Study: DocWrangler for Prompt Refinement",
+      270
+    ],
+    [
+      2,
+      "Common Pitfalls",
+      275
+    ],
+    [
+      2,
+      "Putting It Together",
+      276
+    ],
+    [
+      1,
+      "11. Data Analysis for Traces",
+      277
+    ],
+    [
+      2,
+      "EDA and Clustering to Surface Hypotheses",
+      277
+    ],
+    [
+      3,
+      "Clustering",
+      278
+    ],
+    [
+      3,
+      "Beyond Clustering",
+      279
+    ],
+    [
+      2,
+      "From Clusters to Confirmed Hypotheses",
+      281
+    ],
+    [
+      2,
+      "Semantic Search to Find Related Traces",
+      281
+    ],
+    [
+      2,
+      "Using AI Coding Assistants",
+      283
+    ],
+    [
+      2,
+      "Common Pitfalls",
+      285
+    ],
+    [
+      2,
+      "Putting It Together",
+      285
+    ],
+    [
+      1,
+      "12. Improving LLM Agents",
+      287
+    ],
+    [
+      2,
+      "Accuracy Optimization",
+      287
+    ],
+    [
+      3,
+      "Low Effort: Prompt Refinement",
+      288
+    ],
+    [
+      3,
+      "Medium Effort: Changing How the Agent Works",
+      290
+    ],
+    [
+      3,
+      "High Effort: Model-Level Changes",
+      293
+    ],
+    [
+      2,
+      "Cost Optimization",
+      295
+    ],
+    [
+      3,
+      "Match Model Size to Task Complexity",
+      295
+    ],
+    [
+      3,
+      "Cut Token Usage",
+      295
+    ],
+    [
+      3,
+      "Make Prompts Cache-Friendly",
+      296
+    ],
+    [
+      3,
+      "Batching",
+      299
+    ],
+    [
+      3,
+      "Distillation",
+      299
+    ],
+    [
+      3,
+      "Model Cascades",
+      300
+    ],
+    [
+      4,
+      "Approach 1: Logprobs for classification tasks",
+      303
+    ],
+    [
+      4,
+      "Approach 2: Verbalized confidence for open-ended tasks (use with caution)",
+      305
+    ],
+    [
+      4,
+      "Tuning the cascade threshold",
+      307
+    ],
+    [
+      3,
+      "Routing",
+      310
+    ],
+    [
+      2,
+      "Closing: The Lifecycle Continues",
+      311
+    ],
+    [
+      2,
+      "Choosing an Improvement Strategy",
+      312
+    ],
+    [
+      2,
+      "Next Steps",
+      314
+    ],
+    [
+      1,
+      "Bibliography",
+      317
+    ],
+    [
+      1,
+      "Index",
+      337
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Introduction",
+      "page": 18,
+      "author_description_page": 20,
+      "author_description": "In this chapter, you will learn: What evaluation means for LLM applications The Three Gulfs framework for understanding where applications fail"
+    },
+    {
+      "id": "ch02",
+      "title": "LLMs and Evaluation Basics",
+      "page": 40,
+      "author_description_page": 40,
+      "author_description": "This chapter walks through building a first application and understanding its moving parts."
+    },
+    {
+      "id": "ch03",
+      "title": "Error Analysis",
+      "page": 68,
+      "author_description_page": 68,
+      "author_description": "The Analyze step of the evaluation lifecycle is where we look at what the system is actually doing and figure out where it fails. This chapter covers the practical methods for doing that."
+    },
+    {
+      "id": "ch04",
+      "title": "Collaborative Evaluation Practices",
+      "page": 97,
+      "author_description_page": 97,
+      "author_description": "The next question is whether different people on the team agree on what qualifies as a failure. This chapter covers how to align human judgment."
+    },
+    {
+      "id": "ch05",
+      "title": "Implementing Automated Evaluators",
+      "page": 129,
+      "author_description_page": 129,
+      "author_description": "In this chapter, you will learn: How to translate failure modes into precise, automatable metrics When to use code-based checks versus LLM-as-judge evaluators How to build and validate an LLM-as-judge using training, dev, and test sets How to estimate the true success rate of your agent in production How to quantify uncertainty using bootstrapping and confidence intervals"
+    },
+    {
+      "id": "ch06",
+      "title": "Evaluating Multi-Turn Conversations",
+      "page": 162,
+      "author_description_page": 162,
+      "author_description": "In this chapter, you will learn: How to evaluate at the session, turn, and coherence levels When to isolate failures as single-turn problems versus genuinely multi-turn issues How to use perturbation testing to probe robustness How to build session-level evaluators before investing in turn-level analysis"
+    },
+    {
+      "id": "ch07",
+      "title": "Evaluating Retrieval-Augmented Generation",
+      "page": 178,
+      "author_description_page": 178,
+      "author_description": "This chapter narrows the focus to one architecture, namely RAG, where the retrieval stage brings evaluation questions of its own."
+    },
+    {
+      "id": "ch08",
+      "title": "Evaluating Tool Use and Complex Agents",
+      "page": 200,
+      "author_description_page": 200,
+      "author_description": "In this chapter, we focus on how to evaluate these systems systematically. We start by defining what tools are and how LLMs use them. We then discuss the spectrum of agency, which determines how much autonomy the system should have. From there, we walk through a four-stage framework for evaluating individual tool calls, a method for debugging multi-step traces, and considerations for handling complex input data like images, long documents, and PDFs."
+    },
+    {
+      "id": "ch09",
+      "title": "Continuous Integration and Deployment for LLM Agents",
+      "page": 225,
+      "author_description_page": 225,
+      "author_description": "In this chapter, we cover how to build that kind of safety net. We introduce two practices borrowed from software engineering: continuous integration (CI) and continuous deployment (CD)."
+    },
+    {
+      "id": "ch10",
+      "title": "Interfaces for Human Review",
+      "page": 248,
+      "author_description_page": 248,
+      "author_description": "In this chapter, you will learn: Why custom review interfaces work better than spreadsheets and generic tools Key interface principles from human-computer interaction (HCI) that apply to reviewing LLM agent outputs Features that make reviewing faster and more reliable, organized by category Strategies for selecting the most informative traces to review"
+    },
+    {
+      "id": "ch11",
+      "title": "Data Analysis for Traces",
+      "page": 277,
+      "author_description_page": 277,
+      "author_description": "This chapter is going to be about applying a broader data analysis mindset to reviewing traces. Error analysis tells us why something might look bad, and is actually a type of data analysis. We will cover other techniques you can use to spot patterns across many traces at once, and decide which ones to read closely."
+    },
+    {
+      "id": "ch12",
+      "title": "Improving LLM Agents",
+      "page": 287,
+      "author_description_page": 287,
+      "author_description": "In this chapter, you will learn: How to improve accuracy through prompt refinement, structural changes, and heavier interventions like fine-tuning How to reduce cost through model selection, token reduction, caching, and model cascades How to verify that each change actually helps using the evaluators and CI infrastructure from earlier chapters"
+    }
+  ],
+  "extra_sections": [
+    [
+      "front-matter-source",
+      "Cover, contents and preface",
+      1
+    ],
+    [
+      "part-i-source",
+      "I. Foundations",
+      17
+    ],
+    [
+      "part-ii-source",
+      "II. The Analyze Phase",
+      67
+    ],
+    [
+      "part-iii-source",
+      "III. The Measure Phase",
+      128
+    ],
+    [
+      "part-iv-source",
+      "IV. Production and Improvement",
+      224
+    ],
+    [
+      "bibliography-source",
+      "Bibliography",
+      317
+    ],
+    [
+      "index-source",
+      "Index",
+      337
+    ]
+  ]
+}

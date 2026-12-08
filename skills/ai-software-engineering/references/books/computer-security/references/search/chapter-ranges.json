@@ -1,0 +1,286 @@
+{
+  "ranges": [
+    {
+      "chapter": "front-matter",
+      "title": "Front Matter",
+      "start_page": 1,
+      "end_page": 9
+    },
+    {
+      "chapter": "preface",
+      "title": "Preface",
+      "start_page": 10,
+      "end_page": 18
+    },
+    {
+      "chapter": "notation",
+      "title": "Notation",
+      "start_page": 19,
+      "end_page": 20
+    },
+    {
+      "chapter": "about-the-authors",
+      "title": "About the Authors",
+      "start_page": 21,
+      "end_page": 22
+    },
+    {
+      "chapter": "original-contents",
+      "title": "Original Table of Contents",
+      "start_page": 23,
+      "end_page": 36
+    },
+    {
+      "chapter": "ch01",
+      "title": "Overview",
+      "start_page": 37,
+      "end_page": 80
+    },
+    {
+      "chapter": "ch02",
+      "title": "Cryptographic Tools",
+      "start_page": 81,
+      "end_page": 130
+    },
+    {
+      "chapter": "ch03",
+      "title": "User Authentication",
+      "start_page": 131,
+      "end_page": 187
+    },
+    {
+      "chapter": "ch04",
+      "title": "Access Control",
+      "start_page": 188,
+      "end_page": 245
+    },
+    {
+      "chapter": "ch05",
+      "title": "Database and Data Center Security",
+      "start_page": 246,
+      "end_page": 292
+    },
+    {
+      "chapter": "ch06",
+      "title": "Malicious Software",
+      "start_page": 293,
+      "end_page": 371
+    },
+    {
+      "chapter": "ch07",
+      "title": "Denial-of-Service Attacks",
+      "start_page": 372,
+      "end_page": 416
+    },
+    {
+      "chapter": "ch08",
+      "title": "Intrusion Detection",
+      "start_page": 417,
+      "end_page": 480
+    },
+    {
+      "chapter": "ch09",
+      "title": "Firewalls and Intrusion Prevention Systems",
+      "start_page": 481,
+      "end_page": 541
+    },
+    {
+      "chapter": "ch10",
+      "title": "Buffer Overflow",
+      "start_page": 542,
+      "end_page": 597
+    },
+    {
+      "chapter": "ch11",
+      "title": "Software Security",
+      "start_page": 598,
+      "end_page": 655
+    },
+    {
+      "chapter": "ch12",
+      "title": "Operating System Security",
+      "start_page": 656,
+      "end_page": 723
+    },
+    {
+      "chapter": "ch13",
+      "title": "Cloud and IoT Security",
+      "start_page": 724,
+      "end_page": 785
+    },
+    {
+      "chapter": "ch14",
+      "title": "IT Security Management and Risk Assessment",
+      "start_page": 786,
+      "end_page": 830
+    },
+    {
+      "chapter": "ch15",
+      "title": "IT Security Controls, Plans, and Procedures",
+      "start_page": 831,
+      "end_page": 866
+    },
+    {
+      "chapter": "ch16",
+      "title": "Physical and Infrastructure Security",
+      "start_page": 867,
+      "end_page": 902
+    },
+    {
+      "chapter": "ch17",
+      "title": "Human Resources Security",
+      "start_page": 903,
+      "end_page": 941
+    },
+    {
+      "chapter": "ch18",
+      "title": "Security Auditing",
+      "start_page": 942,
+      "end_page": 993
+    },
+    {
+      "chapter": "ch19",
+      "title": "Legal and Ethical Aspects",
+      "start_page": 994,
+      "end_page": 1042
+    },
+    {
+      "chapter": "iv-cryptographic-algorithms",
+      "title": "Cryptographic Algorithms",
+      "start_page": 1043,
+      "end_page": 1043
+    },
+    {
+      "chapter": "ch20",
+      "title": "Symmetric Encryption and Message Confidentiality",
+      "start_page": 1044,
+      "end_page": 1096
+    },
+    {
+      "chapter": "ch21",
+      "title": "Public-Key Cryptography and Message Authentication",
+      "start_page": 1097,
+      "end_page": 1146
+    },
+    {
+      "chapter": "v-network-security",
+      "title": "Network Security",
+      "start_page": 1147,
+      "end_page": 1147
+    },
+    {
+      "chapter": "ch22",
+      "title": "Internet Security Protocols and Standards",
+      "start_page": 1148,
+      "end_page": 1197
+    },
+    {
+      "chapter": "ch23",
+      "title": "Internet Authentication Applications",
+      "start_page": 1198,
+      "end_page": 1224
+    },
+    {
+      "chapter": "ch24",
+      "title": "Wireless Network Security",
+      "start_page": 1225,
+      "end_page": 1289
+    },
+    {
+      "chapter": "appendix-a",
+      "title": "Projects and Other Student Exercises for Teaching Computer Security",
+      "start_page": 1290,
+      "end_page": 1305
+    },
+    {
+      "chapter": "appendix-b",
+      "title": "Some Aspects of Number Theory",
+      "start_page": 1306,
+      "end_page": 1322
+    },
+    {
+      "chapter": "appendix-c",
+      "title": "Standards and Standard-Setting Organizations",
+      "start_page": 1323,
+      "end_page": 1349
+    },
+    {
+      "chapter": "appendix-d",
+      "title": "Random and Pseudorandom Number Generation",
+      "start_page": 1350,
+      "end_page": 1368
+    },
+    {
+      "chapter": "appendix-e",
+      "title": "Message Authentication Codes Based on Block Ciphers",
+      "start_page": 1369,
+      "end_page": 1380
+    },
+    {
+      "chapter": "appendix-f",
+      "title": "The TCP/IP Protocol Architecture",
+      "start_page": 1381,
+      "end_page": 1393
+    },
+    {
+      "chapter": "appendix-g",
+      "title": "Radix-64 Conversion",
+      "start_page": 1394,
+      "end_page": 1396
+    },
+    {
+      "chapter": "appendix-h",
+      "title": "The Domain Name System",
+      "start_page": 1397,
+      "end_page": 1414
+    },
+    {
+      "chapter": "appendix-i",
+      "title": "The Base Rate Fallacy",
+      "start_page": 1415,
+      "end_page": 1421
+    },
+    {
+      "chapter": "appendix-j",
+      "title": "SHA-3",
+      "start_page": 1422,
+      "end_page": 1450
+    },
+    {
+      "chapter": "nist-iso-documents",
+      "title": "List of NIST and ISO Documents",
+      "start_page": 1451,
+      "end_page": 1455
+    },
+    {
+      "chapter": "references",
+      "title": "References",
+      "start_page": 1456,
+      "end_page": 1471
+    },
+    {
+      "chapter": "credits",
+      "title": "Credits",
+      "start_page": 1472,
+      "end_page": 1475
+    },
+    {
+      "chapter": "index",
+      "title": "Index",
+      "start_page": 1476,
+      "end_page": 1604
+    },
+    {
+      "chapter": "digital-resources",
+      "title": "Digital Resources for Students",
+      "start_page": 1605,
+      "end_page": 1633
+    },
+    {
+      "chapter": "footnotes",
+      "title": "Footnotes",
+      "start_page": 1634,
+      "end_page": 1641
+    }
+  ]
+}

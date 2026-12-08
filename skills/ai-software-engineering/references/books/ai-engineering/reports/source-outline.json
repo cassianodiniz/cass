@@ -1,0 +1,994 @@
+{
+  "toc": [
+    [
+      1,
+      "Preface",
+      9
+    ],
+    [
+      2,
+      "What This Book Is About",
+      11
+    ],
+    [
+      2,
+      "What This Book Is Not",
+      15
+    ],
+    [
+      2,
+      "Who This Book Is For",
+      17
+    ],
+    [
+      2,
+      "Navigating This Book",
+      19
+    ],
+    [
+      2,
+      "Conventions Used in This Book",
+      23
+    ],
+    [
+      2,
+      "Using Code Examples",
+      24
+    ],
+    [
+      2,
+      "O’Reilly Online Learning",
+      25
+    ],
+    [
+      2,
+      "How to Contact Us",
+      26
+    ],
+    [
+      2,
+      "Acknowledgments",
+      27
+    ],
+    [
+      1,
+      "1. Introduction to Building AI Applications with Foundation Models",
+      32
+    ],
+    [
+      2,
+      "The Rise of AI Engineering",
+      34
+    ],
+    [
+      3,
+      "From Language Models to Large Language Models",
+      34
+    ],
+    [
+      3,
+      "From Large Language Models to Foundation Models",
+      44
+    ],
+    [
+      3,
+      "From Foundation Models to AI Engineering",
+      51
+    ],
+    [
+      2,
+      "Foundation Model Use Cases",
+      57
+    ],
+    [
+      3,
+      "Coding",
+      64
+    ],
+    [
+      3,
+      "Image and Video Production",
+      67
+    ],
+    [
+      3,
+      "Writing",
+      69
+    ],
+    [
+      3,
+      "Education",
+      71
+    ],
+    [
+      3,
+      "Conversational Bots",
+      73
+    ],
+    [
+      3,
+      "Information Aggregation",
+      74
+    ],
+    [
+      3,
+      "Data Organization",
+      76
+    ],
+    [
+      3,
+      "Workflow Automation",
+      77
+    ],
+    [
+      2,
+      "Planning AI Applications",
+      78
+    ],
+    [
+      3,
+      "Use Case Evaluation",
+      79
+    ],
+    [
+      3,
+      "Setting Expectations",
+      85
+    ],
+    [
+      3,
+      "Milestone Planning",
+      86
+    ],
+    [
+      3,
+      "Maintenance",
+      88
+    ],
+    [
+      2,
+      "The AI Engineering Stack",
+      91
+    ],
+    [
+      3,
+      "Three Layers of the AI Stack",
+      93
+    ],
+    [
+      3,
+      "AI Engineering Versus ML Engineering",
+      97
+    ],
+    [
+      3,
+      "AI Engineering Versus Full-Stack Engineering",
+      112
+    ],
+    [
+      2,
+      "Summary",
+      113
+    ],
+    [
+      1,
+      "2. Understanding Foundation Models",
+      119
+    ],
+    [
+      2,
+      "Training Data",
+      121
+    ],
+    [
+      3,
+      "Multilingual Models",
+      124
+    ],
+    [
+      3,
+      "Domain-Specific Models",
+      131
+    ],
+    [
+      2,
+      "Modeling",
+      135
+    ],
+    [
+      3,
+      "Model Architecture",
+      135
+    ],
+    [
+      3,
+      "Model Size",
+      151
+    ],
+    [
+      2,
+      "Post-Training",
+      169
+    ],
+    [
+      3,
+      "Supervised Finetuning",
+      173
+    ],
+    [
+      3,
+      "Preference Finetuning",
+      179
+    ],
+    [
+      2,
+      "Sampling",
+      187
+    ],
+    [
+      3,
+      "Sampling Fundamentals",
+      188
+    ],
+    [
+      3,
+      "Sampling Strategies",
+      191
+    ],
+    [
+      3,
+      "Test Time Compute",
+      199
+    ],
+    [
+      3,
+      "Structured Outputs",
+      206
+    ],
+    [
+      3,
+      "The Probabilistic Nature of AI",
+      214
+    ],
+    [
+      2,
+      "Summary",
+      225
+    ],
+    [
+      1,
+      "3. Evaluation Methodology",
+      232
+    ],
+    [
+      2,
+      "Challenges of Evaluating Foundation Models",
+      234
+    ],
+    [
+      2,
+      "Understanding Language Modeling Metrics",
+      240
+    ],
+    [
+      3,
+      "Entropy",
+      242
+    ],
+    [
+      3,
+      "Cross Entropy",
+      244
+    ],
+    [
+      3,
+      "Bits-per-Character and Bits-per-Byte",
+      245
+    ],
+    [
+      3,
+      "Perplexity",
+      246
+    ],
+    [
+      3,
+      "Perplexity Interpretation and Use Cases",
+      248
+    ],
+    [
+      2,
+      "Exact Evaluation",
+      252
+    ],
+    [
+      3,
+      "Functional Correctness",
+      253
+    ],
+    [
+      3,
+      "Similarity Measurements Against Reference Data",
+      257
+    ],
+    [
+      3,
+      "Introduction to Embedding",
+      267
+    ],
+    [
+      2,
+      "AI as a Judge",
+      271
+    ],
+    [
+      3,
+      "Why AI as a Judge?",
+      272
+    ],
+    [
+      3,
+      "How to Use AI as a Judge",
+      274
+    ],
+    [
+      3,
+      "Limitations of AI as a Judge",
+      281
+    ],
+    [
+      3,
+      "What Models Can Act as Judges?",
+      290
+    ],
+    [
+      2,
+      "Ranking Models with Comparative Evaluation",
+      295
+    ],
+    [
+      3,
+      "Challenges of Comparative Evaluation",
+      302
+    ],
+    [
+      3,
+      "The Future of Comparative Evaluation",
+      308
+    ],
+    [
+      2,
+      "Summary",
+      309
+    ],
+    [
+      1,
+      "4. Evaluate AI Systems",
+      315
+    ],
+    [
+      2,
+      "Evaluation Criteria",
+      316
+    ],
+    [
+      3,
+      "Domain-Specific Capability",
+      319
+    ],
+    [
+      3,
+      "Generation Capability",
+      324
+    ],
+    [
+      3,
+      "Instruction-Following Capability",
+      339
+    ],
+    [
+      3,
+      "Cost and Latency",
+      351
+    ],
+    [
+      2,
+      "Model Selection",
+      355
+    ],
+    [
+      3,
+      "Model Selection Workflow",
+      356
+    ],
+    [
+      3,
+      "Model Build Versus Buy",
+      359
+    ],
+    [
+      3,
+      "Navigate Public Benchmarks",
+      377
+    ],
+    [
+      2,
+      "Design Your Evaluation Pipeline",
+      393
+    ],
+    [
+      3,
+      "Step 1. Evaluate All Components in a System",
+      393
+    ],
+    [
+      3,
+      "Step 2. Create an Evaluation Guideline",
+      396
+    ],
+    [
+      3,
+      "Step 3. Define Evaluation Methods and Data",
+      400
+    ],
+    [
+      2,
+      "Summary",
+      409
+    ],
+    [
+      1,
+      "5. Prompt Engineering",
+      416
+    ],
+    [
+      2,
+      "Introduction to Prompting",
+      417
+    ],
+    [
+      3,
+      "In-Context Learning: Zero-Shot and Few-Shot",
+      420
+    ],
+    [
+      3,
+      "System Prompt and User Prompt",
+      423
+    ],
+    [
+      3,
+      "Context Length and Context Efficiency",
+      428
+    ],
+    [
+      2,
+      "Prompt Engineering Best Practices",
+      431
+    ],
+    [
+      3,
+      "Write Clear and Explicit Instructions",
+      432
+    ],
+    [
+      3,
+      "Provide Sufficient Context",
+      440
+    ],
+    [
+      3,
+      "Break Complex Tasks into Simpler Subtasks",
+      442
+    ],
+    [
+      3,
+      "Give the Model Time to Think",
+      448
+    ],
+    [
+      3,
+      "Iterate on Your Prompts",
+      452
+    ],
+    [
+      3,
+      "Evaluate Prompt Engineering Tools",
+      453
+    ],
+    [
+      3,
+      "Organize and Version Prompts",
+      458
+    ],
+    [
+      2,
+      "Defensive Prompt Engineering",
+      462
+    ],
+    [
+      3,
+      "Proprietary Prompts and Reverse Prompt Engineering",
+      464
+    ],
+    [
+      3,
+      "Jailbreaking and Prompt Injection",
+      467
+    ],
+    [
+      3,
+      "Information Extraction",
+      477
+    ],
+    [
+      3,
+      "Defenses Against Prompt Attacks",
+      483
+    ],
+    [
+      2,
+      "Summary",
+      490
+    ],
+    [
+      1,
+      "6. RAG and Agents",
+      494
+    ],
+    [
+      2,
+      "RAG",
+      495
+    ],
+    [
+      3,
+      "RAG Architecture",
+      498
+    ],
+    [
+      3,
+      "Retrieval Algorithms",
+      500
+    ],
+    [
+      3,
+      "Retrieval Optimization",
+      520
+    ],
+    [
+      3,
+      "RAG Beyond Texts",
+      530
+    ],
+    [
+      2,
+      "Agents",
+      535
+    ],
+    [
+      3,
+      "Agent Overview",
+      536
+    ],
+    [
+      3,
+      "Tools",
+      540
+    ],
+    [
+      3,
+      "Planning",
+      546
+    ],
+    [
+      3,
+      "Agent Failure Modes and Evaluation",
+      576
+    ],
+    [
+      2,
+      "Memory",
+      581
+    ],
+    [
+      2,
+      "Summary",
+      589
+    ],
+    [
+      1,
+      "7. Finetuning",
+      594
+    ],
+    [
+      2,
+      "Finetuning Overview",
+      596
+    ],
+    [
+      2,
+      "When to Finetune",
+      601
+    ],
+    [
+      3,
+      "Reasons to Finetune",
+      602
+    ],
+    [
+      3,
+      "Reasons Not to Finetune",
+      604
+    ],
+    [
+      3,
+      "Finetuning and RAG",
+      611
+    ],
+    [
+      2,
+      "Memory Bottlenecks",
+      618
+    ],
+    [
+      3,
+      "Backpropagation and Trainable Parameters",
+      620
+    ],
+    [
+      3,
+      "Memory Math",
+      622
+    ],
+    [
+      3,
+      "Numerical Representations",
+      627
+    ],
+    [
+      3,
+      "Quantization",
+      631
+    ],
+    [
+      2,
+      "Finetuning Techniques",
+      638
+    ],
+    [
+      3,
+      "Parameter-Efficient Finetuning",
+      639
+    ],
+    [
+      3,
+      "Model Merging and Multi-Task Finetuning",
+      664
+    ],
+    [
+      3,
+      "Finetuning Tactics",
+      680
+    ],
+    [
+      2,
+      "Summary",
+      687
+    ],
+    [
+      1,
+      "8. Dataset Engineering",
+      694
+    ],
+    [
+      2,
+      "Data Curation",
+      697
+    ],
+    [
+      3,
+      "Data Quality",
+      704
+    ],
+    [
+      3,
+      "Data Coverage",
+      707
+    ],
+    [
+      3,
+      "Data Quantity",
+      712
+    ],
+    [
+      3,
+      "Data Acquisition and Annotation",
+      721
+    ],
+    [
+      2,
+      "Data Augmentation and Synthesis",
+      726
+    ],
+    [
+      3,
+      "Why Data Synthesis",
+      727
+    ],
+    [
+      3,
+      "Traditional Data Synthesis Techniques",
+      731
+    ],
+    [
+      3,
+      "AI-Powered Data Synthesis",
+      738
+    ],
+    [
+      3,
+      "Model Distillation",
+      753
+    ],
+    [
+      2,
+      "Data Processing",
+      755
+    ],
+    [
+      3,
+      "Inspect Data",
+      756
+    ],
+    [
+      3,
+      "Deduplicate Data",
+      759
+    ],
+    [
+      3,
+      "Clean and Filter Data",
+      763
+    ],
+    [
+      3,
+      "Format Data",
+      764
+    ],
+    [
+      2,
+      "Summary",
+      768
+    ],
+    [
+      1,
+      "9. Inference Optimization",
+      773
+    ],
+    [
+      2,
+      "Understanding Inference Optimization",
+      775
+    ],
+    [
+      3,
+      "Inference Overview",
+      775
+    ],
+    [
+      3,
+      "Inference Performance Metrics",
+      784
+    ],
+    [
+      3,
+      "AI Accelerators",
+      796
+    ],
+    [
+      2,
+      "Inference Optimization",
+      808
+    ],
+    [
+      3,
+      "Model Optimization",
+      809
+    ],
+    [
+      3,
+      "Inference Service Optimization",
+      833
+    ],
+    [
+      2,
+      "Summary",
+      845
+    ],
+    [
+      1,
+      "10. AI Engineering Architecture and User Feedback",
+      852
+    ],
+    [
+      2,
+      "AI Engineering Architecture",
+      853
+    ],
+    [
+      3,
+      "Step 1. Enhance Context",
+      854
+    ],
+    [
+      3,
+      "Step 2. Put in Guardrails",
+      856
+    ],
+    [
+      3,
+      "Step 3. Add Model Router and Gateway",
+      863
+    ],
+    [
+      3,
+      "Step 4. Reduce Latency with Caches",
+      871
+    ],
+    [
+      3,
+      "Step 5. Add Agent Patterns",
+      875
+    ],
+    [
+      3,
+      "Monitoring and Observability",
+      877
+    ],
+    [
+      3,
+      "AI Pipeline Orchestration",
+      890
+    ],
+    [
+      2,
+      "User Feedback",
+      894
+    ],
+    [
+      3,
+      "Extracting Conversational Feedback",
+      895
+    ],
+    [
+      3,
+      "Feedback Design",
+      907
+    ],
+    [
+      3,
+      "Feedback Limitations",
+      921
+    ],
+    [
+      2,
+      "Summary",
+      925
+    ],
+    [
+      1,
+      "Epilogue",
+      930
+    ],
+    [
+      1,
+      "Index",
+      932
+    ],
+    [
+      1,
+      "About the Author",
+      989
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Introduction to Building AI Applications with Foundation Models",
+      "page": 32,
+      "author_description_page": 19,
+      "author_description": "Before deciding to build an AI application, it’s necessary to understand what this process involves and answer questions such as: Is this application necessary? Is AI needed? Do I have to build this application myself? The first chapter of the book helps you answer these questions. It also covers a range of successful use cases to give a sense of what foundation models can do."
+    },
+    {
+      "id": "ch02",
+      "title": "Understanding Foundation Models",
+      "page": 119,
+      "author_description_page": 20,
+      "author_description": "Chapter 2 analyzes the making of a foundation model and the design decisions with significant impacts on downstream applications, including its training data recipe, model architectures and scales, and how the model is trained to align to human preference. It then discusses how a model generates a response, which helps explain the model’s seemingly baffling behaviors, like inconsistency and hallucinations. Changing the generation setting of a model is also often a cheap and easy way to significantly boost the model’s performance."
+    },
+    {
+      "id": "ch03",
+      "title": "Evaluation Methodology",
+      "page": 232,
+      "author_description_page": 20,
+      "author_description": "Once you’ve committed to building an application with foundation models, evaluation will be an integral part of every step along the way. Evaluation is one of the hardest, if not the hardest, challenges of AI engineering. This book dedicates two chapters, Chapters 3 and 4, to explore different evaluation methods and how to use them to create a reliable and systematic evaluation pipeline for your application."
+    },
+    {
+      "id": "ch04",
+      "title": "Evaluate AI Systems",
+      "page": 315,
+      "author_description_page": 20,
+      "author_description": "Once you’ve committed to building an application with foundation models, evaluation will be an integral part of every step along the way. Evaluation is one of the hardest, if not the hardest, challenges of AI engineering. This book dedicates two chapters, Chapters 3 and 4, to explore different evaluation methods and how to use them to create a reliable and systematic evaluation pipeline for your application."
+    },
+    {
+      "id": "ch05",
+      "title": "Prompt Engineering",
+      "page": 416,
+      "author_description_page": 21,
+      "author_description": "Chapter 5 covers prompt engineering, starting with what a prompt is, why prompt engineering works, and prompt engineering best practices. It then discusses how bad actors can exploit your application with prompt attacks and how to defend your application against them."
+    },
+    {
+      "id": "ch06",
+      "title": "RAG and Agents",
+      "page": 494,
+      "author_description_page": 21,
+      "author_description": "Chapter 6 explores why context is important for a model to generate accurate responses. It zooms into two major application patterns for context construction: RAG and agentic. The RAG pattern is better understood and has proven to work well in production. On the other hand, while the agentic pattern promises to be much more powerful, it’s also more complex and is still being explored."
+    },
+    {
+      "id": "ch07",
+      "title": "Finetuning",
+      "page": 594,
+      "author_description_page": 21,
+      "author_description": "Chapter 7 is about how to adapt a model to an application by changing the model itself with finetuning. Due to the scale of foundation models, native model finetuning is memory-intensive, and many techniques are developed to allow finetuning better models with less memory. The chapter covers different finetuning approaches, supplemented by a more experimental approach: model merging. This chapter contains a more technical section that shows how to calculate the memory footprint of a model."
+    },
+    {
+      "id": "ch08",
+      "title": "Dataset Engineering",
+      "page": 694,
+      "author_description_page": 21,
+      "author_description": "The next chapter is all about data, including data acquisition, data annotations, data synthesis, and data processing. Many of the topics discussed in Chapter 8 are relevant beyond finetuning, including the question of what data quality means and how to evaluate the quality of your data.",
+      "author_description_end_page": 22
+    },
+    {
+      "id": "ch09",
+      "title": "Inference Optimization",
+      "page": 773,
+      "author_description_page": 22,
+      "author_description": "If Chapters 5 to 8 are about improving a model’s quality, Chapter 9 is about making its inference cheaper and faster. It discusses optimization both at the model level and inference service level. If you’re using a model API—i.e., someone else hosts your model for you—this API will likely take care of inference optimization for you. However, if you host the model yourself— either an open source model or a model developed in-house—you’ll need to implement many of the techniques discussed in this chapter."
+    },
+    {
+      "id": "ch10",
+      "title": "AI Engineering Architecture and User Feedback",
+      "page": 852,
+      "author_description_page": 22,
+      "author_description": "The last chapter in the book brings together the different concepts from this book to build an application end-to-end. The second part of the chapter is more product-focused, with discussions on how to design a user feedback system that helps you collect useful feedback while maintaining a good user experience."
+    }
+  ],
+  "extra_sections": [
+    [
+      "front-matter-source",
+      "Cover, endorsements and publication data",
+      1
+    ],
+    [
+      "preface-source",
+      "Preface",
+      9
+    ],
+    [
+      "epilogue-source",
+      "Epilogue",
+      930
+    ],
+    [
+      "index-source",
+      "Index",
+      932
+    ],
+    [
+      "about-the-author-source",
+      "About the Author",
+      989
+    ]
+  ]
+}

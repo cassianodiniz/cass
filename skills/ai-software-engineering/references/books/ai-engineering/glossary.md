@@ -1,0 +1,13 @@
+# Glossário
+
+- **Foundation model.** Modelo treinado em escala para servir de base a várias aplicações e tarefas. [PDF p. 34](references/pages/page-0034.md) · [PDF p. 45](references/pages/page-0045.md)
+- **Supervised finetuning e preference finetuning.** As demonstrações fornecem a resposta desejada. Os dados de comparação registram qual de duas respostas recebeu preferência e podem alimentar uma etapa de alinhamento. [PDF p. 171](references/pages/page-0171.md) · [PDF p. 173](references/pages/page-0173.md) · [PDF p. 182](references/pages/page-0182.md)
+- **Perplexity.** Média geométrica do inverso das probabilidades dos tokens observados sob o modelo. Resume quão difícil é prever a sequência. [PDF p. 246](references/pages/page-0246.md) · [PDF p. 252](references/pages/page-0252.md)
+- **Functional correctness e pass@k.** Avalie o comportamento requerido com testes. No caso de código, pass@k mede a fração de problemas para os quais ao menos uma das amostras passa nos testes. [PDF p. 253](references/pages/page-0253.md) · [PDF p. 256](references/pages/page-0256.md)
+- **AI as a judge.** Avaliação mediada por um modelo e guiada por critérios, com variação entre os modelos usados como juízes e os prompts do avaliador. [PDF p. 271](references/pages/page-0271.md) · [PDF p. 281](references/pages/page-0281.md) · [PDF p. 284](references/pages/page-0284.md)
+- **Contextual retrieval.** Adicione contexto específico do documento a cada chunk antes de indexar, para que o trecho possa ser recuperado com seu sentido local. [PDF p. 529](references/pages/page-0529.md)
+- **LoRA.** Adaptação eficiente em parâmetros que aprende um produto de matrizes de baixo rank como atualização das matrizes do modelo. [PDF p. 650](references/pages/page-0650.md)
+- **Time to first token (TTFT) e time per output token (TPOT).** TTFT mede o tempo até a resposta começar. TPOT mede o tempo de geração por token de saída. [PDF p. 784](references/pages/page-0784.md) · [PDF p. 791](references/pages/page-0791.md)
+- **KV cache.** Chaves e valores calculados em passos anteriores podem ser reutilizados ao gerar um token novo. [PDF p. 821](references/pages/page-0821.md)
+- **Model gateway.** Interface comum que centraliza acesso, roteamento, uso e políticas de chamadas a modelos. [PDF p. 867](references/pages/page-0867.md) · [PDF p. 869](references/pages/page-0869.md)
+- **Conversational feedback.** Sinais obtidos durante o uso, como reformulação, edição ou regeneração. O significado depende do fluxo e da interface. [PDF p. 895](references/pages/page-0895.md) · [PDF p. 899](references/pages/page-0899.md) · [PDF p. 904](references/pages/page-0904.md)

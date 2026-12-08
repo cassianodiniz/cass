@@ -1,6 +1,6 @@
 # cass — pensar antes de fazer, construir com prova, conferir antes de confiar
 
-Quinze skills para trabalhar com IA no Claude Code e no Codex. Cada skill resolve um momento em que
+Dezesseis skills para trabalhar com IA no Claude Code e no Codex. Cada skill resolve um momento em que
 a IA costuma errar: ela começa a construir antes de entender o pedido, diz "pronto" sem testar ou
 inventa um número de pesquisa. Você pode chamar cada skill sozinha.
 
@@ -146,6 +146,7 @@ No sim do plano, a resposta "Sim, com skill gpt-implementar" escolhe este caminh
 | `/cass:search` | Pesquisa em que cada número volta com a página, a frase e a data. O que ela não acha, ela diz que não achou. |
 | `/cass:gpt-optimizer` | O GPT tenta derrubar uma decisão já tomada. Volta com Seguir, Ajustar ou Bloquear. |
 | `/cass:design-critique` | Avalia uma tela: usabilidade, hierarquia, consistência e acessibilidade, com a gravidade de cada problema. |
+| [`/cass:ai-software-engineering`](skills/ai-software-engineering/SKILL.md) | Consulta oito livros técnicos em inglês e o OWASP ASVS com SQLite e Graphify. |
 | `/cass:issue` | Salva um trabalho para depois como issue no GitHub, com contexto suficiente para outra pessoa assumir. Também quebra um plano em tarefas. |
 | `/cass:oq` | "O quê?": quando você não entende a última resposta, pede para a IA reformular em palavras simples, sem acrescentar conselhos. |
 | `/cass:handoff` | Escreve um documento de passagem e um texto para colar numa conversa nova. |

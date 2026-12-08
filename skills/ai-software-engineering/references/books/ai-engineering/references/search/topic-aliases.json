@@ -1,0 +1,697 @@
+{
+  "topics": [
+    {
+      "canonical": "foundation_models",
+      "label": "Foundation models",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Foundation models",
+        "modelos fundacionais",
+        "foundation model"
+      ]
+    },
+    {
+      "canonical": "ai_engineering_stack",
+      "label": "AI engineering stack",
+      "home_chapter": "ch01",
+      "aliases": [
+        "AI engineering stack",
+        "pilha de engenharia de IA"
+      ]
+    },
+    {
+      "canonical": "planning_ai_applications",
+      "label": "Planning AI applications",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Planning AI applications",
+        "planejamento de aplicações com IA"
+      ]
+    },
+    {
+      "canonical": "multimodal_models",
+      "label": "Multimodal models",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Multimodal models",
+        "modelos multimodais"
+      ]
+    },
+    {
+      "canonical": "transformer_architecture",
+      "label": "Transformer architecture",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Transformer architecture",
+        "arquitetura transformer"
+      ]
+    },
+    {
+      "canonical": "scaled_dot_product_attention",
+      "label": "Scaled dot-product attention",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Scaled dot-product attention",
+        "atenção por produto escalar",
+        "scaled dot product attention"
+      ]
+    },
+    {
+      "canonical": "mixture_of_experts",
+      "label": "Mixture of experts",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Mixture of experts",
+        "MoE",
+        "mistura de especialistas"
+      ]
+    },
+    {
+      "canonical": "supervised_finetuning",
+      "label": "Supervised finetuning",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Supervised finetuning",
+        "SFT",
+        "ajuste fino supervisionado",
+        "demonstration data",
+        "supervised fine-tuning"
+      ]
+    },
+    {
+      "canonical": "preference_finetuning",
+      "label": "Preference finetuning",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Preference finetuning",
+        "ajuste por preferência",
+        "preference fine-tuning"
+      ]
+    },
+    {
+      "canonical": "reinforcement_learning_from_human_feedback",
+      "label": "Reinforcement learning from human feedback",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Reinforcement learning from human feedback",
+        "RLHF",
+        "aprendizado por reforço com feedback humano"
+      ]
+    },
+    {
+      "canonical": "temperature",
+      "label": "Temperature",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Temperature",
+        "temperatura de amostragem",
+        "sampling temperature"
+      ]
+    },
+    {
+      "canonical": "structured_outputs",
+      "label": "Structured outputs",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Structured outputs",
+        "saídas estruturadas",
+        "constrained decoding",
+        "decodificação restrita"
+      ]
+    },
+    {
+      "canonical": "test_time_compute",
+      "label": "Test time compute",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Test time compute",
+        "computação em tempo de teste"
+      ]
+    },
+    {
+      "canonical": "evaluation_methodology",
+      "label": "Evaluation methodology",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Evaluation methodology",
+        "metodologia de avaliação"
+      ]
+    },
+    {
+      "canonical": "perplexity",
+      "label": "Perplexity",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Perplexity",
+        "perplexidade",
+        "PPL"
+      ]
+    },
+    {
+      "canonical": "functional_correctness",
+      "label": "Functional correctness",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Functional correctness",
+        "correção funcional",
+        "pass@k"
+      ]
+    },
+    {
+      "canonical": "semantic_similarity",
+      "label": "Semantic similarity",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Semantic similarity",
+        "similaridade semântica"
+      ]
+    },
+    {
+      "canonical": "ai_as_a_judge",
+      "label": "AI as a judge",
+      "home_chapter": "ch03",
+      "aliases": [
+        "AI as a judge",
+        "LLM-as-judge",
+        "AI-as-judge",
+        "IA como juíza",
+        "llm como juiz"
+      ]
+    },
+    {
+      "canonical": "comparative_evaluation",
+      "label": "Comparative evaluation",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Comparative evaluation",
+        "avaliação comparativa",
+        "pairwise comparison"
+      ]
+    },
+    {
+      "canonical": "model_selection",
+      "label": "Model selection",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Model selection",
+        "seleção de modelos",
+        "model build versus buy"
+      ]
+    },
+    {
+      "canonical": "evaluation_criteria",
+      "label": "Evaluation criteria",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Evaluation criteria",
+        "critérios de avaliação"
+      ]
+    },
+    {
+      "canonical": "evaluation_pipeline",
+      "label": "Evaluation pipeline",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Evaluation pipeline",
+        "pipeline de avaliação"
+      ]
+    },
+    {
+      "canonical": "benchmark_contamination",
+      "label": "Benchmark contamination",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Benchmark contamination",
+        "contaminação de benchmarks",
+        "benchmark contamination table"
+      ]
+    },
+    {
+      "canonical": "instruction_following_capability",
+      "label": "Instruction-following capability",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Instruction-following capability",
+        "seguir instruções",
+        "instruction following"
+      ]
+    },
+    {
+      "canonical": "prompt_engineering",
+      "label": "Prompt engineering",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Prompt engineering",
+        "engenharia de prompt",
+        "engenharia de prompts"
+      ]
+    },
+    {
+      "canonical": "few_shot_prompting",
+      "label": "Few-shot prompting",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Few-shot prompting",
+        "few shot",
+        "in-context learning"
+      ]
+    },
+    {
+      "canonical": "context_length",
+      "label": "Context length",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Context length",
+        "tamanho do contexto",
+        "janela de contexto"
+      ]
+    },
+    {
+      "canonical": "prompt_versioning",
+      "label": "Prompt versioning",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Prompt versioning",
+        "versionamento de prompts",
+        "versionar prompts",
+        "organize and version prompts",
+        "version your prompts",
+        "prompt catalog"
+      ]
+    },
+    {
+      "canonical": "defensive_prompt_engineering",
+      "label": "Defensive prompt engineering",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Defensive prompt engineering",
+        "defesas de prompt",
+        "defesas contra injeção de prompt",
+        "prompt attack defenses"
+      ]
+    },
+    {
+      "canonical": "instruction_hierarchy",
+      "label": "Instruction hierarchy",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Instruction hierarchy",
+        "hierarquia de instruções",
+        "trusted and untrusted inputs"
+      ]
+    },
+    {
+      "canonical": "retrieval_augmented_generation",
+      "label": "Retrieval-augmented generation",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Retrieval-augmented generation",
+        "RAG",
+        "geração aumentada por recuperação"
+      ]
+    },
+    {
+      "canonical": "retrieval_algorithms",
+      "label": "Retrieval algorithms",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Retrieval algorithms",
+        "algoritmos de recuperação",
+        "dense retrieval",
+        "sparse retrieval",
+        "BM25"
+      ]
+    },
+    {
+      "canonical": "chunking",
+      "label": "Chunking",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Chunking",
+        "divisão em chunks",
+        "chunk size"
+      ]
+    },
+    {
+      "canonical": "reranking",
+      "label": "Reranking",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Reranking",
+        "reranker",
+        "reordenação"
+      ]
+    },
+    {
+      "canonical": "query_rewriting",
+      "label": "Query rewriting",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Query rewriting",
+        "reescrita da consulta",
+        "reescrita de consulta"
+      ]
+    },
+    {
+      "canonical": "contextual_retrieval",
+      "label": "Contextual retrieval",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Contextual retrieval",
+        "recuperação contextual",
+        "contextualized chunks"
+      ]
+    },
+    {
+      "canonical": "structured_data_rag",
+      "label": "Structured-data RAG",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Structured-data RAG",
+        "text-to-SQL",
+        "RAG com dados estruturados"
+      ]
+    },
+    {
+      "canonical": "agent_planning",
+      "label": "Agent planning",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Agent planning",
+        "planejamento de agentes"
+      ]
+    },
+    {
+      "canonical": "react",
+      "label": "ReAct",
+      "home_chapter": "ch06",
+      "aliases": [
+        "ReAct",
+        "reason and act",
+        "raciocinar e agir"
+      ]
+    },
+    {
+      "canonical": "reflexion",
+      "label": "Reflexion",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Reflexion",
+        "reflexão de agente"
+      ]
+    },
+    {
+      "canonical": "agent_memory",
+      "label": "Agent memory",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Agent memory",
+        "memória de agente",
+        "memória de longo prazo"
+      ]
+    },
+    {
+      "canonical": "finetuning",
+      "label": "Finetuning",
+      "home_chapter": "ch07",
+      "aliases": [
+        "Finetuning",
+        "fine-tuning",
+        "ajuste fino"
+      ]
+    },
+    {
+      "canonical": "parameter_efficient_finetuning",
+      "label": "Parameter-efficient finetuning",
+      "home_chapter": "ch07",
+      "aliases": [
+        "Parameter-efficient finetuning",
+        "PEFT",
+        "ajuste fino eficiente em parâmetros"
+      ]
+    },
+    {
+      "canonical": "lora",
+      "label": "LoRA",
+      "home_chapter": "ch07",
+      "aliases": [
+        "LoRA",
+        "low-rank adaptation",
+        "adaptação de baixo rank"
+      ]
+    },
+    {
+      "canonical": "model_merging",
+      "label": "Model merging",
+      "home_chapter": "ch07",
+      "aliases": [
+        "Model merging",
+        "fusão de modelos",
+        "model merge"
+      ]
+    },
+    {
+      "canonical": "quantization",
+      "label": "Quantization",
+      "home_chapter": "ch07",
+      "aliases": [
+        "Quantization",
+        "quantização",
+        "menor precisão"
+      ]
+    },
+    {
+      "canonical": "dataset_engineering",
+      "label": "Dataset engineering",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Dataset engineering",
+        "engenharia de dados de treinamento"
+      ]
+    },
+    {
+      "canonical": "data_quality",
+      "label": "Data quality",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Data quality",
+        "qualidade dos dados de treinamento"
+      ]
+    },
+    {
+      "canonical": "data_coverage",
+      "label": "Data coverage",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Data coverage",
+        "cobertura dos dados"
+      ]
+    },
+    {
+      "canonical": "data_synthesis",
+      "label": "Data synthesis",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Data synthesis",
+        "dados sintéticos",
+        "síntese de dados"
+      ]
+    },
+    {
+      "canonical": "data_deduplication",
+      "label": "Data deduplication",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Data deduplication",
+        "deduplicação de dados",
+        "deduplicate data"
+      ]
+    },
+    {
+      "canonical": "model_distillation",
+      "label": "Model distillation",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Model distillation",
+        "destilação de modelo"
+      ]
+    },
+    {
+      "canonical": "inference_optimization",
+      "label": "Inference optimization",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Inference optimization",
+        "otimização de inferência"
+      ]
+    },
+    {
+      "canonical": "time_to_first_token",
+      "label": "Time to first token",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Time to first token",
+        "TTFT",
+        "tempo até o primeiro token"
+      ]
+    },
+    {
+      "canonical": "time_per_output_token",
+      "label": "Time per output token",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Time per output token",
+        "TPOT",
+        "tempo por token de saída"
+      ]
+    },
+    {
+      "canonical": "model_bandwidth_utilization",
+      "label": "Model bandwidth utilization",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Model bandwidth utilization",
+        "MBU",
+        "utilização da largura de banda"
+      ]
+    },
+    {
+      "canonical": "prefill_and_decode",
+      "label": "Prefill and decode",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Prefill and decode",
+        "prefill decode",
+        "etapas de inferência"
+      ]
+    },
+    {
+      "canonical": "speculative_decoding",
+      "label": "Speculative decoding",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Speculative decoding",
+        "decodificação especulativa"
+      ]
+    },
+    {
+      "canonical": "kv_cache",
+      "label": "KV cache",
+      "home_chapter": "ch09",
+      "aliases": [
+        "KV cache",
+        "cache KV",
+        "key-value cache"
+      ]
+    },
+    {
+      "canonical": "flashattention",
+      "label": "FlashAttention",
+      "home_chapter": "ch09",
+      "aliases": [
+        "FlashAttention",
+        "flash attention",
+        "fused kernel"
+      ]
+    },
+    {
+      "canonical": "continuous_batching",
+      "label": "Continuous batching",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Continuous batching",
+        "batching contínuo",
+        "dynamic batching"
+      ]
+    },
+    {
+      "canonical": "prompt_caching",
+      "label": "Prompt caching",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Prompt caching",
+        "cache de prefixo",
+        "cache de prompt"
+      ]
+    },
+    {
+      "canonical": "tensor_parallelism",
+      "label": "Tensor parallelism",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Tensor parallelism",
+        "paralelismo tensorial"
+      ]
+    },
+    {
+      "canonical": "pipeline_parallelism",
+      "label": "Pipeline parallelism",
+      "home_chapter": "ch09",
+      "aliases": [
+        "Pipeline parallelism",
+        "paralelismo de pipeline"
+      ]
+    },
+    {
+      "canonical": "model_gateway",
+      "label": "Model gateway",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Model gateway",
+        "gateway de modelos",
+        "roteador de modelos",
+        "model router"
+      ]
+    },
+    {
+      "canonical": "guardrails",
+      "label": "Guardrails",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Guardrails",
+        "guardrail",
+        "proteções de entrada e saída"
+      ]
+    },
+    {
+      "canonical": "monitoring_and_observability",
+      "label": "Monitoring and observability",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Monitoring and observability",
+        "monitoramento e observabilidade",
+        "rastreamento de agente"
+      ]
+    },
+    {
+      "canonical": "user_feedback",
+      "label": "User feedback",
+      "home_chapter": "ch10",
+      "aliases": [
+        "User feedback",
+        "feedback do usuário",
+        "feedback de usuários"
+      ]
+    },
+    {
+      "canonical": "implicit_feedback",
+      "label": "Implicit feedback",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Implicit feedback",
+        "feedback implícito",
+        "conversational feedback"
+      ]
+    },
+    {
+      "canonical": "feedback_design",
+      "label": "Feedback design",
+      "home_chapter": "ch10",
+      "aliases": [
+        "Feedback design",
+        "design de feedback",
+        "sinais de preferência"
+      ]
+    }
+  ]
+}

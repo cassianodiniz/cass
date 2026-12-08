@@ -1,0 +1,62 @@
+{
+  "references/chapters/ch01-source.md": {
+    "mtime": 1796747095.005233,
+    "seen": 1796748060.0298471,
+    "ast_hash": "77f7380866e6e522e1119627dcf91c20",
+    "semantic_hash": "77f7380866e6e522e1119627dcf91c20"
+  },
+  "references/chapters/ch02-source.md": {
+    "mtime": 1796747095.0053515,
+    "seen": 1796748060.029849,
+    "ast_hash": "6e24d1ade479b27c954237f6067cf0a7",
+    "semantic_hash": "6e24d1ade479b27c954237f6067cf0a7"
+  },
+  "references/chapters/ch03-source.md": {
+    "mtime": 1796747095.0054672,
+    "seen": 1796748060.029851,
+    "ast_hash": "a13f25f8a7934518d3ca8c87b962ce76",
+    "semantic_hash": "a13f25f8a7934518d3ca8c87b962ce76"
+  },
+  "references/chapters/ch04-source.md": {
+    "mtime": 1796747095.0055807,
+    "seen": 1796748060.029851,
+    "ast_hash": "ce633b270b30833e54471bb98ed6fe65",
+    "semantic_hash": "ce633b270b30833e54471bb98ed6fe65"
+  },
+  "references/chapters/ch05-source.md": {
+    "mtime": 1796747095.0056918,
+    "seen": 1796748060.029852,
+    "ast_hash": "272ea48bf1d3eef252a7183e70a02636",
+    "semantic_hash": "272ea48bf1d3eef252a7183e70a02636"
+  },
+  "references/chapters/ch06-source.md": {
+    "mtime": 1796747095.005803,
+    "seen": 1796748060.029852,
+    "ast_hash": "dc467cdb95affb23ebf7800f1a42613d",
+    "semantic_hash": "dc467cdb95affb23ebf7800f1a42613d"
+  },
+  "references/chapters/ch07-source.md": {
+    "mtime": 1796747095.0059159,
+    "seen": 1796748060.0298529,
+    "ast_hash": "02a71543f9a9165dafc77187f75d58c9",
+    "semantic_hash": "02a71543f9a9165dafc77187f75d58c9"
+  },
+  "references/chapters/ch08-source.md": {
+    "mtime": 1796747095.0060155,
+    "seen": 1796748060.0298529,
+    "ast_hash": "eb16288df21a7e8f73ee672d6b0ffc83",
+    "semantic_hash": "eb16288df21a7e8f73ee672d6b0ffc83"
+  },
+  "references/chapters/ch09-source.md": {
+    "mtime": 1796747095.0061119,
+    "seen": 1796748060.0298529,
+    "ast_hash": "2ebda163d5ad8413e2e5662081cc62b1",
+    "semantic_hash": "2ebda163d5ad8413e2e5662081cc62b1"
+  },
+  "references/chapters/ch10-source.md": {
+    "mtime": 1796747095.0062068,
+    "seen": 1796748060.029854,
+    "ast_hash": "aba0d221a50fb6292e67c05ff0b4a150",
+    "semantic_hash": "aba0d221a50fb6292e67c05ff0b4a150"
+  }
+}

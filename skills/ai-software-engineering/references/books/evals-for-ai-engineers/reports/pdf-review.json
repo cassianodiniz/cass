@@ -1,0 +1,2153 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 1,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0001.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "page": 4,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Checked and preserved the original visual.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0004.md"
+    },
+    {
+      "page": 9,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Checked and preserved the original visual.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0009.md"
+    },
+    {
+      "page": 18,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0018.md"
+    },
+    {
+      "page": 19,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0019.md"
+    },
+    {
+      "page": 24,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0024.md"
+    },
+    {
+      "page": 25,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0025.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 28,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0028.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "page": 30,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0030.md"
+    },
+    {
+      "page": 31,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0031.md"
+    },
+    {
+      "page": 32,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0032.md"
+    },
+    {
+      "page": 33,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0033.md"
+    },
+    {
+      "page": 34,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0034.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 35,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0035.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "page": 36,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0036.md"
+    },
+    {
+      "page": 37,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0037.md"
+    },
+    {
+      "page": 41,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0041.md"
+    },
+    {
+      "page": 42,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0042.md"
+    },
+    {
+      "page": 43,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0043.md"
+    },
+    {
+      "page": 48,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0048.md"
+    },
+    {
+      "page": 49,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0049.md"
+    },
+    {
+      "page": 53,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0053.md"
+    },
+    {
+      "page": 54,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0054.md"
+    },
+    {
+      "page": 55,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0055.md"
+    },
+    {
+      "page": 56,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0056.md"
+    },
+    {
+      "page": 59,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0059.md"
+    },
+    {
+      "page": 60,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0060.md"
+    },
+    {
+      "page": 61,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0061.md"
+    },
+    {
+      "page": 62,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0062.md"
+    },
+    {
+      "page": 66,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0066.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 69,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0069.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 72,
+      "visible_chars": 12,
+      "reasons": [
+        "low_text",
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0072.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "page": 73,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the Figure 3-2 caption continuing from page 72.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0073.md"
+    },
+    {
+      "page": 75,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0075.md"
+    },
+    {
+      "page": 76,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0076.md"
+    },
+    {
+      "page": 77,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0077.md"
+    },
+    {
+      "page": 78,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0078.md"
+    },
+    {
+      "page": 79,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0079.md"
+    },
+    {
+      "page": 80,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0080.md"
+    },
+    {
+      "page": 82,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Table 3-1 starts here and continues on PDF pages 83 and 84.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0082.md"
+    },
+    {
+      "page": 83,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Table 3-1 retains both columns and the five row fragments shown here. The last row continues on PDF p. 84.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0083.md"
+    },
+    {
+      "page": 84,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Table 3-1 begins with the end of the tool-error row from PDF p. 83.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0084.md"
+    },
+    {
+      "page": 85,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0085.md"
+    },
+    {
+      "page": 86,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0086.md"
+    },
+    {
+      "page": 87,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0087.md"
+    },
+    {
+      "page": 88,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0088.md"
+    },
+    {
+      "page": 90,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Table 3-2 is clipped horizontally in the supplied PDF. Retained four complete columns and the five visible values below the clipped “Wro” heading.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0090.md"
+    },
+    {
+      "page": 93,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0093.md"
+    },
+    {
+      "page": 94,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0094.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 104,
+      "visible_chars": 12,
+      "reasons": [
+        "low_text",
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0104.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "page": 105,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Recovered the equation from the source and retained the rendered PDF page.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0105.md"
+    },
+    {
+      "page": 106,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Recovered the equation from the source and retained the rendered PDF page.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0106.md"
+    },
+    {
+      "page": 107,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0107.md"
+    },
+    {
+      "page": 108,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Recovered the equation from the source and retained the rendered PDF page.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0108.md"
+    },
+    {
+      "page": 111,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0111.md"
+    },
+    {
+      "page": 112,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0112.md"
+    },
+    {
+      "page": 113,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0113.md"
+    },
+    {
+      "page": 116,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0116.md"
+    },
+    {
+      "page": 117,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0117.md"
+    },
+    {
+      "page": 118,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0118.md"
+    },
+    {
+      "page": 121,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0121.md"
+    },
+    {
+      "page": 122,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0122.md"
+    },
+    {
+      "page": 124,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0124.md"
+    },
+    {
+      "page": 125,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0125.md"
+    },
+    {
+      "page": 130,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Verified the original table caption and retained the column and row structure. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0130.md"
+    },
+    {
+      "page": 131,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0131.md"
+    },
+    {
+      "page": 134,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Verified the original table caption and retained the column and row structure. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0134.md"
+    },
+    {
+      "page": 135,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0135.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 136,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0136.md",
+      "notes": "Checked and preserved the original visual. Verified the original table caption and retained the column and row structure."
+    },
+    {
+      "page": 137,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0137.md"
+    },
+    {
+      "page": 138,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0138.md"
+    },
+    {
+      "page": 142,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Recovered the equation from the source and retained the rendered PDF page.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0142.md"
+    },
+    {
+      "page": 143,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0143.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 144,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0144.md",
+      "notes": "Checked and preserved the original visual. Restored the authors’ note introducing the statistics section. The four-phase diagram is also kept."
+    },
+    {
+      "page": 145,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Recovered the equation from the source and retained the rendered PDF page.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0145.md"
+    },
+    {
+      "page": 146,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Verified the original table caption and retained the column and row structure.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0146.md"
+    },
+    {
+      "page": 148,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Preserved the procedure box, its input, output and stage numbering, and transcribed the equations in linear notation.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0148.md"
+    },
+    {
+      "page": 149,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the bootstrap equations, sorting instruction and confidence interval steps. Original layout and Python continuation remain available.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0149.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 152,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0152.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 154,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0154.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "page": 157,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0157.md"
+    },
+    {
+      "page": 158,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0158.md"
+    },
+    {
+      "page": 159,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0159.md"
+    },
+    {
+      "page": 162,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0162.md"
+    },
+    {
+      "page": 163,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0163.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 164,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0164.md",
+      "notes": "Checked and preserved the original visual. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break."
+    },
+    {
+      "page": 165,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0165.md"
+    },
+    {
+      "page": 166,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0166.md"
+    },
+    {
+      "page": 167,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0167.md"
+    },
+    {
+      "page": 170,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0170.md"
+    },
+    {
+      "page": 171,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0171.md"
+    },
+    {
+      "page": 172,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0172.md"
+    },
+    {
+      "page": 173,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0173.md"
+    },
+    {
+      "page": 179,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0179.md"
+    },
+    {
+      "page": 180,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0180.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 181,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0181.md",
+      "notes": "Checked and preserved the original visual. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break."
+    },
+    {
+      "page": 182,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0182.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 183,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0183.md",
+      "notes": "Checked and preserved the original visual. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break."
+    },
+    {
+      "page": 186,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0186.md"
+    },
+    {
+      "page": 187,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0187.md"
+    },
+    {
+      "page": 188,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Recovered the equation from the source and retained the rendered PDF page.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0188.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 190,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0190.md",
+      "notes": "Checked and preserved the original visual. Recovered the equation from the source and retained the rendered PDF page."
+    },
+    {
+      "page": 191,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Recovered the equation from the source and retained the rendered PDF page.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0191.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 193,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0193.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "page": 194,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Verified the original table caption and retained the column and row structure. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0194.md"
+    },
+    {
+      "page": 195,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0195.md"
+    },
+    {
+      "page": 197,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0197.md"
+    },
+    {
+      "page": 198,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the warning about synthetic questions mirroring document vocabulary, including the 20 to 30 real queries recommendation.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0198.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 202,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0202.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "page": 203,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0203.md"
+    },
+    {
+      "page": 204,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0204.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 205,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0205.md",
+      "notes": "Checked and preserved the original visual. Restored the native reading order of the Tool Selection passage, which Docling interleaved."
+    },
+    {
+      "page": 207,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0207.md"
+    },
+    {
+      "page": 208,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0208.md"
+    },
+    {
+      "page": 210,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0210.md"
+    },
+    {
+      "page": 211,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0211.md"
+    },
+    {
+      "page": 212,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0212.md"
+    },
+    {
+      "page": 213,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0213.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 214,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0214.md",
+      "notes": "Checked and preserved the original visual. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break."
+    },
+    {
+      "page": 218,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0218.md"
+    },
+    {
+      "page": 219,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0219.md"
+    },
+    {
+      "page": 220,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0220.md"
+    },
+    {
+      "page": 221,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0221.md"
+    },
+    {
+      "page": 222,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0222.md"
+    },
+    {
+      "page": 227,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Verified the original table caption and retained the column and row structure. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0227.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 228,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0228.md",
+      "notes": "Checked and preserved the original visual. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break."
+    },
+    {
+      "page": 230,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Verified the original table caption and retained the column and row structure.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0230.md"
+    },
+    {
+      "page": 233,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Verified the original table caption and retained the column and row structure. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0233.md"
+    },
+    {
+      "page": 234,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0234.md"
+    },
+    {
+      "page": 236,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0236.md"
+    },
+    {
+      "page": 237,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0237.md"
+    },
+    {
+      "page": 238,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0238.md"
+    },
+    {
+      "page": 239,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0239.md"
+    },
+    {
+      "page": 240,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0240.md"
+    },
+    {
+      "page": 241,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0241.md"
+    },
+    {
+      "page": 242,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0242.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 244,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0244.md",
+      "notes": "Checked and preserved the original visual. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break."
+    },
+    {
+      "page": 245,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0245.md"
+    },
+    {
+      "page": 246,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0246.md"
+    },
+    {
+      "page": 251,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Verified the original table caption and retained the column and row structure.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0251.md"
+    },
+    {
+      "page": 252,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0252.md"
+    },
+    {
+      "page": 254,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0254.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 255,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0255.md",
+      "notes": "Checked and preserved the original visual. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break."
+    },
+    {
+      "page": 256,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0256.md"
+    },
+    {
+      "page": 257,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0257.md"
+    },
+    {
+      "page": 258,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0258.md"
+    },
+    {
+      "page": 259,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0259.md"
+    },
+    {
+      "page": 261,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0261.md"
+    },
+    {
+      "page": 262,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0262.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 264,
+      "visible_chars": 12,
+      "reasons": [
+        "low_text",
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0264.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 266,
+      "visible_chars": 12,
+      "reasons": [
+        "low_text",
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0266.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 267,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0267.md",
+      "notes": "Checked and preserved the original visual. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break."
+    },
+    {
+      "page": 268,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0268.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 269,
+      "visible_chars": 12,
+      "reasons": [
+        "low_text",
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0269.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 272,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0272.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 274,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0274.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "page": 276,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0276.md"
+    },
+    {
+      "page": 277,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0277.md"
+    },
+    {
+      "page": 278,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0278.md"
+    },
+    {
+      "page": 279,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0279.md"
+    },
+    {
+      "page": 280,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0280.md"
+    },
+    {
+      "page": 281,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0281.md"
+    },
+    {
+      "page": 282,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0282.md"
+    },
+    {
+      "page": 283,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0283.md"
+    },
+    {
+      "page": 285,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0285.md"
+    },
+    {
+      "page": 286,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0286.md"
+    },
+    {
+      "page": 290,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0290.md"
+    },
+    {
+      "page": 291,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0291.md"
+    },
+    {
+      "page": 292,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0292.md"
+    },
+    {
+      "page": 295,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0295.md"
+    },
+    {
+      "page": 296,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0296.md"
+    },
+    {
+      "page": 297,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0297.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 298,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0298.md",
+      "notes": "Checked and preserved the original visual. Restored the warning about leading whitespace and the order of fixed and variable content."
+    },
+    {
+      "page": 299,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0299.md"
+    },
+    {
+      "page": 300,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0300.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 301,
+      "visible_chars": null,
+      "reasons": [
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0301.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "page": 302,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0302.md"
+    },
+    {
+      "page": 303,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0303.md"
+    },
+    {
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "page": 304,
+      "visible_chars": 12,
+      "reasons": [
+        "low_text",
+        "embedded_image"
+      ],
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0304.md",
+      "notes": "Checked and preserved the original visual."
+    },
+    {
+      "page": 309,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0309.md"
+    },
+    {
+      "page": 310,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0310.md"
+    },
+    {
+      "page": 313,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "The rightmost “Best for” column of Table 12-1 is clipped horizontally in the supplied PDF. The visible text is retained as fragments; the first three columns are complete.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0313.md"
+    },
+    {
+      "page": 314,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Table 12-1 continues here. The “Best for” column is still clipped at the right margin in the supplied PDF. Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0314.md"
+    },
+    {
+      "page": 315,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0315.md"
+    },
+    {
+      "page": 316,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the three chapter-end footnotes, including the note on trying quicker techniques first.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0316.md"
+    },
+    {
+      "page": 328,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0328.md"
+    },
+    {
+      "page": 329,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0329.md"
+    },
+    {
+      "page": 333,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0333.md"
+    },
+    {
+      "page": 334,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0334.md"
+    },
+    {
+      "page": 356,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Checked the full G index section, including the guardrails entry. Kept the preceding F entries in the original order.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0356.md"
+    },
+    {
+      "page": 367,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0367.md"
+    },
+    {
+      "page": 371,
+      "reasons": [
+        "additional_source_completeness_review"
+      ],
+      "source_file": "../references/source/evals-for-ai-engineers-en.pdf",
+      "filename": "evals-for-ai-engineers-en.pdf",
+      "notes": "Restored the physical page boundary from the original PDF text layer; Docling joined text across a page break.",
+      "status": "recovered",
+      "resolution_file": "../references/pages/page-0371.md"
+    }
+  ]
+}

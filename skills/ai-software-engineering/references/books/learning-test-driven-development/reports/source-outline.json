@@ -1,0 +1,1209 @@
+{
+  "toc": [
+    [
+      1,
+      "Cover",
+      1
+    ],
+    [
+      1,
+      "Copyright",
+      4
+    ],
+    [
+      1,
+      "Table of Contents",
+      7
+    ],
+    [
+      1,
+      "Foreword",
+      13
+    ],
+    [
+      1,
+      "Preface",
+      15
+    ],
+    [
+      2,
+      "What Is Test-Driven Development?",
+      17
+    ],
+    [
+      3,
+      "A Technique",
+      17
+    ],
+    [
+      3,
+      "Designing and Structuring Code",
+      18
+    ],
+    [
+      3,
+      "A Bias Toward Simplicity",
+      18
+    ],
+    [
+      3,
+      "Increased Confidence",
+      18
+    ],
+    [
+      2,
+      "Who Is This Book For?",
+      19
+    ],
+    [
+      2,
+      "What Are the Prerequisites for Reading This Book?",
+      20
+    ],
+    [
+      2,
+      "How to Read This Book",
+      21
+    ],
+    [
+      3,
+      "Follow the Book One Language at a Time",
+      23
+    ],
+    [
+      3,
+      "Follow the Book in Two Languages First and Then in the Third Language",
+      23
+    ],
+    [
+      3,
+      "Follow the Book in All Three Languages Simultaneously",
+      24
+    ],
+    [
+      2,
+      "Conventions Used in This Book",
+      25
+    ],
+    [
+      3,
+      "Typographical Conventions",
+      25
+    ],
+    [
+      3,
+      "Lexical Conventions",
+      26
+    ],
+    [
+      2,
+      "Using Code Examples",
+      27
+    ],
+    [
+      2,
+      "How to Contact Us",
+      28
+    ],
+    [
+      2,
+      "TDD—The Whys",
+      28
+    ],
+    [
+      3,
+      "Why Does This Book Use Go, JavaScript, and Python?",
+      29
+    ],
+    [
+      3,
+      "Why Not This Other Language?",
+      31
+    ],
+    [
+      3,
+      "Why Does This Book Have a “Chapter 0”?",
+      31
+    ],
+    [
+      1,
+      "Chapter 0: Introduction and Setup",
+      33
+    ],
+    [
+      2,
+      "Setting Up Your Development Environment",
+      33
+    ],
+    [
+      3,
+      "Common Setup",
+      33
+    ],
+    [
+      3,
+      "Go",
+      37
+    ],
+    [
+      3,
+      "JavaScript",
+      38
+    ],
+    [
+      3,
+      "Python",
+      39
+    ],
+    [
+      2,
+      "Where We Are",
+      40
+    ],
+    [
+      1,
+      "Part I. Getting Started",
+      41
+    ],
+    [
+      2,
+      "Chapter 1. The Money Problem",
+      43
+    ],
+    [
+      3,
+      "Red-Green-Refactor: The Building Blocks of TDD",
+      43
+    ],
+    [
+      3,
+      "What’s the Problem?",
+      44
+    ],
+    [
+      3,
+      "Our First Failing Test",
+      45
+    ],
+    [
+      4,
+      "Go",
+      46
+    ],
+    [
+      4,
+      "JavaScript",
+      47
+    ],
+    [
+      4,
+      "Python",
+      48
+    ],
+    [
+      3,
+      "Going for Green",
+      49
+    ],
+    [
+      4,
+      "Go",
+      50
+    ],
+    [
+      4,
+      "JavaScript",
+      51
+    ],
+    [
+      4,
+      "Python",
+      52
+    ],
+    [
+      3,
+      "Cleaning Up",
+      53
+    ],
+    [
+      4,
+      "Go",
+      54
+    ],
+    [
+      4,
+      "JavaScript",
+      55
+    ],
+    [
+      4,
+      "Python",
+      55
+    ],
+    [
+      3,
+      "Committing Our Changes",
+      55
+    ],
+    [
+      3,
+      "Where We Are",
+      57
+    ],
+    [
+      4,
+      "Go",
+      57
+    ],
+    [
+      4,
+      "JavaScript",
+      58
+    ],
+    [
+      4,
+      "Python",
+      58
+    ],
+    [
+      2,
+      "Chapter 2. Multicurrency Money",
+      61
+    ],
+    [
+      3,
+      "Enter the Euro",
+      61
+    ],
+    [
+      4,
+      "Go",
+      62
+    ],
+    [
+      4,
+      "JavaScript",
+      62
+    ],
+    [
+      4,
+      "Python",
+      63
+    ],
+    [
+      3,
+      "Keeping Code DRY",
+      63
+    ],
+    [
+      4,
+      "Go",
+      64
+    ],
+    [
+      4,
+      "JavaScript",
+      64
+    ],
+    [
+      4,
+      "Python",
+      65
+    ],
+    [
+      3,
+      "Didn’t We Just Say “Don’t Repeat Yourself”?!",
+      65
+    ],
+    [
+      3,
+      "Divide and Conquer",
+      66
+    ],
+    [
+      4,
+      "Go",
+      66
+    ],
+    [
+      4,
+      "JavaScript",
+      68
+    ],
+    [
+      4,
+      "Python",
+      69
+    ],
+    [
+      3,
+      "Cleaning Up",
+      70
+    ],
+    [
+      4,
+      "Go",
+      70
+    ],
+    [
+      4,
+      "JavaScript",
+      71
+    ],
+    [
+      4,
+      "Python",
+      71
+    ],
+    [
+      3,
+      "Committing Our Changes",
+      72
+    ],
+    [
+      3,
+      "Where We Are",
+      73
+    ],
+    [
+      2,
+      "Chapter 3. Portfolio",
+      75
+    ],
+    [
+      3,
+      "Designing Our Next Test",
+      75
+    ],
+    [
+      4,
+      "Go",
+      77
+    ],
+    [
+      4,
+      "JavaScript",
+      79
+    ],
+    [
+      4,
+      "Python",
+      81
+    ],
+    [
+      3,
+      "Committing Our Changes",
+      83
+    ],
+    [
+      3,
+      "Where We Are",
+      84
+    ],
+    [
+      1,
+      "Part II. Modularization",
+      85
+    ],
+    [
+      2,
+      "Chapter 4. Separation of Concerns",
+      87
+    ],
+    [
+      3,
+      "Test and Production Code",
+      87
+    ],
+    [
+      4,
+      "Unidirectional Dependency",
+      88
+    ],
+    [
+      4,
+      "Dependency Injection",
+      89
+    ],
+    [
+      4,
+      "Packaging and Deployment",
+      89
+    ],
+    [
+      3,
+      "Modularization",
+      90
+    ],
+    [
+      3,
+      "Removing Redundancy",
+      91
+    ],
+    [
+      3,
+      "Where We Are",
+      92
+    ],
+    [
+      2,
+      "Chapter 5. Packages and Modules in Go",
+      95
+    ],
+    [
+      3,
+      "Separating Our Code into Packages",
+      95
+    ],
+    [
+      3,
+      "Go Modules",
+      96
+    ],
+    [
+      3,
+      "Creating a Package",
+      98
+    ],
+    [
+      3,
+      "Encapsulation",
+      100
+    ],
+    [
+      3,
+      "Removing Redundancy in Tests",
+      101
+    ],
+    [
+      3,
+      "Committing Our Changes",
+      102
+    ],
+    [
+      3,
+      "Where We Are",
+      102
+    ],
+    [
+      2,
+      "Chapter 6. Modules in JavaScript",
+      105
+    ],
+    [
+      3,
+      "Separating Our Code into Modules",
+      105
+    ],
+    [
+      3,
+      "A Segue into JavaScript Modules",
+      107
+    ],
+    [
+      4,
+      "CommonJS",
+      107
+    ],
+    [
+      4,
+      "Asynchronous Module Definition (AMD)",
+      108
+    ],
+    [
+      4,
+      "Universal Module Definition (UMD)",
+      109
+    ],
+    [
+      4,
+      "ESModules",
+      110
+    ],
+    [
+      3,
+      "Improving Our Tests",
+      111
+    ],
+    [
+      4,
+      "Removing Redundancy in Tests",
+      112
+    ],
+    [
+      4,
+      "Adding a Test Class and Test Methods",
+      112
+    ],
+    [
+      4,
+      "Discovering and Running Tests Automatically",
+      115
+    ],
+    [
+      4,
+      "Produce Output When Tests Run Successfully",
+      117
+    ],
+    [
+      4,
+      "Run All Tests Even When an Earlier Test Assertion Fails",
+      118
+    ],
+    [
+      3,
+      "Committing Our Changes",
+      119
+    ],
+    [
+      3,
+      "Where We Are",
+      119
+    ],
+    [
+      2,
+      "Chapter 7. Modules in Python",
+      121
+    ],
+    [
+      3,
+      "Separating Our Code into Modules",
+      121
+    ],
+    [
+      3,
+      "Removing Redundancy in Tests",
+      123
+    ],
+    [
+      3,
+      "Committing Our Changes",
+      123
+    ],
+    [
+      3,
+      "Where We Are",
+      124
+    ],
+    [
+      1,
+      "Part III. Features and Redesign",
+      125
+    ],
+    [
+      2,
+      "Chapter 8. Evaluating a Portfolio",
+      127
+    ],
+    [
+      3,
+      "Mixing Money",
+      127
+    ],
+    [
+      4,
+      "Go",
+      128
+    ],
+    [
+      4,
+      "JavaScript",
+      130
+    ],
+    [
+      4,
+      "Python",
+      132
+    ],
+    [
+      3,
+      "Committing Our Changes",
+      135
+    ],
+    [
+      3,
+      "Where We Are",
+      135
+    ],
+    [
+      2,
+      "Chapter 9. Currencies, Currencies, Everywhere",
+      137
+    ],
+    [
+      3,
+      "Making a Hash(map) of Things",
+      137
+    ],
+    [
+      4,
+      "Go",
+      139
+    ],
+    [
+      4,
+      "JavaScript",
+      141
+    ],
+    [
+      4,
+      "Python",
+      143
+    ],
+    [
+      3,
+      "Committing Our Changes",
+      144
+    ],
+    [
+      3,
+      "Where We Are",
+      144
+    ],
+    [
+      2,
+      "Chapter 10. Error Handling",
+      147
+    ],
+    [
+      3,
+      "Error Wish List",
+      147
+    ],
+    [
+      4,
+      "Go",
+      148
+    ],
+    [
+      4,
+      "JavaScript",
+      153
+    ],
+    [
+      4,
+      "Python",
+      156
+    ],
+    [
+      3,
+      "Committing Our Changes",
+      159
+    ],
+    [
+      3,
+      "Where We Are",
+      160
+    ],
+    [
+      2,
+      "Chapter 11. Banking on Redesign",
+      161
+    ],
+    [
+      3,
+      "Dependency Injection",
+      162
+    ],
+    [
+      3,
+      "Putting It All Together",
+      163
+    ],
+    [
+      4,
+      "Go",
+      164
+    ],
+    [
+      4,
+      "JavaScript",
+      172
+    ],
+    [
+      4,
+      "Python",
+      179
+    ],
+    [
+      3,
+      "Committing Our Changes",
+      183
+    ],
+    [
+      3,
+      "Where We Are",
+      183
+    ],
+    [
+      1,
+      "Part IV. Finishing Up",
+      185
+    ],
+    [
+      2,
+      "Chapter 12. Test Order",
+      187
+    ],
+    [
+      3,
+      "Changing Exchange Rates",
+      188
+    ],
+    [
+      4,
+      "Go",
+      188
+    ],
+    [
+      4,
+      "JavaScript",
+      191
+    ],
+    [
+      4,
+      "Python",
+      194
+    ],
+    [
+      3,
+      "Committing Our Changes",
+      196
+    ],
+    [
+      3,
+      "Where We Are",
+      196
+    ],
+    [
+      2,
+      "Chapter 13. Continuous Integration",
+      199
+    ],
+    [
+      3,
+      "Core Concepts",
+      200
+    ],
+    [
+      4,
+      "Version Control",
+      202
+    ],
+    [
+      4,
+      "Build Server and Agent",
+      203
+    ],
+    [
+      4,
+      "Artifact Repository",
+      203
+    ],
+    [
+      4,
+      "Deployment Environment",
+      204
+    ],
+    [
+      3,
+      "Putting It All Together",
+      205
+    ],
+    [
+      4,
+      "Create Your GitHub Account",
+      205
+    ],
+    [
+      4,
+      "Verify Your GitHub Account",
+      206
+    ],
+    [
+      4,
+      "Push Code Repository to GitHub",
+      206
+    ],
+    [
+      4,
+      "Prepare for CI Build Scripts",
+      210
+    ],
+    [
+      4,
+      "Go",
+      214
+    ],
+    [
+      4,
+      "JavaScript",
+      215
+    ],
+    [
+      4,
+      "Python",
+      216
+    ],
+    [
+      3,
+      "Committing Our Changes",
+      217
+    ],
+    [
+      3,
+      "Where We Are",
+      223
+    ],
+    [
+      2,
+      "Chapter 14. Retrospective",
+      225
+    ],
+    [
+      3,
+      "Profile",
+      226
+    ],
+    [
+      4,
+      "Cyclomatic Complexity",
+      227
+    ],
+    [
+      4,
+      "Coupling",
+      227
+    ],
+    [
+      4,
+      "Succinctness",
+      228
+    ],
+    [
+      3,
+      "Purpose",
+      230
+    ],
+    [
+      4,
+      "Cohesion",
+      230
+    ],
+    [
+      4,
+      "Completeness",
+      230
+    ],
+    [
+      3,
+      "Process",
+      231
+    ],
+    [
+      3,
+      "Putting It All Together",
+      232
+    ],
+    [
+      4,
+      "Go",
+      232
+    ],
+    [
+      4,
+      "JavaScript",
+      234
+    ],
+    [
+      4,
+      "Python",
+      240
+    ],
+    [
+      3,
+      "Isn’t TDD Dead?",
+      245
+    ],
+    [
+      3,
+      "Where We Are",
+      247
+    ],
+    [
+      1,
+      "Appendix A. Development Environment Setup",
+      249
+    ],
+    [
+      2,
+      "Online REPLs",
+      249
+    ],
+    [
+      3,
+      "Repl.it",
+      251
+    ],
+    [
+      3,
+      "LeetCode",
+      252
+    ],
+    [
+      3,
+      "CoderPad",
+      253
+    ],
+    [
+      3,
+      "The Go Playground",
+      254
+    ],
+    [
+      3,
+      "The Comprehensive List of Online REPLs",
+      255
+    ],
+    [
+      2,
+      "Integrated Development Environments (IDEs)",
+      256
+    ],
+    [
+      3,
+      "Visual Studio Code",
+      256
+    ],
+    [
+      3,
+      "IntelliJ IDEA",
+      256
+    ],
+    [
+      3,
+      "Eclipse",
+      257
+    ],
+    [
+      2,
+      "Installing Language Tools",
+      257
+    ],
+    [
+      3,
+      "Go",
+      257
+    ],
+    [
+      3,
+      "JavaScript / ES6",
+      257
+    ],
+    [
+      3,
+      "Python",
+      258
+    ],
+    [
+      1,
+      "Appendix B. A Brief History of the Three Languages",
+      259
+    ],
+    [
+      2,
+      "Go",
+      259
+    ],
+    [
+      2,
+      "JavaScript",
+      260
+    ],
+    [
+      3,
+      "The assert Module",
+      262
+    ],
+    [
+      3,
+      "The Module Mechanism",
+      263
+    ],
+    [
+      2,
+      "Python",
+      264
+    ],
+    [
+      1,
+      "Appendix C. Acknowledgments",
+      267
+    ],
+    [
+      1,
+      "Index",
+      269
+    ],
+    [
+      1,
+      "About the Author",
+      279
+    ],
+    [
+      1,
+      "Colophon",
+      279
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "ch00",
+      "title": "Introduction and Setup",
+      "page": 33,
+      "author_description_page": 33,
+      "author_description": "Before we start our journey into the demanding and rewarding world of test-driven development, we need to ensure we have a working development environment. This chapter is all about preparing and setting things up."
+    },
+    {
+      "id": "ch01",
+      "title": "The Money Problem",
+      "page": 43,
+      "author_description_page": 43,
+      "author_description": "In this chapter, we’ll learn the three phases that support test-driven development. We’ll then write our first code feature using test-driven development."
+    },
+    {
+      "id": "ch02",
+      "title": "Multicurrency Money",
+      "page": 61,
+      "author_description_page": 61,
+      "author_description": "In this chapter, we’ll introduce additional currencies and the ability to multiply and divide money in any currency."
+    },
+    {
+      "id": "ch03",
+      "title": "Portfolio",
+      "page": 75,
+      "author_description_page": 75,
+      "author_description": "In this chapter, we’ll deal with the mixed-mode addition of currencies."
+    },
+    {
+      "id": "ch04",
+      "title": "Separation of Concerns",
+      "page": 87,
+      "author_description_page": 87,
+      "author_description": "Before we get to the next feature, we’ll spend some time refactoring our code. That’s the subject of this and the next three chapters."
+    },
+    {
+      "id": "ch05",
+      "title": "Packages and Modules in Go",
+      "page": 95,
+      "author_description_page": 95,
+      "author_description": "In this chapter, we’ll do a few things that clean up our Go code. We’ll look at the Go module we created back in Chapter 0 and see its purpose in separating code. Then we’ll do the work to separate our test code from our production code using packages."
+    },
+    {
+      "id": "ch06",
+      "title": "Modules in JavaScript",
+      "page": 105,
+      "author_description_page": 105,
+      "author_description": "In this chapter, we’ll take several actions that clean up and improve our JavaScript code. We’ll separate our test code from our production code using JavaScript modules. There are several ways to write modules in JavaScript—we’ll look at four different styles and their applicability to our code."
+    },
+    {
+      "id": "ch07",
+      "title": "Modules in Python",
+      "page": 121,
+      "author_description_page": 121,
+      "author_description": "In this chapter, we’ll do a few things to improve the organization of our Python code. We’ll separate our test code from our production code using modules. We’ll see how the scoping and import rules in Python help us ensure the dependencies in our code are correct."
+    },
+    {
+      "id": "ch08",
+      "title": "Evaluating a Portfolio",
+      "page": 127,
+      "author_description_page": 127,
+      "author_description": "We’ve dallied around the question of how to convert the several Money entities in a Portfolio into a single currency. Let’s dally no longer!"
+    },
+    {
+      "id": "ch09",
+      "title": "Currencies, Currencies, Everywhere",
+      "page": 137,
+      "author_description_page": 137,
+      "author_description": "In this chapter, we’ll introduce—at long last—the conversion of money from one currency into another using currency-specific exchange rates."
+    },
+    {
+      "id": "ch10",
+      "title": "Error Handling",
+      "page": 147,
+      "author_description_page": 147,
+      "author_description": "The way our code currently handles missing exchange rates is buggy. Let’s address this shortcoming. Table 10-1 shows our wish list for handling errors due to missing exchange rates."
+    },
+    {
+      "id": "ch11",
+      "title": "Banking on Redesign",
+      "page": 161,
+      "author_description_page": 161,
+      "author_description": "Our software program has grown along with our needs. It is worth improving our design and looking for a better abstraction than the shoved-in way conversion between currencies is currently implemented."
+    },
+    {
+      "id": "ch12",
+      "title": "Test Order",
+      "page": 187,
+      "author_description_page": 187,
+      "author_description": "In other words, what could a new test possibly drive, if the development has already been done?"
+    },
+    {
+      "id": "ch13",
+      "title": "Continuous Integration",
+      "page": 199
+    },
+    {
+      "id": "ch14",
+      "title": "Retrospective",
+      "page": 225
+    }
+  ],
+  "extra_sections": [
+    [
+      "front-matter-source",
+      "Cover, contents, foreword and preface",
+      1
+    ],
+    [
+      "part-i-source",
+      "Part I. Getting Started",
+      41
+    ],
+    [
+      "part-ii-source",
+      "Part II. Modularization",
+      85
+    ],
+    [
+      "part-iii-source",
+      "Part III. Features and Redesign",
+      125
+    ],
+    [
+      "part-iv-source",
+      "Part IV. Finishing Up",
+      185
+    ],
+    [
+      "appendix-a-source",
+      "Appendix A. Development Environment Setup",
+      249
+    ],
+    [
+      "appendix-b-source",
+      "Appendix B. A Brief History of the Three Languages",
+      259
+    ],
+    [
+      "appendix-c-source",
+      "Appendix C. Acknowledgments",
+      267
+    ],
+    [
+      "back-matter-source",
+      "Index, About the Author and Colophon",
+      269
+    ]
+  ]
+}

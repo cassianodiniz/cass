@@ -1,0 +1,88 @@
+{
+  "ranges": [
+    {
+      "chapter": "front-matter-source",
+      "title": "Front matter",
+      "start_page": 1,
+      "end_page": 21
+    },
+    {
+      "chapter": "ch01",
+      "title": "From LLMs to Agents: The Foundational Blueprint",
+      "start_page": 22,
+      "end_page": 55
+    },
+    {
+      "chapter": "ch02",
+      "title": "Architectures and Patterns: Planning, Reactivity, and Multi-Agent Systems",
+      "start_page": 56,
+      "end_page": 100
+    },
+    {
+      "chapter": "ch03",
+      "title": "Advanced Planning, Reasoning, and Scalable Execution in Agents",
+      "start_page": 101,
+      "end_page": 146
+    },
+    {
+      "chapter": "ch04",
+      "title": "Models Behind the Agents: Capabilities and Optimization",
+      "start_page": 147,
+      "end_page": 184
+    },
+    {
+      "chapter": "ch05",
+      "title": "From Prototypes to Production: Contracts, Tools, and Reliable Execution",
+      "start_page": 185,
+      "end_page": 219
+    },
+    {
+      "chapter": "ch06",
+      "title": "Secure Execution and Tool Governance",
+      "start_page": 220,
+      "end_page": 253
+    },
+    {
+      "chapter": "ch07",
+      "title": "Deploying Agents in Real Products",
+      "start_page": 254,
+      "end_page": 302
+    },
+    {
+      "chapter": "ch08",
+      "title": "Foundational Evaluation and Operational Observation of Agentic Systems",
+      "start_page": 303,
+      "end_page": 339
+    },
+    {
+      "chapter": "ch09",
+      "title": "Customized and Advanced Evaluation of Agentic Systems",
+      "start_page": 340,
+      "end_page": 374
+    },
+    {
+      "chapter": "ch10",
+      "title": "Agent Memory: How Persistence Turns Agents into Evolving Systems",
+      "start_page": 375,
+      "end_page": 420
+    },
+    {
+      "chapter": "ch11",
+      "title": "From Compute to Cost: Designing Efficient Agentic Systems",
+      "start_page": 421,
+      "end_page": 456
+    },
+    {
+      "chapter": "ch12",
+      "title": "Threat Modeling for AI Agents",
+      "start_page": 457,
+      "end_page": 496
+    },
+    {
+      "chapter": "end-matter-source",
+      "title": "Index and about the author",
+      "start_page": 497,
+      "end_page": 602
+    }
+  ]
+}

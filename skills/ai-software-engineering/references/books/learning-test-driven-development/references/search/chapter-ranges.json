@@ -1,0 +1,148 @@
+{
+  "ranges": [
+    {
+      "chapter": "front-matter-source",
+      "title": "Cover, contents, foreword and preface",
+      "start_page": 1,
+      "end_page": 32
+    },
+    {
+      "chapter": "ch00",
+      "title": "Introduction and Setup",
+      "start_page": 33,
+      "end_page": 40
+    },
+    {
+      "chapter": "part-i-source",
+      "title": "Part I. Getting Started",
+      "start_page": 41,
+      "end_page": 42
+    },
+    {
+      "chapter": "ch01",
+      "title": "The Money Problem",
+      "start_page": 43,
+      "end_page": 60
+    },
+    {
+      "chapter": "ch02",
+      "title": "Multicurrency Money",
+      "start_page": 61,
+      "end_page": 74
+    },
+    {
+      "chapter": "ch03",
+      "title": "Portfolio",
+      "start_page": 75,
+      "end_page": 84
+    },
+    {
+      "chapter": "part-ii-source",
+      "title": "Part II. Modularization",
+      "start_page": 85,
+      "end_page": 86
+    },
+    {
+      "chapter": "ch04",
+      "title": "Separation of Concerns",
+      "start_page": 87,
+      "end_page": 94
+    },
+    {
+      "chapter": "ch05",
+      "title": "Packages and Modules in Go",
+      "start_page": 95,
+      "end_page": 104
+    },
+    {
+      "chapter": "ch06",
+      "title": "Modules in JavaScript",
+      "start_page": 105,
+      "end_page": 120
+    },
+    {
+      "chapter": "ch07",
+      "title": "Modules in Python",
+      "start_page": 121,
+      "end_page": 124
+    },
+    {
+      "chapter": "part-iii-source",
+      "title": "Part III. Features and Redesign",
+      "start_page": 125,
+      "end_page": 126
+    },
+    {
+      "chapter": "ch08",
+      "title": "Evaluating a Portfolio",
+      "start_page": 127,
+      "end_page": 136
+    },
+    {
+      "chapter": "ch09",
+      "title": "Currencies, Currencies, Everywhere",
+      "start_page": 137,
+      "end_page": 146
+    },
+    {
+      "chapter": "ch10",
+      "title": "Error Handling",
+      "start_page": 147,
+      "end_page": 160
+    },
+    {
+      "chapter": "ch11",
+      "title": "Banking on Redesign",
+      "start_page": 161,
+      "end_page": 184
+    },
+    {
+      "chapter": "part-iv-source",
+      "title": "Part IV. Finishing Up",
+      "start_page": 185,
+      "end_page": 186
+    },
+    {
+      "chapter": "ch12",
+      "title": "Test Order",
+      "start_page": 187,
+      "end_page": 198
+    },
+    {
+      "chapter": "ch13",
+      "title": "Continuous Integration",
+      "start_page": 199,
+      "end_page": 224
+    },
+    {
+      "chapter": "ch14",
+      "title": "Retrospective",
+      "start_page": 225,
+      "end_page": 248
+    },
+    {
+      "chapter": "appendix-a-source",
+      "title": "Appendix A. Development Environment Setup",
+      "start_page": 249,
+      "end_page": 258
+    },
+    {
+      "chapter": "appendix-b-source",
+      "title": "Appendix B. A Brief History of the Three Languages",
+      "start_page": 259,
+      "end_page": 266
+    },
+    {
+      "chapter": "appendix-c-source",
+      "title": "Appendix C. Acknowledgments",
+      "start_page": 267,
+      "end_page": 268
+    },
+    {
+      "chapter": "back-matter-source",
+      "title": "Index, About the Author and Colophon",
+      "start_page": 269,
+      "end_page": 280
+    }
+  ]
+}

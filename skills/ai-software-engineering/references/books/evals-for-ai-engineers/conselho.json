@@ -1,0 +1,33 @@
+{
+  "skill": "evals-for-ai-engineers",
+  "fonte": {
+    "tipo": "livro",
+    "titulo": "Evals for AI Engineers",
+    "autor": "Shreya Shankar and Hamel Husain",
+    "referencia": "references/INDEX.md"
+  },
+  "dominio": [
+    "engenharia-de-ia",
+    "avaliacao",
+    "rag",
+    "agentes"
+  ],
+  "intended_use": [
+    "Diagnosticar modos de falha com traces e rubricas",
+    "Calibrar métricas e LLM-as-judge",
+    "Avaliar retrieval, conversas e ferramentas",
+    "Controlar regressões e melhorar aplicações em produção"
+  ],
+  "out_of_scope_uses": [
+    "Estado atual de APIs e ferramentas citadas no livro"
+  ],
+  "verificavel": true,
+  "provenance": {
+    "papel": "avaliação de aplicações com LLMs e agentes, análise de erros, calibragem de avaliadores, RAG, ferramentas, avaliação contínua e monitoramento",
+    "edicao": "1ª edição em inglês, outubro de 2026. 387 páginas físicas."
+  },
+  "limitations": [
+    "A Tabela 3-2 na p. 90 está cortada à direita no PDF original. Quatro colunas completas e os valores visíveis da quinta foram preservados. Seu cabeçalho visível termina em “Wro”.",
+    "A coluna “Best for” da Tabela 12-1 está parcialmente cortada no PDF inglês nas pp. 313–314. As outras três colunas foram mantidas completas, com as imagens originais para conferência."
+  ]
+}
