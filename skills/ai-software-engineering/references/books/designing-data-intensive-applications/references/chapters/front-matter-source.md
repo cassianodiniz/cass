@@ -8,7 +8,7 @@
 
 Original O'Reilly cover with the title, subtitle, Martin Kleppmann's name and a wild boar engraving.
 
-[Original PDF p. 1 — asset-p0001-01](../figures/asset-p0001-01.png)
+[Original PDF p. 1 — asset-p0001-01 no Drive](https://drive.google.com/file/d/1Inba587voCI3uDw1lVJPBNGgXBeLXIVQ/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0001-01.png`
 
 <!-- PDF_PAGE: 2 -->
 

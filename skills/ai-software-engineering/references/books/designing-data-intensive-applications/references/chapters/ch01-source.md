@@ -16,7 +16,7 @@ The Internet was done so well that most people think of it as a natural resource
 
 Illustrated chapter compass separates reliability, scalability and maintainability, with examples of each design concern.
 
-[Original PDF p. 18 — asset-p0018-01](../figures/asset-p0018-01.png)
+[Original PDF p. 18 — asset-p0018-01 no Drive](https://drive.google.com/file/d/1LqdFJ-ZzcGLwY7PmP5dBQewYlV_Yg3Um/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0018-01.png`
 
 <!-- PDF_PAGE: 19 -->
 
@@ -75,7 +75,7 @@ performance to clients, even when parts of your system are degraded? How
 
 A client-facing application uses an in-memory cache, primary database, full-text index and message queue; captured database changes update derived systems.
 
-[Original PDF p. 21 — asset-p0021-01](../figures/asset-p0021-01.png)
+[Original PDF p. 21 — asset-p0021-01 no Drive](https://drive.google.com/file/d/1MXEVeuheQYyHYmRHjIyRkfukBe5yVTSK/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0021-01.png`
 
 <!-- PDF_PAGE: 22 -->
 
@@ -368,7 +368,7 @@ Relational home-timeline illustration joins follower relationships to tweets and
 
 Twitter fan-out model contrasts one user's write with precomputation of follower timelines and subsequent timeline reads.
 
-[Original PDF p. 30 — asset-p0030-01](../figures/asset-p0030-01.png) · [Original PDF p. 30 — asset-p0030-02](../figures/asset-p0030-02.png)
+[Original PDF p. 30 — asset-p0030-01 no Drive](https://drive.google.com/file/d/1gUiz61Zt0Zg2ti5QERh3PJTfSoyZlDyS/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0030-01.png` · [Original PDF p. 30 — asset-p0030-02 no Drive](https://drive.google.com/file/d/1VMEPYNmBsqnWEQQL9zq5DzZfsdMHdG9i/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0030-02.png`
 
 <!-- PDF_PAGE: 31 -->
 
@@ -464,7 +464,7 @@ slower than the median is much greater than 50%.
 
 Response-time sequence compares mean, p50, p95 and p99 with variation between requests.
 
-[Original PDF p. 33 — asset-p0033-01](../figures/asset-p0033-01.png)
+[Original PDF p. 33 — asset-p0033-01 no Drive](https://drive.google.com/file/d/1ixbrHRtUTW58kipfGk-jJLQnQxGB_x8y/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0033-01.png`
 
 <!-- PDF_PAGE: 34 -->
 
@@ -522,7 +522,7 @@ computing resources when they detect a load increase, whereas other
 
 A web request waits for seven backends; a 487 ms response dominates latency despite much shorter responses from the others.
 
-[Original PDF p. 37 — asset-p0037-01](../figures/asset-p0037-01.png)
+[Original PDF p. 37 — asset-p0037-01 no Drive](https://drive.google.com/file/d/1FXlqoQrQqJO_DLTnnOcI7EQbcVQe5I4p/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0037-01.png`
 
 <!-- PDF_PAGE: 38 -->
 

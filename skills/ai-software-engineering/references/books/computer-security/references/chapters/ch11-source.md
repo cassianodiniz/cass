@@ -96,7 +96,7 @@ CWE TOP 25 Most Dangerous Software Errors (2022)
 
                                  Page 600 of 1641
 
-[Original PDF p. 600 — check-p0600](../figures/check-p0600.png)
+[Original PDF p. 600 — check-p0600 no Drive](https://drive.google.com/file/d/1p3mlnuHIwIGXKEQs7kc29h-Hs2DPqge2/view?usp=drivesdk) `Imagens/computer-security/check-p0600.png`
 
 <!-- PDF_PAGE: 601 -->
 
@@ -190,7 +190,7 @@ programming means that the programmer must carefully check any assumptions
 
 The program model separates input, processing, output, other programs, file system, DBMS, and network interactions.
 
-[Original PDF p. 604 — asset-p0604-01](../figures/asset-p0604-01.png) · [Original PDF p. 604 — check-p0604](../figures/check-p0604.png)
+[Original PDF p. 604 — asset-p0604-01 no Drive](https://drive.google.com/file/d/1YW5lNyBTWn3gf4XpfdMUlD03CxjqHhtV/view?usp=drivesdk) `Imagens/computer-security/asset-p0604-01.png` · [Original PDF p. 604 — check-p0604 no Drive](https://drive.google.com/file/d/1ix-oCuj5_r6moGL6a4b1BYjtEEYtMl3s/view?usp=drivesdk) `Imagens/computer-security/check-p0604.png`
 
 <!-- PDF_PAGE: 605 -->
 
@@ -241,7 +241,7 @@ analysis, as part of the design process. We will discuss this area more generall
 
                                  Page 605 of 1641
 
-[Original PDF p. 605 — check-p0605](../figures/check-p0605.png)
+[Original PDF p. 605 — check-p0605 no Drive](https://drive.google.com/file/d/1ftPH8_QkEGcOsE-iYRXP6MV62sBWruSR/view?usp=drivesdk) `Imagens/computer-security/check-p0605.png`
 
 <!-- PDF_PAGE: 606 -->
 
@@ -273,7 +273,7 @@ concerns.
 
                                  Page 606 of 1641
 
-[Original PDF p. 606 — check-p0606](../figures/check-p0606.png)
+[Original PDF p. 606 — check-p0606 no Drive](https://drive.google.com/file/d/1goojtzGOlR1Ex_eVa2yhtsngaNsZeins/view?usp=drivesdk) `Imagens/computer-security/check-p0606.png`
 
 <!-- PDF_PAGE: 607 -->
 
@@ -433,7 +433,7 @@ computer and data communications applications. However, it is unable to
 
                                  Page 618 of 1641
 
-[Original PDF p. 618 — check-p0618](../figures/check-p0618.png)
+[Original PDF p. 618 — check-p0618 no Drive](https://drive.google.com/file/d/14DXcc3I8901iRs7AMla1bk39n_ItxGbE/view?usp=drivesdk) `Imagens/computer-security/check-p0618.png`
 
 <!-- PDF_PAGE: 619 -->
 
@@ -485,7 +485,7 @@ a large number of input and output fields that require checking. [SAFE18] and
 
                                  Page 619 of 1641
 
-[Original PDF p. 619 — check-p0619](../figures/check-p0619.png)
+[Original PDF p. 619 — check-p0619 no Drive](https://drive.google.com/file/d/1wpRyh2zf47NQE0354pPXFZjc2iHGX4eO/view?usp=drivesdk) `Imagens/computer-security/check-p0619.png`
 
 <!-- PDF_PAGE: 620 -->
 
@@ -522,7 +522,7 @@ consistent with these assumptions.
 
                                 Page 620 of 1641
 
-[Original PDF p. 620 — check-p0620](../figures/check-p0620.png)
+[Original PDF p. 620 — check-p0620 no Drive](https://drive.google.com/file/d/1Sosh9JFmypj70Aj7OnQgQAESUHF4K3ax/view?usp=drivesdk) `Imagens/computer-security/check-p0620.png`
 
 <!-- PDF_PAGE: 621 -->
 
@@ -602,7 +602,7 @@ guesses correctly, then the server responds to any requests using the access
 rights and permissions of the authorized user. There is an additional complexity
                                  Page 624 of 1641
 
-[Original PDF p. 624 — check-p0624](../figures/check-p0624.png)
+[Original PDF p. 624 — check-p0624 no Drive](https://drive.google.com/file/d/1vTOHOIdNRq_IpVRNDgmtCrxViBvOL9AA/view?usp=drivesdk) `Imagens/computer-security/check-p0624.png`
 
 <!-- PDF_PAGE: 625 -->
 
@@ -653,7 +653,7 @@ sourced code, such as in applets [DEFW96]. These implementations permitted
 
                                  Page 625 of 1641
 
-[Original PDF p. 625 — check-p0625](../figures/check-p0625.png)
+[Original PDF p. 625 — check-p0625 no Drive](https://drive.google.com/file/d/1Xq0Cwv2yrewUepg6VpOilgt_ILmyuu2s/view?usp=drivesdk) `Imagens/computer-security/check-p0625.png`
 
 <!-- PDF_PAGE: 626 -->
 
@@ -683,7 +683,7 @@ distributed and used.
 
                                  Page 626 of 1641
 
-[Original PDF p. 626 — check-p0626](../figures/check-p0626.png)
+[Original PDF p. 626 — check-p0626 no Drive](https://drive.google.com/file/d/19SRBDajojvwgE0MfB5xoYLpctxsFRSET/view?usp=drivesdk) `Imagens/computer-security/check-p0626.png`
 
 <!-- PDF_PAGE: 627 -->
 
@@ -790,7 +790,7 @@ redefine the PATH variable to include a directory they control, which contains a
 
                                   Page 632 of 1641
 
-[Original PDF p. 632 — check-p0632](../figures/check-p0632.png)
+[Original PDF p. 632 — check-p0632 no Drive](https://drive.google.com/file/d/1U8zTuBNW5jRdxEb43xjIP1fHls2OhgLn/view?usp=drivesdk) `Imagens/computer-security/check-p0632.png`
 
 <!-- PDF_PAGE: 633 -->
 
@@ -943,7 +943,7 @@ lock is quite clear because the lockfile is seen in a directory listing. It also
 
                                   Page 643 of 1641
 
-[Original PDF p. 643 — check-p0643](../figures/check-p0643.png)
+[Original PDF p. 643 — check-p0643 no Drive](https://drive.google.com/file/d/1C88Tdt6DxqiBR_XmqeHqxo2_1H8b5xT8/view?usp=drivesdk) `Imagens/computer-security/check-p0643.png`
 
 <!-- PDF_PAGE: 644 -->
 
@@ -1033,7 +1033,7 @@ victim’s terminal if the victim permitted this. The displayed text was some
 
                                   Page 648 of 1641
 
-[Original PDF p. 648 — check-p0648](../figures/check-p0648.png)
+[Original PDF p. 648 — check-p0648 no Drive](https://drive.google.com/file/d/1bIPsuFzVDmbYJJA2RFDPF7DZOv2w_Zgq/view?usp=drivesdk) `Imagens/computer-security/check-p0648.png`
 
 <!-- PDF_PAGE: 649 -->
 
@@ -1085,7 +1085,7 @@ associated with the site. The issue here is that not all data were generated by,
 
                                   Page 649 of 1641
 
-[Original PDF p. 649 — check-p0649](../figures/check-p0649.png)
+[Original PDF p. 649 — check-p0649 no Drive](https://drive.google.com/file/d/1ZpLXNikchyx-ZEj3UlWYriEzGsE8BCRH/view?usp=drivesdk) `Imagens/computer-security/check-p0649.png`
 
 <!-- PDF_PAGE: 650 -->
 
@@ -1132,7 +1132,7 @@ suffered adverse publicity.
 
                                  Page 650 of 1641
 
-[Original PDF p. 650 — check-p0650](../figures/check-p0650.png)
+[Original PDF p. 650 — check-p0650 no Drive](https://drive.google.com/file/d/1PVOeMURVTzPfrpbfu0csz9QQ9wkjQX8B/view?usp=drivesdk) `Imagens/computer-security/check-p0650.png`
 
 <!-- PDF_PAGE: 651 -->
 
@@ -1167,7 +1167,7 @@ XSS reflection
 
                            Page 651 of 1641
 
-[Original PDF p. 651 — check-p0651](../figures/check-p0651.png)
+[Original PDF p. 651 — check-p0651 no Drive](https://drive.google.com/file/d/1GRyjyR3s1bxXC0tSGiT1QTe4RH3m5PHG/view?usp=drivesdk) `Imagens/computer-security/check-p0651.png`
 
 <!-- PDF_PAGE: 652 -->
 

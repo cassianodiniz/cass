@@ -78,7 +78,7 @@ Figure A-2 shows a Repl.it window with the JavaScript code we wrote in Chapter 1
 
 Go example in Repl.it: run the multiplication test and see the passing TestMultiplication result.
 
-[Original PDF p. 251 — asset-51-p0251](../figures/asset-51-p0251.png)
+[Original PDF p. 251 — asset-51-p0251 no Drive](https://drive.google.com/file/d/1R-64hYCDu0yn--eGEeY8BHRHT-Lv2-IL/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-51-p0251.png`
 
 <!-- PDF_PAGE: 252 -->
 
@@ -106,7 +106,7 @@ JavaScript example in Repl.it: the strict-equality assertion fails when the actu
 
 Python example in Repl.it: the multiplication unit test runs and passes.
 
-[Original PDF p. 252 — asset-52-p0252](../figures/asset-52-p0252.png) · [Original PDF p. 252 — asset-53-p0252](../figures/asset-53-p0252.png)
+[Original PDF p. 252 — asset-52-p0252 no Drive](https://drive.google.com/file/d/1UkuRvTEGvukCckWs4Xd-rURrq-Zr_MRf/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-52-p0252.png` · [Original PDF p. 252 — asset-53-p0252 no Drive](https://drive.google.com/file/d/1BN4nIK3gw3c1qVSGdSLD5w12-f7nnfky/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-53-p0252.png`
 
 <!-- PDF_PAGE: 253 -->
 
@@ -134,7 +134,7 @@ Figure A-5 shows CoderPad with the JavaScript code from Chapter 1. Again, the co
 
 JavaScript example in LeetCode: the strict-equality test shows a runtime assertion error.
 
-[Original PDF p. 253 — asset-54-p0253](../figures/asset-54-p0253.png)
+[Original PDF p. 253 — asset-54-p0253 no Drive](https://drive.google.com/file/d/19iqUHRyszsoEIV8L_44V9K1LNxuwJcV2/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-54-p0253.png`
 
 <!-- PDF_PAGE: 254 -->
 
@@ -164,7 +164,7 @@ JavaScript example in CoderPad: a strict-equality assertion fails when actual an
 
 Python example in CoderPad: a multiplication unit test runs and passes.
 
-[Original PDF p. 254 — asset-55-p0254](../figures/asset-55-p0254.png) · [Original PDF p. 254 — asset-56-p0254](../figures/asset-56-p0254.png)
+[Original PDF p. 254 — asset-55-p0254 no Drive](https://drive.google.com/file/d/1XT_637jR-PDz1miPd_L6DcX9yYoPmydz/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-55-p0254.png` · [Original PDF p. 254 — asset-56-p0254 no Drive](https://drive.google.com/file/d/137fjSAdx0j8OF3t8OJldQczfFlEubWA8/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-56-p0254.png`
 
 <!-- PDF_PAGE: 255 -->
 
@@ -186,7 +186,7 @@ Joël Franusic maintains a list of online REPLs. I haven't tried all of them-the
 
 Go Playground runs the USD multiplication, EUR multiplication, and KRW division tests from Chapter 2 and reports all tests passed.
 
-[Original PDF p. 255 — asset-57-p0255](../figures/asset-57-p0255.png)
+[Original PDF p. 255 — asset-57-p0255 no Drive](https://drive.google.com/file/d/1u3YoqW1_TLliIJ3SdgO3qfaNS7bFgJWX/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-57-p0255.png`
 
 <!-- PDF_PAGE: 256 -->
 

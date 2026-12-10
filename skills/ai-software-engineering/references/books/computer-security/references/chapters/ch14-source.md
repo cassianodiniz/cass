@@ -84,7 +84,7 @@ Table 14.1 ISO/IEC 27000 Series of Standards on IT Security Techniques
 
                                 Page 788 of 1641
 
-[Original PDF p. 788 — check-p0788](../figures/check-p0788.png)
+[Original PDF p. 788 — check-p0788 no Drive](https://drive.google.com/file/d/1qXDWydiXgrbawJ2A6RMlFFwo_pxlQ4EX/view?usp=drivesdk) `Imagens/computer-security/check-p0788.png`
 
 <!-- PDF_PAGE: 789 -->
 
@@ -135,7 +135,7 @@ Figure 14.1 Overview of IT Security Management
 
 IT security management connects policy, organizational context, risk analysis, implementation, and follow-up.
 
-[Original PDF p. 791 — asset-p0791-01](../figures/asset-p0791-01.png) · [Original PDF p. 791 — check-p0791](../figures/check-p0791.png)
+[Original PDF p. 791 — asset-p0791-01 no Drive](https://drive.google.com/file/d/19aQJJhhg4JGNnDLGp9mgrS5gYrO4-t8q/view?usp=drivesdk) `Imagens/computer-security/asset-p0791-01.png` · [Original PDF p. 791 — check-p0791 no Drive](https://drive.google.com/file/d/1AxQRyncQMD02c4QidfOvasjWDRCsjm8J/view?usp=drivesdk) `Imagens/computer-security/check-p0791.png`
 
 <!-- PDF_PAGE: 792 -->
 
@@ -153,7 +153,7 @@ Figure 14.2 The Plan-Do-Check-Act Process Model
 
 The Plan–Do–Check–Act cycle shows ongoing information-security improvement and feedback.
 
-[Original PDF p. 792 — asset-p0792-01](../figures/asset-p0792-01.png) · [Original PDF p. 792 — check-p0792](../figures/check-p0792.png)
+[Original PDF p. 792 — asset-p0792-01 no Drive](https://drive.google.com/file/d/1TQiVFWU7yAKAJ8fSIU5lprLiZHkm5Ddf/view?usp=drivesdk) `Imagens/computer-security/asset-p0792-01.png` · [Original PDF p. 792 — check-p0792 no Drive](https://drive.google.com/file/d/1Ebrpo-ijhn6YmQEHdPKWbgpHzg4NX9jq/view?usp=drivesdk) `Imagens/computer-security/check-p0792.png`
 
 <!-- PDF_PAGE: 793 -->
 
@@ -202,7 +202,7 @@ organization, and the importance of the IT systems to the organization. The
 
                                  Page 793 of 1641
 
-[Original PDF p. 793 — check-p0793](../figures/check-p0793.png)
+[Original PDF p. 793 — check-p0793 no Drive](https://drive.google.com/file/d/1naON-9XDMBe2D5cS4Ze6ncjJT6hgF1XA/view?usp=drivesdk) `Imagens/computer-security/check-p0793.png`
 
 <!-- PDF_PAGE: 794 -->
 
@@ -254,7 +254,7 @@ policy was expected to follow many of the steps we now detail as part of the IT
 
                                   Page 794 of 1641
 
-[Original PDF p. 794 — check-p0794](../figures/check-p0794.png)
+[Original PDF p. 794 — check-p0794 no Drive](https://drive.google.com/file/d/1Rkdq_HEt3btS2vmPa6ILlR_19MTARXag/view?usp=drivesdk) `Imagens/computer-security/check-p0794.png`
 
 <!-- PDF_PAGE: 795 -->
 
@@ -292,7 +292,7 @@ plans, and assist with the investigation of incidents involving their systems.
 
                                 Page 796 of 1641
 
-[Original PDF p. 796 — check-p0796](../figures/check-p0796.png)
+[Original PDF p. 796 — check-p0796 no Drive](https://drive.google.com/file/d/1IUgy-xVEtwJ9wg_Sultc3h2u9O0NgkNY/view?usp=drivesdk) `Imagens/computer-security/check-p0796.png`
 
 <!-- PDF_PAGE: 797 -->
 
@@ -342,7 +342,7 @@ organization and from an initial high-level risk analysis that considers how
 
                                  Page 797 of 1641
 
-[Original PDF p. 797 — check-p0797](../figures/check-p0797.png)
+[Original PDF p. 797 — check-p0797 no Drive](https://drive.google.com/file/d/1RhgNCCKEdlpk1lNUCJmrwiidr_IGDl6z/view?usp=drivesdk) `Imagens/computer-security/check-p0797.png`
 
 <!-- PDF_PAGE: 798 -->
 
@@ -358,7 +358,7 @@ organization’s IT security objectives, strategies, and policies.
 
                                  Page 798 of 1641
 
-[Original PDF p. 798 — check-p0798](../figures/check-p0798.png)
+[Original PDF p. 798 — check-p0798 no Drive](https://drive.google.com/file/d/1qPeP_V7K7VoE15npXJPJSEh3BI3xpFzM/view?usp=drivesdk) `Imagens/computer-security/check-p0798.png`
 
 <!-- PDF_PAGE: 799 -->
 
@@ -428,7 +428,7 @@ Figure 14.3 Risk Assessment Process
 
 The NIST model prepares the assessment, identifies sources and weaknesses, determines likelihood and impact, communicates results, and maintains the assessment.
 
-[Original PDF p. 803 — asset-p0803-01](../figures/asset-p0803-01.png) · [Original PDF p. 803 — check-p0803](../figures/check-p0803.png)
+[Original PDF p. 803 — asset-p0803-01 no Drive](https://drive.google.com/file/d/1MzYAbPAjm86QbHQdvb4k9qVkE_3M0hwB/view?usp=drivesdk) `Imagens/computer-security/asset-p0803-01.png` · [Original PDF p. 803 — check-p0803 no Drive](https://drive.google.com/file/d/1wRWLpfQLadvYBs_75sIjf-7yfu0t08wn/view?usp=drivesdk) `Imagens/computer-security/check-p0803.png`
 
 <!-- PDF_PAGE: 804 -->
 
@@ -452,7 +452,7 @@ Figure 14.4
 
 The figure places sectors along an illustrative vulnerability scale. Its ordering describes the cited assessment context.
 
-[Original PDF p. 804 — asset-p0804-01](../figures/asset-p0804-01.png) · [Original PDF p. 804 — check-p0804](../figures/check-p0804.png)
+[Original PDF p. 804 — asset-p0804-01 no Drive](https://drive.google.com/file/d/1zU23P0dVCfz5qVSIot5cJQ9204hOcDgw/view?usp=drivesdk) `Imagens/computer-security/asset-p0804-01.png` · [Original PDF p. 804 — check-p0804 no Drive](https://drive.google.com/file/d/1fsdtEO5XhXPuwXxJnam3SbPCv3wHO3nt/view?usp=drivesdk) `Imagens/computer-security/check-p0804.png`
 
 <!-- PDF_PAGE: 805 -->
 
@@ -502,7 +502,7 @@ asset is “anything that needs to be protected” because it has value to the
 organization and contributes to the successful attainment of the organization’s
                                   Page 805 of 1641
 
-[Original PDF p. 805 — check-p0805](../figures/check-p0805.png)
+[Original PDF p. 805 — check-p0805 no Drive](https://drive.google.com/file/d/1JK27gRGBPZSxG9yt0xA-T7uMwgDsyK96/view?usp=drivesdk) `Imagens/computer-security/check-p0805.png`
 
 <!-- PDF_PAGE: 806 -->
 
@@ -537,7 +537,7 @@ their use by, and value to, the organization.
 
                                  Page 806 of 1641
 
-[Original PDF p. 806 — check-p0806](../figures/check-p0806.png)
+[Original PDF p. 806 — check-p0806 no Drive](https://drive.google.com/file/d/1FNrhCyI6re9ibHbeRAAqvZhsGumg8RhS/view?usp=drivesdk) `Imagens/computer-security/check-p0806.png`
 
 <!-- PDF_PAGE: 807 -->
 
@@ -586,7 +586,7 @@ deliberate. This is known as the threat source or threat agent. The classic
 
                                    Page 807 of 1641
 
-[Original PDF p. 807 — check-p0807](../figures/check-p0807.png)
+[Original PDF p. 807 — check-p0807 no Drive](https://drive.google.com/file/d/1QOHB0n8OAWpN7gBXPTmb_OkUNl5gEkqg/view?usp=drivesdk) `Imagens/computer-security/check-p0807.png`
 
 <!-- PDF_PAGE: 808 -->
 
@@ -637,7 +637,7 @@ their reason and capabilities for attacking this organization, including their:
 
                                  Page 808 of 1641
 
-[Original PDF p. 808 — check-p0808](../figures/check-p0808.png)
+[Original PDF p. 808 — check-p0808 no Drive](https://drive.google.com/file/d/1nqMr_VOmowO1a2qawaFCwxIWPmcRpnck/view?usp=drivesdk) `Imagens/computer-security/check-p0808.png`
 
 <!-- PDF_PAGE: 809 -->
 
@@ -700,7 +700,7 @@ tables similar to these, there is considerable variation in their detail. 74 The
 
                                  Page 810 of 1641
 
-[Original PDF p. 810 — check-p0810](../figures/check-p0810.png)
+[Original PDF p. 810 — check-p0810 no Drive](https://drive.google.com/file/d/1rHH3JmCq34xz7P0XikcGrhUaA4L2mpZZ/view?usp=drivesdk) `Imagens/computer-security/check-p0810.png`
 
 <!-- PDF_PAGE: 811 -->
 
@@ -749,7 +749,7 @@ a business decision in response to this information.
 
                                   Page 811 of 1641
 
-[Original PDF p. 811 — check-p0811](../figures/check-p0811.png)
+[Original PDF p. 811 — check-p0811 no Drive](https://drive.google.com/file/d/1HPhpUSalGfesgl4X5AaJBKNx_Hhrh7NG/view?usp=drivesdk) `Imagens/computer-security/check-p0811.png`
 
 <!-- PDF_PAGE: 812 -->
 
@@ -796,7 +796,7 @@ Table 14.3 Risk Consequences
 
                                   Page 812 of 1641
 
-[Original PDF p. 812 — check-p0812](../figures/check-p0812.png)
+[Original PDF p. 812 — check-p0812 no Drive](https://drive.google.com/file/d/1nAtG0AfZRMVei5-0ZKWKnq_90dqESWok/view?usp=drivesdk) `Imagens/computer-security/check-p0812.png`
 
 <!-- PDF_PAGE: 813 -->
 
@@ -826,7 +826,7 @@ Once the likelihood and consequence of each specific threat have been identified
 
 Table 14.4 Risk Level Determination and Meaning
 
-[Original PDF p. 814 — check-p0814](../figures/check-p0814.png)
+[Original PDF p. 814 — check-p0814 no Drive](https://drive.google.com/file/d/1Keam0GUaoYl13K8j09KHF2zwc1fc1u1n/view?usp=drivesdk) `Imagens/computer-security/check-p0814.png`
 
 <!-- PDF_PAGE: 815 -->
 
@@ -877,7 +877,7 @@ justification, and supporting evidence used. The aim of this documentation is to
 
                                     Page 815 of 1641
 
-[Original PDF p. 815 — check-p0815](../figures/check-p0815.png)
+[Original PDF p. 815 — check-p0815 no Drive](https://drive.google.com/file/d/17jsPRhYIdb7IKqkhK2StUOaF7pOXdh_G/view?usp=drivesdk) `Imagens/computer-security/check-p0815.png`
 
 <!-- PDF_PAGE: 816 -->
 
@@ -908,7 +908,7 @@ center
 
                                                Page 816 of 1641
 
-[Original PDF p. 816 — check-p0816](../figures/check-p0816.png)
+[Original PDF p. 816 — check-p0816 no Drive](https://drive.google.com/file/d/1UQAz0lk7qSp5pPI7ujP3QyU6fN4_LkFp/view?usp=drivesdk) `Imagens/computer-security/check-p0816.png`
 
 <!-- PDF_PAGE: 817 -->
 
@@ -951,7 +951,7 @@ If either of the last two options is chosen, then possible treatment controls ne
 
 The risk-treatment matrix weighs treatment cost against risk level and includes a region that requires judgment.
 
-[Original PDF p. 819 — asset-p0819-01](../figures/asset-p0819-01.png) · [Original PDF p. 819 — check-p0819](../figures/check-p0819.png)
+[Original PDF p. 819 — asset-p0819-01 no Drive](https://drive.google.com/file/d/1PYaFUGPKTyKKJFetAI4Gj94-HrJhPQZa/view?usp=drivesdk) `Imagens/computer-security/asset-p0819-01.png` · [Original PDF p. 819 — check-p0819 no Drive](https://drive.google.com/file/d/1iZ7u7B0l2zW6l7EcDK-6itamlAbsxdOM/view?usp=drivesdk) `Imagens/computer-security/check-p0819.png`
 
 <!-- PDF_PAGE: 820 -->
 
@@ -1006,7 +1006,7 @@ Table 14.6 Silver Star Mines—Risk Register
 
                                   Page 821 of 1641
 
-[Original PDF p. 821 — check-p0821](../figures/check-p0821.png)
+[Original PDF p. 821 — check-p0821 no Drive](https://drive.google.com/file/d/1RPx4kLffLYD-nFifVfVdwP56JkOD5YH0/view?usp=drivesdk) `Imagens/computer-security/check-p0821.png`
 
 <!-- PDF_PAGE: 822 -->
 
@@ -1071,7 +1071,7 @@ infected internal systems, compromise of the data was possible. With respect to
 internal use, the company had policies on the input and handling of a range of
                                  Page 823 of 1641
 
-[Original PDF p. 823 — check-p0823](../figures/check-p0823.png)
+[Original PDF p. 823 — check-p0823 no Drive](https://drive.google.com/file/d/1EPLt_vz2OiHoM6GO8jne5gdK6ooiATY_/view?usp=drivesdk) `Imagens/computer-security/check-p0823.png`
 
 <!-- PDF_PAGE: 824 -->
 
@@ -1123,7 +1123,7 @@ common applications are of major concern. The heavy use of e-mail by the
 
                                    Page 824 of 1641
 
-[Original PDF p. 824 — check-p0824](../figures/check-p0824.png)
+[Original PDF p. 824 — check-p0824 no Drive](https://drive.google.com/file/d/1IzmHcbjN4clV5JSkLzxIarHF0xE5dOCH/view?usp=drivesdk) `Imagens/computer-security/check-p0824.png`
 
 <!-- PDF_PAGE: 825 -->
 
@@ -1176,7 +1176,7 @@ Hence, the risk is shared with that group.
 
                                   Page 825 of 1641
 
-[Original PDF p. 825 — check-p0825](../figures/check-p0825.png)
+[Original PDF p. 825 — check-p0825 no Drive](https://drive.google.com/file/d/1PmMtWmSCPqSjhDIiCWNecT7jMIPzk-IU/view?usp=drivesdk) `Imagens/computer-security/check-p0825.png`
 
 <!-- PDF_PAGE: 826 -->
 
@@ -1184,7 +1184,7 @@ Hence, the risk is shared with that group.
 
 Page 826 of 1641
 
-[Original PDF p. 826 — check-p0826](../figures/check-p0826.png)
+[Original PDF p. 826 — check-p0826 no Drive](https://drive.google.com/file/d/1emeA6zimiDMJVUijCWqbqAOfFA6y1672/view?usp=drivesdk) `Imagens/computer-security/check-p0826.png`
 
 <!-- PDF_PAGE: 827 -->
 
@@ -1213,7 +1213,7 @@ vulnerability
 
                                  Page 827 of 1641
 
-[Original PDF p. 827 — check-p0827](../figures/check-p0827.png)
+[Original PDF p. 827 — check-p0827 no Drive](https://drive.google.com/file/d/1iuGCfu5WDhut7UAHVn_SDpdJfWaQvC3z/view?usp=drivesdk) `Imagens/computer-security/check-p0827.png`
 
 <!-- PDF_PAGE: 828 -->
 

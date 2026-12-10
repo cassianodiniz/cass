@@ -11,7 +11,8 @@
       ],
       "status": "non_content",
       "resolution_file": "../references/pages/page-0001.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 22,
@@ -22,7 +23,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0022.md"
+      "resolution_file": "../references/pages/page-0022.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 32,
@@ -33,7 +35,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0032.md"
+      "resolution_file": "../references/pages/page-0032.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 33,
@@ -44,7 +47,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0033.md"
+      "resolution_file": "../references/pages/page-0033.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -56,7 +60,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0038.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 39,
@@ -67,7 +72,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer. Retained original heading, tabular labels and visible source values. Added a manually verified transcription or mathematical reading from the English PDF.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0039.md"
+      "resolution_file": "../references/pages/page-0039.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 41,
@@ -78,7 +84,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0041.md"
+      "resolution_file": "../references/pages/page-0041.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -90,7 +97,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0042.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -102,7 +110,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0043.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -114,7 +123,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0044.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 48,
@@ -125,7 +135,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0048.md"
+      "resolution_file": "../references/pages/page-0048.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 49,
@@ -136,7 +147,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0049.md"
+      "resolution_file": "../references/pages/page-0049.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -148,7 +160,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0059.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -160,7 +173,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0060.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -172,7 +186,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0068.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 74,
@@ -183,7 +198,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0074.md"
+      "resolution_file": "../references/pages/page-0074.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 75,
@@ -194,7 +210,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0075.md"
+      "resolution_file": "../references/pages/page-0075.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 80,
@@ -205,7 +222,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0080.md"
+      "resolution_file": "../references/pages/page-0080.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -217,7 +235,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0082.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -229,7 +248,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0084.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -241,7 +261,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0087.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 88,
@@ -252,7 +273,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0088.md"
+      "resolution_file": "../references/pages/page-0088.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -264,7 +286,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0092.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -276,7 +299,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0093.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -288,7 +312,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0098.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -300,7 +325,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0103.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -312,7 +338,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0104.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -324,7 +351,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0112.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -336,7 +364,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0113.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 114,
@@ -347,7 +376,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0114.md"
+      "resolution_file": "../references/pages/page-0114.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -359,7 +389,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0116.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 117,
@@ -370,7 +401,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0117.md"
+      "resolution_file": "../references/pages/page-0117.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -382,7 +414,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0118.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -394,7 +427,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0120.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -406,7 +440,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0121.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -418,7 +453,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0126.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -430,7 +466,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0129.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 130,
@@ -441,7 +478,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0130.md"
+      "resolution_file": "../references/pages/page-0130.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 131,
@@ -452,7 +490,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0131.md"
+      "resolution_file": "../references/pages/page-0131.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -464,7 +503,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0137.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 142,
@@ -475,7 +515,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0142.md"
+      "resolution_file": "../references/pages/page-0142.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 143,
@@ -486,7 +527,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0143.md"
+      "resolution_file": "../references/pages/page-0143.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 144,
@@ -497,7 +539,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0144.md"
+      "resolution_file": "../references/pages/page-0144.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 145,
@@ -508,7 +551,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0145.md"
+      "resolution_file": "../references/pages/page-0145.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 146,
@@ -519,7 +563,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0146.md"
+      "resolution_file": "../references/pages/page-0146.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -531,7 +576,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0147.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -543,7 +589,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0161.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description. Added a manually verified transcription or mathematical reading from the English PDF."
+      "notes": "Reviewed the original visual and preserved the image and an English description. Added a manually verified transcription or mathematical reading from the English PDF.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 166,
@@ -554,7 +601,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0166.md"
+      "resolution_file": "../references/pages/page-0166.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 167,
@@ -565,7 +613,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0167.md"
+      "resolution_file": "../references/pages/page-0167.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -577,7 +626,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0168.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description. Added a manually verified transcription or mathematical reading from the English PDF."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description. Added a manually verified transcription or mathematical reading from the English PDF.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 171,
@@ -588,7 +638,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0171.md"
+      "resolution_file": "../references/pages/page-0171.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 172,
@@ -599,7 +650,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0172.md"
+      "resolution_file": "../references/pages/page-0172.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -611,7 +663,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0173.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 174,
@@ -622,7 +675,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0174.md"
+      "resolution_file": "../references/pages/page-0174.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -634,7 +688,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0175.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -646,7 +701,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0177.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -658,7 +714,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0179.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 180,
@@ -669,7 +726,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0180.md"
+      "resolution_file": "../references/pages/page-0180.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 191,
@@ -680,7 +738,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored text and order from the original PDF text layer after a token-coverage comparison. Retained original heading, tabular labels and visible source values. Added a manually verified transcription or mathematical reading from the English PDF.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0191.md"
+      "resolution_file": "../references/pages/page-0191.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -692,7 +751,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0199.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -704,7 +764,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0211.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -716,7 +777,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0212.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -728,7 +790,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0222.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 223,
@@ -739,7 +802,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0223.md"
+      "resolution_file": "../references/pages/page-0223.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 224,
@@ -750,7 +814,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0224.md"
+      "resolution_file": "../references/pages/page-0224.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 225,
@@ -761,7 +826,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0225.md"
+      "resolution_file": "../references/pages/page-0225.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -773,7 +839,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0226.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -785,7 +852,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0229.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 234,
@@ -796,7 +864,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0234.md"
+      "resolution_file": "../references/pages/page-0234.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 236,
@@ -807,7 +876,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0236.md"
+      "resolution_file": "../references/pages/page-0236.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -819,7 +889,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0237.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -831,7 +902,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0238.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -843,7 +915,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0239.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -855,7 +928,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0246.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -867,7 +941,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0247.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -879,7 +954,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0248.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description. Added a manually verified transcription or mathematical reading from the English PDF."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description. Added a manually verified transcription or mathematical reading from the English PDF.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -891,7 +967,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0249.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -903,7 +980,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0253.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -915,7 +993,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0254.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 259,
@@ -926,7 +1005,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0259.md"
+      "resolution_file": "../references/pages/page-0259.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 260,
@@ -937,7 +1017,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0260.md"
+      "resolution_file": "../references/pages/page-0260.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 261,
@@ -948,7 +1029,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0261.md"
+      "resolution_file": "../references/pages/page-0261.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -960,7 +1042,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0262.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 263,
@@ -971,7 +1054,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0263.md"
+      "resolution_file": "../references/pages/page-0263.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 264,
@@ -982,7 +1066,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0264.md"
+      "resolution_file": "../references/pages/page-0264.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -994,7 +1079,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0265.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1006,7 +1092,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0266.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1018,7 +1105,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0267.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 269,
@@ -1029,7 +1117,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0269.md"
+      "resolution_file": "../references/pages/page-0269.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 270,
@@ -1040,7 +1129,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0270.md"
+      "resolution_file": "../references/pages/page-0270.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1052,7 +1142,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0271.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 272,
@@ -1063,7 +1154,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0272.md"
+      "resolution_file": "../references/pages/page-0272.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1075,7 +1167,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0275.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1087,7 +1180,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0279.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1099,7 +1193,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0280.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1111,7 +1206,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0291.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1123,7 +1219,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0292.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1135,7 +1232,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0294.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1147,7 +1245,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0297.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1159,7 +1258,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0298.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1171,7 +1271,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0301.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1183,7 +1284,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0302.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 303,
@@ -1194,7 +1296,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0303.md"
+      "resolution_file": "../references/pages/page-0303.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1206,7 +1309,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0315.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 323,
@@ -1217,7 +1321,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Retained original heading, tabular labels and visible source values. Table 11-1 is clipped at the right edge of the supplied English PDF. Seven complete columns and the visible fragments of the eighth are preserved. Added a manually verified transcription or mathematical reading from the English PDF.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0323.md"
+      "resolution_file": "../references/pages/page-0323.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1229,7 +1334,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0325.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 329,
@@ -1240,7 +1346,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0329.md"
+      "resolution_file": "../references/pages/page-0329.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 330,
@@ -1251,7 +1358,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0330.md"
+      "resolution_file": "../references/pages/page-0330.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 333,
@@ -1262,7 +1370,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0333.md"
+      "resolution_file": "../references/pages/page-0333.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1274,7 +1383,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0344.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1286,7 +1396,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0346.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1298,7 +1409,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0347.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1310,7 +1422,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0348.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1322,7 +1435,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0350.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1334,7 +1448,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0352.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1346,7 +1461,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0353.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1358,7 +1474,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0355.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1370,7 +1487,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0356.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1382,7 +1500,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0357.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1394,7 +1513,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0358.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1406,7 +1526,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0362.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 368,
@@ -1417,7 +1538,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0368.md"
+      "resolution_file": "../references/pages/page-0368.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 369,
@@ -1428,7 +1550,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0369.md"
+      "resolution_file": "../references/pages/page-0369.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 371,
@@ -1439,7 +1562,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0371.md"
+      "resolution_file": "../references/pages/page-0371.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 372,
@@ -1450,7 +1574,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0372.md"
+      "resolution_file": "../references/pages/page-0372.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1462,7 +1587,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0375.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1474,7 +1600,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0377.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1486,7 +1613,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0382.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1498,7 +1626,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0383.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1510,7 +1639,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0384.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 385,
@@ -1521,7 +1651,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0385.md"
+      "resolution_file": "../references/pages/page-0385.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 388,
@@ -1532,7 +1663,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0388.md"
+      "resolution_file": "../references/pages/page-0388.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 389,
@@ -1543,7 +1675,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0389.md"
+      "resolution_file": "../references/pages/page-0389.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 397,
@@ -1554,7 +1687,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Reviewed the original visual and preserved the image and an English description.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0397.md"
+      "resolution_file": "../references/pages/page-0397.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1566,7 +1700,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0398.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1578,7 +1713,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0400.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1590,7 +1726,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0401.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 404,
@@ -1601,7 +1738,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0404.md"
+      "resolution_file": "../references/pages/page-0404.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1613,7 +1751,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0405.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1625,7 +1764,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0407.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1637,7 +1777,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0409.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1649,7 +1790,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0411.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1661,7 +1803,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0412.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1673,7 +1816,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0413.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1685,7 +1829,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0416.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 417,
@@ -1696,7 +1841,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0417.md"
+      "resolution_file": "../references/pages/page-0417.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1708,7 +1854,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0420.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1720,7 +1867,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0421.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1732,7 +1880,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0426.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1744,7 +1893,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0432.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1756,7 +1906,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0433.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1768,7 +1919,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0435.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1780,7 +1932,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0441.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1792,7 +1945,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0447.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1804,7 +1958,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0454.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1816,7 +1971,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0457.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1828,7 +1984,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0458.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description. Added a manually verified transcription or mathematical reading from the English PDF."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description. Added a manually verified transcription or mathematical reading from the English PDF.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1840,7 +1997,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0459.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1852,7 +2010,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0461.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1864,7 +2023,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0462.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1876,7 +2036,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0464.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1888,7 +2049,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0466.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1900,7 +2062,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0467.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1912,7 +2075,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0468.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1924,7 +2088,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0469.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1936,7 +2101,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0473.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1948,7 +2114,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0475.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1960,7 +2127,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0478.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1972,7 +2140,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0481.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 486,
@@ -1983,7 +2152,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Retained original heading, tabular labels and visible source values. Added a manually verified transcription or mathematical reading from the English PDF.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0486.md"
+      "resolution_file": "../references/pages/page-0486.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -1995,7 +2165,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0488.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -2007,7 +2178,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0499.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 500,
@@ -2018,7 +2190,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0500.md"
+      "resolution_file": "../references/pages/page-0500.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -2030,7 +2203,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0502.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 503,
@@ -2041,7 +2215,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0503.md"
+      "resolution_file": "../references/pages/page-0503.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 504,
@@ -2052,7 +2227,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0504.md"
+      "resolution_file": "../references/pages/page-0504.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 505,
@@ -2063,7 +2239,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0505.md"
+      "resolution_file": "../references/pages/page-0505.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -2075,7 +2252,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0506.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -2087,7 +2265,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0507.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -2099,7 +2278,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0510.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 511,
@@ -2110,7 +2290,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0511.md"
+      "resolution_file": "../references/pages/page-0511.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -2122,7 +2303,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0512.md",
-      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description."
+      "notes": "Restored the physical page boundary using the original PDF text layer. Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "source_file": "../references/source/learning-domain-driven-design-en.pdf",
@@ -2134,7 +2316,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0513.md",
-      "notes": "Reviewed the original visual and preserved the image and an English description."
+      "notes": "Reviewed the original visual and preserved the image and an English description.",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 517,
@@ -2145,7 +2328,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0517.md"
+      "resolution_file": "../references/pages/page-0517.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 518,
@@ -2156,7 +2340,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0518.md"
+      "resolution_file": "../references/pages/page-0518.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 573,
@@ -2167,7 +2352,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0573.md"
+      "resolution_file": "../references/pages/page-0573.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 574,
@@ -2178,7 +2364,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0574.md"
+      "resolution_file": "../references/pages/page-0574.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 582,
@@ -2189,7 +2376,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0582.md"
+      "resolution_file": "../references/pages/page-0582.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     },
     {
       "page": 583,
@@ -2200,7 +2388,8 @@
       "filename": "learning-domain-driven-design-en.pdf",
       "notes": "Restored the physical page boundary using the original PDF text layer.",
       "status": "recovered",
-      "resolution_file": "../references/pages/page-0583.md"
+      "resolution_file": "../references/pages/page-0583.md",
+      "drive_source": "learning-domain-driven-design-en.pdf"
     }
   ]
 }

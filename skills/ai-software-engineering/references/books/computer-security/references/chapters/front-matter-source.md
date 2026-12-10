@@ -8,7 +8,7 @@
 
 Original fifth-edition cover.
 
-[Original PDF p. 1 — asset-p0001-01](../figures/asset-p0001-01.png) · [Original PDF p. 1 — check-p0001](../figures/check-p0001.png)
+[Original PDF p. 1 — asset-p0001-01 no Drive](https://drive.google.com/file/d/1W9bgthvTT5nLMWwB-fozZkos9oWmMcJA/view?usp=drivesdk) `Imagens/computer-security/asset-p0001-01.png` · [Original PDF p. 1 — check-p0001 no Drive](https://drive.google.com/file/d/1CzDdOlmUymqO53r5LmNXbt3sfmaX-pz1/view?usp=drivesdk) `Imagens/computer-security/check-p0001.png`
 
 <!-- PDF_PAGE: 2 -->
 
@@ -103,7 +103,7 @@ Scout Automated Print Code
 
                              Page 6 of 1641
 
-[Original PDF p. 6 — check-p0006](../figures/check-p0006.png)
+[Original PDF p. 6 — check-p0006 no Drive](https://drive.google.com/file/d/1ny6WM_aroItJpAZKD5CJQ0sEoY9aRfBs/view?usp=drivesdk) `Imagens/computer-security/check-p0006.png`
 
 <!-- PDF_PAGE: 7 -->
 
@@ -172,7 +172,7 @@ https://www.pearson.com/report-bias.html
 
                                          Page 8 of 1641
 
-[Original PDF p. 8 — check-p0008](../figures/check-p0008.png)
+[Original PDF p. 8 — check-p0008 no Drive](https://drive.google.com/file/d/1Rr4FIlmRMXUHyjsZ_fcq6wHTVWFrpC94/view?usp=drivesdk) `Imagens/computer-security/check-p0008.png`
 
 <!-- PDF_PAGE: 9 -->
 
@@ -187,4 +187,4 @@ team at disability.support@pearson.com
 
                                         Page 9 of 1641
 
-[Original PDF p. 9 — check-p0009](../figures/check-p0009.png)
+[Original PDF p. 9 — check-p0009 no Drive](https://drive.google.com/file/d/1SaP3_GHL1bTqXJEgcaEX8evYKrkeGiKi/view?usp=drivesdk) `Imagens/computer-security/check-p0009.png`

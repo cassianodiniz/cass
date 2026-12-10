@@ -41,7 +41,7 @@
 | Threats and Assets ................................................................................................................                                                                                                                                       | 55                                                                                                                              |
 | Figure 1.3 Scope of Computer Security ........................................................................                                                                                                                                                            | 55                                                                                                                              |
 
-[Original PDF p. 23 — check-p0023](../figures/check-p0023.png)
+[Original PDF p. 23 — check-p0023 no Drive](https://drive.google.com/file/d/1sVRbOK-kOdOeZIExhNEoYFZi3750jYJd/view?usp=drivesdk) `Imagens/computer-security/check-p0023.png`
 
 <!-- PDF_PAGE: 24 -->
 
@@ -222,7 +222,7 @@ An Access Control Model ........................................................
 
                                                           Page 27 of 1641
 
-[Original PDF p. 27 — check-p0027](../figures/check-p0027.png)
+[Original PDF p. 27 — check-p0027 no Drive](https://drive.google.com/file/d/1sCmAPEicOC0YqT-ZG25otg4MCYb4ik3f/view?usp=drivesdk) `Imagens/computer-security/check-p0027.png`
 
 <!-- PDF_PAGE: 28 -->
 
@@ -310,7 +310,7 @@ An Access Control Model ........................................................
 | Figure 18.3 Common Criteria Security Audit Class Decomposition                                                                                                                                                      | ......................... 949                                                                                                     |
 | Table 18.2 Auditable Items Suggested in X.816                                                                                                                                                                       | ........................................................ 954                                                                      |
 
-[Original PDF p. 29 — check-p0029](../figures/check-p0029.png)
+[Original PDF p. 29 — check-p0029 no Drive](https://drive.google.com/file/d/1a1nL14RGwJCii4UquTfQ4E1n0rlqhVqt/view?usp=drivesdk) `Imagens/computer-security/check-p0029.png`
 
 <!-- PDF_PAGE: 30 -->
 
@@ -530,7 +530,7 @@ An Access Control Model ........................................................
 | Case Studies ..................................................................................................................                                                                      | 1303                                                                                                                             |
 | A.8                                                                                                                                                                                                  |                                                                                                                                  |
 
-[Original PDF p. 34 — check-p0034](../figures/check-p0034.png)
+[Original PDF p. 34 — check-p0034 no Drive](https://drive.google.com/file/d/1FOMDugzI2QhLYBzi2bksVBH8U8VppuK4/view?usp=drivesdk) `Imagens/computer-security/check-p0034.png`
 
 <!-- PDF_PAGE: 35 -->
 

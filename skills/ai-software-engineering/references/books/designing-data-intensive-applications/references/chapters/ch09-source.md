@@ -14,7 +14,7 @@
 
 Illustrated map of consistency and consensus, including linearizability, causality, total order broadcast and distributed transactions.
 
-[Original PDF p. 424 — asset-p0424-01](../figures/asset-p0424-01.png)
+[Original PDF p. 424 — asset-p0424-01 no Drive](https://drive.google.com/file/d/1Wi8oBF9eQuq7Hcxo2Pgs0uko1SM97Dd3/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0424-01.png`
 
 <!-- PDF_PAGE: 425 -->
 
@@ -197,7 +197,7 @@ fact that his query returned a stale result is a violation of linearizability.
 
 Two readers querying different asynchronous followers disagree about a final World Cup score.
 
-[Original PDF p. 429 — asset-p0429-01](../figures/asset-p0429-01.png)
+[Original PDF p. 429 — asset-p0429-01 no Drive](https://drive.google.com/file/d/1MNkJq9zzMQDV9gsKcaLiCJXcsqpdiwA8/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0429-01.png`
 
 <!-- PDF_PAGE: 430 -->
 
@@ -220,7 +220,7 @@ For simplicity, Figure 9-2 shows only the requests from the clients' point of v
 
 While a write overlaps reads, a read may initially return either value; subsequent reads after the completed write must see the new value.
 
-[Original PDF p. 430 — asset-p0430-01](../figures/asset-p0430-01.png)
+[Original PDF p. 430 — asset-p0430-01 no Drive](https://drive.google.com/file/d/11c8Vx8WCEMLMOaTQ4SrC3QWx7zoShTQJ/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0430-01.png`
 
 <!-- PDF_PAGE: 431 -->
 
@@ -271,7 +271,7 @@ Those markers are joined up in a sequential order, and the result must be a
 
 Once one read returns the new value, later nonoverlapping reads cannot return the old value in a linearizable system.
 
-[Original PDF p. 432 — asset-p0432-01](../figures/asset-p0432-01.png)
+[Original PDF p. 432 — asset-p0432-01 no Drive](https://drive.google.com/file/d/1p7g6xbKGglCQLsaGY3El6wNWrCtgK1u6/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0432-01.png`
 
 <!-- PDF_PAGE: 433 -->
 
@@ -309,7 +309,7 @@ There are a few interesting details to point out in Figure 9-4:
 
 Labeled read, write and compare-and-set operations illustrate which histories satisfy one ordered register and point out a stale read violating it.
 
-[Original PDF p. 433 — asset-p0433-01](../figures/asset-p0433-01.png)
+[Original PDF p. 433 — asset-p0433-01 no Drive](https://drive.google.com/file/d/1hyS0acHHANlx0Mo0JcCGROvUU3SBSHvW/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0433-01.png`
 
 <!-- PDF_PAGE: 434 -->
 
@@ -423,7 +423,7 @@ If the file storage service is linearizable, then this system should work fine. 
 
 Image upload stores a file and then queues a resize task; the worker reads storage independently from the web server.
 
-[Original PDF p. 438 — asset-p0438-01](../figures/asset-p0438-01.png)
+[Original PDF p. 438 — asset-p0438-01 no Drive](https://drive.google.com/file/d/1CKe385r0BJ8ZMuQ2UQ70PZp_slbjTqsX/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0438-01.png`
 
 <!-- PDF_PAGE: 439 -->
 
@@ -520,7 +520,7 @@ In Figure 9-6, the initial value of x is 0, and a writer client is updating x t
 
 Even an intersecting quorum may permit a new value to be seen and then an older value to be seen during an incomplete write without stronger protocol rules.
 
-[Original PDF p. 441 — asset-p0441-01](../figures/asset-p0441-01.png)
+[Original PDF p. 441 — asset-p0441-01 no Drive](https://drive.google.com/file/d/1O2bobV7LsEQF2-xbpYIpovxGA8gP8C7d/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0441-01.png`
 
 <!-- PDF_PAGE: 442 -->
 
@@ -565,7 +565,7 @@ since the application continues to work normally there. But clients that can
 
 A network partition interrupts replication between datacenters while local applications are reachable.
 
-[Original PDF p. 443 — asset-p0443-01](../figures/asset-p0443-01.png)
+[Original PDF p. 443 — asset-p0443-01 no Drive](https://drive.google.com/file/d/1XVkVtNJwrbeIK5S6Sng1dcqBKi8q5M6H/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0443-01.png`
 
 <!-- PDF_PAGE: 444 -->
 
@@ -944,7 +944,7 @@ described in the last section. The key idea about Lamport timestamps,
 
 Lamport timestamps combine logical counters and node IDs to order operations, even when individual node counters advance at different rates.
 
-[Original PDF p. 456 — asset-p0456-01](../figures/asset-p0456-01.png)
+[Original PDF p. 456 — asset-p0456-01 no Drive](https://drive.google.com/file/d/1G9gCjNzWaoIvmX7MjfTTSznMz43y4Wwr/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0456-01.png`
 
 <!-- PDF_PAGE: 457 -->
 
@@ -1219,7 +1219,7 @@ in 2PC is split into two phases (hence the name).
 
 Two-phase commit writes at participants, collects prepare votes and sends the commit decision, with locks held through the applicable phase.
 
-[Original PDF p. 469 — asset-p0469-01](../figures/asset-p0469-01.png)
+[Original PDF p. 469 — asset-p0469-01 no Drive](https://drive.google.com/file/d/1NQAIUhLEYeZbwBYIZA3bFHxy5llQSjl8/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0469-01.png`
 
 <!-- PDF_PAGE: 470 -->
 
@@ -1326,7 +1326,7 @@ don’t have a commit record in the coordinator’s log are aborted. Thus, the
 
 After the coordinator crashes, one participant that has voted yes remains prepared while another has received the commit decision.
 
-[Original PDF p. 473 — asset-p0473-01](../figures/asset-p0473-01.png)
+[Original PDF p. 473 — asset-p0473-01 no Drive](https://drive.google.com/file/d/10icTyh5BMm0SNzsjt5mvTNUGdiqCpv3b/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0473-01.png`
 
 <!-- PDF_PAGE: 474 -->
 

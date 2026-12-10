@@ -251,7 +251,7 @@ Figure 5-1. Workflow for building an LLM-as-judge evaluator
 
 Judge development loop: write the template, split labeled data into train/dev/test sets, iteratively refine, and estimate the corrected success rate.
 
-[Original PDF p. 136 — figure-p0136-01](../figures/figure-p0136-01.png)
+[Original PDF p. 136 — figure-p0136-01 no Drive](https://drive.google.com/file/d/1l3VtYqOZhjHRomegzAIjxljXxJaDIQ0F/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0136-01.png`
 
 <!-- PDF_PAGE: 137 -->
 
@@ -495,7 +495,7 @@ Based on dev set errors:
 
 ## 6. Repeat.
 
-[Original PDF p. 142 — page-p0142](../figures/page-p0142.png)
+[Original PDF p. 142 — page-p0142 no Drive](https://drive.google.com/file/d/1LVQiCTS8xicDwY0RYf7iwFe_dnWLrMB_/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0142.png`
 
 <!-- PDF_PAGE: 143 -->
 
@@ -585,7 +585,7 @@ success rate of an evaluation metric over new, unlabeled traces.16
 
 Four-stage estimator: measure judge TPR and TNR, observe k/m, correct for judge bias, then bootstrap a 95% confidence interval.
 
-[Original PDF p. 144 — figure-p0144-01](../figures/figure-p0144-01.png)
+[Original PDF p. 144 — figure-p0144-01 no Drive](https://drive.google.com/file/d/1IFzsNJXpTShh9vAlmjSszAm7fzYVY_5P/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0144-01.png`
 
 <!-- PDF_PAGE: 145 -->
 
@@ -613,7 +613,7 @@ even with a good judge, numerical noise can push ˆ θ slightly below 0 or above
 
 Table 5-4 summarizes how different TPR/TNR combinations affect the corrected estimate.
 
-[Original PDF p. 145 — page-p0145](../figures/page-p0145.png)
+[Original PDF p. 145 — page-p0145 no Drive](https://drive.google.com/file/d/116d3MhFqNC7gc8_cxrsC3qlzkcMg-1zI/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0145.png`
 
 <!-- PDF_PAGE: 146 -->
 
@@ -700,7 +700,7 @@ Procedure
 
 `For b = 1 to B:`
 
-[Original PDF p. 148 — page-p0148](../figures/page-p0148.png)
+[Original PDF p. 148 — page-p0148 no Drive](https://drive.google.com/file/d/13f0RseQmegHzZhuxjPiOhBRrugJ3nm3k/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0148.png`
 
 <!-- PDF_PAGE: 149 -->
 
@@ -781,7 +781,7 @@ def  estimate_success_rate    (
       B: number of bootstrap iterations.
 ```
 
-[Original PDF p. 149 — page-p0149](../figures/page-p0149.png)
+[Original PDF p. 149 — page-p0149 no Drive](https://drive.google.com/file/d/1tY1ZvzTox3m4bubH_kY_li_Hh1kXFxEG/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0149.png`
 
 <!-- PDF_PAGE: 150 -->
 
@@ -886,7 +886,7 @@ Figure 5-3. How the judge's true positive rate biases the raw pass rate, and how
 
 With TNR fixed at 100%, raw observed success rises with TPR; corrected estimate stays near the true 80%, with greater uncertainty at low TPR.
 
-[Original PDF p. 152 — figure-p0152-01](../figures/figure-p0152-01.png)
+[Original PDF p. 152 — figure-p0152-01 no Drive](https://drive.google.com/file/d/1wxzt26qoWdT7u_zdfOkSvngBbVoYWqiU/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0152-01.png`
 
 <!-- PDF_PAGE: 153 -->
 
@@ -910,7 +910,7 @@ Figure 5-4. How the judge's true negative rate biases the raw pass rate: the raw
 
 With TPR fixed at 100%, low TNR makes the raw success rate look too high; the corrected estimate remains around 80%.
 
-[Original PDF p. 154 — figure-p0154-01](../figures/figure-p0154-01.png)
+[Original PDF p. 154 — figure-p0154-01 no Drive](https://drive.google.com/file/d/10YVgKGrFs1ddH-HuQwLY7_FT1FD3D3_3/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0154-01.png`
 
 <!-- PDF_PAGE: 155 -->
 
@@ -1027,7 +1027,7 @@ triu_indices    = np. triu_indices_from   (sim_matrix  ,  k=1)
 avg_similarity    = sim_matrix  [ triu_indices  ].mean ()
 ```
 
-[Original PDF p. 157 — page-p0157](../figures/page-p0157.png)
+[Original PDF p. 157 — page-p0157 no Drive](https://drive.google.com/file/d/1XxopomjYqv9_34_1OXNosxIgVzNXRxeZ/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0157.png`
 
 <!-- PDF_PAGE: 158 -->
 

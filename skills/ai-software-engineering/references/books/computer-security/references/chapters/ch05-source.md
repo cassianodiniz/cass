@@ -57,7 +57,7 @@ databases. Next, we look at the issue of database access control, followed by a 
 
                                       Page 246 of 1641
 
-[Original PDF p. 246 — check-p0246](../figures/check-p0246.png)
+[Original PDF p. 246 — check-p0246 no Drive](https://drive.google.com/file/d/1VFS8GjVI5hQyeVzLN4iPfre_zS6qYxc3/view?usp=drivesdk) `Imagens/computer-security/check-p0246.png`
 
 <!-- PDF_PAGE: 247 -->
 
@@ -71,7 +71,7 @@ issues related to the deployment of large data centers.
 
                                      Page 247 of 1641
 
-[Original PDF p. 247 — check-p0247](../figures/check-p0247.png)
+[Original PDF p. 247 — check-p0247 no Drive](https://drive.google.com/file/d/17zW6bxYSpYVQknA4x07ZBnMhBlO3-21T/view?usp=drivesdk) `Imagens/computer-security/check-p0247.png`
 
 <!-- PDF_PAGE: 248 -->
 
@@ -124,7 +124,7 @@ Operating system security mechanisms typically control read and write access to 
 
 The database management system coordinates authorization, queries, transactions, concurrent access, and persistent storage.
 
-[Original PDF p. 250 — asset-p0250-01](../figures/asset-p0250-01.png) · [Original PDF p. 250 — check-p0250](../figures/check-p0250.png)
+[Original PDF p. 250 — asset-p0250-01 no Drive](https://drive.google.com/file/d/1QjDYEd4LJz3s7PY96muTfC7xOScJG2ct/view?usp=drivesdk) `Imagens/computer-security/asset-p0250-01.png` · [Original PDF p. 250 — check-p0250 no Drive](https://drive.google.com/file/d/1wx60uN7PYN8Qj21nIR8NQu_0x9JZG3u2/view?usp=drivesdk) `Imagens/computer-security/check-p0250.png`
 
 <!-- PDF_PAGE: 251 -->
 
@@ -154,7 +154,7 @@ Users and applications use a relational query language to access the database. T
 
 Phone numbers link the illustrative subscriber, current bill, and billing history tables.
 
-[Original PDF p. 252 — asset-p0252-01](../figures/asset-p0252-01.png) · [Original PDF p. 252 — check-p0252](../figures/check-p0252.png)
+[Original PDF p. 252 — asset-p0252-01 no Drive](https://drive.google.com/file/d/1UaH7sBUYuLH7XO-5yY2NnG7jb-ghzUCh/view?usp=drivesdk) `Imagens/computer-security/asset-p0252-01.png` · [Original PDF p. 252 — check-p0252 no Drive](https://drive.google.com/file/d/1fgvpzyXBM1-nNzu-_ZgJG7obc5-jmK_s/view?usp=drivesdk) `Imagens/computer-security/check-p0252.png`
 
 <!-- PDF_PAGE: 253 -->
 
@@ -188,7 +188,7 @@ To create a relationship between two tables, the attributes that define the prim
 
 The relational database figure shows records as rows and attributes as columns.
 
-[Original PDF p. 253 — asset-p0253-01](../figures/asset-p0253-01.png) · [Original PDF p. 253 — check-p0253](../figures/check-p0253.png)
+[Original PDF p. 253 — asset-p0253-01 no Drive](https://drive.google.com/file/d/1uw4WGaxZdq4KuyYM5LgKtnIEz5k0jk9F/view?usp=drivesdk) `Imagens/computer-security/asset-p0253-01.png` · [Original PDF p. 253 — check-p0253 no Drive](https://drive.google.com/file/d/1ciTnIuj4SktAmXoRdOW2rEw9DnYmpaea/view?usp=drivesdk) `Imagens/computer-security/check-p0253.png`
 
 <!-- PDF_PAGE: 254 -->
 
@@ -248,7 +248,7 @@ Primary key
 
 The departmental and employee tables use primary and foreign keys, and a derived view projects joined attributes.
 
-[Original PDF p. 254 — asset-p0254-01](../figures/asset-p0254-01.png) · [Original PDF p. 254 — check-p0254](../figures/check-p0254.png)
+[Original PDF p. 254 — asset-p0254-01 no Drive](https://drive.google.com/file/d/1aaPWcaPOxObY3wSpjQPOGkbiAYdPeF5w/view?usp=drivesdk) `Imagens/computer-security/asset-p0254-01.png` · [Original PDF p. 254 — check-p0254 no Drive](https://drive.google.com/file/d/1sLRBKrGIxHv-T79yCw_7M3qMviba4mDc/view?usp=drivesdk) `Imagens/computer-security/check-p0254.png`
 
 <!-- PDF_PAGE: 255 -->
 
@@ -498,7 +498,7 @@ revokes an access right, any cascaded access right is also revoked, unless that 
 
 Cascading authorizations show why revocation can affect users reached through a grant chain.
 
-[Original PDF p. 266 — asset-p0266-01](../figures/asset-p0266-01.png) · [Original PDF p. 266 — check-p0266](../figures/check-p0266.png)
+[Original PDF p. 266 — asset-p0266-01 no Drive](https://drive.google.com/file/d/15FrJG7hoDbf5XbdcBNDOLTAJB5_hlPUi/view?usp=drivesdk) `Imagens/computer-security/asset-p0266-01.png` · [Original PDF p. 266 — check-p0266 no Drive](https://drive.google.com/file/d/1U7Kc2zNTfVE7hbi69w1WNcRjpOmU7aCd/view?usp=drivesdk) `Imagens/computer-security/check-p0266.png`
 
 <!-- PDF_PAGE: 267 -->
 
@@ -512,7 +512,7 @@ proposed in [GRIF76].
 
                                       Page 267 of 1641
 
-[Original PDF p. 267 — check-p0267](../figures/check-p0267.png)
+[Original PDF p. 267 — check-p0267 no Drive](https://drive.google.com/file/d/1lG9eFDIEKcg0_hU-M7zRJM4WHMi-KEHu/view?usp=drivesdk) `Imagens/computer-security/check-p0267.png`
 
 <!-- PDF_PAGE: 268 -->
 
@@ -545,7 +545,7 @@ Table 5.2 Fixed Roles in Microsoft SQL Server
 | Fixed Server Roles | Fixed Server Roles                                                                           |
 | sysadmin           | Can perform any activity in SQL Server and have complete control over all database functions |
 
-[Original PDF p. 268 — check-p0268](../figures/check-p0268.png)
+[Original PDF p. 268 — check-p0268 no Drive](https://drive.google.com/file/d/1FqUy_goHQehQirsUkgJfkm0IBg9AIYgw/view?usp=drivesdk) `Imagens/computer-security/check-p0268.png`
 
 <!-- PDF_PAGE: 269 -->
 
@@ -603,7 +603,7 @@ assigned to the db_securityadmin role) may define a new role and associate acces
 
                                       Page 269 of 1641
 
-[Original PDF p. 269 — check-p0269](../figures/check-p0269.png)
+[Original PDF p. 269 — check-p0269 no Drive](https://drive.google.com/file/d/1q1c10Cm49YeEbBXbPDGGF18s5VMvCaQ9/view?usp=drivesdk) `Imagens/computer-security/check-p0269.png`
 
 <!-- PDF_PAGE: 270 -->
 
@@ -624,7 +624,7 @@ within the application logic.
 
                                        Page 270 of 1641
 
-[Original PDF p. 270 — check-p0270](../figures/check-p0270.png)
+[Original PDF p. 270 — check-p0270 no Drive](https://drive.google.com/file/d/14WADq4zXR158INZcQqbua35zWUhOUTzI/view?usp=drivesdk) `Imagens/computer-security/check-p0270.png`
 
 <!-- PDF_PAGE: 271 -->
 
@@ -672,7 +672,7 @@ FROM Inventory                   FROM Inventory
 
 Authorized non-sensitive queries and auxiliary metadata can create an inference channel to sensitive data.
 
-[Original PDF p. 271 — asset-p0271-01](../figures/asset-p0271-01.png) · [Original PDF p. 271 — check-p0271](../figures/check-p0271.png)
+[Original PDF p. 271 — asset-p0271-01 no Drive](https://drive.google.com/file/d/1ezyJxhrH0_TMAfeQYzptuADFTl2VZvsG/view?usp=drivesdk) `Imagens/computer-security/asset-p0271-01.png` · [Original PDF p. 271 — check-p0271 no Drive](https://drive.google.com/file/d/1HJKXI0C411n22hWQO7D51ur3zLqWY50n/view?usp=drivesdk) `Imagens/computer-security/check-p0271.png`
 
 <!-- PDF_PAGE: 272 -->
 
@@ -725,7 +725,7 @@ WHERE Department = “hardware”    WHERE Department = “hardware”
 
 The inventory example demonstrates how two views can reveal joined information beyond an individual view.
 
-[Original PDF p. 272 — asset-p0272-01](../figures/asset-p0272-01.png) · [Original PDF p. 272 — check-p0272](../figures/check-p0272.png)
+[Original PDF p. 272 — asset-p0272-01 no Drive](https://drive.google.com/file/d/1XR9X6Ylq_gVU_iVaQlaC-tHa5wRqlOeU/view?usp=drivesdk) `Imagens/computer-security/asset-p0272-01.png` · [Original PDF p. 272 — check-p0272 no Drive](https://drive.google.com/file/d/13__LJy2dBk5ki86HOYxVVhjR3rTZScfL/view?usp=drivesdk) `Imagens/computer-security/check-p0272.png`
 
 <!-- PDF_PAGE: 273 -->
 
@@ -767,7 +767,7 @@ specific inference detection techniques.
 
                                        Page 274 of 1641
 
-[Original PDF p. 274 — check-p0274](../figures/check-p0274.png)
+[Original PDF p. 274 — check-p0274 no Drive](https://drive.google.com/file/d/15uII9RQFc97ae9maHOmJq_vKKmRxWGTu/view?usp=drivesdk) `Imagens/computer-security/check-p0274.png`
 
 <!-- PDF_PAGE: 275 -->
 
@@ -839,7 +839,7 @@ the client could transform the preceding query into
 
 The encrypted database example separates query transformation, encrypted execution, local decryption, and metadata.
 
-[Original PDF p. 276 — asset-p0276-01](../figures/asset-p0276-01.png) · [Original PDF p. 276 — check-p0276](../figures/check-p0276.png)
+[Original PDF p. 276 — asset-p0276-01 no Drive](https://drive.google.com/file/d/18tWVWbkewBy18vZ8YBof_YpQy6Y2qbf0/view?usp=drivesdk) `Imagens/computer-security/asset-p0276-01.png` · [Original PDF p. 276 — check-p0276 no Drive](https://drive.google.com/file/d/1fiM8UrBzaVYHoj8Ge2o0m-C2jH9ywVoY/view?usp=drivesdk) `Imagens/computer-security/check-p0276.png`
 
 <!-- PDF_PAGE: 277 -->
 
@@ -897,7 +897,7 @@ WHERE Did = 1000110111001110
 
 The encrypted row notation distinguishes encrypted records and auxiliary index fields.
 
-[Original PDF p. 277 — asset-p0277-01](../figures/asset-p0277-01.png) · [Original PDF p. 277 — check-p0277](../figures/check-p0277.png)
+[Original PDF p. 277 — asset-p0277-01 no Drive](https://drive.google.com/file/d/1OWvBLmIahmoOfB6BlWDO6RMijIlbl-Ji/view?usp=drivesdk) `Imagens/computer-security/asset-p0277-01.png` · [Original PDF p. 277 — check-p0277 no Drive](https://drive.google.com/file/d/1CNWFW_si_pxxLgtLs9R06rqMLo2mm225/view?usp=drivesdk) `Imagens/computer-security/check-p0277.png`
 
 <!-- PDF_PAGE: 278 -->
 
@@ -976,7 +976,7 @@ Indexed encrypted values
 | 1100010010001101 … | 2 | 5 | 1 | 9 | 5 |
 | 0011010011111101 … | 5 | 5 | 2 | 4 | 9 |
 
-[Original PDF p. 278 — verified-table-0278](../figures/verified-table-0278.png) · [Original PDF p. 278 — check-p0278](../figures/check-p0278.png)
+[Original PDF p. 278 — verified-table-0278 no Drive](https://drive.google.com/file/d/1yBqClWGZPC-49V2-qv0AwCZUEsfSLvk9/view?usp=drivesdk) `Imagens/computer-security/verified-table-0278.png` · [Original PDF p. 278 — check-p0278 no Drive](https://drive.google.com/file/d/1puIBZ1bs8qpwwv0walmiLV3YL5IR761S/view?usp=drivesdk) `Imagens/computer-security/check-p0278.png`
 
 <!-- PDF_PAGE: 279 -->
 
@@ -984,7 +984,7 @@ Indexed encrypted values
 
 Page 279 of 1641
 
-[Original PDF p. 279 — check-p0279](../figures/check-p0279.png)
+[Original PDF p. 279 — check-p0279 no Drive](https://drive.google.com/file/d/1LYYN5pJIy3QtNqYgqAYN4_SuUl9JhwvD/view?usp=drivesdk) `Imagens/computer-security/check-p0279.png`
 
 <!-- PDF_PAGE: 280 -->
 
@@ -1012,7 +1012,7 @@ Key elements not shown in Figure 5.11 are cabling and cross connects, which we c
 
 The data center network hierarchy separates servers, switches, and external connectivity.
 
-[Original PDF p. 281 — asset-p0281-01](../figures/asset-p0281-01.png) · [Original PDF p. 281 — check-p0281](../figures/check-p0281.png)
+[Original PDF p. 281 — asset-p0281-01 no Drive](https://drive.google.com/file/d/172lUHrhbd4YxtTh0hVRG8O7vyJs388x2/view?usp=drivesdk) `Imagens/computer-security/asset-p0281-01.png` · [Original PDF p. 281 — check-p0281 no Drive](https://drive.google.com/file/d/1rZbFoWVfT2-PHWPRv-lXG4V3hS8EXjtn/view?usp=drivesdk) `Imagens/computer-security/check-p0281.png`
 
 <!-- PDF_PAGE: 282 -->
 
@@ -1079,7 +1079,7 @@ The standard specifies function areas, which helps to define equipment placement
 
 Data center controls grouped into data, network, physical, and site security.
 
-[Original PDF p. 283 — asset-p0283-01](../figures/asset-p0283-01.png) · [Original PDF p. 283 — check-p0283](../figures/check-p0283.png)
+[Original PDF p. 283 — asset-p0283-01 no Drive](https://drive.google.com/file/d/1ndDDe7OVc-ft5OLxGiRyd_fgEqbf5CtY/view?usp=drivesdk) `Imagens/computer-security/asset-p0283-01.png` · [Original PDF p. 283 — check-p0283 no Drive](https://drive.google.com/file/d/1gQLUc0Znn_l2OVBdxddyemAIXwrT0Kun/view?usp=drivesdk) `Imagens/computer-security/check-p0283.png`
 
 <!-- PDF_PAGE: 284 -->
 
@@ -1119,7 +1119,7 @@ Table 5.4 Data Center Tiers Defined in TIA-942
 
 The TIA-942 layout distinguishes entrance, equipment, distribution, and office spaces, with backbone and horizontal cabling.
 
-[Original PDF p. 284 — asset-p0284-01](../figures/asset-p0284-01.png) · [Original PDF p. 284 — check-p0284](../figures/check-p0284.png)
+[Original PDF p. 284 — asset-p0284-01 no Drive](https://drive.google.com/file/d/1IeQHwpB2Gw1cMMzPFlRtezLwVPTCCCAn/view?usp=drivesdk) `Imagens/computer-security/asset-p0284-01.png` · [Original PDF p. 284 — check-p0284 no Drive](https://drive.google.com/file/d/1jhVjOSZZ-xoxyqqQMY8xT6hGwL58Agtb/view?usp=drivesdk) `Imagens/computer-security/check-p0284.png`
 
 <!-- PDF_PAGE: 285 -->
 
@@ -1266,7 +1266,7 @@ Review the separation between user input and SQL structure and confirm that data
 
 The exercise diagram shows a chain of time-labelled delegations and the resulting revocation scope.
 
-[Original PDF p. 291 — asset-p0291-01](../figures/asset-p0291-01.png) · [Original PDF p. 291 — check-p0291](../figures/check-p0291.png)
+[Original PDF p. 291 — asset-p0291-01 no Drive](https://drive.google.com/file/d/1ML6-9ZEOO7-bMv5LQMvxSEAm-SFDSdv_/view?usp=drivesdk) `Imagens/computer-security/asset-p0291-01.png` · [Original PDF p. 291 — check-p0291 no Drive](https://drive.google.com/file/d/1KCURHTVJ3hfDlP_q4Fx_7eQH2yBAVNYB/view?usp=drivesdk) `Imagens/computer-security/check-p0291.png`
 
 <!-- PDF_PAGE: 292 -->
 

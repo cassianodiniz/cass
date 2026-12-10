@@ -46,7 +46,7 @@ The more strategic a decision, the more architectural it becomes. Conversely, th
 
 Architecture and design form a spectrum from significant strategic, expensive decisions to tactical, lower-effort ones.
 
-[Original PDF p. 42 — asset-p0042-01](../figures/asset-p0042-01.png)
+[Original PDF p. 42 — asset-p0042-01 no Drive](https://drive.google.com/file/d/13AKFsO-Mp-1RfIQDBi8pmaHlZTm1C4PJ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0042-01.png`
 
 <!-- PDF_PAGE: 43 -->
 
@@ -100,7 +100,7 @@ Stuff you know includes the technologies, frameworks, languages, and tools techn
 
 Knowledge pyramid separates things known, known gaps and unknown gaps.
 
-[Original PDF p. 46 — asset-p0046-01](../figures/asset-p0046-01.png)
+[Original PDF p. 46 — asset-p0046-01 no Drive](https://drive.google.com/file/d/1u3JACfudy0DU5MakpXBKnvFrqTOOdEuw/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0046-01.png`
 
 <!-- PDF_PAGE: 47 -->
 
@@ -122,7 +122,7 @@ However, the nature of knowledge changes as developers transition into the archi
 
 Knowledge already acquired is the part that needs continuous maintenance.
 
-[Original PDF p. 48 — asset-p0048-01](../figures/asset-p0048-01.png)
+[Original PDF p. 48 — asset-p0048-01 no Drive](https://drive.google.com/file/d/1IEojMlqpVa09GjU9Qc-NbQmNA8i9MO62/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0048-01.png`
 
 <!-- PDF_PAGE: 49 -->
 
@@ -136,7 +136,7 @@ For an architect, breadth is more important than depth . Because architects must
 
 The horizontal breadth of technical knowledge differs from the vertical depth of expertise.
 
-[Original PDF p. 49 — asset-p0049-01](../figures/asset-p0049-01.png)
+[Original PDF p. 49 — asset-p0049-01 no Drive](https://drive.google.com/file/d/1VRHfZP1lVbCsLSTaW6zKBQz0lEVaGL9z/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0049-01.png`
 
 <!-- PDF_PAGE: 50 -->
 
@@ -159,7 +159,7 @@ sensation that your outdated information is still cutting edge. We see this
 
 Breadth can coexist with a few areas of deep technical specialization.
 
-[Original PDF p. 50 — asset-p0050-01](../figures/asset-p0050-01.png)
+[Original PDF p. 50 — asset-p0050-01 no Drive](https://drive.google.com/file/d/1cMmHTdfeDH2LosHyBZNaeg9LephjQoNR/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0050-01.png`
 
 <!-- PDF_PAGE: 51 -->
 
@@ -235,7 +235,7 @@ you check email, your morning is over and your day has started. Get your
 
 An example 20-minute knowledge routine names InfoQ, Thoughtworks Technology Radar and DZone Refcardz.
 
-[Original PDF p. 54 — asset-p0054-01](../figures/asset-p0054-01.png)
+[Original PDF p. 54 — asset-p0054-01 no Drive](https://drive.google.com/file/d/1VVfORExkjXR22F6_seE0ZxGSofPntHEG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0054-01.png`
 
 <!-- PDF_PAGE: 55 -->
 
@@ -402,7 +402,7 @@ your career to adopt a laissez-faire attitude toward your technology
 
 The technology radar categorizes techniques, languages and frameworks, tools and platforms across adopt, trial, assess and hold rings.
 
-[Original PDF p. 60 — asset-p0060-01](../figures/asset-p0060-01.png)
+[Original PDF p. 60 — asset-p0060-01 no Drive](https://drive.google.com/file/d/1lZsBhpF64eHoJwppEPVUQd3d9dItgZR5/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0060-01.png`
 
 <!-- PDF_PAGE: 61 -->
 
@@ -472,7 +472,7 @@ Google the answer. Architectural thinking requires them to analyze the
 
 A bid producer calls Bid Capture, Bid Tracking and Bid Analytics directly.
 
-[Original PDF p. 63 — asset-p0063-01](../figures/asset-p0063-01.png)
+[Original PDF p. 63 — asset-p0063-01 no Drive](https://drive.google.com/file/d/1TEvTK5ppQV98mjCCFyQLQD6ag7f98Loj/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0063-01.png`
 
 <!-- PDF_PAGE: 64 -->
 
@@ -495,7 +495,7 @@ to-point messaging model.
 
 A bid producer sends each bid to a topic, which fans out to capture, tracking and analytics.
 
-[Original PDF p. 64 — asset-p0064-01](../figures/asset-p0064-01.png)
+[Original PDF p. 64 — asset-p0064-01 no Drive](https://drive.google.com/file/d/1muZWZyRmu-vm4ClwtbXnD8CV-pGkYWM7/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0064-01.png`
 
 <!-- PDF_PAGE: 65 -->
 
@@ -511,7 +511,7 @@ The clear advantage (and seemingly obvious solution) to this problem in Figure 
 
 The producer independently sends the bid to each recipient's queue.
 
-[Original PDF p. 65 — asset-p0065-01](../figures/asset-p0065-01.png)
+[Original PDF p. 65 — asset-p0065-01 no Drive](https://drive.google.com/file/d/1yJCHZw7AO2mQqKsTZjkcC-DVu14t9cJQ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0065-01.png`
 
 <!-- PDF_PAGE: 66 -->
 
@@ -593,7 +593,7 @@ environment, and a host of other factors.
 | Service decoupling | No heterogeneous contracts |
 |  | Monitoring and programmatic scalability |
 
-[Original PDF p. 68 — check-p68](../figures/check-p68.png)
+[Original PDF p. 68 — check-p68 no Drive](https://drive.google.com/file/d/1boQ90p4_CA2OvUqqKTUKuDyyBMfQ3ibu/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p68.png`
 
 <!-- PDF_PAGE: 69 -->
 

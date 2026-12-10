@@ -16,7 +16,7 @@ demonstrate the base rate fallacy.
 
                                Page 1415 of 1641
 
-[Original PDF p. 1415 — check-p1415](../figures/check-p1415.png)
+[Original PDF p. 1415 — check-p1415 no Drive](https://drive.google.com/file/d/1Bp_8zVQ4K76K7kUSmShF5SpFN1TjqSn9/view?usp=drivesdk) `Imagens/computer-security/check-p1415.png`
 
 <!-- PDF_PAGE: 1416 -->
 
@@ -63,7 +63,7 @@ Pr[𝐵|𝐴] = Pr[𝐵].
 
                                  Page 1416 of 1641
 
-[Original PDF p. 1416 — check-p1416](../figures/check-p1416.png)
+[Original PDF p. 1416 — check-p1416 no Drive](https://drive.google.com/file/d/14BoFGLp0yMb4Q9QhGRpF_tX8fS8iu2gM/view?usp=drivesdk) `Imagens/computer-security/check-p1416.png`
 
 <!-- PDF_PAGE: 1417 -->
 
@@ -103,7 +103,7 @@ Illustration of Total Probability and Bayes’ Theorem
 
                                  Page 1417 of 1641
 
-[Original PDF p. 1417 — check-p1417](../figures/check-p1417.png)
+[Original PDF p. 1417 — check-p1417 no Drive](https://drive.google.com/file/d/1UeKHFShysR9hpXbRa26VjxNAQg9OLOMT/view?usp=drivesdk) `Imagens/computer-security/check-p1417.png`
 
 <!-- PDF_PAGE: 1418 -->
 
@@ -142,7 +142,7 @@ similarly evident.
 
 The base-rate illustration uses event partitions and conditional probabilities to explain how diagnostic results change expected outcomes.
 
-[Original PDF p. 1418 — asset-p1418-01](../figures/asset-p1418-01.png) · [Original PDF p. 1418 — check-p1418](../figures/check-p1418.png)
+[Original PDF p. 1418 — asset-p1418-01 no Drive](https://drive.google.com/file/d/1zYWpkAf2qPwM3CIzkJ9fYM0uMAFBsM5P/view?usp=drivesdk) `Imagens/computer-security/asset-p1418-01.png` · [Original PDF p. 1418 — check-p1418 no Drive](https://drive.google.com/file/d/1zZ8X-tkRD_70c-tZaP142ZsGg9O98MvJ/view?usp=drivesdk) `Imagens/computer-security/check-p1418.png`
 
 <!-- PDF_PAGE: 1419 -->
 
@@ -188,7 +188,7 @@ result rates to 99.9%. That is, suppose we have Pr[positive/disease] =
 0.999 and Pr[negative/well] = 0.999. Plugging these numbers into the
                                   Page 1419 of 1641
 
-[Original PDF p. 1419 — check-p1419](../figures/check-p1419.png)
+[Original PDF p. 1419 — check-p1419 no Drive](https://drive.google.com/file/d/1YQYHZFMgPdV_vhu0M_sy91Py5ylo4pnT/view?usp=drivesdk) `Imagens/computer-security/check-p1419.png`
 
 <!-- PDF_PAGE: 1420 -->
 
@@ -208,7 +208,7 @@ unsatisfactory.
 
                                  Page 1420 of 1641
 
-[Original PDF p. 1420 — check-p1420](../figures/check-p1420.png)
+[Original PDF p. 1420 — check-p1420 no Drive](https://drive.google.com/file/d/13JgPxT5cHPGImIRP6xPC9okD-McPiMDA/view?usp=drivesdk) `Imagens/computer-security/check-p1420.png`
 
 <!-- PDF_PAGE: 1421 -->
 
@@ -216,4 +216,4 @@ unsatisfactory.
 
 Page 1421 of 1641
 
-[Original PDF p. 1421 — check-p1421](../figures/check-p1421.png)
+[Original PDF p. 1421 — check-p1421 no Drive](https://drive.google.com/file/d/1tmMP5S5jnLa8BKoPT_ouPqOTYL9pXqpB/view?usp=drivesdk) `Imagens/computer-security/check-p1421.png`

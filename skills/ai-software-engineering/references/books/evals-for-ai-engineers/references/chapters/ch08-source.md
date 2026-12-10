@@ -30,7 +30,7 @@ Figure 8-1. The tool calling cycle, where an LLM selects a tool, generates argum
 
 Agent tool loop: the LLM chooses a tool, generates arguments, processes the execution result, and repeats until it can respond.
 
-[Original PDF p. 202 — figure-p0202-01](../figures/figure-p0202-01.png)
+[Original PDF p. 202 — figure-p0202-01 no Drive](https://drive.google.com/file/d/1LMytFkoCJs9rb8mtkeQOEfq9jpmcd6Px/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0202-01.png`
 
 <!-- PDF_PAGE: 203 -->
 
@@ -146,7 +146,7 @@ task.
 
 Four-stage tool-call analysis: tool selection, argument generation, tool execution, and output handling; upstream errors cascade.
 
-[Original PDF p. 205 — figure-p0205-01](../figures/figure-p0205-01.png)
+[Original PDF p. 205 — figure-p0205-01 no Drive](https://drive.google.com/file/d/16rYN5iEnID7ICUUpIH_VleyZ_SH1IUKk/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0205-01.png`
 
 <!-- PDF_PAGE: 206 -->
 
@@ -454,7 +454,7 @@ has the highest column total (12), followed by GenArgs (8)
 
 Transition failure heatmap. Rows and columns: ParseReq, GenArgs, ExecTool, HandleOut. Nonzero cells are ParseReq→GenArgs 3, GenArgs→ExecTool 12, ExecTool→HandleOut 7, HandleOut→GenArgs 5.
 
-[Original PDF p. 214 — figure-p0214-01](../figures/figure-p0214-01.png)
+[Original PDF p. 214 — figure-p0214-01 no Drive](https://drive.google.com/file/d/1NlawLwgoHsg69mBQFNs9DCR2Jzx1-XzC/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0214-01.png`
 
 <!-- PDF_PAGE: 215 -->
 

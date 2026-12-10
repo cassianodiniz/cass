@@ -16,7 +16,7 @@
 
 Illustrated map contrasts text and binary encodings, schemas, RPC and other modes of dataflow.
 
-[Original PDF p. 155 — asset-p0155-01](../figures/asset-p0155-01.png)
+[Original PDF p. 155 — asset-p0155-01 no Drive](https://drive.google.com/file/d/1m0IyHTJPvXRDel7MCGnoYWgdK9xvPpAg/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0155-01.png`
 
 <!-- PDF_PAGE: 156 -->
 
@@ -214,7 +214,7 @@ The equivalent schema definition for Protocol Buffers looks very similar:
 
 MessagePack encoding diagram gives a 66-byte sequence for the example object with named fields and two array items.
 
-[Original PDF p. 163 — asset-p0163-01](../figures/asset-p0163-01.png)
+[Original PDF p. 163 — asset-p0163-01 no Drive](https://drive.google.com/file/d/1-Ju_pkrDUUzlIBNseNRz9KXmQQkxIihp/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0163-01.png`
 
 <!-- PDF_PAGE: 164 -->
 
@@ -260,7 +260,7 @@ message Person {
 
 Thrift BinaryProtocol encodes field IDs and types in 59 bytes for the example record.
 
-[Original PDF p. 164 — asset-p0164-01](../figures/asset-p0164-01.png)
+[Original PDF p. 164 — asset-p0164-01 no Drive](https://drive.google.com/file/d/1kke1mXseDHrRVPOJYloMac_UFchM5aAL/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0164-01.png`
 
 <!-- PDF_PAGE: 165 -->
 
@@ -293,7 +293,7 @@ Bigger numbers use more bytes.
 
 Thrift CompactProtocol encodes the example in 34 bytes, using compact field tags and variable-length integers where applicable.
 
-[Original PDF p. 165 — asset-p0165-01](../figures/asset-p0165-01.png)
+[Original PDF p. 165 — asset-p0165-01 no Drive](https://drive.google.com/file/d/1cO1FYNocplUOJbMf_SVUukfhu2Orm8kp/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0165-01.png`
 
 <!-- PDF_PAGE: 166 -->
 
@@ -329,7 +329,7 @@ omitted from the encoded record. From this you can see that field tags are
 
 Protocol Buffers encodes the example in 33 bytes using wire types and field numbers.
 
-[Original PDF p. 166 — asset-p0166-01](../figures/asset-p0166-01.png)
+[Original PDF p. 166 — asset-p0166-01 no Drive](https://drive.google.com/file/d/1Xh4nbu2KrlK1jtv626sdPUxgeXUzDeef/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0166-01.png`
 
 <!-- PDF_PAGE: 167 -->
 
@@ -461,7 +461,7 @@ the application code is relying on-code may have been generated from that schema
 
 Avro encodes the example in 32 bytes without field names or field IDs in the value; the schema supplies structure.
 
-[Original PDF p. 170 — asset-p0170-01](../figures/asset-p0170-01.png)
+[Original PDF p. 170 — asset-p0170-01 no Drive](https://drive.google.com/file/d/1YvWvsEQ4JCFiY0qH3T_N26dd2gyW0VgG/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0170-01.png`
 
 <!-- PDF_PAGE: 171 -->
 
@@ -502,7 +502,7 @@ this new field exists in the new schema but not the old one. When a reader
 
 Avro schema resolution matches writer and reader fields by name, uses defaults for missing reader fields and ignores the removed writer field.
 
-[Original PDF p. 171 — asset-p0171-01](../figures/asset-p0171-01.png)
+[Original PDF p. 171 — asset-p0171-01 no Drive](https://drive.google.com/file/d/1TkVKdIV8Bu3KA5eCce31_N_VMO6TjNNP/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0171-01.png`
 
 <!-- PDF_PAGE: 172 -->
 
@@ -687,7 +687,7 @@ evolution rules [23].
 
 An older program reads a record with photoURL, drops the unknown field in its object model and loses it when writing the record back.
 
-[Original PDF p. 179 — asset-p0179-01](../figures/asset-p0179-01.png)
+[Original PDF p. 179 — asset-p0179-01 no Drive](https://drive.google.com/file/d/1lShPUuTmbsgKC9md4Lk2p790JheaK4Nc/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0179-01.png`
 
 <!-- PDF_PAGE: 180 -->
 

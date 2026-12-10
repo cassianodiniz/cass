@@ -194,7 +194,7 @@ human reviewers experience criteria drift. Over time,
 
 Per-criteria review UI: response and prompt beside independent grading of Pokémon title, release year, and sentence count.
 
-[Original PDF p. 255 — figure-p0255-01](../figures/figure-p0255-01.png)
+[Original PDF p. 255 — figure-p0255-01 no Drive](https://drive.google.com/file/d/1ZJYo8UhZmo2zhYYYna2sUJcVrmeZOBnZ/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0255-01.png`
 
 <!-- PDF_PAGE: 256 -->
 
@@ -448,7 +448,7 @@ A clear step up is building a lightweight custom UI using Streamlit, Gradio, or 
 
 Real estate assistant email displayed alongside Good Email / Bad Email choices and detailed feedback.
 
-[Original PDF p. 264 — figure-p0264-01](../figures/figure-p0264-01.png)
+[Original PDF p. 264 — figure-p0264-01 no Drive](https://drive.google.com/file/d/18XpwSJ7VDd2Ck4-nxhuN_uJiusN3ZgSo/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0264-01.png`
 
 <!-- PDF_PAGE: 265 -->
 
@@ -472,7 +472,7 @@ Figures 10-3 and 10-4 show how an advanced interface handles groups of related t
 
 Group analysis view with aggregated email approval and review time plus condition-specific email clusters.
 
-[Original PDF p. 266 — figure-p0266-01](../figures/figure-p0266-01.png)
+[Original PDF p. 266 — figure-p0266-01 no Drive](https://drive.google.com/file/d/1YfioNJWRamAWkEP7O3oybfDWDo9m4zFC/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0266-01.png`
 
 <!-- PDF_PAGE: 267 -->
 
@@ -500,7 +500,7 @@ input query, persona context, and the full output alongside
 
 Batch labeling applies a selected failure-mode tag to all emails in a cluster, including tone mismatch, missing budget, hallucinated feature, factual error, and other choices.
 
-[Original PDF p. 267 — figure-p0267-01](../figures/figure-p0267-01.png)
+[Original PDF p. 267 — figure-p0267-01 no Drive](https://drive.google.com/file/d/1bLYsKU-vLLUrALF3YTJKFSPo5s5vJyE2/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0267-01.png`
 
 <!-- PDF_PAGE: 268 -->
 
@@ -531,7 +531,7 @@ apologetic") across the dataset.
 
 Context-rich grading screen with client and property details, the email, and a failure-mode selector or custom tag.
 
-[Original PDF p. 269 — figure-p0269-01](../figures/figure-p0269-01.png)
+[Original PDF p. 269 — figure-p0269-01 no Drive](https://drive.google.com/file/d/1jBcExTBycS0GL3XehB-G40jh8KI3poU4/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0269-01.png`
 
 <!-- PDF_PAGE: 270 -->
 
@@ -561,7 +561,7 @@ Each screen shows the original document, the generated output, and the prompt th
 
 Clinical review interface example labels output column, expanded row detail, split view, note box, and saved notes.
 
-[Original PDF p. 272 — figure-p0272-01](../figures/figure-p0272-01.png)
+[Original PDF p. 272 — figure-p0272-01 no Drive](https://drive.google.com/file/d/1swLdjsYAxA6Lcz6sPGSRI5vGrqyxIZLl/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0272-01.png`
 
 <!-- PDF_PAGE: 273 -->
 
@@ -589,7 +589,7 @@ Clinical review interface example labels output column, expanded row detail, spl
 
 Prompt improvement interface labels the Improve prompt button, setup, diff, direct edit, feedback controls, run, and output.
 
-[Original PDF p. 274 — figure-p0274-01](../figures/figure-p0274-01.png)
+[Original PDF p. 274 — figure-p0274-01 no Drive](https://drive.google.com/file/d/16jTMfcEdQmvCGjsTgGQ59yM75gAEuBzW/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0274-01.png`
 
 <!-- PDF_PAGE: 275 -->
 

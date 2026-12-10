@@ -1,6 +1,6 @@
 # Evals for AI Engineers — Original chapter and section index
 
-- [Original English PDF](source/evals-for-ai-engineers-en.pdf)
+- [Original English PDF no Drive](https://drive.google.com/file/d/1lrQtWQYQbnYSNNPmuL6XgHxCqvkaf9Kf/view?usp=drivesdk)
 - [Full source by page](source/full-text.md)
 
 

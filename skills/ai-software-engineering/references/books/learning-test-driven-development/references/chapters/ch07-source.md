@@ -136,7 +136,7 @@ Python: TestMoney tests Money and Portfolio and extends unittest.TestCase. Portf
 
 Git logo marks a source-control step in the example.
 
-[Original PDF p. 123 — asset-32-p0123](../figures/asset-32-p0123.png)
+[Original PDF p. 123 — asset-32-p0123 no Drive](https://drive.google.com/file/d/1LnmeY7aDbEISLzE1CmaNmuLlKss5R3z4/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-32-p0123.png`
 
 <!-- PDF_PAGE: 124 -->
 

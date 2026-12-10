@@ -26,7 +26,7 @@ Figure 10-1. The simplest architecture for running an AI application.
 
 Minimal application pipeline sends the query to model generation and sends the response to the user.
 
-[Original PDF p. 853 — asset-p0853-01](../figures/asset-p0853-01.png)
+[Original PDF p. 853 — asset-p0853-01 no Drive](https://drive.google.com/file/d/1PGBRJjFtQsQGRsBLCMzToWktjDYNzOGJ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0853-01.png`
 
 <!-- PDF_PAGE: 854 -->
 
@@ -109,7 +109,7 @@ Input guardrails typically protect against two types of risks: leaking private i
 
 Richer architecture adds context construction using query rewriting, retrieval, databases and read-only actions before model generation.
 
-[Original PDF p. 856 — asset-p0856-01](../figures/asset-p0856-01.png)
+[Original PDF p. 856 — asset-p0856-01 no Drive](https://drive.google.com/file/d/18GCAHOknj407cTVeqH-qZ4k-82v4ZnX3/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0856-01.png`
 
 <!-- PDF_PAGE: 857 -->
 
@@ -147,7 +147,7 @@ A model can fail in many different ways. Output guardrails have two main functio
 
 Input filtering replaces a sensitive token with a reversible placeholder before model inference and restores it only within the trusted application boundary.
 
-[Original PDF p. 858 — asset-p0858-01](../figures/asset-p0858-01.png)
+[Original PDF p. 858 — asset-p0858-01 no Drive](https://drive.google.com/file/d/1mkXzslL6mFA8fYPwMesrjJsXZBQzhi2f/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0858-01.png`
 
 <!-- PDF_PAGE: 859 -->
 
@@ -210,7 +210,7 @@ Instead of using one model for all queries, you can have different solutions for
 
 Guardrails operate on input and output, with model scoring and verification supporting safer structured responses.
 
-[Original PDF p. 863 — asset-p0863-01](../figures/asset-p0863-01.png)
+[Original PDF p. 863 — asset-p0863-01 no Drive](https://drive.google.com/file/d/1_mI8t9DcZGlhdh65htZbrxy5mPHcKXRK/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0863-01.png`
 
 <!-- PDF_PAGE: 864 -->
 
@@ -301,7 +301,7 @@ basic functionality of a model gateway is to provide a unified interface to
 
 Routing is added beside generation and scoring in the model API while the context and guardrail steps remain.
 
-[Original PDF p. 866 — asset-p0866-01](../figures/asset-p0866-01.png)
+[Original PDF p. 866 — asset-p0866-01 no Drive](https://drive.google.com/file/d/1EvtTj6MJN3u6rwPHh9OtJjrIN_UfKTga/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0866-01.png`
 
 <!-- PDF_PAGE: 867 -->
 
@@ -332,7 +332,7 @@ checking or optimization:
 
 A model gateway offers one API to multiple applications and routes to self-hosted or external model providers.
 
-[Original PDF p. 867 — asset-p0867-01](../figures/asset-p0867-01.png)
+[Original PDF p. 867 — asset-p0867-01 no Drive](https://drive.google.com/file/d/1Qr3p3vTmBaSIVJdEjn2dSdVwEA97b1F5/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0867-01.png`
 
 <!-- PDF_PAGE: 868 -->
 
@@ -381,7 +381,7 @@ if  model_type   == "openai"  :
 elif  model_type   ==  "gemini" :
 ```
 
-[Original PDF p. 868 — clipped-p0868](../figures/clipped-p0868.png)
+[Original PDF p. 868 — clipped-p0868 no Drive](https://drive.google.com/file/d/1JVyoFanFbWY4xaFcz1dbBgVG7CQ5yGFP/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0868.png`
 
 <!-- PDF_PAGE: 869 -->
 
@@ -398,7 +398,7 @@ A model gateway provides access control and cost management . Instead of giving 
 return  jsonify  (result )
 ```
 
-[Original PDF p. 869 — clipped-p0869](../figures/clipped-p0869.png)
+[Original PDF p. 869 — clipped-p0869 no Drive](https://drive.google.com/file/d/1dDqERmT6h4JSVZWF71luRcEAMoMkhnQt/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0869.png`
 
 <!-- PDF_PAGE: 870 -->
 
@@ -422,7 +422,7 @@ A similar abstraction layer, such as a tool gateway, can also be useful for acce
 
 Gateway placement in a fuller architecture with context construction, storage, input guardrails, routing, generation and output checks.
 
-[Original PDF p. 870 — asset-p0870-01](../figures/asset-p0870-01.png) · [Original PDF p. 870 — clipped-p0870](../figures/clipped-p0870.png)
+[Original PDF p. 870 — asset-p0870-01 no Drive](https://drive.google.com/file/d/1fdGdHN1mqU8yCzeqOA39bpxIVtHcWGv3/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0870-01.png` · [Original PDF p. 870 — clipped-p0870 no Drive](https://drive.google.com/file/d/1ebiftpvxlL50pV21STGS58CXCZQFd66P/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0870.png`
 
 <!-- PDF_PAGE: 871 -->
 
@@ -514,7 +514,7 @@ might determine that it hasn’t accomplished the task and that it needs to
 
 Two cache points: one may return a previous query response, and one reuses data or work for context construction.
 
-[Original PDF p. 875 — asset-p0875-01](../figures/asset-p0875-01.png)
+[Original PDF p. 875 — asset-p0875-01 no Drive](https://drive.google.com/file/d/1ZfJ4VhYupDRnePRq7YgKQEiyvuwWoQzt/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0875-01.png`
 
 <!-- PDF_PAGE: 876 -->
 
@@ -544,7 +544,7 @@ actions, the architecture looks like Figure 10-10.
 
 Highlights the path from the query cache to context construction and the route of the final response.
 
-[Original PDF p. 876 — asset-p0876-01](../figures/asset-p0876-01.png)
+[Original PDF p. 876 — asset-p0876-01 no Drive](https://drive.google.com/file/d/1HFavd8avnUOsMWak114mVNA6aP_i4LfX/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0876-01.png`
 
 <!-- PDF_PAGE: 877 -->
 
@@ -564,7 +564,7 @@ Even though I put observability in its own section, observability should be inte
 
 Write actions, such as updating orders or sending email, enter an architecture that also includes read-only tools, a model gateway and output checks.
 
-[Original PDF p. 877 — asset-p0877-01](../figures/asset-p0877-01.png)
+[Original PDF p. 877 — asset-p0877-01 no Drive](https://drive.google.com/file/d/1y9vAIB3XJ0b4gcpe3XPGeTFKvsyAGvt3/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0877-01.png`
 
 <!-- PDF_PAGE: 878 -->
 
@@ -709,7 +709,7 @@ Figure 10-11. A request trace visualized by LangSmith.
 
 Agent trace interface shows a nested run tree and details including model calls, searches, latency and token usage.
 
-[Original PDF p. 888 — asset-p0888-01](../figures/asset-p0888-01.png)
+[Original PDF p. 888 — asset-p0888-01 no Drive](https://drive.google.com/file/d/1XBZ2EvikrjC7bQ-bGckHNTWQUCn20KNm/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0888-01.png`
 
 <!-- PDF_PAGE: 889 -->
 
@@ -1018,7 +1018,7 @@ use cases where users might nudge the agent toward more optional actions.
 
 A clarified query distinguishes Mission Bay in San Diego from Mission Bay in San Francisco, illustrating user reformulation as feedback.
 
-[Original PDF p. 899 — asset-p0899-01](../figures/asset-p0899-01.png)
+[Original PDF p. 899 — asset-p0899-01 no Drive](https://drive.google.com/file/d/1h02Amxt1iML7e02Om6muls4oe0tYNqIK/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0899-01.png`
 
 <!-- PDF_PAGE: 900 -->
 
@@ -1085,7 +1085,7 @@ Table 10-1. Feedback types derived from automatic clustering the FITS dataset (X
 
 The right boundary clips the percentages. The table continues on physical PDF p. 903.
 
-[Original PDF p. 902 — clipped-p0902](../figures/clipped-p0902.png) · [Original PDF p. 902 — check-p902](../figures/check-p902.png)
+[Original PDF p. 902 — clipped-p0902 no Drive](https://drive.google.com/file/d/1ukDeqM0E8CKAD7QIe8uObp5J2CxlkA-u/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0902.png` · [Original PDF p. 902 — check-p902 no Drive](https://drive.google.com/file/d/1D6gav4MYECM3CgkVg1HrP9ogd14PJ3rs/view?usp=drivesdk) `Imagens/ai-engineering/check-p902.png`
 
 <!-- PDF_PAGE: 903 -->
 
@@ -1132,7 +1132,7 @@ Table 10-1, continuation from PDF p. 902.
 
 The right boundary clips the percentages.
 
-[Original PDF p. 903 — clipped-p0903](../figures/clipped-p0903.png)
+[Original PDF p. 903 — clipped-p0903 no Drive](https://drive.google.com/file/d/13_4s9_JWiQkFrzDZ0wOoUzOvj7Zj6K62/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0903.png`
 
 <!-- PDF_PAGE: 904 -->
 
@@ -1166,7 +1166,7 @@ are less likely to regenerate and spend extra money out of idle curiosity.
 
 > Original source layout: The original contains a scroll track over the line introducing conversational user actions. The adjacent readable text and subsequent regeneration section are preserved.
 
-[Original PDF p. 904 — clipped-p0904](../figures/clipped-p0904.png)
+[Original PDF p. 904 — clipped-p0904 no Drive](https://drive.google.com/file/d/1r-0G5FHl4jeGA3FmnblpGg8udtX1Y6ss/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0904.png`
 
 <!-- PDF_PAGE: 905 -->
 
@@ -1205,7 +1205,7 @@ Whether this is a positive or negative signal depends on the application. For
 
 UI example elicits Better, Worse, or Same feedback on a revised response.
 
-[Original PDF p. 905 — asset-p0905-01](../figures/asset-p0905-01.png)
+[Original PDF p. 905 — asset-p0905-01 no Drive](https://drive.google.com/file/d/18VoDqZ2M-DabWknbue7RABM3EJ1JOwX8/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0905-01.png`
 
 <!-- PDF_PAGE: 906 -->
 
@@ -1333,7 +1333,7 @@ a short, high-level summary or a detailed section-by-section summary, the
 
 Editing a selected image region changes a cat’s expression; the interaction provides a concrete correction signal.
 
-[Original PDF p. 910 — asset-p0910-01](../figures/asset-p0910-01.png)
+[Original PDF p. 910 — asset-p0910-01 no Drive](https://drive.google.com/file/d/1LnDKXKDzqfEaYMRSgcVyWsHLZtjIH0HM/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0910-01.png`
 
 <!-- PDF_PAGE: 911 -->
 
@@ -1365,7 +1365,7 @@ responses side by side gives more reliable feedback.
 
 Side-by-side preference interface collects which of two text responses the reader prefers.
 
-[Original PDF p. 911 — asset-p0911-01](../figures/asset-p0911-01.png)
+[Original PDF p. 911 — asset-p0911-01 no Drive](https://drive.google.com/file/d/1clrmFGA8JXgKsukoktWxuB_Ad91admeF/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0911-01.png`
 
 <!-- PDF_PAGE: 912 -->
 
@@ -1381,7 +1381,7 @@ Another example is a photo organization application that automatically tags your
 
 A draft selector exposes alternative generated replies and lets the user pick among them.
 
-[Original PDF p. 912 — asset-p0912-01](../figures/asset-p0912-01.png)
+[Original PDF p. 912 — asset-p0912-01 no Drive](https://drive.google.com/file/d/1DVeIRIn02-V7EsQPf8H2JrVVg9iUKrjm/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0912-01.png`
 
 <!-- PDF_PAGE: 913 -->
 
@@ -1405,7 +1405,7 @@ You might wonder: how about feedback when something good happens? Actions that u
 
 Triadic evaluation UI uses Same, Different, and Not sure buttons for two sample identities.
 
-[Original PDF p. 913 — asset-p0913-01](../figures/asset-p0913-01.png)
+[Original PDF p. 913 — asset-p0913-01 no Drive](https://drive.google.com/file/d/1WYhcZwt6oMIgs9-epws-Mv5115NlYjCF/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0913-01.png`
 
 <!-- PDF_PAGE: 914 -->
 
@@ -1445,7 +1445,7 @@ Code assistants like GitHub Copilot might show their drafts in lighter colors th
 
 Image-generation feedback tools include upscale, variation, and generate-another-batch actions.
 
-[Original PDF p. 916 — asset-p0916-01](../figures/asset-p0916-01.png)
+[Original PDF p. 916 — asset-p0916-01 no Drive](https://drive.google.com/file/d/1AHN_F4Yz8nEhgwsUL1pm9eNflRoulMeU/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0916-01.png`
 
 <!-- PDF_PAGE: 917 -->
 
@@ -1461,7 +1461,7 @@ One of the biggest challenges of standalone AI applications like ChatGPT and Cla
 
 Code-completion feedback UI distinguishes Accept and Accept Word for an inline completion.
 
-[Original PDF p. 917 — asset-p0917-01](../figures/asset-p0917-01.png)
+[Original PDF p. 917 — asset-p0917-01 no Drive](https://drive.google.com/file/d/1l56PpmZ9thP3-ALtI47sG7EqvWYj3gfY/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0917-01.png`
 
 <!-- PDF_PAGE: 918 -->
 
@@ -1481,7 +1481,7 @@ Add icons and tooltips to an option if they help people understand it. Avoid a d
 
 Pairwise response-selection interface is triggered while the user is trying to identify a statistical test.
 
-[Original PDF p. 919 — asset-p0919-01](../figures/asset-p0919-01.png)
+[Original PDF p. 919 — asset-p0919-01 no Drive](https://drive.google.com/file/d/1IpDmX6dDDlCz1IgzyaExup44dPaJcr4y/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0919-01.png`
 
 <!-- PDF_PAGE: 920 -->
 
@@ -1499,7 +1499,7 @@ have liked. If X recommends tweets based on the likes of the people you
 
 A reversed emoji order produces 1/5 selections paired with positive comments, demonstrating how interface design can corrupt explicit feedback.
 
-[Original PDF p. 920 — asset-p0920-01](../figures/asset-p0920-01.png)
+[Original PDF p. 920 — asset-p0920-01 no Drive](https://drive.google.com/file/d/15Yxm72OP7v03_ttvU6PVM6s9SHFFW9UH/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0920-01.png`
 
 <!-- PDF_PAGE: 921 -->
 

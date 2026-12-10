@@ -44,7 +44,7 @@ in short, what the system should do. Architecture characteristics are so
 
 Software architecture is depicted through characteristics, logical components, style and decisions surrounding code.
 
-[Original PDF p. 21 — asset-p0021-01](../figures/asset-p0021-01.png)
+[Original PDF p. 21 — asset-p0021-01 no Drive](https://drive.google.com/file/d/1EsvmNS2cixNA_9dXxiLV-F4TQFxYRWrX/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0021-01.png`
 
 <!-- PDF_PAGE: 22 -->
 
@@ -68,7 +68,7 @@ form the domains, entities, and workflows of the application.
 
 Examples of characteristics include availability, reliability, testability, scalability, security, agility and deployability.
 
-[Original PDF p. 22 — asset-p0022-01](../figures/asset-p0022-01.png)
+[Original PDF p. 22 — asset-p0022-01 no Drive](https://drive.google.com/file/d/1YRMfyHAZJuXMcvf0fvDd2R0eCKpI82yW/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0022-01.png`
 
 <!-- PDF_PAGE: 23 -->
 
@@ -84,7 +84,7 @@ Once an architect has analyzed the architectural characteristics and logical com
 
 The logical component illustration shows different parts coordinating behavior with their data stores.
 
-[Original PDF p. 23 — asset-p0023-01](../figures/asset-p0023-01.png)
+[Original PDF p. 23 — asset-p0023-01 no Drive](https://drive.google.com/file/d/1hryQfJZSIaCV-LjUZfD9hcMLfN5vsb5h/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0023-01.png`
 
 <!-- PDF_PAGE: 24 -->
 
@@ -100,7 +100,7 @@ The fourth dimension that defines software architecture is architecture decision
 
 Several architectural styles depict different topologies and grouping of components.
 
-[Original PDF p. 24 — asset-p0024-01](../figures/asset-p0024-01.png)
+[Original PDF p. 24 — asset-p0024-01 no Drive](https://drive.google.com/file/d/1sQjfa8QgS1tXcQxAMk2E3AzxAiY_Pj9e/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0024-01.png`
 
 <!-- PDF_PAGE: 25 -->
 
@@ -126,7 +126,7 @@ hoped to find maybe 10 or 15. To our surprise, we ended up identifying just
 
 An architectural layer-access decision allows only the business and services layers to access persistence.
 
-[Original PDF p. 25 — asset-p0025-01](../figures/asset-p0025-01.png)
+[Original PDF p. 25 — asset-p0025-01 no Drive](https://drive.google.com/file/d/1Agt0VXgbChwTqvm72f07UskS4C5xHMpS/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0025-01.png`
 
 <!-- PDF_PAGE: 26 -->
 

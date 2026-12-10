@@ -55,7 +55,7 @@ it relevant in some integration architecture scenarios.
 
 Orchestration-driven SOA puts an orchestration engine and integration hub in an enterprise service bus between service layers.
 
-[Original PDF p. 572 — asset-p0572-01](../figures/asset-p0572-01.png)
+[Original PDF p. 572 — asset-p0572-01 no Drive](https://drive.google.com/file/d/1dxYdCbwUrMzpD6zA1D08U5Nph3VkMTCP/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0572-01.png`
 
 <!-- PDF_PAGE: 573 -->
 
@@ -263,7 +263,7 @@ In Figure 17-2, the CreateQuote business-level service calls the service bus, w
 
 CreateQuote invokes enterprise services via the bus and branches to customer, quote, driver, vehicle, DMV and auditing operations.
 
-[Original PDF p. 580 — asset-p0580-01](../figures/asset-p0580-01.png)
+[Original PDF p. 580 — asset-p0580-01 no Drive](https://drive.google.com/file/d/1NnWw8p5XeaF-Kcg7bRHN2UHbyTnbdmBY/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0580-01.png`
 
 <!-- PDF_PAGE: 581 -->
 
@@ -283,7 +283,7 @@ Figure 17-3. Seeking reuse opportunities in service-oriented architecture
 
 Insurance divisions are distinct domains before centralizing customer representation.
 
-[Original PDF p. 581 — asset-p0581-01](../figures/asset-p0581-01.png)
+[Original PDF p. 581 — asset-p0581-01 no Drive](https://drive.google.com/file/d/1c45SopY70zxODzIe95OVRuHFcfkeV7ym/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0581-01.png`
 
 <!-- PDF_PAGE: 582 -->
 
@@ -313,7 +313,7 @@ change risky: each change has a potentially huge ripple effect. That in turn
 
 All six insurance divisions become coupled to a shared Customer model.
 
-[Original PDF p. 582 — asset-p0582-01](../figures/asset-p0582-01.png)
+[Original PDF p. 582 — asset-p0582-01 no Drive](https://drive.google.com/file/d/1qi-ht1UjRmQIAkYWQO0meh1eWxyb5RDF/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0582-01.png`
 
 <!-- PDF_PAGE: 583 -->
 
@@ -504,7 +504,7 @@ Just as architects did not consider data topologies for orchestration-driven SOA
 END IF
 ```
 
-[Original PDF p. 589 — clipped-p0589](../figures/clipped-p0589.png)
+[Original PDF p. 589 — clipped-p0589 no Drive](https://drive.google.com/file/d/1zh0YbnXDs1cvOeoAHnilZbNRY26vsJ7R/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0589.png`
 
 <!-- PDF_PAGE: 590 -->
 
@@ -580,7 +580,7 @@ disastrously in this architecture, both because they are poorly supported and
 
 Orchestration-driven SOA rating chart gives four stars for modularity and scalability; one each for maintainability, testability, deployability and evolvability.
 
-[Original PDF p. 592 — asset-p0592-01](../figures/asset-p0592-01.png)
+[Original PDF p. 592 — asset-p0592-01 no Drive](https://drive.google.com/file/d/1TJNtl8dYg7a700Wc1UW4zis8P0xv_zDw/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0592-01.png`
 
 <!-- PDF_PAGE: 593 -->
 
@@ -669,7 +669,7 @@ Figure 17-6. The layers of abstraction in this architecture style allow for impl
 
 The migration diagram introduces API layers to move from enterprise service bus and mainframe integrations toward many services.
 
-[Original PDF p. 596 — asset-p0596-01](../figures/asset-p0596-01.png)
+[Original PDF p. 596 — asset-p0596-01 no Drive](https://drive.google.com/file/d/1A8h6nex4vc_bgyMzfITnCFIrvgCAf9Wr/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0596-01.png`
 
 <!-- PDF_PAGE: 597 -->
 

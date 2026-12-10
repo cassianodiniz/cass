@@ -16,7 +16,7 @@ Mark Richards &amp; Neal Ford
 
 Second-edition O'Reilly cover with subtitle A Modern Engineering Approach and authors Mark Richards and Neal Ford.
 
-[Original PDF p. 1 — asset-p0001-01](../figures/asset-p0001-01.png)
+[Original PDF p. 1 — asset-p0001-01 no Drive](https://drive.google.com/file/d/1FjNcO9JFj5If61LmsE9f1e9ZaL02Lj12/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0001-01.png`
 
 <!-- PDF_PAGE: 2 -->
 
@@ -95,7 +95,7 @@ O'REILLY®
 
 O'Reilly wordmark in the title matter.
 
-[Original PDF p. 5 — asset-p0005-01](../figures/asset-p0005-01.png)
+[Original PDF p. 5 — asset-p0005-01 no Drive](https://drive.google.com/file/d/1EEbgIcnCxLjQ8n1XPG1ST5OFOyNnvUSB/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0005-01.png`
 
 <!-- PDF_PAGE: 6 -->
 
@@ -427,7 +427,7 @@ in short, what the system should do. Architecture characteristics are so
 
 Software architecture is depicted through characteristics, logical components, style and decisions surrounding code.
 
-[Original PDF p. 21 — asset-p0021-01](../figures/asset-p0021-01.png)
+[Original PDF p. 21 — asset-p0021-01 no Drive](https://drive.google.com/file/d/1EsvmNS2cixNA_9dXxiLV-F4TQFxYRWrX/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0021-01.png`
 
 <!-- PDF_PAGE: 22 -->
 
@@ -451,7 +451,7 @@ form the domains, entities, and workflows of the application.
 
 Examples of characteristics include availability, reliability, testability, scalability, security, agility and deployability.
 
-[Original PDF p. 22 — asset-p0022-01](../figures/asset-p0022-01.png)
+[Original PDF p. 22 — asset-p0022-01 no Drive](https://drive.google.com/file/d/1YRMfyHAZJuXMcvf0fvDd2R0eCKpI82yW/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0022-01.png`
 
 <!-- PDF_PAGE: 23 -->
 
@@ -467,7 +467,7 @@ Once an architect has analyzed the architectural characteristics and logical com
 
 The logical component illustration shows different parts coordinating behavior with their data stores.
 
-[Original PDF p. 23 — asset-p0023-01](../figures/asset-p0023-01.png)
+[Original PDF p. 23 — asset-p0023-01 no Drive](https://drive.google.com/file/d/1hryQfJZSIaCV-LjUZfD9hcMLfN5vsb5h/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0023-01.png`
 
 <!-- PDF_PAGE: 24 -->
 
@@ -483,7 +483,7 @@ The fourth dimension that defines software architecture is architecture decision
 
 Several architectural styles depict different topologies and grouping of components.
 
-[Original PDF p. 24 — asset-p0024-01](../figures/asset-p0024-01.png)
+[Original PDF p. 24 — asset-p0024-01 no Drive](https://drive.google.com/file/d/1sQjfa8QgS1tXcQxAMk2E3AzxAiY_Pj9e/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0024-01.png`
 
 <!-- PDF_PAGE: 25 -->
 
@@ -509,7 +509,7 @@ hoped to find maybe 10 or 15. To our surprise, we ended up identifying just
 
 An architectural layer-access decision allows only the business and services layers to access persistence.
 
-[Original PDF p. 25 — asset-p0025-01](../figures/asset-p0025-01.png)
+[Original PDF p. 25 — asset-p0025-01 no Drive](https://drive.google.com/file/d/1Agt0VXgbChwTqvm72f07UskS4C5xHMpS/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0025-01.png`
 
 <!-- PDF_PAGE: 26 -->
 
@@ -838,7 +838,7 @@ The more strategic a decision, the more architectural it becomes. Conversely, th
 
 Architecture and design form a spectrum from significant strategic, expensive decisions to tactical, lower-effort ones.
 
-[Original PDF p. 42 — asset-p0042-01](../figures/asset-p0042-01.png)
+[Original PDF p. 42 — asset-p0042-01 no Drive](https://drive.google.com/file/d/13AKFsO-Mp-1RfIQDBi8pmaHlZTm1C4PJ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0042-01.png`
 
 <!-- PDF_PAGE: 43 -->
 
@@ -892,7 +892,7 @@ Stuff you know includes the technologies, frameworks, languages, and tools techn
 
 Knowledge pyramid separates things known, known gaps and unknown gaps.
 
-[Original PDF p. 46 — asset-p0046-01](../figures/asset-p0046-01.png)
+[Original PDF p. 46 — asset-p0046-01 no Drive](https://drive.google.com/file/d/1u3JACfudy0DU5MakpXBKnvFrqTOOdEuw/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0046-01.png`
 
 <!-- PDF_PAGE: 47 -->
 
@@ -914,7 +914,7 @@ However, the nature of knowledge changes as developers transition into the archi
 
 Knowledge already acquired is the part that needs continuous maintenance.
 
-[Original PDF p. 48 — asset-p0048-01](../figures/asset-p0048-01.png)
+[Original PDF p. 48 — asset-p0048-01 no Drive](https://drive.google.com/file/d/1IEojMlqpVa09GjU9Qc-NbQmNA8i9MO62/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0048-01.png`
 
 <!-- PDF_PAGE: 49 -->
 
@@ -928,7 +928,7 @@ For an architect, breadth is more important than depth . Because architects must
 
 The horizontal breadth of technical knowledge differs from the vertical depth of expertise.
 
-[Original PDF p. 49 — asset-p0049-01](../figures/asset-p0049-01.png)
+[Original PDF p. 49 — asset-p0049-01 no Drive](https://drive.google.com/file/d/1VRHfZP1lVbCsLSTaW6zKBQz0lEVaGL9z/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0049-01.png`
 
 <!-- PDF_PAGE: 50 -->
 
@@ -951,7 +951,7 @@ sensation that your outdated information is still cutting edge. We see this
 
 Breadth can coexist with a few areas of deep technical specialization.
 
-[Original PDF p. 50 — asset-p0050-01](../figures/asset-p0050-01.png)
+[Original PDF p. 50 — asset-p0050-01 no Drive](https://drive.google.com/file/d/1cMmHTdfeDH2LosHyBZNaeg9LephjQoNR/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0050-01.png`
 
 <!-- PDF_PAGE: 51 -->
 
@@ -1027,7 +1027,7 @@ you check email, your morning is over and your day has started. Get your
 
 An example 20-minute knowledge routine names InfoQ, Thoughtworks Technology Radar and DZone Refcardz.
 
-[Original PDF p. 54 — asset-p0054-01](../figures/asset-p0054-01.png)
+[Original PDF p. 54 — asset-p0054-01 no Drive](https://drive.google.com/file/d/1VVfORExkjXR22F6_seE0ZxGSofPntHEG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0054-01.png`
 
 <!-- PDF_PAGE: 55 -->
 
@@ -1194,7 +1194,7 @@ your career to adopt a laissez-faire attitude toward your technology
 
 The technology radar categorizes techniques, languages and frameworks, tools and platforms across adopt, trial, assess and hold rings.
 
-[Original PDF p. 60 — asset-p0060-01](../figures/asset-p0060-01.png)
+[Original PDF p. 60 — asset-p0060-01 no Drive](https://drive.google.com/file/d/1lZsBhpF64eHoJwppEPVUQd3d9dItgZR5/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0060-01.png`
 
 <!-- PDF_PAGE: 61 -->
 
@@ -1264,7 +1264,7 @@ Google the answer. Architectural thinking requires them to analyze the
 
 A bid producer calls Bid Capture, Bid Tracking and Bid Analytics directly.
 
-[Original PDF p. 63 — asset-p0063-01](../figures/asset-p0063-01.png)
+[Original PDF p. 63 — asset-p0063-01 no Drive](https://drive.google.com/file/d/1TEvTK5ppQV98mjCCFyQLQD6ag7f98Loj/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0063-01.png`
 
 <!-- PDF_PAGE: 64 -->
 
@@ -1287,7 +1287,7 @@ to-point messaging model.
 
 A bid producer sends each bid to a topic, which fans out to capture, tracking and analytics.
 
-[Original PDF p. 64 — asset-p0064-01](../figures/asset-p0064-01.png)
+[Original PDF p. 64 — asset-p0064-01 no Drive](https://drive.google.com/file/d/1muZWZyRmu-vm4ClwtbXnD8CV-pGkYWM7/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0064-01.png`
 
 <!-- PDF_PAGE: 65 -->
 
@@ -1303,7 +1303,7 @@ The clear advantage (and seemingly obvious solution) to this problem in Figure 
 
 The producer independently sends the bid to each recipient's queue.
 
-[Original PDF p. 65 — asset-p0065-01](../figures/asset-p0065-01.png)
+[Original PDF p. 65 — asset-p0065-01 no Drive](https://drive.google.com/file/d/1yJCHZw7AO2mQqKsTZjkcC-DVu14t9cJQ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0065-01.png`
 
 <!-- PDF_PAGE: 66 -->
 
@@ -1385,7 +1385,7 @@ environment, and a host of other factors.
 | Service decoupling | No heterogeneous contracts |
 |  | Monitoring and programmatic scalability |
 
-[Original PDF p. 68 — check-p68](../figures/check-p68.png)
+[Original PDF p. 68 — check-p68 no Drive](https://drive.google.com/file/d/1boQ90p4_CA2OvUqqKTUKuDyyBMfQ3ibu/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p68.png`
 
 <!-- PDF_PAGE: 69 -->
 
@@ -1855,7 +1855,7 @@ $$LCOM = \begin{cases}
 
 $$LCOM_{96b} = \frac{1}{a}\sum_{j=1}^{a}\frac{m-\mu(A_j)}{m}.$$
 
-[Original PDF p. 88 — check-p88](../figures/check-p88.png)
+[Original PDF p. 88 — check-p88 no Drive](https://drive.google.com/file/d/1G9QDoUNknogGBazJSsK1Lsbxg2ArDdXx/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p88.png`
 
 <!-- PDF_PAGE: 89 -->
 
@@ -1888,7 +1888,7 @@ Using the LCOM metric can help architects find classes that are
 
 Usage of class fields A, B and C by methods m1, m2 and m3 illustrates differences in cohesion.
 
-[Original PDF p. 89 — asset-p0089-01](../figures/asset-p0089-01.png)
+[Original PDF p. 89 — asset-p0089-01 no Drive](https://drive.google.com/file/d/1JqmhpADP7S1RYL9rs06qAkf_mxKOVNa4/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0089-01.png`
 
 <!-- PDF_PAGE: 90 -->
 
@@ -2004,7 +2004,7 @@ $$A=\frac{\sum m^a}{\sum m^c+\sum m^a}.$$
 
 Here the raised letters identify abstract (`a`) and concrete (`c`) elements as explained beside the original equation.
 
-[Original PDF p. 92 — check-p92](../figures/check-p92.png)
+[Original PDF p. 92 — check-p92 no Drive](https://drive.google.com/file/d/1ewoVtO3wDBm_aVvee1CyVmLUjz30mPG0/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p92.png`
 
 <!-- PDF_PAGE: 93 -->
 
@@ -2063,7 +2063,7 @@ The raised letters label efferent and afferent coupling as in the printed equati
 
 $$D=|A+I-1|.$$
 
-[Original PDF p. 93 — check-p93](../figures/check-p93.png)
+[Original PDF p. 93 — check-p93 no Drive](https://drive.google.com/file/d/1ua9aIzpTP4nkAVa-FuCYHc1VcptvTEmF/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p93.png`
 
 <!-- PDF_PAGE: 94 -->
 
@@ -2086,7 +2086,7 @@ mixture of these two competing concerns. For example, graphing a
 
 The main sequence plots idealized coupling between abstractness A and instability I from their respective 1 limits.
 
-[Original PDF p. 94 — asset-p0094-01](../figures/asset-p0094-01.png)
+[Original PDF p. 94 — asset-p0094-01 no Drive](https://drive.google.com/file/d/1mTtT9P4Kwb65jYkuR_vXwS2fafkQ5CGY/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0094-01.png`
 
 <!-- PDF_PAGE: 95 -->
 
@@ -2110,7 +2110,7 @@ Classes that fall too far into the upper righthand corner enter what architects
 
 The component's distance from the main sequence is marked D.
 
-[Original PDF p. 95 — asset-p0095-01](../figures/asset-p0095-01.png)
+[Original PDF p. 95 — asset-p0095-01 no Drive](https://drive.google.com/file/d/11rrClejlUBHJt6RSya6b_zmZ71zGdWfF/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0095-01.png`
 
 <!-- PDF_PAGE: 96 -->
 
@@ -2136,7 +2136,7 @@ a migration, or assess technical debt.
 
 Concrete stable modules near the origin risk the zone of pain; very abstract unstable modules enter the zone of uselessness.
 
-[Original PDF p. 96 — asset-p0096-01](../figures/asset-p0096-01.png)
+[Original PDF p. 96 — asset-p0096-01 no Drive](https://drive.google.com/file/d/17tRhEk0Rkx29Vr8WAOGwLQdlbNP9dwUB/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0096-01.png`
 
 <!-- PDF_PAGE: 97 -->
 
@@ -2285,7 +2285,7 @@ Locality
 
 Connascence classes progress from static name, type and meaning to dynamic execution, timing, value and identity, with a refactoring direction toward weaker coupling.
 
-[Original PDF p. 104 — asset-p0104-01](../figures/asset-p0104-01.png)
+[Original PDF p. 104 — asset-p0104-01 no Drive](https://drive.google.com/file/d/1IaaC8m0hJrRQn6Ta-RDiyG4O4KYC1Xdz/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0104-01.png`
 
 <!-- PDF_PAGE: 105 -->
 
@@ -2427,7 +2427,7 @@ Figure 4-1. A software solution consists of both domain requirements and archite
 
 Architectural characteristics are represented alongside requirements, data, legality, security and performance.
 
-[Original PDF p. 110 — asset-p0110-01](../figures/asset-p0110-01.png)
+[Original PDF p. 110 — asset-p0110-01 no Drive](https://drive.google.com/file/d/1XT0hUA9RHIKb12HCRH7kMsB01sue9YcV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0110-01.png`
 
 <!-- PDF_PAGE: 111 -->
 
@@ -2505,7 +2505,7 @@ Structural design in software architecture consists of two activities by an arch
 
 Architecture characteristics influence structural design, have implications outside domain behavior, and matter to application success.
 
-[Original PDF p. 113 — asset-p0113-01](../figures/asset-p0113-01.png)
+[Original PDF p. 113 — asset-p0113-01 no Drive](https://drive.google.com/file/d/1ofYr7ZKatP2BP-Ux-CbzR5xr6Zv4E8Q2/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0113-01.png`
 
 <!-- PDF_PAGE: 114 -->
 
@@ -2638,7 +2638,7 @@ Table 4-1. Common operational architectural characteristics
 | Reliability/safety | Whether the system needs to be fail-safe, or if it is mission critical in a way that affects lives. If it fails, will it cost the company large sums of money? This is often a spectrum rather than a binary. |
 | Robustness | The system’s ability to handle error and boundary conditions while running, for example, if the internet [continues on PDF p. 119]. |
 
-[Original PDF p. 118 — check-p118](../figures/check-p118.png)
+[Original PDF p. 118 — check-p118 no Drive](https://drive.google.com/file/d/1wXhfamvYm1xJ6fueoRN4k-xN3cA034Hx/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p118.png`
 
 <!-- PDF_PAGE: 119 -->
 
@@ -2673,7 +2673,7 @@ Table 4-2 lists a few structural architectural characteristics.
 |  | connection or power fails. [Continued from the Robustness row on PDF p. 118.] |
 | Scalability | The system’s ability to perform and operate as the number of users or requests increases. |
 
-[Original PDF p. 119 — check-p119](../figures/check-p119.png)
+[Original PDF p. 119 — check-p119 no Drive](https://drive.google.com/file/d/1KudnXOD7XQneWOVtOnN1SqiATgF27pSW/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p119.png`
 
 <!-- PDF_PAGE: 120 -->
 
@@ -2724,7 +2724,7 @@ Table 4-2. Structural architectural characteristics
 | Portability | The system’s ability to run on more than one platform (such as Oracle and SAP DB). |
 | Upgradeability | How easy and quick it is to upgrade to a newer version on servers and clients. |
 
-[Original PDF p. 120 — check-p120](../figures/check-p120.png)
+[Original PDF p. 120 — check-p120 no Drive](https://drive.google.com/file/d/1ap-BxKbTtAf13oJMGVw9A9pUWg2KmvMm/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p120.png`
 
 <!-- PDF_PAGE: 121 -->
 
@@ -2770,7 +2770,7 @@ Table 4-3. Cloud provider architectural characteristics
 | Zone-based availability | The cloud provider’s ability to separate resources by computing zones to make for more resilient systems. |
 | Region-based privacy and security | The cloud provider’s legal ability to store data from various countries and regions. Many countries have laws governing where their citizens’ data may reside (and often restricting it from storage outside their region). |
 
-[Original PDF p. 121 — check-p121](../figures/check-p121.png)
+[Original PDF p. 121 — check-p121 no Drive](https://drive.google.com/file/d/1HYhOJLfIk63c3AWpTRc_GAklcVYFzAg1/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p121.png`
 
 <!-- PDF_PAGE: 122 -->
 
@@ -2826,7 +2826,7 @@ Table 4-4. Cross-cutting architectural characteristics
 | Authorization | Security requirements to ensure users can access only certain functions within the application (by use case, subsystem, web page, business rule, field level, etc.). |
 | Legal | The legislative constraints in which the system operates, such as data protection laws like GDPR or financial-records laws like Sarbanes-Oxley in the US, or any regulations regarding the way the application is to be built or deployed. This includes what reservation rights the company requires. |
 
-[Original PDF p. 123 — check-p123](../figures/check-p123.png)
+[Original PDF p. 123 — check-p123 no Drive](https://drive.google.com/file/d/11TYmRugR48d9Y7J1eG8k-wxt4oGlei_h/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p123.png`
 
 <!-- PDF_PAGE: 124 -->
 
@@ -2871,7 +2871,7 @@ and that will be true for some systems. However, they differ because
 | Supportability | The level of technical support the application needs; to what extent logging and other facilities are required to debug errors in the system. |
 | Usability/achievability | The level of training required for users to achieve their goals with the application/solution. |
 
-[Original PDF p. 124 — check-p124](../figures/check-p124.png)
+[Original PDF p. 124 — check-p124 no Drive](https://drive.google.com/file/d/13v289ZLnQPFg8rOr40j5WfUDTsD4KSNT/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p124.png`
 
 <!-- PDF_PAGE: 125 -->
 
@@ -3149,7 +3149,7 @@ composed of other measurable things. There’s no measure for agility, so
 | Competitive advantage | Agility, testability, deployability, scalability, availability, fault tolerance |
 | Time and budget | Simplicity, feasibility |
 
-[Original PDF p. 136 — check-p136](../figures/check-p136.png)
+[Original PDF p. 136 — check-p136 no Drive](https://drive.google.com/file/d/1qGyEaelYSaTD8kfcxQrRhH5aXFh-gtFG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p136.png`
 
 <!-- PDF_PAGE: 137 -->
 
@@ -3290,7 +3290,7 @@ Elasticity , on the other hand, measures bursts of traffic, as shown in Figure 
 
 User load increases through a gradually rising staircase, illustrating scalability under sustained growth.
 
-[Original PDF p. 144 — asset-p0144-01](../figures/asset-p0144-01.png)
+[Original PDF p. 144 — asset-p0144-01 no Drive](https://drive.google.com/file/d/1ZoByh_lNZFlf0W3Lz0hU-pDLtY1B-K4a/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0144-01.png`
 
 <!-- PDF_PAGE: 145 -->
 
@@ -3315,7 +3315,7 @@ sometimes state architectural characteristics outright, but others lurk inside
 
 User load rises and falls sharply, motivating elasticity for demand variations.
 
-[Original PDF p. 145 — asset-p0145-01](../figures/asset-p0145-01.png)
+[Original PDF p. 145 — asset-p0145-01 no Drive](https://drive.google.com/file/d/1jlwR3QlLG-4hfXJ-ABZ6TdmqC1VXA5VV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0145-01.png`
 
 <!-- PDF_PAGE: 146 -->
 
@@ -3574,7 +3574,7 @@ final list of architectural characteristics that the application or system must
 
 The worksheet records candidate driving factors, ranks the top three, and tracks implicit characteristics such as feasibility, security, maintainability and observability.
 
-[Original PDF p. 157 — asset-p0157-01](../figures/asset-p0157-01.png)
+[Original PDF p. 157 — asset-p0157-01 no Drive](https://drive.google.com/file/d/1ZlhZF6tWI4HJDqRh3sQ8d4WhyiEYhIvV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0157-01.png`
 
 <!-- PDF_PAGE: 158 -->
 
@@ -3712,7 +3712,7 @@ $$CC=E-N+2.$$
 
 The source describes `E` as edges and `N` as nodes.
 
-[Original PDF p. 165 — check-p165](../figures/check-p165.png)
+[Original PDF p. 165 — check-p165 no Drive](https://drive.google.com/file/d/1iNldqSg_5vExyzygpOo_vRfiCCUjdGOo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p165.png`
 
 <!-- PDF_PAGE: 166 -->
 
@@ -3738,7 +3738,7 @@ The source uses `P` for the number of connected components and reports `CC = 3` 
 
 The conditional code is drawn as a graph of decision nodes, returns and edges for cyclomatic complexity.
 
-[Original PDF p. 166 — asset-p0166-01](../figures/asset-p0166-01.png) · [Original PDF p. 166 — check-p166](../figures/check-p166.png)
+[Original PDF p. 166 — asset-p0166-01 no Drive](https://drive.google.com/file/d/1wcHJZf2dMVvGIYSOGdqyDXjh05tryRJ7/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0166-01.png` · [Original PDF p. 166 — check-p166 no Drive](https://drive.google.com/file/d/1X4A1oFl9BT-MO2F9r4MerfH1xtKD9e_X/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p166.png`
 
 <!-- PDF_PAGE: 167 -->
 
@@ -3854,7 +3854,7 @@ modularity. However, on many platforms, there are forces working against
 
 Fitness functions gather measures from metrics, monitors, unit tests, chaos engineering and other mechanisms.
 
-[Original PDF p. 173 — asset-p0173-01](../figures/asset-p0173-01.png)
+[Original PDF p. 173 — asset-p0173-01 no Drive](https://drive.google.com/file/d/1UEKmDY3kBizARDQaux4KC1C3OwkRYGoZ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0173-01.png`
 
 <!-- PDF_PAGE: 174 -->
 
@@ -3915,7 +3915,7 @@ void init() {
 
 Three code modules are connected as cyclic dependencies.
 
-[Original PDF p. 175 — asset-p0175-01](../figures/asset-p0175-01.png)
+[Original PDF p. 175 — asset-p0175-01 no Drive](https://drive.google.com/file/d/1HA7qumrdkpWExgUzWgJeHjFoVdS36eEL/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0175-01.png`
 
 <!-- PDF_PAGE: 176 -->
 
@@ -3949,7 +3949,7 @@ In 'Coupling', we introduced the more esoteric metric of Distance from the Main 
 }
 ```
 
-[Original PDF p. 176 — clipped-p0176](../figures/clipped-p0176.png)
+[Original PDF p. 176 — clipped-p0176 no Drive](https://drive.google.com/file/d/1xjeDdoBc7wnr5SCrJgQ1r-0c6nsklI63/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0176.png`
 
 <!-- PDF_PAGE: 177 -->
 
@@ -3976,7 +3976,7 @@ This code uses JDepend to establish a threshold for acceptable values, failing t
 
 > Original source layout: The Distance from the Main Sequence fitness-function block truncates long lines. Preserve the visible 0.0 ideal and 0.5 tolerance and the PDF rendering.
 
-[Original PDF p. 177 — clipped-p0177](../figures/clipped-p0177.png)
+[Original PDF p. 177 — clipped-p0177 no Drive](https://drive.google.com/file/d/1G2M3M1imFxbuPVy0u8aEeKc8uCBUiE3T/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0177.png`
 
 <!-- PDF_PAGE: 178 -->
 
@@ -4007,7 +4007,7 @@ overriding local concern, such as performance. But allowing them to erode
 
 Presentation, controller, service and persistence form the layers of an example system with a separate database.
 
-[Original PDF p. 179 — asset-p0179-01](../figures/asset-p0179-01.png)
+[Original PDF p. 179 — asset-p0179-01 no Drive](https://drive.google.com/file/d/1tLsDqDLNApLL0Rz3mkJKnH8AGXZaJKPb/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0179-01.png`
 
 <!-- PDF_PAGE: 180 -->
 
@@ -4056,7 +4056,7 @@ layeredArchitecture()
 .whereLayer("Persistence").mayOnlyBeAccessedB
 ```
 
-[Original PDF p. 180 — clipped-p0180](../figures/clipped-p0180.png)
+[Original PDF p. 180 — clipped-p0180 no Drive](https://drive.google.com/file/d/1xlNSfFRo31JR5DYHIyP843nviSRPLfFr/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0180.png`
 
 <!-- PDF_PAGE: 181 -->
 
@@ -4106,7 +4106,7 @@ var result = Types.InCurrentDomain()
     .IsSuccessful;
 ```
 
-[Original PDF p. 181 — clipped-p0181](../figures/clipped-p0181.png)
+[Original PDF p. 181 — clipped-p0181 no Drive](https://drive.google.com/file/d/133Lg6TBDVXdkN7pJNdI_YV0YOMGLjIxe/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0181.png`
 
 <!-- PDF_PAGE: 182 -->
 
@@ -4408,7 +4408,7 @@ Figure 7-1. A decision tree that uses architectural characteristics scope to hel
 
 The architecture-quantum workflow separates monolithic from distributed concerns, chooses quanta and persistence, then chooses communication between quanta.
 
-[Original PDF p. 195 — asset-p0195-01](../figures/asset-p0195-01.png)
+[Original PDF p. 195 — asset-p0195-01 no Drive](https://drive.google.com/file/d/1W6K5bTvw-D8sN6-4sX852GqD5V1s5bgr/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0195-01.png`
 
 <!-- PDF_PAGE: 196 -->
 
@@ -4428,7 +4428,7 @@ As we discussed in Chapter 4, architects must analyze architectural characteris
 
 Business domain and characteristic analysis can lead to one monolithic set of characteristics or several distributed sets or constraints.
 
-[Original PDF p. 196 — asset-p0196-01](../figures/asset-p0196-01.png)
+[Original PDF p. 196 — asset-p0196-01 no Drive](https://drive.google.com/file/d/19ryTJNuyYXxbWipiBaXynOqwBrLvqZe4/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0196-01.png`
 
 <!-- PDF_PAGE: 197 -->
 
@@ -4452,7 +4452,7 @@ Different groups of boxes are chosen as architectural quanta in a distributed de
 
 Persistence decisions attach databases to the deployment allocation for monolithic and distributed structures.
 
-[Original PDF p. 197 — asset-p0197-01](../figures/asset-p0197-01.png) · [Original PDF p. 197 — asset-p0197-02](../figures/asset-p0197-02.png)
+[Original PDF p. 197 — asset-p0197-01 no Drive](https://drive.google.com/file/d/1SOAzbLVg8WzwnoQu9pzCE1Bv5wRevZpq/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0197-01.png` · [Original PDF p. 197 — asset-p0197-02 no Drive](https://drive.google.com/file/d/141JZ9bqzAPBmAGA73KLVHHw0ClyHfux0/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0197-02.png`
 
 <!-- PDF_PAGE: 198 -->
 
@@ -4508,7 +4508,7 @@ distinct clusters forming, as shown in Figure 7-6.
 
 The electronic device recycling example moves from public quote to device assessment, payment and recycling or resale.
 
-[Original PDF p. 199 — asset-p0199-01](../figures/asset-p0199-01.png)
+[Original PDF p. 199 — asset-p0199-01 no Drive](https://drive.google.com/file/d/1z4aJPD0A37eu3BOaS5hKdWCTah9OlSri/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0199-01.png`
 
 <!-- PDF_PAGE: 200 -->
 
@@ -4522,7 +4522,7 @@ The public-facing parts of the application need scalability , availability , and
 
 Customer-facing, assessment, and recycling/accounting concerns have different driving characteristics, including scalability, testability and data integrity.
 
-[Original PDF p. 200 — asset-p0200-01](../figures/asset-p0200-01.png)
+[Original PDF p. 200 — asset-p0200-01 no Drive](https://drive.google.com/file/d/1PM8SuykEWACnf9_91nikAlFTUk28W4xg/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0200-01.png`
 
 <!-- PDF_PAGE: 201 -->
 
@@ -4554,7 +4554,7 @@ many of the operational architectural characteristics of a system. Architects
 
 Quote and item status share a database, assessment has its own, and recycling-related services share a separate group and database.
 
-[Original PDF p. 201 — asset-p0201-01](../figures/asset-p0201-01.png)
+[Original PDF p. 201 — asset-p0201-01 no Drive](https://drive.google.com/file/d/1VEZNcxvy0vdWT7MWSbOEzv3P-109kvnP/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0201-01.png`
 
 <!-- PDF_PAGE: 202 -->
 
@@ -4648,7 +4648,7 @@ particular business function.
 
 Floor plan illustrates logical parts and allocations using bedrooms, closets and common spaces.
 
-[Original PDF p. 205 — asset-p0205-01](../figures/asset-p0205-01.png)
+[Original PDF p. 205 — asset-p0205-01 no Drive](https://drive.google.com/file/d/1Yui-_yJSrsCQrvsJnjvyCR4vRT-jEZIL/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0205-01.png`
 
 <!-- PDF_PAGE: 206 -->
 
@@ -4664,7 +4664,7 @@ Logical components in software architecture are usually manifested through a nam
 
 Order-processing components are grouped within the user interface, including placement, validation, fulfillment and customer tracking.
 
-[Original PDF p. 206 — asset-p0206-01](../figures/asset-p0206-01.png)
+[Original PDF p. 206 — asset-p0206-01 no Drive](https://drive.google.com/file/d/1nou_cemQ6fhrp8k8AzwT6r0hghsuR447/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0206-01.png`
 
 <!-- PDF_PAGE: 207 -->
 
@@ -4688,7 +4688,7 @@ blocks) and how they interact with one another. It also usually shows their
 
 Source folders correspond to components such as payment processing and order fulfillment within a larger application.
 
-[Original PDF p. 207 — asset-p0207-01](../figures/asset-p0207-01.png)
+[Original PDF p. 207 — asset-p0207-01 no Drive](https://drive.google.com/file/d/1XalyjH4CVWs0uunWiUHEzrEWemMFTNer/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0207-01.png`
 
 <!-- PDF_PAGE: 208 -->
 
@@ -4708,7 +4708,7 @@ logical architecture.
 
 A user triggers several components; dependencies connect the components to multiple data repositories.
 
-[Original PDF p. 208 — asset-p0208-01](../figures/asset-p0208-01.png)
+[Original PDF p. 208 — asset-p0208-01 no Drive](https://drive.google.com/file/d/1nxo3GB5u7f4tdlZUndR17NQGbeiGheTH/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0208-01.png`
 
 <!-- PDF_PAGE: 209 -->
 
@@ -4735,7 +4735,7 @@ practice, because a physical architecture doesn’t always show where the
 
 Distributed services share some storage while one message-fed service maintains its own data store.
 
-[Original PDF p. 210 — asset-p0210-01](../figures/asset-p0210-01.png)
+[Original PDF p. 210 — asset-p0210-01 no Drive](https://drive.google.com/file/d/1517ocPI-zmbaJ4rYBr7RNlrCAF2Lu4D0/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0210-01.png`
 
 <!-- PDF_PAGE: 211 -->
 
@@ -4799,7 +4799,7 @@ suppose you need to enable an order-entry system to allow users to pick
 
 Component design iterates from initial components and user stories to role analysis, architectural characteristics and refactoring.
 
-[Original PDF p. 212 — asset-p0212-01](../figures/asset-p0212-01.png)
+[Original PDF p. 212 — asset-p0212-01 no Drive](https://drive.google.com/file/d/1FPkcxHYJKWCglh85B7QmqTBjfBq90ebc/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0212-01.png`
 
 <!-- PDF_PAGE: 213 -->
 
@@ -4862,7 +4862,7 @@ caution against.
 
 Three logical buckets represent order placement, fulfillment and shipment.
 
-[Original PDF p. 214 — asset-p0214-01](../figures/asset-p0214-01.png)
+[Original PDF p. 214 — asset-p0214-01 no Drive](https://drive.google.com/file/d/1DrO4SBM8NXoomWmz1yIRAa3V7ZjhGhlN/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0214-01.png`
 
 <!-- PDF_PAGE: 215 -->
 
@@ -4988,7 +4988,7 @@ requirements to the logical components. This is an iterative process, since
 
 Entity-oriented managers group many actions for customers, items and orders.
 
-[Original PDF p. 220 — asset-p0220-01](../figures/asset-p0220-01.png)
+[Original PDF p. 220 — asset-p0220-01 no Drive](https://drive.google.com/file/d/1S2WqBywzhGTM0dToETVk8nUYETsa3zHy/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0220-01.png`
 
 <!-- PDF_PAGE: 221 -->
 
@@ -5014,7 +5014,7 @@ As a customer, I would like to have my order validated to make sure I have enter
 
 User stories and requirements are allocated to components.
 
-[Original PDF p. 221 — asset-p0221-01](../figures/asset-p0221-01.png)
+[Original PDF p. 221 — asset-p0221-01 no Drive](https://drive.google.com/file/d/1NKJ0zBSZ-ERUf7pt905mveC6Yh0rWpUk/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0221-01.png`
 
 <!-- PDF_PAGE: 222 -->
 
@@ -5078,7 +5078,7 @@ following requirements to the Order Placement component:
 
 A new requirement for email notifications motivates a dedicated component used by order placement, fulfillment and shipment.
 
-[Original PDF p. 224 — asset-p0224-01](../figures/asset-p0224-01.png)
+[Original PDF p. 224 — asset-p0224-01 no Drive](https://drive.google.com/file/d/1nVLn35EzUu2GrAkPQxa7gBe9MXesp-sx/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0224-01.png`
 
 <!-- PDF_PAGE: 225 -->
 
@@ -5193,7 +5193,7 @@ Figure 8-11. Components can be coupled even if they don't communicate directly
 
 Coupling can arise from communication or from changes that propagate even in the absence of direct communication.
 
-[Original PDF p. 229 — asset-p0229-01](../figures/asset-p0229-01.png)
+[Original PDF p. 229 — asset-p0229-01 no Drive](https://drive.google.com/file/d/1M90xcUONm1AMc7NvaP5quEHzHPI5Eyef/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0229-01.png`
 
 <!-- PDF_PAGE: 230 -->
 
@@ -5224,7 +5224,7 @@ denoted as CE.
 
 Afferent coupling is incoming communication to Customer Notification from placement and shipment.
 
-[Original PDF p. 231 — asset-p0231-01](../figures/asset-p0231-01.png)
+[Original PDF p. 231 — asset-p0231-01 no Drive](https://drive.google.com/file/d/1LxZR6uQlRWIMQJoV9GnLJDvIE9BjIdMQ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0231-01.png`
 
 <!-- PDF_PAGE: 232 -->
 
@@ -5253,7 +5253,7 @@ error conditions.
 
 Efferent coupling is outgoing communication from Order Placement toward Order Fulfillment.
 
-[Original PDF p. 232 — asset-p0232-01](../figures/asset-p0232-01.png)
+[Original PDF p. 232 — asset-p0232-01 no Drive](https://drive.google.com/file/d/1YoasKF9cZGQa-gtW2M4WKjClYj_FgvwG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0232-01.png`
 
 <!-- PDF_PAGE: 233 -->
 
@@ -5318,7 +5318,7 @@ what if that knowledge could be distributed to other components? If so, then
 
 Order Placement knows inventory, email notification, item pricing and supplier ordering details.
 
-[Original PDF p. 234 — asset-p0234-01](../figures/asset-p0234-01.png)
+[Original PDF p. 234 — asset-p0234-01 no Drive](https://drive.google.com/file/d/1--2DvXls3PA7njP3ki4kRN1ISu7q-b75/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0234-01.png`
 
 <!-- PDF_PAGE: 235 -->
 
@@ -5372,7 +5372,7 @@ as a generic solution.
 
 Inventory Management owns low-stock handling, reducing Order Placement's knowledge and coupling.
 
-[Original PDF p. 236 — asset-p0236-01](../figures/asset-p0236-01.png)
+[Original PDF p. 236 — asset-p0236-01 no Drive](https://drive.google.com/file/d/1Wo_OVMInMu0XjgBvww9FJKjEe7c-gcmn/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0236-01.png`
 
 <!-- PDF_PAGE: 237 -->
 
@@ -5416,7 +5416,7 @@ Video Streamer Streams a live auction to users.
 
 Auction actors and actions map to components for video, bid streaming, bid capture, auction session, payment and analytics tracking.
 
-[Original PDF p. 238 — asset-p0238-01](../figures/asset-p0238-01.png)
+[Original PDF p. 238 — asset-p0238-01 no Drive](https://drive.google.com/file/d/1JCrqlUS0SLXxgF9MXC5eTxB1nUfUFoh3/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0238-01.png`
 
 <!-- PDF_PAGE: 239 -->
 
@@ -5475,7 +5475,7 @@ trade-offs. As an architect, don't obsess over finding the 'one true design,'
 
 Splitting Auctioneer Capture from Bid Capture changes which actor actions, streams and tracking links reach each component.
 
-[Original PDF p. 241 — asset-p0241-01](../figures/asset-p0241-01.png)
+[Original PDF p. 241 — asset-p0241-01 no Drive](https://drive.google.com/file/d/1dTePDRTpisSKROYsEdWuM_g_xnV7O5u7/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0241-01.png`
 
 <!-- PDF_PAGE: 242 -->
 
@@ -5609,7 +5609,7 @@ The problem with Big Ball of Mud architectures isn't just their lack of structur
 
 The big ball of mud illustrates a high density of unstructured dependencies.
 
-[Original PDF p. 251 — asset-p0251-01](../figures/asset-p0251-01.png)
+[Original PDF p. 251 — asset-p0251-01 no Drive](https://drive.google.com/file/d/1qIDZ6VakcMX3u5-2HF37piHefArqjgS3/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0251-01.png`
 
 <!-- PDF_PAGE: 252 -->
 
@@ -5695,7 +5695,7 @@ Elisabeth Robson (O’Reilly, 2020)), matches with this architectural pattern,
 
 Layered architecture groups technical layers; a modular monolith groups domain modules while remaining one deployment.
 
-[Original PDF p. 258 — asset-p0258-01](../figures/asset-p0258-01.png)
+[Original PDF p. 258 — asset-p0258-01 no Drive](https://drive.google.com/file/d/11WOHv-NUJ_NLdoni0YvzaxnzGOrHOQF6/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0258-01.png`
 
 <!-- PDF_PAGE: 259 -->
 
@@ -5726,7 +5726,7 @@ organizes components by domain rather than technical capabilities. Domain
 
 Technical partitioning groups presentation, business, service and persistence; domain partitioning groups business capabilities.
 
-[Original PDF p. 259 — asset-p0259-01](../figures/asset-p0259-01.png)
+[Original PDF p. 259 — asset-p0259-01 no Drive](https://drive.google.com/file/d/19fVqIusIYXAzBFzoL6z-z1qCKTNZkzel/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0259-01.png`
 
 <!-- PDF_PAGE: 260 -->
 
@@ -5798,7 +5798,7 @@ trend over the last few years toward domain partitioning for both monolithic
 
 A checkout change crosses many technical layers in one organization and concentrates in a domain area in the other, with data involvement in each.
 
-[Original PDF p. 263 — asset-p0263-01](../figures/asset-p0263-01.png)
+[Original PDF p. 263 — asset-p0263-01 no Drive](https://drive.google.com/file/d/12OoqVQnnkhBYtN9Jl2sROnxLApwFxXsj/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0263-01.png`
 
 <!-- PDF_PAGE: 264 -->
 
@@ -5831,7 +5831,7 @@ handle both common and local variations types of customization.
 
 Domain partitioning distinguishes Purchase, Promotion, delivery and inventory capabilities while common and local parts remain within domains.
 
-[Original PDF p. 264 — asset-p0264-01](../figures/asset-p0264-01.png)
+[Original PDF p. 264 — asset-p0264-01 no Drive](https://drive.google.com/file/d/1eDpNjo9rno9XzdbsOkEyHcF9RYpMCkp3/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0264-01.png`
 
 <!-- PDF_PAGE: 265 -->
 
@@ -5857,7 +5857,7 @@ Domain-partitioned architectures separate top-level components by workflows and/
 
 Regrouping by local and common technical distinctions creates cross-domain dependencies from purchase and delivery.
 
-[Original PDF p. 265 — asset-p0265-01](../figures/asset-p0265-01.png)
+[Original PDF p. 265 — asset-p0265-01 no Drive](https://drive.google.com/file/d/1WXkODkEH9BBSc4gYUGvki7s-Us4kn7TO/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0265-01.png`
 
 <!-- PDF_PAGE: 266 -->
 
@@ -5983,7 +5983,7 @@ between services. The more a system relies on the network (as
 
 REST calls between services can fail in both directions.
 
-[Original PDF p. 269 — asset-p0269-01](../figures/asset-p0269-01.png)
+[Original PDF p. 269 — asset-p0269-01 no Drive](https://drive.google.com/file/d/1g9_uveepwckPBlbLtFrehjADJOlkbWVE/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0269-01.png`
 
 <!-- PDF_PAGE: 270 -->
 
@@ -6017,7 +6017,7 @@ Is it 500 milliseconds?
 
 The network-access time of a REST call exceeds an in-memory method call in the illustration.
 
-[Original PDF p. 270 — asset-p0270-01](../figures/asset-p0270-01.png)
+[Original PDF p. 270 — asset-p0270-01 no Drive](https://drive.google.com/file/d/1gxzsQ1BX9a3M4OP_hOwHTMDrpj0hbnbv/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0270-01.png`
 
 <!-- PDF_PAGE: 271 -->
 
@@ -6051,7 +6051,7 @@ Fallacy #3: Bandwidth Is Infinite
 
 Service A and B send calls across a network, consuming bandwidth even with no depicted failure.
 
-[Original PDF p. 271 — asset-p0271-01](../figures/asset-p0271-01.png)
+[Original PDF p. 271 — asset-p0271-01 no Drive](https://drive.google.com/file/d/1lWZ7sxChLt-cKNqz6zwU2kHEk4wFD34Q/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0271-01.png`
 
 <!-- PDF_PAGE: 272 -->
 
@@ -6094,7 +6094,7 @@ As shown in Figure 9-10, each and every endpoint to each distributed
 
 A service distinguishes trusted and unwanted clients; a network boundary requires deliberate security.
 
-[Original PDF p. 273 — asset-p0273-01](../figures/asset-p0273-01.png)
+[Original PDF p. 273 — asset-p0273-01 no Drive](https://drive.google.com/file/d/1P8koC6-KTvdNlqtqSCwLgzxEW65ets4p/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0273-01.png`
 
 <!-- PDF_PAGE: 274 -->
 
@@ -6128,7 +6128,7 @@ fallacy?
 
 Network topology changes between two services can change communication paths.
 
-[Original PDF p. 274 — asset-p0274-01](../figures/asset-p0274-01.png)
+[Original PDF p. 274 — asset-p0274-01 no Drive](https://drive.google.com/file/d/18OkL2c92w3dKMVxNQCC88vPeO6uB3RSO/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0274-01.png`
 
 <!-- PDF_PAGE: 275 -->
 
@@ -6152,7 +6152,7 @@ Architects fall into this fallacy all the time: assuming they only need to colla
 
 Administrators are plural; one person cannot be assumed to control a distributed network.
 
-[Original PDF p. 276 — asset-p0276-01](../figures/asset-p0276-01.png)
+[Original PDF p. 276 — asset-p0276-01 no Drive](https://drive.google.com/file/d/1jrrnCvU8FNELBpOZfLrGisoo0XC8NZ0u/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0276-01.png`
 
 <!-- PDF_PAGE: 277 -->
 
@@ -6170,7 +6170,7 @@ Many software architects confuse this fallacy, shown in Figure 9-13, with falla
 
 Remote communication between services can incur monetary costs.
 
-[Original PDF p. 277 — asset-p0277-01](../figures/asset-p0277-01.png)
+[Original PDF p. 277 — asset-p0277-01 no Drive](https://drive.google.com/file/d/1I3wyZTsHiZ_JiztL6_5xrWg18OSUrXzl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0277-01.png`
 
 <!-- PDF_PAGE: 278 -->
 
@@ -6190,7 +6190,7 @@ with networks (which is inescapable when using distributed architectures).
 
 Network calls cross heterogeneous intermediaries between two services.
 
-[Original PDF p. 278 — asset-p0278-01](../figures/asset-p0278-01.png)
+[Original PDF p. 278 — asset-p0278-01 no Drive](https://drive.google.com/file/d/19actfZmKo62EsxsXTMREV_nAkxs6Bjkl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0278-01.png`
 
 <!-- PDF_PAGE: 279 -->
 
@@ -6368,7 +6368,7 @@ layers into a single deployment, including the Database layer. This variant
 
 Typical layered style presents presentation, business, persistence and database layers.
 
-[Original PDF p. 285 — asset-p0285-01](../figures/asset-p0285-01.png)
+[Original PDF p. 285 — asset-p0285-01 no Drive](https://drive.google.com/file/d/1oe--yms8VojTaF7NePtzuOqeUyjuzAqo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0285-01.png`
 
 <!-- PDF_PAGE: 286 -->
 
@@ -6400,7 +6400,7 @@ concerned about how to format customer data for display on a screen or
 
 Three deployment layouts group the same logical layers into different physical tiers.
 
-[Original PDF p. 286 — asset-p0286-01](../figures/asset-p0286-01.png)
+[Original PDF p. 286 — asset-p0286-01 no Drive](https://drive.google.com/file/d/1H0vBtYYTeaVJDJkywhHmbNLUe6zjUuGU/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0286-01.png`
 
 <!-- PDF_PAGE: 287 -->
 
@@ -6479,7 +6479,7 @@ is independent of the other layers, with little or no knowledge of their inner
 
 Closed layers require requests to traverse each intermediate layer in sequence.
 
-[Original PDF p. 289 — asset-p0289-01](../figures/asset-p0289-01.png)
+[Original PDF p. 289 — asset-p0289-01 no Drive](https://drive.google.com/file/d/1TmPvZsJq5QtPwAk16gp3x0zgtQHpm53n/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0289-01.png`
 
 <!-- PDF_PAGE: 290 -->
 
@@ -6539,7 +6539,7 @@ otherwise, the Business layer would be forced to go through the Services
 
 A presentation component can accidentally depend on shared business behavior if it is placed directly within the business layer without a distinct layer policy.
 
-[Original PDF p. 291 — asset-p0291-01](../figures/asset-p0291-01.png)
+[Original PDF p. 291 — asset-p0291-01 no Drive](https://drive.google.com/file/d/1HTXuaiMG-RMlOAJkZUs2m-Wo8kI8Elas/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0291-01.png`
 
 <!-- PDF_PAGE: 292 -->
 
@@ -6567,7 +6567,7 @@ communicate which layers in the architecture are open and closed (and
 
 An open service layer exposes shared behavior while closed presentation, business and persistence layers preserve access rules.
 
-[Original PDF p. 292 — asset-p0292-01](../figures/asset-p0292-01.png)
+[Original PDF p. 292 — asset-p0292-01 no Drive](https://drive.google.com/file/d/16nBTxrNEcslKOMOjgi5sJD-GmDBbfOZm/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0292-01.png`
 
 <!-- PDF_PAGE: 293 -->
 
@@ -6679,7 +6679,7 @@ layeredArchitecture()
 .whereLayer("Persistence").mayOnlyBeAccessedB
 ```
 
-[Original PDF p. 295 — clipped-p0295](../figures/clipped-p0295.png)
+[Original PDF p. 295 — clipped-p0295 no Drive](https://drive.google.com/file/d/1Do-Y8xmUNKIbA1d2sHsa57Nq_-kcsUfN/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0295.png`
 
 <!-- PDF_PAGE: 296 -->
 
@@ -6797,7 +6797,7 @@ as distributed architecture styles; they’re simpler, easier to understand, and
 
 The layered style rating chart gives five stars for simplicity, two for testability and one for modularity, scalability, elasticity and fault tolerance.
 
-[Original PDF p. 299 — asset-p0299-01](../figures/asset-p0299-01.png)
+[Original PDF p. 299 — asset-p0299-01 no Drive](https://drive.google.com/file/d/1zIhwjsRnf-GFfJ_v-MiFTqMWXgrFt13X/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0299-01.png`
 
 <!-- PDF_PAGE: 300 -->
 
@@ -6977,7 +6977,7 @@ of the component, the namespace might further be divided by technical
 
 A modular monolith is a single deployment container with visually separate domain modules.
 
-[Original PDF p. 306 — asset-p0306-01](../figures/asset-p0306-01.png)
+[Original PDF p. 306 — asset-p0306-01 no Drive](https://drive.google.com/file/d/1UTmTwCHiP7gVqc-nkIzqJlxNaZJZvdT3/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0306-01.png`
 
 <!-- PDF_PAGE: 307 -->
 
@@ -7056,7 +7056,7 @@ com.orderentry.shipping
 
 Modules can be organized in domain-specific namespaces within the deployment.
 
-[Original PDF p. 308 — asset-p0308-01](../figures/asset-p0308-01.png)
+[Original PDF p. 308 — asset-p0308-01 no Drive](https://drive.google.com/file/d/1y-fhHqGIEtxOSdAuhqPW4u6Gwe86aN10/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0308-01.png`
 
 <!-- PDF_PAGE: 309 -->
 
@@ -7091,7 +7091,7 @@ Considerations”), many times even within the team’s own dedicated source
 
 A modular monolith can package modules as separate JARs in the same deployment.
 
-[Original PDF p. 309 — asset-p0309-01](../figures/asset-p0309-01.png)
+[Original PDF p. 309 — asset-p0309-01 no Drive](https://drive.google.com/file/d/1RKJqYy-n6UMGQGJ3rAN-0CRDVmDX_85k/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0309-01.png`
 
 <!-- PDF_PAGE: 310 -->
 
@@ -7144,7 +7144,7 @@ module may be located in separate, external artifacts (JARs or DLL files)
 
 Order Placement can call Inventory Management and Payment Processing directly.
 
-[Original PDF p. 311 — asset-p0311-01](../figures/asset-p0311-01.png)
+[Original PDF p. 311 — asset-p0311-01 no Drive](https://drive.google.com/file/d/1VmNam9OKLi6KYZdcSJAqV-3Cgf46N2qB/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0311-01.png`
 
 <!-- PDF_PAGE: 312 -->
 
@@ -7184,7 +7184,7 @@ and perform specific functions, they can also have their own databases
 
 A mediator can coordinate interactions among Order Placement, Payment and Inventory modules.
 
-[Original PDF p. 313 — asset-p0313-01](../figures/asset-p0313-01.png)
+[Original PDF p. 313 — asset-p0313-01 no Drive](https://drive.google.com/file/d/1dsam9z4BzoZzSEUnpIB3tVs9aIQzQV0-/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0313-01.png`
 
 <!-- PDF_PAGE: 314 -->
 
@@ -7214,7 +7214,7 @@ storage, database, and messaging.
 
 Modules in a single deployment can use a common physical database or multiple data stores.
 
-[Original PDF p. 314 — asset-p0314-01](../figures/asset-p0314-01.png)
+[Original PDF p. 314 — asset-p0314-01 no Drive](https://drive.google.com/file/d/1aciDQ4juX3_L9UxdHB4xSXd23e6D6rGn/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0314-01.png`
 
 <!-- PDF_PAGE: 315 -->
 
@@ -7278,7 +7278,7 @@ FOREACH namespace IN namespace_list {
 }
 ```
 
-[Original PDF p. 317 — clipped-p0317](../figures/clipped-p0317.png)
+[Original PDF p. 317 — clipped-p0317 no Drive](https://drive.google.com/file/d/1827U7YO2i2OPJSDtj4ro_MYglnTtH-nn/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0317.png`
 
 <!-- PDF_PAGE: 318 -->
 
@@ -7332,7 +7332,7 @@ FOREACH namespace IN namespace_list {
 }
 ```
 
-[Original PDF p. 318 — clipped-p0318](../figures/clipped-p0318.png)
+[Original PDF p. 318 — clipped-p0318 no Drive](https://drive.google.com/file/d/1jxsNLnsaicMk9BKhkxBbuJm18nZNY3O6/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0318.png`
 
 <!-- PDF_PAGE: 319 -->
 
@@ -7432,7 +7432,7 @@ public void order_placement_cannot_access_shippin
 
 > Original source layout: The dependency-count and ArchUnit module-access examples show their visible source. Long method names and package patterns are cut at the right.
 
-[Original PDF p. 320 — clipped-p0320](../figures/clipped-p0320.png)
+[Original PDF p. 320 — clipped-p0320 no Drive](https://drive.google.com/file/d/1FLtFo0ay_3-PdykKp9qR-GpG6kPW7l6J/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0320.png`
 
 <!-- PDF_PAGE: 321 -->
 
@@ -7452,7 +7452,7 @@ style: Stream-aligned teams Stream-aligned teams generally own the flow through 
 
 > Original source layout: A scrollbar sits above the Team Topology Considerations heading as a carryover from the previous example; the visible prose and heading are retained.
 
-[Original PDF p. 321 — clipped-p0321](../figures/clipped-p0321.png)
+[Original PDF p. 321 — clipped-p0321 no Drive](https://drive.google.com/file/d/12Lbl0DYQadSg23xj557tXfHqP6hkYquw/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0321.png`
 
 <!-- PDF_PAGE: 322 -->
 
@@ -7553,7 +7553,7 @@ architecture isn’t well suited.
 
 The modular monolith rating chart gives five stars for simplicity, two for modularity and the four engineering traits, and one for scalability, elasticity and fault tolerance.
 
-[Original PDF p. 324 — asset-p0324-01](../figures/asset-p0324-01.png)
+[Original PDF p. 324 — asset-p0324-01 no Drive](https://drive.google.com/file/d/17ds6j0CaSZJ0dE00yCiuNwbgyyIfj4uz/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0324-01.png`
 
 <!-- PDF_PAGE: 325 -->
 
@@ -7625,7 +7625,7 @@ Customers access the PlaceOrder and PaymentProcessing modules through a dedicate
 
 Food ordering example has customer and restaurant-staff clients, several domain modules in one deployment and a database.
 
-[Original PDF p. 328 — asset-p0328-01](../figures/asset-p0328-01.png)
+[Original PDF p. 328 — asset-p0328-01 no Drive](https://drive.google.com/file/d/1Y5Jfs6qPnxO76V7QRHDWgRy8-hyKfkt9/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0328-01.png`
 
 <!-- PDF_PAGE: 329 -->
 
@@ -7844,7 +7844,7 @@ Filters are self-contained pieces of functionality that are independent from oth
 
 The pipeline topology connects filters through directional pipes.
 
-[Original PDF p. 334 — asset-p0334-01](../figures/asset-p0334-01.png)
+[Original PDF p. 334 — asset-p0334-01 no Drive](https://drive.google.com/file/d/1WH3rxOfnI5DTwCfVo37es5PY1PkDgH8o/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0334-01.png`
 
 <!-- PDF_PAGE: 335 -->
 
@@ -7969,7 +7969,7 @@ each step is executed exactly once, and Express, where each step can
 
 An analysis pipeline collects raw data, applies a time-series selection and trend analysis, and produces a report.
 
-[Original PDF p. 339 — asset-p0339-01](../figures/asset-p0339-01.png)
+[Original PDF p. 339 — asset-p0339-01 no Drive](https://drive.google.com/file/d/1n7VFRDasYzeQ458tqJskv3-MHZKjMkQa/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0339-01.png`
 
 <!-- PDF_PAGE: 340 -->
 
@@ -8045,7 +8045,7 @@ to avoid collaboration between them. If bidirectional communication turns
 }
 ```
 
-[Original PDF p. 341 — clipped-p0341](../figures/clipped-p0341.png)
+[Original PDF p. 341 — clipped-p0341 no Drive](https://drive.google.com/file/d/1Sjl4UxU5OiSewHW-6ZMVCPc_HrYX1OOI/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0341.png`
 
 <!-- PDF_PAGE: 342 -->
 
@@ -8079,7 +8079,7 @@ govern pipeline architectures.
 
 > Original source layout: A scroll box continues from the preceding page area without adding readable code; the governance prose is preserved.
 
-[Original PDF p. 342 — clipped-p0342](../figures/clipped-p0342.png)
+[Original PDF p. 342 — clipped-p0342 no Drive](https://drive.google.com/file/d/1vlAB8Pv4P0JseMepcu6BsEPcaeOmdj-2/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0342.png`
 
 <!-- PDF_PAGE: 343 -->
 
@@ -8144,7 +8144,7 @@ class Filter : System.Attribute {
 }
 ```
 
-[Original PDF p. 344 — clipped-p0344](../figures/clipped-p0344.png)
+[Original PDF p. 344 — clipped-p0344 no Drive](https://drive.google.com/file/d/1xPwNpN7-V8BrKbN3GKJaC97HF5zBLMDp/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0344.png`
 
 <!-- PDF_PAGE: 345 -->
 
@@ -8202,7 +8202,7 @@ class FilterEntrypoint : System.Attribute {}
 @Filter(FilterType.TRANSFORMER)
 ```
 
-[Original PDF p. 345 — clipped-p0345](../figures/clipped-p0345.png)
+[Original PDF p. 345 — clipped-p0345 no Drive](https://drive.google.com/file/d/14X2c-Ql87bgHtfO6RrZJasI6Dx13KIqX/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0345.png`
 
 <!-- PDF_PAGE: 346 -->
 
@@ -8326,7 +8326,7 @@ have the complexities associated with distributed architecture styles—
 
 The pipeline rating chart gives four stars for simplicity, three for testability, evolvability and responsiveness, and one for scalability, elasticity and fault tolerance.
 
-[Original PDF p. 349 — asset-p0349-01](../figures/asset-p0349-01.png)
+[Original PDF p. 349 — asset-p0349-01 no Drive](https://drive.google.com/file/d/1H8qhRY2lWKstZHwR6ueZ9UBZeRLAdwq5/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0349-01.png`
 
 <!-- PDF_PAGE: 350 -->
 
@@ -8413,7 +8413,7 @@ The system depicted in Figure 12-4 uses the pipeline architecture style to proc
 
 Kafka-delivered information enters a producer filter, is routed through tester and calculating filters, and reaches a MongoDB consumer.
 
-[Original PDF p. 353 — asset-p0353-01](../figures/asset-p0353-01.png)
+[Original PDF p. 353 — asset-p0353-01 no Drive](https://drive.google.com/file/d/1WoxZurkeGYy3KbJVCLK2JdcXLIk--RpG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0353-01.png`
 
 <!-- PDF_PAGE: 354 -->
 
@@ -8487,7 +8487,7 @@ The core system is formally defined as the minimal functionality required to run
 
 The microkernel topology connects optional plug-in components to a core system.
 
-[Original PDF p. 357 — asset-p0357-01](../figures/asset-p0357-01.png)
+[Original PDF p. 357 — asset-p0357-01 no Drive](https://drive.google.com/file/d/1pnyUXiu-EanIuuy_f6dqbbPZN38boes5/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0357-01.png`
 
 <!-- PDF_PAGE: 358 -->
 
@@ -8559,7 +8559,7 @@ public void assessDevice(String deviceID) {
 }
 ```
 
-[Original PDF p. 359 — clipped-p0359](../figures/clipped-p0359.png)
+[Original PDF p. 359 — clipped-p0359 no Drive](https://drive.google.com/file/d/1ufjAC9urdSwVtqxUSj0SA6o96fUnfeat/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0359.png`
 
 <!-- PDF_PAGE: 360 -->
 
@@ -8592,7 +8592,7 @@ Figure 13-2. Variations of the microkernel architecture core system
 
 Microkernel core can be organized in technical layers or as domain components.
 
-[Original PDF p. 361 — asset-p0361-01](../figures/asset-p0361-01.png)
+[Original PDF p. 361 — asset-p0361-01 no Drive](https://drive.google.com/file/d/1d3SY62J_PCw_Nhqjfa8v6vC2hPZhbY-q/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0361-01.png`
 
 <!-- PDF_PAGE: 362 -->
 
@@ -8610,7 +8610,7 @@ The core system's Presentation layer can be embedded within the core system or i
 
 Presentation can be embedded in the core or separately deployed, with an independently extensible presentation system as an option.
 
-[Original PDF p. 363 — asset-p0363-01](../figures/asset-p0363-01.png)
+[Original PDF p. 363 — asset-p0363-01 no Drive](https://drive.google.com/file/d/1Y0WNrGXYKi-DgNI-uDQ5xX6KoPekaiJl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0363-01.png`
 
 <!-- PDF_PAGE: 364 -->
 
@@ -8672,7 +8672,7 @@ separate from other plug-ins). The third node describes the domain (in this
 
 The core loads assessment plug-ins as shared libraries named for different devices.
 
-[Original PDF p. 365 — asset-p0365-01](../figures/asset-p0365-01.png)
+[Original PDF p. 365 — asset-p0365-01 no Drive](https://drive.google.com/file/d/1pb3WnR9VKhGwYyw29U01VlTISj9H--k8/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0365-01.png`
 
 <!-- PDF_PAGE: 366 -->
 
@@ -8701,7 +8701,7 @@ scalability, note that this topology (illustrated in Figure 13-6) is still only 
 
 Plug-ins can be represented as distinct packages behind the same core.
 
-[Original PDF p. 366 — asset-p0366-01](../figures/asset-p0366-01.png)
+[Original PDF p. 366 — asset-p0366-01 no Drive](https://drive.google.com/file/d/11ZjWvSA4eFok2o-m1NTAuNkUH4u9DlDa/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0366-01.png`
 
 <!-- PDF_PAGE: 367 -->
 
@@ -8732,7 +8732,7 @@ user that the assessment is complete.
 
 Plug-in components can be independently deployed and invoked over REST.
 
-[Original PDF p. 367 — asset-p0367-01](../figures/asset-p0367-01.png)
+[Original PDF p. 367 — asset-p0367-01 no Drive](https://drive.google.com/file/d/1vS-z69RAGauSANPt3xw6O8O0cJ-Wt9qy/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0367-01.png`
 
 <!-- PDF_PAGE: 368 -->
 
@@ -8771,7 +8771,7 @@ Eclipse IDE or linter tools) have very little core functionality. For example,
 
 The microkernel style exists on a spectrum according to how much functionality and volatility remain in the core.
 
-[Original PDF p. 368 — asset-p0368-01](../figures/asset-p0368-01.png)
+[Original PDF p. 368 — asset-p0368-01 no Drive](https://drive.google.com/file/d/1xSZm8CDA0PlWspindfHM5GUe8O_HGzDU/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0368-01.png`
 
 <!-- PDF_PAGE: 369 -->
 
@@ -8861,7 +8861,7 @@ registry.put("iPhone6s", "iphone6s.queue");
 }
 ```
 
-[Original PDF p. 370 — clipped-p0370](../figures/clipped-p0370.png)
+[Original PDF p. 370 — clipped-p0370 no Drive](https://drive.google.com/file/d/1OJ5OvqQA5xPiGVHQzO-FKKftjbwm-jgP/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0370.png`
 
 <!-- PDF_PAGE: 371 -->
 
@@ -8973,7 +8973,7 @@ represents a few coarse-grained options. The first option is to deploy the
 
 A core and its plug-ins can use a central database and individual plug-in stores.
 
-[Original PDF p. 373 — asset-p0373-01](../figures/asset-p0373-01.png)
+[Original PDF p. 373 — asset-p0373-01 no Drive](https://drive.google.com/file/d/1S1XSRg1yV0I62XxGNt-mctJcM0lUNarh/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0373-01.png`
 
 <!-- PDF_PAGE: 374 -->
 
@@ -9099,7 +9099,7 @@ in components. If done right, this reduces the overall testing scope of
 
 Microkernel rating chart gives four stars for simplicity and three for modularity and all four engineering qualities.
 
-[Original PDF p. 379 — asset-p0379-01](../figures/asset-p0379-01.png)
+[Original PDF p. 379 — asset-p0379-01 no Drive](https://drive.google.com/file/d/1zcd5eEJICdAT8YLj_FJw99V1GTB19alL/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0379-01.png`
 
 <!-- PDF_PAGE: 380 -->
 
@@ -9253,7 +9253,7 @@ so usually requires some sort of load-balancing capability between the UI
 
 A single UI calls coarse-grained services that share a database in the basic service-based topology.
 
-[Original PDF p. 385 — asset-p0385-01](../figures/asset-p0385-01.png)
+[Original PDF p. 385 — asset-p0385-01 no Drive](https://drive.google.com/file/d/1ewXx6wY76oPCRbvbzwI5GIsp4NuhhsaV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0385-01.png`
 
 <!-- PDF_PAGE: 386 -->
 
@@ -9303,7 +9303,7 @@ Figure 14-2.
 
 A domain service can have a technical layered internal structure or organize its internals around domains.
 
-[Original PDF p. 387 — asset-p0387-01](../figures/asset-p0387-01.png)
+[Original PDF p. 387 — asset-p0387-01 no Drive](https://drive.google.com/file/d/1tkRToa-cbcEAka-u46vG4GCwnQ1TOuNh/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0387-01.png`
 
 <!-- PDF_PAGE: 388 -->
 
@@ -9384,7 +9384,7 @@ Figure 14-3. Three user-interface variants in a service-based architecture
 
 A service-based style can use a monolithic, domain-partitioned or service-specific user interface.
 
-[Original PDF p. 391 — asset-p0391-01](../figures/asset-p0391-01.png)
+[Original PDF p. 391 — asset-p0391-01 no Drive](https://drive.google.com/file/d/1gDVHq_-_rJhg6FdS5DC0SyAbYm7GJ45R/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0391-01.png`
 
 <!-- PDF_PAGE: 392 -->
 
@@ -9418,7 +9418,7 @@ separate databases, the architect must make sure that no other domain
 
 A proxy or gateway API layer can separate a single UI from domain service APIs.
 
-[Original PDF p. 393 — asset-p0393-01](../figures/asset-p0393-01.png)
+[Original PDF p. 393 — asset-p0393-01 no Drive](https://drive.google.com/file/d/1VPmaxmYZJ3DjpYAIj0qzi_h-wIzeDAPG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0393-01.png`
 
 <!-- PDF_PAGE: 394 -->
 
@@ -9441,7 +9441,7 @@ Figure 14-5. Service-based architecture database topologies
 
 Service-based data topologies range from one shared database through groups of services to one database per service.
 
-[Original PDF p. 395 — asset-p0395-01](../figures/asset-p0395-01.png)
+[Original PDF p. 395 — asset-p0395-01 no Drive](https://drive.google.com/file/d/1IsCrjOHhGogYSCF-EZLadalq06WKcEti/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0395-01.png`
 
 <!-- PDF_PAGE: 396 -->
 
@@ -9472,7 +9472,7 @@ corresponding shared library containing the entity objects (and possibly
 
 A single shared entity library couples several services to changes in one database schema.
 
-[Original PDF p. 397 — asset-p0397-01](../figures/asset-p0397-01.png)
+[Original PDF p. 397 — asset-p0397-01 no Drive](https://drive.google.com/file/d/1qDL8n6tjocCPJMvbZ-2dCSdlmtacXzEG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0397-01.png`
 
 <!-- PDF_PAGE: 398 -->
 
@@ -9498,7 +9498,7 @@ all services, changing them requires coordinating all services that access the
 
 Domain-specific entity libraries and logical database schemas limit the scope of shared changes.
 
-[Original PDF p. 398 — asset-p0398-01](../figures/asset-p0398-01.png)
+[Original PDF p. 398 — asset-p0398-01 no Drive](https://drive.google.com/file/d/1EFmKQ-PptCzOfv-BFBhHH5gNPq3D9KAI/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0398-01.png`
 
 <!-- PDF_PAGE: 399 -->
 
@@ -9618,7 +9618,7 @@ that its structure is driven by domains rather than technical considerations
 
 Service-based style rating chart gives four stars for all four engineering traits, three for responsiveness, scalability and fault tolerance, and two for elasticity.
 
-[Original PDF p. 404 — asset-p0404-01](../figures/asset-p0404-01.png)
+[Original PDF p. 404 — asset-p0404-01 no Drive](https://drive.google.com/file/d/1-IGZzaSD92AcjG4LXZkL9TsEoxLl_-If/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0404-01.png`
 
 <!-- PDF_PAGE: 405 -->
 
@@ -9644,7 +9644,7 @@ to modularity based on domain scoping (testability), and the ability to
 
 Electronics recycling design has an internal operations quantum and an external customer-facing quantum with separate databases.
 
-[Original PDF p. 406 — asset-p0406-01](../figures/asset-p0406-01.png)
+[Original PDF p. 406 — asset-p0406-01 no Drive](https://drive.google.com/file/d/1xhx5pL0Tmo8Y3IQj3pr7ZB2AQemHMuij/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0406-01.png`
 
 <!-- PDF_PAGE: 407 -->
 
@@ -9745,7 +9745,7 @@ security (since external customers have no network path to access internal
 
 Cross-quantum state transfers support status and quoting without sharing the operational database in the example.
 
-[Original PDF p. 411 — asset-p0411-01](../figures/asset-p0411-01.png)
+[Original PDF p. 411 — asset-p0411-01 no Drive](https://drive.google.com/file/d/1Vb6ACOFnjcf_JrUfcIhk4RnSbFt3BG0g/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0411-01.png`
 
 <!-- PDF_PAGE: 412 -->
 
@@ -9863,7 +9863,7 @@ gets married. The initiating event is sent to an event channel in the event
 
 A request orchestrator coordinates processors and shares request state in a request-based model.
 
-[Original PDF p. 416 — asset-p0416-01](../figures/asset-p0416-01.png)
+[Original PDF p. 416 — asset-p0416-01 no Drive](https://drive.google.com/file/d/1V-we_GEUeF-uTmaHK42qZRPnZ-XyW3pE/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0416-01.png`
 
 <!-- PDF_PAGE: 417 -->
 
@@ -9890,7 +9890,7 @@ have been processed. Figure 15-2 illustrates this event-processing flow.
 
 An initiating event starts event processors; derived events are sent through event channels to subsequent processors.
 
-[Original PDF p. 417 — asset-p0417-01](../figures/asset-p0417-01.png)
+[Original PDF p. 417 — asset-p0417-01 no Drive](https://drive.google.com/file/d/1KpocQiK-dPiftmlOkeFagFbXM7hvoolQ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0417-01.png`
 
 <!-- PDF_PAGE: 418 -->
 
@@ -9918,7 +9918,7 @@ the ability for future event processors to respond to the derived event
 
 An online book purchase flows through order placement, inventory, payment, fulfillment, warehouse, notification and shipping using derived events.
 
-[Original PDF p. 419 — asset-p0419-01](../figures/asset-p0419-01.png)
+[Original PDF p. 419 — asset-p0419-01 no Drive](https://drive.google.com/file/d/1yx3Eo_X9HNgNXvswrkiYMQapp2ynu_Al/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0419-01.png`
 
 <!-- PDF_PAGE: 420 -->
 
@@ -10143,7 +10143,7 @@ further actions depending on the outcome of the fraud detection.
 
 Payment applied can drive independent fraud and credit-limit evaluations with different result events.
 
-[Original PDF p. 426 — asset-p0426-01](../figures/asset-p0426-01.png)
+[Original PDF p. 426 — asset-p0426-01 no Drive](https://drive.google.com/file/d/1iTjNVDcrNkpV69wil-Qx1ReHYBTka_b8/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0426-01.png`
 
 <!-- PDF_PAGE: 427 -->
 
@@ -10188,7 +10188,7 @@ not indicating abusive text (such as “slow thinker” or “unable to think
 
 Order placed fans out to payment, inventory and notification; Email sent has no downstream responder in this diagram.
 
-[Original PDF p. 429 — asset-p0429-01](../figures/asset-p0429-01.png)
+[Original PDF p. 429 — asset-p0429-01 no Drive](https://drive.google.com/file/d/1XqiNerP9IjWIF_IiIjUti-ToRq9YghdL/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0429-01.png`
 
 <!-- PDF_PAGE: 430 -->
 
@@ -10218,7 +10218,7 @@ actually been posted yet).
 
 The producer blocks roughly 3,100 ms on the illustrative synchronous exchange but resumes after the 25 ms asynchronous send while the consumer works.
 
-[Original PDF p. 430 — asset-p0430-01](../figures/asset-p0430-01.png)
+[Original PDF p. 430 — asset-p0430-01 no Drive](https://drive.google.com/file/d/1XYXuaa_Ln0GMeft0fiyYMLUO34fUlgQh/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0430-01.png`
 
 <!-- PDF_PAGE: 431 -->
 
@@ -10290,7 +10290,7 @@ Management system can’t scale as needed.
 
 Synchronous portfolio and trade-order systems form a single architectural quantum in the example.
 
-[Original PDF p. 433 — asset-p0433-01](../figures/asset-p0433-01.png)
+[Original PDF p. 433 — asset-p0433-01 no Drive](https://drive.google.com/file/d/1Nu5DZqbDEcKX9aC36TgnBqEmq7UqhzCk/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0433-01.png`
 
 <!-- PDF_PAGE: 434 -->
 
@@ -10308,7 +10308,7 @@ By using asynchronous communication, the Portfolio Management system can send th
 
 Asynchronous interaction allows portfolio management and trade orders to have separate architectural quanta.
 
-[Original PDF p. 434 — asset-p0434-01](../figures/asset-p0434-01.png)
+[Original PDF p. 434 — asset-p0434-01 no Drive](https://drive.google.com/file/d/1AYjB75VJROUD8noQgfu8ByO7fXv5BIRM/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0434-01.png`
 
 <!-- PDF_PAGE: 435 -->
 
@@ -10335,7 +10335,7 @@ eventual consistency and complex event processing (CEP). For example,
 
 An event channel broadcasts an event to three processor endpoints.
 
-[Original PDF p. 435 — asset-p0435-01](../figures/asset-p0435-01.png)
+[Original PDF p. 435 — asset-p0435-01 no Drive](https://drive.google.com/file/d/1V8iiLYYF-pINi7I1cSeCXdoiH3GqPesp/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0435-01.png`
 
 <!-- PDF_PAGE: 436 -->
 
@@ -10398,7 +10398,7 @@ queries the database, the better its performance, responsiveness, and
 
 A data-rich payload lets payment and inventory process an order without retrieving its details from the database.
 
-[Original PDF p. 437 — asset-p0437-01](../figures/asset-p0437-01.png)
+[Original PDF p. 437 — asset-p0437-01 no Drive](https://drive.google.com/file/d/1wENS5wJHKt-wt27V7HyNMf3poqQyrdEG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0437-01.png`
 
 <!-- PDF_PAGE: 438 -->
 
@@ -10512,7 +10512,7 @@ orders per second, sending a single 500-KB event to the Inventory
 
 A whole-order event forces inventory to accept fields it does not use, so schema changes can affect both services.
 
-[Original PDF p. 441 — asset-p0441-01](../figures/asset-p0441-01.png)
+[Original PDF p. 441 — asset-p0441-01 no Drive](https://drive.google.com/file/d/15CuSJa47sUlZltuHv789tVBr6IjSaRcx/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0441-01.png`
 
 <!-- PDF_PAGE: 442 -->
 
@@ -10592,7 +10592,7 @@ However, using key-based event payloads carries many advantages, some of which m
 
 A key-only payload contains the order ID; payment and inventory then query actual order data.
 
-[Original PDF p. 444 — asset-p0444-01](../figures/asset-p0444-01.png)
+[Original PDF p. 444 — asset-p0444-01 no Drive](https://drive.google.com/file/d/1lk5aoFXITJtBejoZVbce4--SCuUjnzHi/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0444-01.png`
 
 <!-- PDF_PAGE: 445 -->
 
@@ -10653,7 +10653,7 @@ spectrum, not a simple binary. That’s why it’s important to be careful to
 | Restricted database access | Good | Bad |
 | Overall system fragility | Bad | Good |
 
-[Original PDF p. 446 — check-p446](../figures/check-p446.png)
+[Original PDF p. 446 — check-p446 no Drive](https://drive.google.com/file/d/1D3hiDgdu9OgliiiVo2lfCuKfbCSsUpmZ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p446.png`
 
 <!-- PDF_PAGE: 447 -->
 
@@ -10718,7 +10718,7 @@ information, thus avoiding the anemic derived event problem.
 
 A generic Profile updated event containing only an ID leaves consumers asking what changed and whether they should react.
 
-[Original PDF p. 448 — asset-p0448-01](../figures/asset-p0448-01.png)
+[Original PDF p. 448 — asset-p0448-01 no Drive](https://drive.google.com/file/d/1vv4vad4QAvdVcGywX7zjoiEW902w1fFx/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0448-01.png`
 
 <!-- PDF_PAGE: 449 -->
 
@@ -10753,7 +10753,7 @@ triggered, all of these event processors must respond to the event, check the
 
 A broad Fraud checked event leaves several potential listeners uncertain about whether it applies to them.
 
-[Original PDF p. 450 — asset-p0450-01](../figures/asset-p0450-01.png)
+[Original PDF p. 450 — asset-p0450-01 no Drive](https://drive.google.com/file/d/1CTX1SCurALlxxRfbPrK92n_fhcpJJn_W/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0450-01.png`
 
 <!-- PDF_PAGE: 451 -->
 
@@ -10797,7 +10797,7 @@ changes, the Customer Profile event processor receives the update
 
 Explicit Fraud detected and No fraud detected events let interested processors subscribe to appropriate outcomes.
 
-[Original PDF p. 452 — asset-p0452-01](../figures/asset-p0452-01.png)
+[Original PDF p. 452 — asset-p0452-01 no Drive](https://drive.google.com/file/d/1wIxc1ha4dQcpb75GtJXedyTnoYty21bm/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0452-01.png`
 
 <!-- PDF_PAGE: 453 -->
 
@@ -10830,7 +10830,7 @@ efficient approach is illustrated in Figure 15-17.
 
 Separate bill-to, ship-to and phone-change events can be excessively fine-grained.
 
-[Original PDF p. 453 — asset-p0453-01](../figures/asset-p0453-01.png)
+[Original PDF p. 453 — asset-p0453-01 no Drive](https://drive.google.com/file/d/1Gh4nVH9S9_auI9NnibMzD9R_u-n9QMst/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0453-01.png`
 
 <!-- PDF_PAGE: 454 -->
 
@@ -10867,7 +10867,7 @@ responsiveness remains the same. If the event consumer were to spend time
 
 A single profile-update event can carry all changes from the same operation.
 
-[Original PDF p. 454 — asset-p0454-01](../figures/asset-p0454-01.png)
+[Original PDF p. 454 — asset-p0454-01 no Drive](https://drive.google.com/file/d/1gtsJsNqm9htMgRuwOpAcHJeiEvVibWeN/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0454-01.png`
 
 <!-- PDF_PAGE: 455 -->
 
@@ -10900,7 +10900,7 @@ adhere to the following:
 
 A workflow processor follows what the consumer did, supports a dashboard and can trigger follow-up communication.
 
-[Original PDF p. 456 — asset-p0456-01](../figures/asset-p0456-01.png) · [Original PDF p. 456 — clipped-p0456](../figures/clipped-p0456.png)
+[Original PDF p. 456 — asset-p0456-01 no Drive](https://drive.google.com/file/d/1Ith4OVI7w3clcFZTRZdm3Mjw2S0WIVek/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0456-01.png` · [Original PDF p. 456 — clipped-p0456 no Drive](https://drive.google.com/file/d/1xyLDFj89ckwOLhLvyBBoB5prbpQA7Cf8/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0456.png`
 
 <!-- PDF_PAGE: 457 -->
 
@@ -10932,7 +10932,7 @@ Exception in thread "main" java.lang.NumberFormat
 
 > Original source layout: The trade sample is visible, with the fourth line appending SHARES; the related Java exception stack trace loses the ends of long lines.
 
-[Original PDF p. 457 — clipped-p0457](../figures/clipped-p0457.png)
+[Original PDF p. 457 — clipped-p0457 no Drive](https://drive.google.com/file/d/1KLnXmKgxFG30bRxd90ddyZaDzNRMKyhA/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0457.png`
 
 <!-- PDF_PAGE: 458 -->
 
@@ -10981,7 +10981,7 @@ Trade Placed: 764980974R2,BUY,AAPL,1211
 ...
 ```
 
-[Original PDF p. 458 — clipped-p0458](../figures/clipped-p0458.png)
+[Original PDF p. 458 — clipped-p0458 no Drive](https://drive.google.com/file/d/1MO4yaJWvOA6iKlN4eXrrnDw6D-3mb9Jv/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0458.png`
 
 <!-- PDF_PAGE: 459 -->
 
@@ -11021,7 +11021,7 @@ trade placed: 1533G658HD8,BUY,AAPL,2654
 trade placed: 2WE35HF6DHF,BUY,AAPL,8756 <-- this
 ```
 
-[Original PDF p. 459 — clipped-p0459](../figures/clipped-p0459.png)
+[Original PDF p. 459 — clipped-p0459 no Drive](https://drive.google.com/file/d/1_psRn3WpKx64TzIdDlEeWReSjr3blq2u/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0459.png`
 
 <!-- PDF_PAGE: 460 -->
 
@@ -11037,7 +11037,7 @@ One consequence of using the Workflow Event pattern is that messages that are se
 
 A bad trade goes to an error queue, is corrected in a workflow, then is sent to the original path for successful processing.
 
-[Original PDF p. 460 — asset-p0460-01](../figures/asset-p0460-01.png)
+[Original PDF p. 460 — asset-p0460-01 no Drive](https://drive.google.com/file/d/1BGBoG6x-faK81itjatMlXOKSm5WemRZD/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0460-01.png`
 
 <!-- PDF_PAGE: 461 -->
 
@@ -11133,7 +11133,7 @@ database. These two basic techniques prevent data loss between the event
 
 Data loss can happen between the producer and channel, channel and consumer, or consumer and database.
 
-[Original PDF p. 463 — asset-p0463-01](../figures/asset-p0463-01.png)
+[Original PDF p. 463 — asset-p0463-01 no Drive](https://drive.google.com/file/d/1bpubo0jUU7qkXx0yz3NjcexTRSE2jl1K/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0463-01.png`
 
 <!-- PDF_PAGE: 464 -->
 
@@ -11190,7 +11190,7 @@ The message producer then does additional processing, and eventually
 
 Synchronous confirmation, persistent queues, client acknowledgement, last participant support and ACID are shown at different data loss boundaries.
 
-[Original PDF p. 465 — asset-p0465-01](../figures/asset-p0465-01.png)
+[Original PDF p. 465 — asset-p0465-01 no Drive](https://drive.google.com/file/d/10Wlr8ks1g8zaWe2_zwxC6Di2W3vOT8l2/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0465-01.png`
 
 <!-- PDF_PAGE: 466 -->
 
@@ -11218,7 +11218,7 @@ like this:
 
 Asynchronous request/reply uses a request queue and a reply queue, with an explicit wait for the returned response.
 
-[Original PDF p. 466 — asset-p0466-01](../figures/asset-p0466-01.png)
+[Original PDF p. 466 — asset-p0466-01 no Drive](https://drive.google.com/file/d/1dQ0ZNQq_43vpOeP-o2KnQ7GWVl0jObPI/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0466-01.png`
 
 <!-- PDF_PAGE: 467 -->
 
@@ -11247,7 +11247,7 @@ The other way to implement request-reply messaging is to use a temporary queue f
 
 The request/reply example uses a correlation ID equal to the originating message ID to locate the correct response.
 
-[Original PDF p. 468 — asset-p0468-01](../figures/asset-p0468-01.png)
+[Original PDF p. 468 — asset-p0468-01 no Drive](https://drive.google.com/file/d/18bbRhyuLoIv_KoPwGBxBQ5NhCtTWFmUy/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0468-01.png`
 
 <!-- PDF_PAGE: 469 -->
 
@@ -11278,7 +11278,7 @@ overall performance and responsiveness, particularly for large message
 
 A temporary queue address in REPLY-TO lets the consumer send a response to the specific producer.
 
-[Original PDF p. 469 — asset-p0469-01](../figures/asset-p0469-01.png)
+[Original PDF p. 469 — asset-p0469-01 no Drive](https://drive.google.com/file/d/1C1F6Xmr6ngc3X_gtBKWHaZBU6Z22xOFr/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0469-01.png`
 
 <!-- PDF_PAGE: 470 -->
 
@@ -11367,7 +11367,7 @@ suite.
 
 A mediator consumes the initiating event, tracks the process, and sends events through channels to processors.
 
-[Original PDF p. 472 — asset-p0472-01](../figures/asset-p0472-01.png)
+[Original PDF p. 472 — asset-p0472-01 no Drive](https://drive.google.com/file/d/1ZrRLADE8STcSh0soxO62M_eVhP3TaLiV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0472-01.png`
 
 <!-- PDF_PAGE: 473 -->
 
@@ -11421,7 +11421,7 @@ event is classified as hard or complex, the Simple Event Mediator
 
 A simple code mediator can delegate hard or complex coordination to BPEL and BPM mediators.
 
-[Original PDF p. 474 — asset-p0474-01](../figures/asset-p0474-01.png)
+[Original PDF p. 474 — asset-p0474-01 no Drive](https://drive.google.com/file/d/1iwgi9qV8MsuMXdexxoIF_5ABtC0fdNj8/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0474-01.png`
 
 <!-- PDF_PAGE: 475 -->
 
@@ -11458,7 +11458,7 @@ steps. In other words, step 3 (fulfill order) must be completed and
 
 Order workflow has five ordered steps, with independent activities within several steps executed concurrently.
 
-[Original PDF p. 476 — asset-p0476-01](../figures/asset-p0476-01.png)
+[Original PDF p. 476 — asset-p0476-01 no Drive](https://drive.google.com/file/d/1TYgGjyPSaGKo6Co8WZhGGOxLK0zajF5l/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0476-01.png`
 
 <!-- PDF_PAGE: 477 -->
 
@@ -11489,7 +11489,7 @@ Figure 15-28. Step 1 of the mediator example
 
 The mediator begins by placing the order and tracks context for payment, inventory, fulfillment, warehouse, shipping and notifications.
 
-[Original PDF p. 478 — asset-p0478-01](../figures/asset-p0478-01.png)
+[Original PDF p. 478 — asset-p0478-01 no Drive](https://drive.google.com/file/d/1XRcuY1BwBpBp98aoRRzCF-PmwILqtWyw/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0478-01.png`
 
 <!-- PDF_PAGE: 479 -->
 
@@ -11509,7 +11509,7 @@ Figure 15-29. Step 2 of the mediator example
 
 After creating the order, the mediator concurrently initiates customer notification, payment and inventory adjustment.
 
-[Original PDF p. 480 — asset-p0480-01](../figures/asset-p0480-01.png)
+[Original PDF p. 480 — asset-p0480-01 no Drive](https://drive.google.com/file/d/1L0WpzB6Auy2370F8Wa9As8S3Jg6rTvPV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0480-01.png`
 
 <!-- PDF_PAGE: 481 -->
 
@@ -11529,7 +11529,7 @@ Figure 15-30. Step 3 of the mediator example
 
 After processing an order, the mediator directs fulfillment and replenishment activities.
 
-[Original PDF p. 482 — asset-p0482-01](../figures/asset-p0482-01.png)
+[Original PDF p. 482 — asset-p0482-01 no Drive](https://drive.google.com/file/d/1uZgJ8HcHcWJ7LQRtkjhgwxMHm_aEntMT/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0482-01.png`
 
 <!-- PDF_PAGE: 483 -->
 
@@ -11549,7 +11549,7 @@ Figure 15-31. Step 4 of the mediator example
 
 After fulfilling the order, the mediator initiates fulfilled notification and shipping.
 
-[Original PDF p. 484 — asset-p0484-01](../figures/asset-p0484-01.png)
+[Original PDF p. 484 — asset-p0484-01 no Drive](https://drive.google.com/file/d/1SN5B8dujJySGC5JDi1ASlJfjVVPitJDa/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0484-01.png`
 
 <!-- PDF_PAGE: 485 -->
 
@@ -11569,7 +11569,7 @@ Figure 15-32. Step 5 of the mediator example
 
 After shipping, the mediator sends the final confirmation notification.
 
-[Original PDF p. 486 — asset-p0486-01](../figures/asset-p0486-01.png)
+[Original PDF p. 486 — asset-p0486-01 no Drive](https://drive.google.com/file/d/1kW6ixD-Xwde2tgnasuY5eekLG3IygXdq/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0486-01.png`
 
 <!-- PDF_PAGE: 487 -->
 
@@ -11601,7 +11601,7 @@ One complication of EDA is that the Order Placement event processor needs to kno
 
 Broker topology uses a chain of derived events from order placement through payment, fulfillment and shipping.
 
-[Original PDF p. 489 — asset-p0489-01](../figures/asset-p0489-01.png)
+[Original PDF p. 489 — asset-p0489-01 no Drive](https://drive.google.com/file/d/1qvWSTOiK0R7lETdSePxSD5XVR3-gXGTP/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0489-01.png`
 
 <!-- PDF_PAGE: 490 -->
 
@@ -11632,7 +11632,7 @@ asynchronous communication, each event processor can scale
 
 A single shared order database makes inventory and shipping information queryable from the same physical store.
 
-[Original PDF p. 491 — asset-p0491-01](../figures/asset-p0491-01.png)
+[Original PDF p. 491 — asset-p0491-01 no Drive](https://drive.google.com/file/d/1KsK3tkjq0UF_ZJ7uQXSAi-jjXUNaOPKV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0491-01.png`
 
 <!-- PDF_PAGE: 492 -->
 
@@ -11665,7 +11665,7 @@ orders. The event channel containing the payment applied derived
 
 Order and shipment activities can use two separate databases with different data ownership.
 
-[Original PDF p. 493 — asset-p0493-01](../figures/asset-p0493-01.png)
+[Original PDF p. 493 — asset-p0493-01 no Drive](https://drive.google.com/file/d/1WNP0n20CXqB6676v2qFdlsd0eHPCRiEo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0493-01.png`
 
 <!-- PDF_PAGE: 494 -->
 
@@ -11700,7 +11700,7 @@ Architects should try to avoid synchronous coupling in a highly dynamic, decoupl
 
 A split storage topology lets order placement query inventory locally but requires a synchronous call to Shipping.
 
-[Original PDF p. 495 — asset-p0495-01](../figures/asset-p0495-01.png)
+[Original PDF p. 495 — asset-p0495-01 no Drive](https://drive.google.com/file/d/1b9iXLfwwFmo2feCsit6A5SAcM47Ds25p/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0495-01.png`
 
 <!-- PDF_PAGE: 496 -->
 
@@ -11725,7 +11725,7 @@ illustrated in Figure 15-37.
 
 Services each own their database in the separately deployed event-driven flow.
 
-[Original PDF p. 496 — asset-p0496-01](../figures/asset-p0496-01.png)
+[Original PDF p. 496 — asset-p0496-01 no Drive](https://drive.google.com/file/d/15u7AVTX9m_vDHEJEqH_TaY6gZ66xgqnl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0496-01.png`
 
 <!-- PDF_PAGE: 497 -->
 
@@ -11767,7 +11767,7 @@ The dedicated database topology is a good choice when event processors are mostl
 
 Order placement obtains inventory and shipping information through synchronous calls when those services own separate data.
 
-[Original PDF p. 498 — asset-p0498-01](../figures/asset-p0498-01.png)
+[Original PDF p. 498 — asset-p0498-01 no Drive](https://drive.google.com/file/d/1L8WZ_ySKAZA04Il1wX-5_49j4oL6S0P2/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0498-01.png`
 
 <!-- PDF_PAGE: 499 -->
 
@@ -11976,7 +11976,7 @@ system uses request-reply processing. Even though communication in an
 
 Event-driven style rating chart gives five stars for evolvability, responsiveness and fault tolerance; four for modularity, maintainability and scalability.
 
-[Original PDF p. 506 — asset-p0506-01](../figures/asset-p0506-01.png)
+[Original PDF p. 506 — asset-p0506-01 no Drive](https://drive.google.com/file/d/1NxyWez30OTklsiniY5czQ8_BamplGW2c/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0506-01.png`
 
 <!-- PDF_PAGE: 507 -->
 
@@ -12116,7 +12116,7 @@ system (either internal or external) is a good candidate for EDA. The order-
 | Better real-time decision making |  |
 | Better reaction to situational awareness |  |
 
-[Original PDF p. 511 — check-p511](../figures/check-p511.png)
+[Original PDF p. 511 — check-p511 no Drive](https://drive.google.com/file/d/1vcodd0Nfer8XZcl8h3EoxJdfnH8VLpdW/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p511.png`
 
 <!-- PDF_PAGE: 512 -->
 
@@ -12179,7 +12179,7 @@ Chapter 18) instead.
 
 A new bid reaches the Bid Capture service, which emits Bid placed to an auctioneer, bid streaming and bidder tracking.
 
-[Original PDF p. 513 — asset-p0513-01](../figures/asset-p0513-01.png)
+[Original PDF p. 513 — asset-p0513-01 no Drive](https://drive.google.com/file/d/1Ks1hshGDMFgvQl_bPvsnVspH6NW176Hl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0513-01.png`
 
 <!-- PDF_PAGE: 514 -->
 
@@ -12240,7 +12240,7 @@ and variable scalability architecturally, rather than try to scale out a
 
 A web workload scales from web servers through application servers to databases, with subsequent tiers becoming bottlenecks.
 
-[Original PDF p. 516 — asset-p0516-01](../figures/asset-p0516-01.png)
+[Original PDF p. 516 — asset-p0516-01 no Drive](https://drive.google.com/file/d/1KzLBnFwhKzX2mGCzeATF3EcAMMqvTcGv/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0516-01.png`
 
 <!-- PDF_PAGE: 517 -->
 
@@ -12322,7 +12322,7 @@ Figure 16-2. Space-based architecture's basic topology
 
 Space-based topology contains replicated in-memory processing units, virtualized middleware, data reader and writer, and backing database.
 
-[Original PDF p. 519 — asset-p0519-01](../figures/asset-p0519-01.png)
+[Original PDF p. 519 — asset-p0519-01 no Drive](https://drive.google.com/file/d/1D54J8QjdUz_YEPfzVHNLH4M0SIgldIWm/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0519-01.png`
 
 <!-- PDF_PAGE: 520 -->
 
@@ -12357,7 +12357,7 @@ to start and tear down processing unit instances as they are needed and not
 
 A processing unit embeds application components, an in-memory data grid and a replication engine.
 
-[Original PDF p. 521 — asset-p0521-01](../figures/asset-p0521-01.png)
+[Original PDF p. 521 — asset-p0521-01 no Drive](https://drive.google.com/file/d/1s-tKaDA9AaKK8j7VugxkJ8OOxghOX7oi/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0521-01.png`
 
 <!-- PDF_PAGE: 522 -->
 
@@ -12413,7 +12413,7 @@ is implemented solely within the processing units as an in-memory
 
 The messaging grid receives client requests and directs them to a processing unit.
 
-[Original PDF p. 523 — asset-p0523-01](../figures/asset-p0523-01.png)
+[Original PDF p. 523 — asset-p0523-01 no Drive](https://drive.google.com/file/d/1LlQdRqYFpYhOKVmwN1K4LM7be1ysFNiG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0523-01.png`
 
 <!-- PDF_PAGE: 524 -->
 
@@ -12453,7 +12453,7 @@ Map<String, CustomerProfile> profileCache =
 
 The data grid and replication engine propagate a cached value among processing units.
 
-[Original PDF p. 525 — asset-p0525-01](../figures/asset-p0525-01.png)
+[Original PDF p. 525 — asset-p0525-01 no Drive](https://drive.google.com/file/d/1RaRcIZMgpuDsh4CYHPSh2YQpwGQlWCwk/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0525-01.png`
 
 <!-- PDF_PAGE: 526 -->
 
@@ -12469,7 +12469,7 @@ All processing units that need access to customer-profile information should con
 hz.getReplicatedMap("CustomerProfile");
 ```
 
-[Original PDF p. 526 — clipped-p0526](../figures/clipped-p0526.png)
+[Original PDF p. 526 — clipped-p0526 no Drive](https://drive.google.com/file/d/1JiN6kUSWw7duVH3EQXAFC1RElPBbeNI6/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0526.png`
 
 <!-- PDF_PAGE: 527 -->
 
@@ -12507,7 +12507,7 @@ Instance 2:
 Members {size:2, ver:2} [
 ```
 
-[Original PDF p. 527 — clipped-p0527](../figures/clipped-p0527.png)
+[Original PDF p. 527 — clipped-p0527 no Drive](https://drive.google.com/file/d/1kOEa_6m68Bs5ms_221f1x_s7edpjQiEG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0527.png`
 
 <!-- PDF_PAGE: 528 -->
 
@@ -12554,7 +12554,7 @@ Members {size:3, ver:3} [
         Member [172.19.248.90]:5702 - ea9e4dd5-5c
 ```
 
-[Original PDF p. 528 — clipped-p0528](../figures/clipped-p0528.png)
+[Original PDF p. 528 — clipped-p0528 no Drive](https://drive.google.com/file/d/1_IoB9_7-5gZcNb7XlR5kfOKrM7NMciUo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0528.png`
 
 <!-- PDF_PAGE: 529 -->
 
@@ -12590,7 +12590,7 @@ Instance 3:
 Members {size:2, ver:4} [
 ```
 
-[Original PDF p. 529 — clipped-p0529](../figures/clipped-p0529.png)
+[Original PDF p. 529 — clipped-p0529 no Drive](https://drive.google.com/file/d/1d4Qu_vkML9LbXntTyla-NPRlODjpir37/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0529.png`
 
 <!-- PDF_PAGE: 530 -->
 
@@ -12626,7 +12626,7 @@ updated with the new information.
 ]
 ```
 
-[Original PDF p. 530 — clipped-p0530](../figures/clipped-p0530.png)
+[Original PDF p. 530 — clipped-p0530 no Drive](https://drive.google.com/file/d/1Umz60eCs9fdjVpRgFkA0d8_Bx-doiFk2/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0530.png`
 
 <!-- PDF_PAGE: 531 -->
 
@@ -12644,7 +12644,7 @@ While replicated caching is the standard caching model for space-based architect
 
 Replicated cache uses local client libraries and asynchronous exchange between processing units.
 
-[Original PDF p. 531 — asset-p0531-01](../figures/asset-p0531-01.png)
+[Original PDF p. 531 — asset-p0531-01 no Drive](https://drive.google.com/file/d/10U4Rj9jBlRQVFE0Cg5xtAi2EkyiFQWY1/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0531-01.png`
 
 <!-- PDF_PAGE: 532 -->
 
@@ -12679,7 +12679,7 @@ not spread across multiple processing units. However, performance and
 
 A distributed cache server holds the data grid for several processing units that access it synchronously.
 
-[Original PDF p. 533 — asset-p0533-01](../figures/asset-p0533-01.png)
+[Original PDF p. 533 — asset-p0533-01 no Drive](https://drive.google.com/file/d/1TUBxTQojWT4QkQhgEBnZZxakG_ILfFsw/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0533-01.png`
 
 <!-- PDF_PAGE: 534 -->
 
@@ -12727,7 +12727,7 @@ problem. Different processing units can also use different models. Rather
 | Update frequency | Relatively low | High update rate |
 | Fault tolerance | High | Low |
 
-[Original PDF p. 534 — check-p534](../figures/check-p534.png)
+[Original PDF p. 534 — check-p534 no Drive](https://drive.google.com/file/d/15khlYccohAM3KT035UH9ehuIJq5zQY83/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p534.png`
 
 <!-- PDF_PAGE: 535 -->
 
@@ -12784,7 +12784,7 @@ within the virtualized middleware that manages orchestrated request
 
 A hybrid cache keeps a partial front cache at each processing unit and a complete backing cache on a server.
 
-[Original PDF p. 536 — asset-p0536-01](../figures/asset-p0536-01.png)
+[Original PDF p. 536 — asset-p0536-01 no Drive](https://drive.google.com/file/d/1LmR-nYflJO98oR3M4Hio0Afoz_Mx_FEZ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0536-01.png`
 
 <!-- PDF_PAGE: 537 -->
 
@@ -12805,7 +12805,7 @@ those two processing units.
 
 The processing grid coordinates requests that use more than one processing unit.
 
-[Original PDF p. 537 — asset-p0537-01](../figures/asset-p0537-01.png)
+[Original PDF p. 537 — asset-p0537-01 no Drive](https://drive.google.com/file/d/1bMX2O1Z89VNKZuoNr_-wLaSP0fxD1dlC/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0537-01.png`
 
 <!-- PDF_PAGE: 538 -->
 
@@ -12841,7 +12841,7 @@ Messaging supports not only asynchronous communication, but also guaranteed deli
 
 A component saves a value in its cache and sends it through a data pump to a writer that persists it to the database.
 
-[Original PDF p. 540 — asset-p0540-01](../figures/asset-p0540-01.png)
+[Original PDF p. 540 — asset-p0540-01 no Drive](https://drive.google.com/file/d/1vY5vgtmjvkhLqndZGtrlsYMzchvY4_uo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0540-01.png`
 
 <!-- PDF_PAGE: 541 -->
 
@@ -12877,7 +12877,7 @@ as Wallet ). While this model tends to produce a lot of data-writer
 
 Four domain processing units each have a data pump and publish to one customer data writer.
 
-[Original PDF p. 543 — asset-p0543-01](../figures/asset-p0543-01.png)
+[Original PDF p. 543 — asset-p0543-01 no Drive](https://drive.google.com/file/d/19JL7nWcX2SByX5LJ0wV8B9nPNRdUG2U3/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0543-01.png`
 
 <!-- PDF_PAGE: 544 -->
 
@@ -12895,7 +12895,7 @@ the processing unit, data pump, and data writer.
 
 Per-domain data writers instead consume individual data pumps and write to the backing database.
 
-[Original PDF p. 544 — asset-p0544-01](../figures/asset-p0544-01.png)
+[Original PDF p. 544 — asset-p0544-01 no Drive](https://drive.google.com/file/d/1MVDkCvQNlSIa7Y8r48JxOcRJUtEQghTy/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0544-01.png`
 
 <!-- PDF_PAGE: 545 -->
 
@@ -12955,7 +12955,7 @@ the processing units are coupled to the underlying data structures in the
 
 A processing unit requests missing data from a reader; returned data is cached and can be replicated to other units.
 
-[Original PDF p. 546 — asset-p0546-01](../figures/asset-p0546-01.png)
+[Original PDF p. 546 — asset-p0546-01 no Drive](https://drive.google.com/file/d/18_uOdxakIHEpIoWAUlbWPvoJ24MQLsmw/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0546-01.png`
 
 <!-- PDF_PAGE: 547 -->
 
@@ -13038,7 +13038,7 @@ analytics stay in secure on-prem environments.
 
 Cloud processing units communicate via data pumps with an on-premises reader, writer and database.
 
-[Original PDF p. 549 — asset-p0549-01](../figures/asset-p0549-01.png)
+[Original PDF p. 549 — asset-p0549-01 no Drive](https://drive.google.com/file/d/1u0ZG_ia_Adx-1NsOF0yd9qk5Tg5fNgk-/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0549-01.png`
 
 <!-- PDF_PAGE: 550 -->
 
@@ -13155,7 +13155,7 @@ $$\mathrm{CollisionRate}=N\,\frac{\mathrm{UR}^2}{S}\,\mathrm{RL}.$$
 
 Use a consistent time unit when relating the rate to the examples on the next pages. With UR = 20 updates/second, RL = 0.1 second, N = 5 and S = 50,000 rows, the estimated rate is 0.004 per second, or 14.4 per hour.
 
-[Original PDF p. 553 — check-p553](../figures/check-p553.png)
+[Original PDF p. 553 — check-p553 no Drive](https://drive.google.com/file/d/1ROXoHQfiuYASg41Xsw5k0kNWh8F8VC4K/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p553.png`
 
 <!-- PDF_PAGE: 554 -->
 
@@ -13207,7 +13207,7 @@ Replication latency depends on many factors, including the type of network
 | Collision rate | 14.4 per hour |
 | Percentage | 0.02% |
 
-[Original PDF p. 554 — check-p554](../figures/check-p554.png)
+[Original PDF p. 554 — check-p554 no Drive](https://drive.google.com/file/d/1oxyjqm4E4t6iAIjrXb6Rg9IyuC23xOjI/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p554.png`
 
 <!-- PDF_PAGE: 555 -->
 
@@ -13258,7 +13258,7 @@ represented by N) also has a direct proportional relationship to the number
 | Collision rate | 0.1 per hour |
 | Percentage | 0.0002% |
 
-[Original PDF p. 555 — check-p555](../figures/check-p555.png)
+[Original PDF p. 555 — check-p555 no Drive](https://drive.google.com/file/d/1U4-HqoTU59INlK4NM4NkhshcokqFbDxf/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p555.png`
 
 <!-- PDF_PAGE: 556 -->
 
@@ -13308,7 +13308,7 @@ Table 16-5.
 | Collision rate | 5.8 per hour |
 | Percentage | 0.008% |
 
-[Original PDF p. 556 — check-p556](../figures/check-p556.png)
+[Original PDF p. 556 — check-p556 no Drive](https://drive.google.com/file/d/1Ux8eRH3LfBOPcXcA3EZv3I9XWllvkTDb/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p556.png`
 
 <!-- PDF_PAGE: 557 -->
 
@@ -13360,7 +13360,7 @@ ensuring success—especially for controlling memory consumption, given
 | Collision rate | 72.0 per hour |
 | Percentage | 0.1% |
 
-[Original PDF p. 557 — check-p557](../figures/check-p557.png)
+[Original PDF p. 557 — check-p557 no Drive](https://drive.google.com/file/d/1DeBknZX3oh9RCjFgZY74BOjtRwrIEzSt/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p557.png`
 
 <!-- PDF_PAGE: 558 -->
 
@@ -13399,7 +13399,7 @@ a fitness function to associate these request IDs and subtract the timestamps
 
 Replicated cache analysis compares memory consumption across processing units, with Catalog the largest bar and Notification relatively small.
 
-[Original PDF p. 559 — asset-p0559-01](../figures/asset-p0559-01.png)
+[Original PDF p. 559 — asset-p0559-01 no Drive](https://drive.google.com/file/d/1SwtfeVPg64iuYKQ4EzyAKATJ_CWCScDk/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0559-01.png`
 
 <!-- PDF_PAGE: 560 -->
 
@@ -13429,7 +13429,7 @@ writes, data pumps can form a bottleneck in the overall system. To govern
 
 Average synchronization time between cache and database is measured in milliseconds over time.
 
-[Original PDF p. 560 — asset-p0560-01](../figures/asset-p0560-01.png)
+[Original PDF p. 560 — asset-p0560-01 no Drive](https://drive.google.com/file/d/1Pj1XFyrMXGBJX-JmtxgGOPTo1aE2mEQL/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0560-01.png`
 
 <!-- PDF_PAGE: 561 -->
 
@@ -13459,7 +13459,7 @@ the frequency of reads to the database (requests to data readers), which can
 
 The graph shows order-processing queue depth increasing over time, helping identify a data-pump bottleneck.
 
-[Original PDF p. 561 — asset-p0561-01](../figures/asset-p0561-01.png)
+[Original PDF p. 561 — asset-p0561-01 no Drive](https://drive.google.com/file/d/1ya2DMZpbzR3L3uPeQByCdjX3MosPBJgJ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0561-01.png`
 
 <!-- PDF_PAGE: 562 -->
 
@@ -13571,7 +13571,7 @@ the driving characteristics and main advantages of this architecture style.
 
 Space-based style rating chart gives five stars to responsiveness, scalability and elasticity, and one to simplicity and testability.
 
-[Original PDF p. 565 — asset-p0565-01](../figures/asset-p0565-01.png)
+[Original PDF p. 565 — asset-p0565-01 no Drive](https://drive.google.com/file/d/16yjDJkTap8MbAmOcsE0Ngqu7t2jv5TQa/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0565-01.png`
 
 <!-- PDF_PAGE: 566 -->
 
@@ -13724,7 +13724,7 @@ it relevant in some integration architecture scenarios.
 
 Orchestration-driven SOA puts an orchestration engine and integration hub in an enterprise service bus between service layers.
 
-[Original PDF p. 572 — asset-p0572-01](../figures/asset-p0572-01.png)
+[Original PDF p. 572 — asset-p0572-01 no Drive](https://drive.google.com/file/d/1dxYdCbwUrMzpD6zA1D08U5Nph3VkMTCP/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0572-01.png`
 
 <!-- PDF_PAGE: 573 -->
 
@@ -13932,7 +13932,7 @@ In Figure 17-2, the CreateQuote business-level service calls the service bus, w
 
 CreateQuote invokes enterprise services via the bus and branches to customer, quote, driver, vehicle, DMV and auditing operations.
 
-[Original PDF p. 580 — asset-p0580-01](../figures/asset-p0580-01.png)
+[Original PDF p. 580 — asset-p0580-01 no Drive](https://drive.google.com/file/d/1NnWw8p5XeaF-Kcg7bRHN2UHbyTnbdmBY/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0580-01.png`
 
 <!-- PDF_PAGE: 581 -->
 
@@ -13952,7 +13952,7 @@ Figure 17-3. Seeking reuse opportunities in service-oriented architecture
 
 Insurance divisions are distinct domains before centralizing customer representation.
 
-[Original PDF p. 581 — asset-p0581-01](../figures/asset-p0581-01.png)
+[Original PDF p. 581 — asset-p0581-01 no Drive](https://drive.google.com/file/d/1c45SopY70zxODzIe95OVRuHFcfkeV7ym/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0581-01.png`
 
 <!-- PDF_PAGE: 582 -->
 
@@ -13982,7 +13982,7 @@ change risky: each change has a potentially huge ripple effect. That in turn
 
 All six insurance divisions become coupled to a shared Customer model.
 
-[Original PDF p. 582 — asset-p0582-01](../figures/asset-p0582-01.png)
+[Original PDF p. 582 — asset-p0582-01 no Drive](https://drive.google.com/file/d/1qi-ht1UjRmQIAkYWQO0meh1eWxyb5RDF/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0582-01.png`
 
 <!-- PDF_PAGE: 583 -->
 
@@ -14173,7 +14173,7 @@ Just as architects did not consider data topologies for orchestration-driven SOA
 END IF
 ```
 
-[Original PDF p. 589 — clipped-p0589](../figures/clipped-p0589.png)
+[Original PDF p. 589 — clipped-p0589 no Drive](https://drive.google.com/file/d/1zh0YbnXDs1cvOeoAHnilZbNRY26vsJ7R/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0589.png`
 
 <!-- PDF_PAGE: 590 -->
 
@@ -14249,7 +14249,7 @@ disastrously in this architecture, both because they are poorly supported and
 
 Orchestration-driven SOA rating chart gives four stars for modularity and scalability; one each for maintainability, testability, deployability and evolvability.
 
-[Original PDF p. 592 — asset-p0592-01](../figures/asset-p0592-01.png)
+[Original PDF p. 592 — asset-p0592-01 no Drive](https://drive.google.com/file/d/1TJNtl8dYg7a700Wc1UW4zis8P0xv_zDw/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0592-01.png`
 
 <!-- PDF_PAGE: 593 -->
 
@@ -14338,7 +14338,7 @@ Figure 17-6. The layers of abstraction in this architecture style allow for impl
 
 The migration diagram introduces API layers to move from enterprise service bus and mainframe integrations toward many services.
 
-[Original PDF p. 596 — asset-p0596-01](../figures/asset-p0596-01.png)
+[Original PDF p. 596 — asset-p0596-01 no Drive](https://drive.google.com/file/d/1A8h6nex4vc_bgyMzfITnCFIrvgCAf9Wr/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0596-01.png`
 
 <!-- PDF_PAGE: 597 -->
 
@@ -14447,7 +14447,7 @@ Figure 18-1. The topology of the microservices architecture style
 
 Microservices have service-owned databases, an API layer, and mixed synchronous and event-based interactions.
 
-[Original PDF p. 601 — asset-p0601-01](../figures/asset-p0601-01.png)
+[Original PDF p. 601 — asset-p0601-01 no Drive](https://drive.google.com/file/d/1AiI8Tbj4sOC_zHZNUv0x1RVprp0SMjKW/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0601-01.png`
 
 <!-- PDF_PAGE: 602 -->
 
@@ -14649,7 +14649,7 @@ tool, the shared infrastructure team can update the sidecar, and each
 
 Each service includes its domain plus separate capabilities such as circuit breaking, logging and monitoring.
 
-[Original PDF p. 608 — asset-p0608-01](../figures/asset-p0608-01.png)
+[Original PDF p. 608 — asset-p0608-01 no Drive](https://drive.google.com/file/d/1q_rmPpnLEiaO25ZxPRok0_SMj6hUhmEs/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0608-01.png`
 
 <!-- PDF_PAGE: 609 -->
 
@@ -14678,7 +14678,7 @@ integration software (usually in the form of a product such as Istio) that
 
 Sidecars host operational capabilities beside services and connect via a service plane.
 
-[Original PDF p. 609 — asset-p0609-01](../figures/asset-p0609-01.png)
+[Original PDF p. 609 — asset-p0609-01 no Drive](https://drive.google.com/file/d/1zha3PIyPw6TV1HQs66jWOk1Btm7hZgN4/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0609-01.png`
 
 <!-- PDF_PAGE: 610 -->
 
@@ -14707,7 +14707,7 @@ detecting and locating services within a network. When a request comes in,
 
 A service mesh connects sidecars across many independently deployed services.
 
-[Original PDF p. 610 — asset-p0610-01](../figures/asset-p0610-01.png)
+[Original PDF p. 610 — asset-p0610-01 no Drive](https://drive.google.com/file/d/1w2sMGtIsEY94j2ZkNiOZ5d0F2P7aZg71/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0610-01.png`
 
 <!-- PDF_PAGE: 611 -->
 
@@ -14752,7 +14752,7 @@ The second UI option is micro-frontends , shown in Figure 18-6.
 
 A monolithic UI can sit above a microservice API layer.
 
-[Original PDF p. 612 — asset-p0612-01](../figures/asset-p0612-01.png)
+[Original PDF p. 612 — asset-p0612-01 no Drive](https://drive.google.com/file/d/1Dxgb-gv-zf0SMR63Y3rMX0YHFL8DvZH0/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0612-01.png`
 
 <!-- PDF_PAGE: 613 -->
 
@@ -14770,7 +14770,7 @@ To learn more about micro-frontends, we highly recommend the book Building Micro
 
 A microfrontend distributes UI components and maps them to backend service APIs.
 
-[Original PDF p. 613 — asset-p0613-01](../figures/asset-p0613-01.png)
+[Original PDF p. 613 — asset-p0613-01 no Drive](https://drive.google.com/file/d/1z9FqABHKxT-6paw5-WM7_AqbP6BSmJMV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0613-01.png`
 
 <!-- PDF_PAGE: 614 -->
 
@@ -14834,7 +14834,7 @@ ReportCustomerInformation mediator, which calls all necessary other services to 
 
 The wish-list service makes a point-to-point synchronous request to demographics for a customer's name.
 
-[Original PDF p. 618 — asset-p0618-01](../figures/asset-p0618-01.png)
+[Original PDF p. 618 — asset-p0618-01 no Drive](https://drive.google.com/file/d/1Q4KjNXZ6KS8INhIKXw6pvPz3zAlydU6k/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0618-01.png`
 
 <!-- PDF_PAGE: 619 -->
 
@@ -14857,7 +14857,7 @@ first service called must coordinate across a wide variety of other services,
 
 A facade-like service gathers wish list and demographics in response to one customer-data request.
 
-[Original PDF p. 619 — asset-p0619-01](../figures/asset-p0619-01.png)
+[Original PDF p. 619 — asset-p0619-01 no Drive](https://drive.google.com/file/d/1jJXWI0fX10idpj2myqFkbz6pn2O8aM5Q/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0619-01.png`
 
 <!-- PDF_PAGE: 620 -->
 
@@ -14886,7 +14886,7 @@ into a single service, leaving the others less affected. Domain workflows are
 
 An order placement service owns the workflow coordinating payment and inventory.
 
-[Original PDF p. 620 — asset-p0620-01](../figures/asset-p0620-01.png)
+[Original PDF p. 620 — asset-p0620-01 no Drive](https://drive.google.com/file/d/1sCqqvE2hXomawQWrvVpoY8d_ZUmxr99q/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0620-01.png`
 
 <!-- PDF_PAGE: 621 -->
 
@@ -14904,7 +14904,7 @@ Figure 18-10. Using orchestration for a complex business process
 
 A dedicated Place Order service can own the workflow above independently deployed placement, payment and inventory services.
 
-[Original PDF p. 621 — asset-p0621-01](../figures/asset-p0621-01.png)
+[Original PDF p. 621 — asset-p0621-01 no Drive](https://drive.google.com/file/d/15061plkzqbMkOXlewJrLxtM8zoZz6q93/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0621-01.png`
 
 <!-- PDF_PAGE: 622 -->
 
@@ -14980,7 +14980,7 @@ become complex, especially if new requests appear that are contingent on
 
 Customer registration coordinates separate profile and credit-card wallet services with their own databases.
 
-[Original PDF p. 624 — asset-p0624-01](../figures/asset-p0624-01.png)
+[Original PDF p. 624 — asset-p0624-01 no Drive](https://drive.google.com/file/d/1DEWnEZeNV6RHoDRcwRzNVx927LoMrhZ4/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0624-01.png`
 
 <!-- PDF_PAGE: 625 -->
 
@@ -15005,7 +15005,7 @@ of the architecture, then microservices is likely not the right choice!
 
 The numbered registration sequence shows the orchestrated saga's forward calls and compensating response path.
 
-[Original PDF p. 625 — asset-p0625-01](../figures/asset-p0625-01.png)
+[Original PDF p. 625 — asset-p0625-01 no Drive](https://drive.google.com/file/d/19McS13luXUKtMIFb7Re9zVwCtnmm2bfg/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0625-01.png`
 
 <!-- PDF_PAGE: 626 -->
 
@@ -15067,7 +15067,7 @@ and adjust the number of service instances to address increases, there aren’t
 
 Sharing one database introduces change propagation and common dependency among services.
 
-[Original PDF p. 627 — asset-p0627-01](../figures/asset-p0627-01.png)
+[Original PDF p. 627 — asset-p0627-01 no Drive](https://drive.google.com/file/d/12Vuq2r28QKOq_v0AdscBKUfTrFVD0YYJ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0627-01.png`
 
 <!-- PDF_PAGE: 628 -->
 
@@ -15121,7 +15121,7 @@ microservices, it does have its drawbacks. For example, what if two or more
 
 Service-isolated databases assign storage ownership per service.
 
-[Original PDF p. 629 — asset-p0629-01](../figures/asset-p0629-01.png)
+[Original PDF p. 629 — asset-p0629-01 no Drive](https://drive.google.com/file/d/1Y0aZZ2AQVMkNX1JyBRn6za88471fefOG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0629-01.png`
 
 <!-- PDF_PAGE: 630 -->
 
@@ -15153,7 +15153,7 @@ payment processing apart into different payment types (such as credit card,
 
 Several service binaries in one dashed boundary depend on a common database and may constitute a single architectural quantum.
 
-[Original PDF p. 631 — asset-p0631-01](../figures/asset-p0631-01.png)
+[Original PDF p. 631 — asset-p0631-01 no Drive](https://drive.google.com/file/d/12n5zCjXHtDwtLDZ7dCEpA9j216tibfIp/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0631-01.png`
 
 <!-- PDF_PAGE: 632 -->
 
@@ -15398,7 +15398,7 @@ high rating for this characteristic.
 
 Microservices rating chart gives five stars to modularity, all four engineering traits, scalability and fault tolerance, and two to responsiveness.
 
-[Original PDF p. 641 — asset-p0641-01](../figures/asset-p0641-01.png)
+[Original PDF p. 641 — asset-p0641-01 no Drive](https://drive.google.com/file/d/1dr88zb5T_j-xzoRZ2pK0bpzgx-jP2teL/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0641-01.png`
 
 <!-- PDF_PAGE: 642 -->
 
@@ -15464,7 +15464,7 @@ Figure 18-17. A patient medical-monitoring system implemented using a microservi
 
 Separate services for patient vital signs publish to display and alert services.
 
-[Original PDF p. 644 — asset-p0644-01](../figures/asset-p0644-01.png)
+[Original PDF p. 644 — asset-p0644-01 no Drive](https://drive.google.com/file/d/1rgbktRAn5rjDK9BcmVDec7yZYcwj6Tqu/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0644-01.png`
 
 <!-- PDF_PAGE: 645 -->
 
@@ -15665,7 +15665,7 @@ Layered architecture and modular monolith illustrate technical- and domain-parti
 
 A single deployment is contrasted with separately connected boxes for distributed architectures.
 
-[Original PDF p. 654 — asset-p0654-01](../figures/asset-p0654-01.png) · [Original PDF p. 654 — asset-p0654-02](../figures/asset-p0654-02.png)
+[Original PDF p. 654 — asset-p0654-01 no Drive](https://drive.google.com/file/d/1qN8dRes0FSmgISUhX-mN0b6_QQOvP1ve/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0654-01.png` · [Original PDF p. 654 — asset-p0654-02 no Drive](https://drive.google.com/file/d/10gyfTofjzY_SaeiIYfL14pA5-9Jge8oj/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0654-02.png`
 
 <!-- PDF_PAGE: 655 -->
 
@@ -15752,7 +15752,7 @@ Because the architecture style itself doesn't inherently handle customization, t
 
 A food-ordering candidate organizes shared and local items within a module topology and single database.
 
-[Original PDF p. 659 — asset-p0659-01](../figures/asset-p0659-01.png)
+[Original PDF p. 659 — asset-p0659-01 no Drive](https://drive.google.com/file/d/19YU4ppdNH_0q4B5K2NCrKCnDNQc28yqk/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0659-01.png`
 
 <!-- PDF_PAGE: 660 -->
 
@@ -15774,7 +15774,7 @@ Figure 19-4. A microkernel implementation of Silicon Sandwiches
 
 Web, mobile and JSON clients use an API layer above purchase, common and local modules with their data.
 
-[Original PDF p. 661 — asset-p0661-01](../figures/asset-p0661-01.png)
+[Original PDF p. 661 — asset-p0661-01 no Drive](https://drive.google.com/file/d/1U6Alp2jqocw0ENBymfLrooz8c98A-M9J/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0661-01.png`
 
 <!-- PDF_PAGE: 662 -->
 
@@ -15833,7 +15833,7 @@ distinct user interfaces:
 
 Auction topology combines service APIs and protocols including REST, AMQP, BLS and RTP with dedicated video and bidding services.
 
-[Original PDF p. 664 — asset-p0664-01](../figures/asset-p0664-01.png)
+[Original PDF p. 664 — asset-p0664-01 no Drive](https://drive.google.com/file/d/1mqMZ-nZKcSlL2e2x_hipnlkEmp7VTo3z/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0664-01.png`
 
 <!-- PDF_PAGE: 665 -->
 
@@ -15907,7 +15907,7 @@ In the final analysis, this design resolved to five quanta, identified in Figure
 
 The modified auction topology marks service and deployment choices in the final trade-off comparison.
 
-[Original PDF p. 668 — asset-p0668-01](../figures/asset-p0668-01.png)
+[Original PDF p. 668 — asset-p0668-01 no Drive](https://drive.google.com/file/d/12VbiYjYixXAaPbxjAeiXGujzR-lGppD_/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0668-01.png`
 
 <!-- PDF_PAGE: 669 -->
 
@@ -16010,7 +16010,7 @@ the name stuck.
 
 Hexagonal application core exposes business, administration, notification and persistence ports to adapters.
 
-[Original PDF p. 673 — asset-p0673-01](../figures/asset-p0673-01.png)
+[Original PDF p. 673 — asset-p0673-01 no Drive](https://drive.google.com/file/d/1BwrlMkZzfcILfao-REIXoJ9_KmXBxHJk/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0673-01.png`
 
 <!-- PDF_PAGE: 674 -->
 
@@ -16069,7 +16069,7 @@ Table 20-1. Trade-offs for the Sidecar and Service Mesh patterns
 | Allows consistent infrastructure coordination | Sidecar component may grow large/complex |
 | Ownership per team, centralized, or some combination | Implementation “drift” between independent teams |
 
-[Original PDF p. 676 — check-p676](../figures/check-p676.png)
+[Original PDF p. 676 — check-p676 no Drive](https://drive.google.com/file/d/1e5kGFpONfrYGsPcsh_OCdWN6lU_yctgl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p676.png`
 
 <!-- PDF_PAGE: 677 -->
 
@@ -16097,7 +16097,7 @@ Figure 20-2. Orchestration and choreography in a microservices architecture
 
 Orchestration uses a coordinator while choreography passes events among the independently operating services.
 
-[Original PDF p. 678 — asset-p0678-01](../figures/asset-p0678-01.png)
+[Original PDF p. 678 — asset-p0678-01 no Drive](https://drive.google.com/file/d/1wXBoF1uohh4Ck_9RIU3kwZCnbYSb3-DS/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0678-01.png`
 
 <!-- PDF_PAGE: 679 -->
 
@@ -16209,7 +16209,7 @@ Figure 20-3. Client/server versus CQRS
 
 CQRS separates writes and reads into different models connected by propagation, contrasted with one read/write model.
 
-[Original PDF p. 683 — asset-p0683-01](../figures/asset-p0683-01.png)
+[Original PDF p. 683 — asset-p0683-01 no Drive](https://drive.google.com/file/d/1sqnBbqggqK3-fILpVn-YUYZDrENUM3Q7/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0683-01.png`
 
 <!-- PDF_PAGE: 684 -->
 
@@ -16270,7 +16270,7 @@ Figure 20-4. An order placement workflow implemented in EDA
 
 The order flow uses numerous channels between services in a distributed broker topology.
 
-[Original PDF p. 686 — asset-p0686-01](../figures/asset-p0686-01.png)
+[Original PDF p. 686 — asset-p0686-01 no Drive](https://drive.google.com/file/d/1YDlHr8gGRYyOgT3-_9_KhjWsAD1APS47/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0686-01.png`
 
 <!-- PDF_PAGE: 687 -->
 
@@ -16284,7 +16284,7 @@ As you've seen, EDA uses events to communicate between services, so event handle
 
 In sender ownership, Order Placement owns the channel Payment subscribes to.
 
-[Original PDF p. 687 — asset-p0687-01](../figures/asset-p0687-01.png)
+[Original PDF p. 687 — asset-p0687-01 no Drive](https://drive.google.com/file/d/19MbDOMT6IYtR8p8SPxE36OMWFpdR4IPm/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0687-01.png`
 
 <!-- PDF_PAGE: 688 -->
 
@@ -16300,7 +16300,7 @@ However, one of the goals of a distributed architecture is to improve fault tole
 
 Single-Broker centralizes all message channels for the order workflow in one shared broker.
 
-[Original PDF p. 688 — asset-p0688-01](../figures/asset-p0688-01.png)
+[Original PDF p. 688 — asset-p0688-01 no Drive](https://drive.google.com/file/d/18Fwoa1x_tj0qpMwe7zbMA_10asaVIGWp/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0688-01.png`
 
 <!-- PDF_PAGE: 689 -->
 
@@ -16316,7 +16316,7 @@ In the alternative architecture shown in Figure 20-7, each group of related ser
 
 Domain-Broker groups related services across separate broker instances.
 
-[Original PDF p. 689 — asset-p0689-01](../figures/asset-p0689-01.png)
+[Original PDF p. 689 — asset-p0689-01 no Drive](https://drive.google.com/file/d/1dVwXCCU7aqrHCsM_P_nv_hcrWMvQVg0V/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0689-01.png`
 
 <!-- PDF_PAGE: 690 -->
 
@@ -16372,7 +16372,7 @@ particular systems.
 | Matches domain boundaries | More infrastructure = more expensive |
 | More scalable | More moving parts to maintain |
 
-[Original PDF p. 690 — check-p690](../figures/check-p690.png)
+[Original PDF p. 690 — check-p690 no Drive](https://drive.google.com/file/d/1algt7GJ4MmSi1kDS64garOFluIAJSi1n/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p690.png`
 
 <!-- PDF_PAGE: 691 -->
 
@@ -16464,7 +16464,7 @@ should be cached in all service instances needing that information. You
 
 The time-to-decide illustration balances declining uncertainty or risk with increasing cost of delaying action.
 
-[Original PDF p. 694 — asset-p0694-01](../figures/asset-p0694-01.png)
+[Original PDF p. 694 — asset-p0694-01 no Drive](https://drive.google.com/file/d/1hhky3RAwhLSJlL5enzhgzAXXS5VlRX8v/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0694-01.png`
 
 <!-- PDF_PAGE: 695 -->
 
@@ -16639,7 +16639,7 @@ Figure 21-2. Basic ADR structure
 
 ADR format includes title, status, context, decision, consequences, compliance and metadata notes.
 
-[Original PDF p. 702 — asset-p0702-01](../figures/asset-p0702-01.png)
+[Original PDF p. 702 — asset-p0702-01 no Drive](https://drive.google.com/file/d/1_QC9XXnIxx0PrcZAtj6N--hvimDWUV22/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0702-01.png`
 
 <!-- PDF_PAGE: 703 -->
 
@@ -16870,7 +16870,7 @@ This architectural decision can be measured and governed using a host of automat
 
 A layered architecture compliance rule isolates a shared service below two business components.
 
-[Original PDF p. 710 — asset-p0710-01](../figures/asset-p0710-01.png)
+[Original PDF p. 710 — asset-p0710-01 no Drive](https://drive.google.com/file/d/1XFnxNwC-FVQqIeEuBCDbBFt6SrOIbI-i/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0710-01.png`
 
 <!-- PDF_PAGE: 711 -->
 
@@ -16901,7 +16901,7 @@ Another section that is not part of a standard ADR but that we highly recommend 
 
 > Original source layout: The architecture-decision compliance example cuts off the ends of long test names and annotation selectors. Preserve the readable code and the stated SharedService annotation rule.
 
-[Original PDF p. 711 — clipped-p0711](../figures/clipped-p0711.png)
+[Original PDF p. 711 — clipped-p0711 no Drive](https://drive.google.com/file/d/111JI4plmrT9JQhbMqdOyMRjqn8yQkjNo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0711.png`
 
 <!-- PDF_PAGE: 712 -->
 
@@ -16929,7 +16929,7 @@ The following is an example of an ADR for this architectural decision:
 
 An auction ADR example connects Bid Capture, Bid Streamer and Bid Tracker by messaging channels and records bids.
 
-[Original PDF p. 713 — asset-p0713-01](../figures/asset-p0713-01.png)
+[Original PDF p. 713 — asset-p0713-01 no Drive](https://drive.google.com/file/d/1xzopmh8KtWgOi1ChKXn8UW66hBHkzxih/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0713-01.png`
 
 <!-- PDF_PAGE: 714 -->
 
@@ -17019,7 +17019,7 @@ Figure 21-5. Example directory structure for storing ADRs
 
 ADR files can be grouped by application, shared, integration and enterprise scope.
 
-[Original PDF p. 718 — asset-p0718-01](../figures/asset-p0718-01.png)
+[Original PDF p. 718 — asset-p0718-01 no Drive](https://drive.google.com/file/d/1v5kajtIyExYv2vdQPYWf7STr_Yr2Yj5e/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0718-01.png`
 
 <!-- PDF_PAGE: 719 -->
 
@@ -17239,7 +17239,7 @@ you’re concerned about the availability of your application’s primary
 
 Risk matrix multiplies likelihood and impact scales of 1 through 3, producing the matrix scores 1, 2, 3, 4, 6 and 9.
 
-[Original PDF p. 727 — asset-p0727-01](../figures/asset-p0727-01.png)
+[Original PDF p. 727 — asset-p0727-01 no Drive](https://drive.google.com/file/d/1vW9mulTT0s91UfoFeHsSWU3t1FPcii4F/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0727-01.png`
 
 <!-- PDF_PAGE: 728 -->
 
@@ -17337,7 +17337,7 @@ standpoint. The accumulated risk for availability is only 10 (the lowest risk
 
 Risk assessment matrix shows scores for five characteristics across registration, checkout, fulfillment and shipment.
 
-[Original PDF p. 730 — asset-p0730-01](../figures/asset-p0730-01.png)
+[Original PDF p. 730 — asset-p0730-01 no Drive](https://drive.google.com/file/d/1_ph-Ka9WVHascBsHinQ4EbeTjGfqJyzx/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0730-01.png`
 
 <!-- PDF_PAGE: 731 -->
 
@@ -17399,7 +17399,7 @@ indicate that the risk is lessening (in other words, the tip is pointing down to
 
 Filtering to high risks leaves 15 for customer registration, 12 for checkout, 0 for fulfillment and 6 for shipment.
 
-[Original PDF p. 732 — asset-p0732-01](../figures/asset-p0732-01.png)
+[Original PDF p. 732 — asset-p0732-01 no Drive](https://drive.google.com/file/d/1lZIgbSMZD3Lsp19cA2hnzciUqr9CFMyc/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0732-01.png`
 
 <!-- PDF_PAGE: 733 -->
 
@@ -17440,7 +17440,7 @@ checkout, indicating improvements in those areas.
 
 Risk change tracking adds directional markers to individual scores, while the existing heat-map totals remain visible.
 
-[Original PDF p. 733 — asset-p0733-01](../figures/asset-p0733-01.png)
+[Original PDF p. 733 — asset-p0733-01 no Drive](https://drive.google.com/file/d/1e7gshdJA4RqNR_GQZfCGfsR0pijpmjXe/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0733-01.png`
 
 <!-- PDF_PAGE: 734 -->
 
@@ -17515,7 +17515,7 @@ that, in this phase, each participant should record their unbiased view of the
 
 Risk-storming example starts with an Elastic Load Balancer, EC2 applications, web servers, MySQL, Redis, MongoDB and platform push services.
 
-[Original PDF p. 736 — asset-p0736-01](../figures/asset-p0736-01.png)
+[Original PDF p. 736 — asset-p0736-01 no Drive](https://drive.google.com/file/d/1nWdvzIWZswFTAdfyg-pDrWnkjSFFwkke/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0736-01.png`
 
 <!-- PDF_PAGE: 737 -->
 
@@ -17586,7 +17586,7 @@ this session, since all participants agree on their risk levels. However,
 
 Participants independently place colored risk scores next to potential problem areas.
 
-[Original PDF p. 739 — asset-p0739-01](../figures/asset-p0739-01.png)
+[Original PDF p. 739 — asset-p0739-01 no Drive](https://drive.google.com/file/d/1-JkEkz-1lu7DlrM60m5I0bHUNepovdaC/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0739-01.png`
 
 <!-- PDF_PAGE: 740 -->
 
@@ -17644,7 +17644,7 @@ Once all participants agree on the risk levels of the architecture, the risk mit
 
 Consolidated risk scores highlight Redis and Push Expansion at 9, MySQL and load balancer at 3 and MongoDB at 2.
 
-[Original PDF p. 742 — asset-p0742-01](../figures/asset-p0742-01.png)
+[Original PDF p. 742 — asset-p0742-01 no Drive](https://drive.google.com/file/d/1IXgZC9NHkI_pFo8j33D55t0S39ibzZ3O/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0742-01.png`
 
 <!-- PDF_PAGE: 743 -->
 
@@ -17725,7 +17725,7 @@ communications use REST, except for proprietary protocols to the external
 
 The medical diagnostics architecture connects users, call routers, authentication, database and external clinical systems.
 
-[Original PDF p. 746 — asset-p0746-01](../figures/asset-p0746-01.png)
+[Original PDF p. 746 — asset-p0746-01 no Drive](https://drive.google.com/file/d/19ixLLtA1FrTlEjIdRsdE7aQldgBYwpzs/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0746-01.png`
 
 <!-- PDF_PAGE: 747 -->
 
@@ -17783,7 +17783,7 @@ legally binding contractual agreement; an SLO is usually not legally
 
 Availability risks are scored at 6 for the central database, 2 for the records exchange and 9 for the third-party diagnostics engine.
 
-[Original PDF p. 748 — asset-p0748-01](../figures/asset-p0748-01.png)
+[Original PDF p. 748 — asset-p0748-01 no Drive](https://drive.google.com/file/d/1QTqoayqQVbOQ5df6ydGTiNAmjh1BOycO/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0748-01.png`
 
 <!-- PDF_PAGE: 749 -->
 
@@ -17809,7 +17809,7 @@ the architecture diagram.
 
 Splitting the storage separates nurse profiles and case notes, and the external services are annotated with their availability SLAs.
 
-[Original PDF p. 749 — asset-p0749-01](../figures/asset-p0749-01.png)
+[Original PDF p. 749 — asset-p0749-01 no Drive](https://drive.google.com/file/d/16__S0E0TfExehjn7xSsenDd9CftulKeV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0749-01.png`
 
 <!-- PDF_PAGE: 750 -->
 
@@ -17850,7 +17850,7 @@ security risk (6). They cite the high impact if administrative staff or self-
 
 Queues and a diagnostics outbreak cache add mitigation options while the two external dependencies retain separate availability SLAs.
 
-[Original PDF p. 752 — asset-p0752-01](../figures/asset-p0752-01.png)
+[Original PDF p. 752 — asset-p0752-01 no Drive](https://drive.google.com/file/d/1BnKyzgsaP4GpooJjAYbUGkJVA88EceLo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0752-01.png`
 
 <!-- PDF_PAGE: 753 -->
 
@@ -17876,7 +17876,7 @@ architect’s final version of the architecture is shown in Figure 22-12.
 
 After mitigation, separate gateways for admin, nurse, and diagnostics traffic reduce scope of failures, while queues and a cache protect external dependencies.
 
-[Original PDF p. 753 — asset-p0753-01](../figures/asset-p0753-01.png)
+[Original PDF p. 753 — asset-p0753-01 no Drive](https://drive.google.com/file/d/1wA1F-Nvp5LhzYos-ADTZ0oBEDyMohW8s/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0753-01.png`
 
 <!-- PDF_PAGE: 754 -->
 
@@ -17934,7 +17934,7 @@ Figure 23-1 provides an example.
 
 A component view expands the Recipes component's internal code and shows the Local deployment and database.
 
-[Original PDF p. 756 — asset-p0756-01](../figures/asset-p0756-01.png)
+[Original PDF p. 756 — asset-p0756-01 no Drive](https://drive.google.com/file/d/1yQihEjcVFa0bIzPjMIOI_x6_CCugPOq-/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0756-01.png`
 
 <!-- PDF_PAGE: 757 -->
 
@@ -18087,7 +18087,7 @@ enterprise ecosystems. The goal of this technical standard is to be “as small
 
 The Silicon Sandwiches C4 example marks web and mobile containers and relationships among purchase, promotion, recipes, delivery and inventory components.
 
-[Original PDF p. 764 — asset-p0764-01](../figures/asset-p0764-01.png)
+[Original PDF p. 764 — asset-p0764-01 no Drive](https://drive.google.com/file/d/1fZD5Q9sR2Vnx9iVsETHWgiYx39bbBT2m/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0764-01.png`
 
 <!-- PDF_PAGE: 765 -->
 
@@ -18152,7 +18152,7 @@ Be careful about using color to indicate critical differences, however; people w
 
 Auction diagram communicates endpoint protocols, service topology, data ownership and message channel connections.
 
-[Original PDF p. 767 — asset-p0767-01](../figures/asset-p0767-01.png)
+[Original PDF p. 767 — asset-p0767-01 no Drive](https://drive.google.com/file/d/1JqcmZ33Q0UpyagLnsXFz8QQEIJsF-Z7B/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0767-01.png`
 
 <!-- PDF_PAGE: 768 -->
 
@@ -18224,7 +18224,7 @@ the architecture rarely accomplishes its goals.
 
 A one-way architecture handoff shows architectural characteristics, style and components passed to a developer who produces design, UI and source code.
 
-[Original PDF p. 770 — asset-p0770-01](../figures/asset-p0770-01.png)
+[Original PDF p. 770 — asset-p0770-01 no Drive](https://drive.google.com/file/d/1660l7p8GlLT1a_A1Cnx3DU2d01E2NMew/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0770-01.png`
 
 <!-- PDF_PAGE: 771 -->
 
@@ -18242,7 +18242,7 @@ Unlike with the static, rigid old-school waterfall approaches, today's software 
 
 The collaborative model keeps leadership and mentoring bidirectional between architect and developer as decisions and implementation evolve.
 
-[Original PDF p. 771 — asset-p0771-01](../figures/asset-p0771-01.png)
+[Original PDF p. 771 — asset-p0771-01 no Drive](https://drive.google.com/file/d/14IOANNMPA6y-a5r2h7ZpiIrit6s2X_7p/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0771-01.png`
 
 <!-- PDF_PAGE: 772 -->
 
@@ -18268,7 +18268,7 @@ Too many constraints make the room too small for the development team, preventin
 
 Tight boundaries frustrate, loose boundaries confuse, and appropriate boundaries support effective teams.
 
-[Original PDF p. 773 — asset-p0773-01](../figures/asset-p0773-01.png)
+[Original PDF p. 773 — asset-p0773-01 no Drive](https://drive.google.com/file/d/1JQfLLr_cFgYZU2tkfEg3n3Fd654Kh09M/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0773-01.png`
 
 <!-- PDF_PAGE: 774 -->
 
@@ -18441,7 +18441,7 @@ This scale is not exact, of course, but it does help in determining the amount o
 
 The involvement scale spans more and less control using familiarity, size, experience, complexity and duration.
 
-[Original PDF p. 782 — asset-p0782-01](../figures/asset-p0782-01.png)
+[Original PDF p. 782 — asset-p0782-01 no Drive](https://drive.google.com/file/d/1ujvGVhBJa6Y08b0qU7JH4ltUHpPkk2se/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0782-01.png`
 
 <!-- PDF_PAGE: 783 -->
 
@@ -18484,7 +18484,7 @@ Table 24-1. Scenario 1 example for amount of involvement
 | Project duration | 2 months | -20 | Armchair architect |
 | Accumulated score |  | -60 | Armchair architect |
 
-[Original PDF p. 783 — check-p783](../figures/check-p783.png)
+[Original PDF p. 783 — check-p783 no Drive](https://drive.google.com/file/d/1hClhoaKgsSbMqwoGVvpG4ctCUIi1J3UG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p783.png`
 
 <!-- PDF_PAGE: 784 -->
 
@@ -18506,7 +18506,7 @@ to-day activities, but not so much as to disrupt the team.
 
 Scenario 1 puts a small experienced team with a two-month simple project toward less involvement.
 
-[Original PDF p. 784 — asset-p0784-01](../figures/asset-p0784-01.png)
+[Original PDF p. 784 — asset-p0784-01 no Drive](https://drive.google.com/file/d/1f2yYqLzjztLxTDhJ38mdk1As4M-LLEQQ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0784-01.png`
 
 <!-- PDF_PAGE: 785 -->
 
@@ -18549,7 +18549,7 @@ Table 24-2. Scenario 2 example for amount of involvement
 | Project duration | 6 months | -20 | Armchair architect |
 | Accumulated score |  | +20 | Control freak |
 
-[Original PDF p. 785 — check-p785](../figures/check-p785.png)
+[Original PDF p. 785 — check-p785 no Drive](https://drive.google.com/file/d/1SVEIp0XJ2lYFHGJkRLIktaUcMOfiiU7K/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p785.png`
 
 <!-- PDF_PAGE: 786 -->
 
@@ -18579,7 +18579,7 @@ team.
 
 Scenario 2 moves a mostly junior 12-person team on a complex six-month project toward greater involvement.
 
-[Original PDF p. 786 — asset-p0786-01](../figures/asset-p0786-01.png)
+[Original PDF p. 786 — asset-p0786-01 no Drive](https://drive.google.com/file/d/1ugh9IyEEGoxfQbgK3bhoPaBpikIfV2oY/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0786-01.png`
 
 <!-- PDF_PAGE: 787 -->
 
@@ -18609,7 +18609,7 @@ manager that a new addition could have a negative impact on the team.
 
 Actual productivity reflects group potential reduced by process loss.
 
-[Original PDF p. 788 — asset-p0788-01](../figures/asset-p0788-01.png)
+[Original PDF p. 788 — asset-p0788-01 no Drive](https://drive.google.com/file/d/1KfLgXn1fv1F2gu4ge3YqZ66nE8AX1iAb/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0788-01.png`
 
 <!-- PDF_PAGE: 789 -->
 
@@ -18672,7 +18672,7 @@ good way to ensure an effective development team.
 
 The roadside breakdown photo illustrates finding problems too late to prevent disruption.
 
-[Original PDF p. 791 — asset-p0791-01](../figures/asset-p0791-01.png)
+[Original PDF p. 791 — asset-p0791-01 no Drive](https://drive.google.com/file/d/11NkNCdVLH-oGKfOMgkLYHDtc0XbkCuiW/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0791-01.png`
 
 <!-- PDF_PAGE: 792 -->
 
@@ -18724,7 +18724,7 @@ steps. Developers generally will not follow overly long checklists. If any of
 
 New database table checklist covers identifying fields, requesting permission, submitting the request and verifying the completed table.
 
-[Original PDF p. 793 — asset-p0793-01](../figures/asset-p0793-01.png)
+[Original PDF p. 793 — asset-p0793-01 no Drive](https://drive.google.com/file/d/1-jKgka2I6V-B-i5-ro9Ks-zv96eQqriN/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0793-01.png`
 
 <!-- PDF_PAGE: 794 -->
 
@@ -18829,7 +18829,7 @@ The architect should always review the checklist to see if any items can be auto
 
 Service completion checklist includes formatting, validation, audit logs, exceptions, constants, failure signaling and a service entry-point annotation.
 
-[Original PDF p. 797 — asset-p0797-01](../figures/asset-p0797-01.png)
+[Original PDF p. 797 — asset-p0797-01 no Drive](https://drive.google.com/file/d/1RAbPc1eLHRzEehA-omAzO1Bb7ctqWZ4m/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0797-01.png`
 
 <!-- PDF_PAGE: 798 -->
 
@@ -18982,7 +18982,7 @@ like for controlling the layered stack.
 
 Technology decisions distribute authority among special-purpose tools, general-purpose tools and frameworks.
 
-[Original PDF p. 803 — asset-p0803-01](../figures/asset-p0803-01.png)
+[Original PDF p. 803 — asset-p0803-01 no Drive](https://drive.google.com/file/d/1OWCUCrojNQNIZtlMhTn4D47ypP_Zx100/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0803-01.png`
 
 <!-- PDF_PAGE: 804 -->
 
@@ -19138,7 +19138,7 @@ case, seconds) is a much better way to have the conversation than sticking
 
 **Arithmetic check of the source.** With a 365-day year, 99.0% up means 87 h 36 min/year, 99.99% up means about 8.64 s/day, and 99.999% up means about 5 min 15 s/year. The table above transcribes the original printed values.
 
-[Original PDF p. 809 — check-p809](../figures/check-p809.png)
+[Original PDF p. 809 — check-p809 no Drive](https://drive.google.com/file/d/13O93rWk0f5OSbnC0kPSSOzzoUH0q6GvA/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p809.png`
 
 <!-- PDF_PAGE: 810 -->
 
@@ -19409,7 +19409,7 @@ To avoid accidental complexity, we use what we call the 4 Cs of architecture lea
 
 Dense legacy system diagram illustrates unreadable communication through excessive visual detail.
 
-[Original PDF p. 819 — asset-p0819-01](../figures/asset-p0819-01.png)
+[Original PDF p. 819 — asset-p0819-01 no Drive](https://drive.google.com/file/d/1Uo4uSCazHVd2y94_Q9E1G8h1NsQ1RH02/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0819-01.png`
 
 <!-- PDF_PAGE: 820 -->
 
@@ -19437,7 +19437,7 @@ maturity and significant practice to accomplish.
 
 The four Cs are communication, clear, concise and collaboration.
 
-[Original PDF p. 820 — asset-p0820-01](../figures/asset-p0820-01.png)
+[Original PDF p. 820 — asset-p0820-01 no Drive](https://drive.google.com/file/d/1-v2VqDXyDhcRqHB2fXAlMGBdJ3i-E9DG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0820-01.png`
 
 <!-- PDF_PAGE: 821 -->
 
@@ -19482,7 +19482,7 @@ with respect to some of the services invoked or other external sources
 
 The balance scale depicts the need to be both pragmatic and visionary.
 
-[Original PDF p. 823 — asset-p0823-01](../figures/asset-p0823-01.png)
+[Original PDF p. 823 — asset-p0823-01 no Drive](https://drive.google.com/file/d/1Vy9sJGdYSkF18b0HDnUh6FmN3RLE4KiA/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0823-01.png`
 
 <!-- PDF_PAGE: 824 -->
 
@@ -19685,7 +19685,7 @@ Unfortunately, frequent meetings are a necessary evil. The key is controlling th
 
 A densely scheduled architect's calendar illustrates the cost of meetings and fragmented time.
 
-[Original PDF p. 832 — asset-p0832-01](../figures/asset-p0832-01.png)
+[Original PDF p. 832 — asset-p0832-01 no Drive](https://drive.google.com/file/d/1wfTTEzuKgaNjbMeqEzTLxiuY61wqEjJj/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0832-01.png`
 
 <!-- PDF_PAGE: 833 -->
 
@@ -19699,7 +19699,7 @@ The meetings others call are the hardest to control. Because software architects
 
 The architect can either be invited to others' meetings or call a meeting for a team.
 
-[Original PDF p. 833 — asset-p0833-01](../figures/asset-p0833-01.png)
+[Original PDF p. 833 — asset-p0833-01 no Drive](https://drive.google.com/file/d/18SmGn2qzCY7Omny4nKLJiYiQKEX_BGvQ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0833-01.png`
 
 <!-- PDF_PAGE: 834 -->
 
@@ -19867,7 +19867,7 @@ goals.
 
 Inventory Management owns an updatable cache and replicates read-only inventory values to Order Placement's cache.
 
-[Original PDF p. 842 — asset-p0842-01](../figures/asset-p0842-01.png)
+[Original PDF p. 842 — asset-p0842-01 no Drive](https://drive.google.com/file/d/1ziT7E0ww-3VB6M64SbYI9Wmu_9c6ycbG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0842-01.png`
 
 <!-- PDF_PAGE: 843 -->
 
@@ -19891,7 +19891,7 @@ To ensure that the structure of the source code matches the logical architecture
 
 An initial support topology has tangled connections among subscribers, tickets, workflow, completion and shared ticket state.
 
-[Original PDF p. 844 — asset-p0844-01](../figures/asset-p0844-01.png)
+[Original PDF p. 844 — asset-p0844-01 no Drive](https://drive.google.com/file/d/1-RCJeEsvrpZz5lNFMBUeYGIj2XGWv9Jq/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0844-01.png`
 
 <!-- PDF_PAGE: 845 -->
 
@@ -19901,7 +19901,7 @@ An initial support topology has tangled connections among subscribers, tickets, 
 
 A revised support topology groups capabilities into ticketing, customer and customer survey cohesive areas.
 
-[Original PDF p. 845 — asset-p0845-01](../figures/asset-p0845-01.png)
+[Original PDF p. 845 — asset-p0845-01 no Drive](https://drive.google.com/file/d/13uyigSMiJwX5sENuivj03m1JcDHSb0F8/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0845-01.png`
 
 <!-- PDF_PAGE: 846 -->
 
@@ -20070,7 +20070,7 @@ Figure 26-4. Common types of database topologies
 
 Service-based data strategies compare a shared database, group-owned databases and one database per service.
 
-[Original PDF p. 853 — asset-p0853-01](../figures/asset-p0853-01.png)
+[Original PDF p. 853 — asset-p0853-01 no Drive](https://drive.google.com/file/d/1BKjOd3twNZNWpaLm4MLRCvbIfi76TIKl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0853-01.png`
 
 <!-- PDF_PAGE: 854 -->
 
@@ -20508,7 +20508,7 @@ created the following list of pertinent factors:
 
 The first reuse option shares a service at runtime; the second packages a shared library with service implementations.
 
-[Original PDF p. 871 — asset-p0871-01](../figures/asset-p0871-01.png)
+[Original PDF p. 871 — asset-p0871-01 no Drive](https://drive.google.com/file/d/1xrD5QYsiXj9NngySTSr7NgxdBhdaIQPP/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0871-01.png`
 
 <!-- PDF_PAGE: 872 -->
 
@@ -20591,7 +20591,7 @@ details)—but now you and your team have a good idea of the forces at play.
 | Fault tolerance | + | - |
 | Scalability | + | - |
 
-[Original PDF p. 874 — check-p874](../figures/check-p874.png)
+[Original PDF p. 874 — check-p874 no Drive](https://drive.google.com/file/d/16i_6dtEW9X72N3ZFEPfcRs52Mlvki-Jh/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p874.png`
 
 <!-- PDF_PAGE: 875 -->
 
@@ -20620,7 +20620,7 @@ service about trades, the implementation will appear as in Figure 27-2.
 
 Separate queues convey trades from the Trading service to Notification and Analytics independently.
 
-[Original PDF p. 875 — asset-p0875-01](../figures/asset-p0875-01.png)
+[Original PDF p. 875 — asset-p0875-01 no Drive](https://drive.google.com/file/d/1aXUyGsrqfl1589SIGUxy4Qs0UkjsoElH/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0875-01.png`
 
 <!-- PDF_PAGE: 876 -->
 
@@ -20652,7 +20652,7 @@ off analysis, of course.
 
 A topic broadcasts a trade from the Trading service to both Notification and Analytics.
 
-[Original PDF p. 876 — asset-p0876-01](../figures/asset-p0876-01.png)
+[Original PDF p. 876 — asset-p0876-01 no Drive](https://drive.google.com/file/d/1EjWtFYBgmA1VO6lKway2MoXQZEzyQfer/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0876-01.png`
 
 <!-- PDF_PAGE: 877 -->
 
@@ -20709,7 +20709,7 @@ Table 27-3.
 
 **Source note.** The last printed row places lesser extensibility under Advantage and greater extensibility under Disadvantage. The prose following the table describes the topic as the easily extensible option. The table here retains the original row positions.
 
-[Original PDF p. 878 — check-p878](../figures/check-p878.png)
+[Original PDF p. 878 — check-p878 no Drive](https://drive.google.com/file/d/1atfsNDsG9yXvD5Pr4N176SvGelPStgaC/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p878.png`
 
 <!-- PDF_PAGE: 879 -->
 
@@ -20758,7 +20758,7 @@ Our first law has two corollaries. The first is:
 | More extensible/evolvable | Less secure |
 |  | Less scalability options |
 
-[Original PDF p. 879 — check-p879](../figures/check-p879.png)
+[Original PDF p. 879 — check-p879 no Drive](https://drive.google.com/file/d/1BKZYeqSVIUQCtIh5c63TGOfq0ML_4WCN/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p879.png`
 
 <!-- PDF_PAGE: 880 -->
 

@@ -101,7 +101,7 @@ Figure 18-1. The topology of the microservices architecture style
 
 Microservices have service-owned databases, an API layer, and mixed synchronous and event-based interactions.
 
-[Original PDF p. 601 — asset-p0601-01](../figures/asset-p0601-01.png)
+[Original PDF p. 601 — asset-p0601-01 no Drive](https://drive.google.com/file/d/1AiI8Tbj4sOC_zHZNUv0x1RVprp0SMjKW/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0601-01.png`
 
 <!-- PDF_PAGE: 602 -->
 
@@ -303,7 +303,7 @@ tool, the shared infrastructure team can update the sidecar, and each
 
 Each service includes its domain plus separate capabilities such as circuit breaking, logging and monitoring.
 
-[Original PDF p. 608 — asset-p0608-01](../figures/asset-p0608-01.png)
+[Original PDF p. 608 — asset-p0608-01 no Drive](https://drive.google.com/file/d/1q_rmPpnLEiaO25ZxPRok0_SMj6hUhmEs/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0608-01.png`
 
 <!-- PDF_PAGE: 609 -->
 
@@ -332,7 +332,7 @@ integration software (usually in the form of a product such as Istio) that
 
 Sidecars host operational capabilities beside services and connect via a service plane.
 
-[Original PDF p. 609 — asset-p0609-01](../figures/asset-p0609-01.png)
+[Original PDF p. 609 — asset-p0609-01 no Drive](https://drive.google.com/file/d/1zha3PIyPw6TV1HQs66jWOk1Btm7hZgN4/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0609-01.png`
 
 <!-- PDF_PAGE: 610 -->
 
@@ -361,7 +361,7 @@ detecting and locating services within a network. When a request comes in,
 
 A service mesh connects sidecars across many independently deployed services.
 
-[Original PDF p. 610 — asset-p0610-01](../figures/asset-p0610-01.png)
+[Original PDF p. 610 — asset-p0610-01 no Drive](https://drive.google.com/file/d/1w2sMGtIsEY94j2ZkNiOZ5d0F2P7aZg71/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0610-01.png`
 
 <!-- PDF_PAGE: 611 -->
 
@@ -406,7 +406,7 @@ The second UI option is micro-frontends , shown in Figure 18-6.
 
 A monolithic UI can sit above a microservice API layer.
 
-[Original PDF p. 612 — asset-p0612-01](../figures/asset-p0612-01.png)
+[Original PDF p. 612 — asset-p0612-01 no Drive](https://drive.google.com/file/d/1Dxgb-gv-zf0SMR63Y3rMX0YHFL8DvZH0/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0612-01.png`
 
 <!-- PDF_PAGE: 613 -->
 
@@ -424,7 +424,7 @@ To learn more about micro-frontends, we highly recommend the book Building Micro
 
 A microfrontend distributes UI components and maps them to backend service APIs.
 
-[Original PDF p. 613 — asset-p0613-01](../figures/asset-p0613-01.png)
+[Original PDF p. 613 — asset-p0613-01 no Drive](https://drive.google.com/file/d/1z9FqABHKxT-6paw5-WM7_AqbP6BSmJMV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0613-01.png`
 
 <!-- PDF_PAGE: 614 -->
 
@@ -488,7 +488,7 @@ ReportCustomerInformation mediator, which calls all necessary other services to 
 
 The wish-list service makes a point-to-point synchronous request to demographics for a customer's name.
 
-[Original PDF p. 618 — asset-p0618-01](../figures/asset-p0618-01.png)
+[Original PDF p. 618 — asset-p0618-01 no Drive](https://drive.google.com/file/d/1Q4KjNXZ6KS8INhIKXw6pvPz3zAlydU6k/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0618-01.png`
 
 <!-- PDF_PAGE: 619 -->
 
@@ -511,7 +511,7 @@ first service called must coordinate across a wide variety of other services,
 
 A facade-like service gathers wish list and demographics in response to one customer-data request.
 
-[Original PDF p. 619 — asset-p0619-01](../figures/asset-p0619-01.png)
+[Original PDF p. 619 — asset-p0619-01 no Drive](https://drive.google.com/file/d/1jJXWI0fX10idpj2myqFkbz6pn2O8aM5Q/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0619-01.png`
 
 <!-- PDF_PAGE: 620 -->
 
@@ -540,7 +540,7 @@ into a single service, leaving the others less affected. Domain workflows are
 
 An order placement service owns the workflow coordinating payment and inventory.
 
-[Original PDF p. 620 — asset-p0620-01](../figures/asset-p0620-01.png)
+[Original PDF p. 620 — asset-p0620-01 no Drive](https://drive.google.com/file/d/1sCqqvE2hXomawQWrvVpoY8d_ZUmxr99q/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0620-01.png`
 
 <!-- PDF_PAGE: 621 -->
 
@@ -558,7 +558,7 @@ Figure 18-10. Using orchestration for a complex business process
 
 A dedicated Place Order service can own the workflow above independently deployed placement, payment and inventory services.
 
-[Original PDF p. 621 — asset-p0621-01](../figures/asset-p0621-01.png)
+[Original PDF p. 621 — asset-p0621-01 no Drive](https://drive.google.com/file/d/15061plkzqbMkOXlewJrLxtM8zoZz6q93/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0621-01.png`
 
 <!-- PDF_PAGE: 622 -->
 
@@ -634,7 +634,7 @@ become complex, especially if new requests appear that are contingent on
 
 Customer registration coordinates separate profile and credit-card wallet services with their own databases.
 
-[Original PDF p. 624 — asset-p0624-01](../figures/asset-p0624-01.png)
+[Original PDF p. 624 — asset-p0624-01 no Drive](https://drive.google.com/file/d/1DEWnEZeNV6RHoDRcwRzNVx927LoMrhZ4/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0624-01.png`
 
 <!-- PDF_PAGE: 625 -->
 
@@ -659,7 +659,7 @@ of the architecture, then microservices is likely not the right choice!
 
 The numbered registration sequence shows the orchestrated saga's forward calls and compensating response path.
 
-[Original PDF p. 625 — asset-p0625-01](../figures/asset-p0625-01.png)
+[Original PDF p. 625 — asset-p0625-01 no Drive](https://drive.google.com/file/d/19McS13luXUKtMIFb7Re9zVwCtnmm2bfg/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0625-01.png`
 
 <!-- PDF_PAGE: 626 -->
 
@@ -721,7 +721,7 @@ and adjust the number of service instances to address increases, there aren’t
 
 Sharing one database introduces change propagation and common dependency among services.
 
-[Original PDF p. 627 — asset-p0627-01](../figures/asset-p0627-01.png)
+[Original PDF p. 627 — asset-p0627-01 no Drive](https://drive.google.com/file/d/12Vuq2r28QKOq_v0AdscBKUfTrFVD0YYJ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0627-01.png`
 
 <!-- PDF_PAGE: 628 -->
 
@@ -775,7 +775,7 @@ microservices, it does have its drawbacks. For example, what if two or more
 
 Service-isolated databases assign storage ownership per service.
 
-[Original PDF p. 629 — asset-p0629-01](../figures/asset-p0629-01.png)
+[Original PDF p. 629 — asset-p0629-01 no Drive](https://drive.google.com/file/d/1Y0aZZ2AQVMkNX1JyBRn6za88471fefOG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0629-01.png`
 
 <!-- PDF_PAGE: 630 -->
 
@@ -807,7 +807,7 @@ payment processing apart into different payment types (such as credit card,
 
 Several service binaries in one dashed boundary depend on a common database and may constitute a single architectural quantum.
 
-[Original PDF p. 631 — asset-p0631-01](../figures/asset-p0631-01.png)
+[Original PDF p. 631 — asset-p0631-01 no Drive](https://drive.google.com/file/d/12n5zCjXHtDwtLDZ7dCEpA9j216tibfIp/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0631-01.png`
 
 <!-- PDF_PAGE: 632 -->
 
@@ -1052,7 +1052,7 @@ high rating for this characteristic.
 
 Microservices rating chart gives five stars to modularity, all four engineering traits, scalability and fault tolerance, and two to responsiveness.
 
-[Original PDF p. 641 — asset-p0641-01](../figures/asset-p0641-01.png)
+[Original PDF p. 641 — asset-p0641-01 no Drive](https://drive.google.com/file/d/1dr88zb5T_j-xzoRZ2pK0bpzgx-jP2teL/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0641-01.png`
 
 <!-- PDF_PAGE: 642 -->
 
@@ -1118,7 +1118,7 @@ Figure 18-17. A patient medical-monitoring system implemented using a microservi
 
 Separate services for patient vital signs publish to display and alert services.
 
-[Original PDF p. 644 — asset-p0644-01](../figures/asset-p0644-01.png)
+[Original PDF p. 644 — asset-p0644-01 no Drive](https://drive.google.com/file/d/1rgbktRAn5rjDK9BcmVDec7yZYcwj6Tqu/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0644-01.png`
 
 <!-- PDF_PAGE: 645 -->
 

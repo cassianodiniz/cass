@@ -90,7 +90,7 @@ case, seconds) is a much better way to have the conversation than sticking
 
 **Arithmetic check of the source.** With a 365-day year, 99.0% up means 87 h 36 min/year, 99.99% up means about 8.64 s/day, and 99.999% up means about 5 min 15 s/year. The table above transcribes the original printed values.
 
-[Original PDF p. 809 — check-p809](../figures/check-p809.png)
+[Original PDF p. 809 — check-p809 no Drive](https://drive.google.com/file/d/13O93rWk0f5OSbnC0kPSSOzzoUH0q6GvA/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p809.png`
 
 <!-- PDF_PAGE: 810 -->
 
@@ -361,7 +361,7 @@ To avoid accidental complexity, we use what we call the 4 Cs of architecture lea
 
 Dense legacy system diagram illustrates unreadable communication through excessive visual detail.
 
-[Original PDF p. 819 — asset-p0819-01](../figures/asset-p0819-01.png)
+[Original PDF p. 819 — asset-p0819-01 no Drive](https://drive.google.com/file/d/1Uo4uSCazHVd2y94_Q9E1G8h1NsQ1RH02/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0819-01.png`
 
 <!-- PDF_PAGE: 820 -->
 
@@ -389,7 +389,7 @@ maturity and significant practice to accomplish.
 
 The four Cs are communication, clear, concise and collaboration.
 
-[Original PDF p. 820 — asset-p0820-01](../figures/asset-p0820-01.png)
+[Original PDF p. 820 — asset-p0820-01 no Drive](https://drive.google.com/file/d/1-v2VqDXyDhcRqHB2fXAlMGBdJ3i-E9DG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0820-01.png`
 
 <!-- PDF_PAGE: 821 -->
 
@@ -434,7 +434,7 @@ with respect to some of the services invoked or other external sources
 
 The balance scale depicts the need to be both pragmatic and visionary.
 
-[Original PDF p. 823 — asset-p0823-01](../figures/asset-p0823-01.png)
+[Original PDF p. 823 — asset-p0823-01 no Drive](https://drive.google.com/file/d/1Vy9sJGdYSkF18b0HDnUh6FmN3RLE4KiA/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0823-01.png`
 
 <!-- PDF_PAGE: 824 -->
 
@@ -637,7 +637,7 @@ Unfortunately, frequent meetings are a necessary evil. The key is controlling th
 
 A densely scheduled architect's calendar illustrates the cost of meetings and fragmented time.
 
-[Original PDF p. 832 — asset-p0832-01](../figures/asset-p0832-01.png)
+[Original PDF p. 832 — asset-p0832-01 no Drive](https://drive.google.com/file/d/1wfTTEzuKgaNjbMeqEzTLxiuY61wqEjJj/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0832-01.png`
 
 <!-- PDF_PAGE: 833 -->
 
@@ -651,7 +651,7 @@ The meetings others call are the hardest to control. Because software architects
 
 The architect can either be invited to others' meetings or call a meeting for a team.
 
-[Original PDF p. 833 — asset-p0833-01](../figures/asset-p0833-01.png)
+[Original PDF p. 833 — asset-p0833-01 no Drive](https://drive.google.com/file/d/18SmGn2qzCY7Omny4nKLJiYiQKEX_BGvQ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0833-01.png`
 
 <!-- PDF_PAGE: 834 -->
 

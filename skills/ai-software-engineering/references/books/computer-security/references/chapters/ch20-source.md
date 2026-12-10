@@ -113,7 +113,7 @@ Table 20.1 Types of Attacks on Encrypted Messages
 | Known plaintext  | • Encryption algorithm • Ciphertext to be decoded • One or more plaintext - ciphertext pairs formed with the secret key                                                |
 | Chosen plaintext | • Encryption algorithm • Ciphertext to be decoded • Plaintext message chosen by cryptanalyst, together with its corresponding ciphertext generated with the secret key |
 
-[Original PDF p. 1048 — check-p1048](../figures/check-p1048.png)
+[Original PDF p. 1048 — check-p1048 no Drive](https://drive.google.com/file/d/1UKBnlp2fmBJhuuzxqF7MI-CCjvRaEBwN/view?usp=drivesdk) `Imagens/computer-security/check-p1048.png`
 
 <!-- PDF_PAGE: 1049 -->
 
@@ -162,7 +162,7 @@ Figure 20.1 Classical Feistel Network
 
 The Feistel network structure uses round keys, a round function, swaps, and XOR operations.
 
-[Original PDF p. 1051 — asset-p1051-01](../figures/asset-p1051-01.png) · [Original PDF p. 1051 — check-p1051](../figures/check-p1051.png)
+[Original PDF p. 1051 — asset-p1051-01 no Drive](https://drive.google.com/file/d/1V-DVJYqyP5zLRebKTxfluSF2jrTyNbDX/view?usp=drivesdk) `Imagens/computer-security/asset-p1051-01.png` · [Original PDF p. 1051 — check-p1051 no Drive](https://drive.google.com/file/d/1LrZX9U2nFOZq4jkTZ3IccKKBcHDHemtx/view?usp=drivesdk) `Imagens/computer-security/check-p1051.png`
 
 <!-- PDF_PAGE: 1052 -->
 
@@ -252,7 +252,7 @@ Figure 20.2 Triple DES
 
 $$C=E(K_3,D(K_2,E(K_1,P))).$$
 
-[Original PDF p. 1056 — check-p1056](../figures/check-p1056.png)
+[Original PDF p. 1056 — check-p1056 no Drive](https://drive.google.com/file/d/17nZb8tRoCLpaJW_6pbjXZ0IfM9sWeb9n/view?usp=drivesdk) `Imagens/computer-security/check-p1056.png`
 
 <!-- PDF_PAGE: 1057 -->
 
@@ -297,7 +297,7 @@ The diagram shows the inverse processing sequence, using keys \(K_3,K_2,K_1\) in
 
 Triple DES uses encrypt–decrypt–encrypt for encryption and the inverse sequence for decryption.
 
-[Original PDF p. 1057 — asset-p1057-01](../figures/asset-p1057-01.png) · [Original PDF p. 1057 — check-p1057](../figures/check-p1057.png)
+[Original PDF p. 1057 — asset-p1057-01 no Drive](https://drive.google.com/file/d/12aAw_9oE9hBI33OObGGXC0TuaeOUkTR1/view?usp=drivesdk) `Imagens/computer-security/asset-p1057-01.png` · [Original PDF p. 1057 — check-p1057 no Drive](https://drive.google.com/file/d/1jrLDseySX2k4Dn6wNU2Dh1t1jyd_9MN6/view?usp=drivesdk) `Imagens/computer-security/check-p1057.png`
 
 <!-- PDF_PAGE: 1058 -->
 
@@ -325,7 +325,7 @@ algorithm that is more secure and efficient.
 
                               Page 1059 of 1641
 
-[Original PDF p. 1059 — check-p1059](../figures/check-p1059.png)
+[Original PDF p. 1059 — check-p1059 no Drive](https://drive.google.com/file/d/1ekNirpJDcB-0tgy_3lnnHGSQDaNTJPQN/view?usp=drivesdk) `Imagens/computer-security/check-p1059.png`
 
 <!-- PDF_PAGE: 1060 -->
 
@@ -347,7 +347,7 @@ Page 1060 of 1641
 
 AES encryption and decryption diagrams show Add Round Key, substitution, shifts, Mix Columns, inverse operations, and key expansion.
 
-[Original PDF p. 1060 — asset-p1060-01](../figures/asset-p1060-01.png) · [Original PDF p. 1060 — check-p1060](../figures/check-p1060.png)
+[Original PDF p. 1060 — asset-p1060-01 no Drive](https://drive.google.com/file/d/10kAj7d3Xt04mqWiLgC-ChKD4lj4p3aoT/view?usp=drivesdk) `Imagens/computer-security/asset-p1060-01.png` · [Original PDF p. 1060 — check-p1060 no Drive](https://drive.google.com/file/d/1hJBvNHmY9AM71SmQAYqraYN5emxAH-Ed/view?usp=drivesdk) `Imagens/computer-security/check-p1060.png`
 
 <!-- PDF_PAGE: 1061 -->
 
@@ -380,7 +380,7 @@ Figure 20.4 AES Encryption Round
 
 The single AES round shows Sub Bytes, Shift Rows, Mix Columns, and Add Round Key on the state.
 
-[Original PDF p. 1062 — asset-p1062-01](../figures/asset-p1062-01.png) · [Original PDF p. 1062 — check-p1062](../figures/check-p1062.png)
+[Original PDF p. 1062 — asset-p1062-01 no Drive](https://drive.google.com/file/d/1Df3E-uDNM5vGmUp50NhpIidjRFZOXJzu/view?usp=drivesdk) `Imagens/computer-security/asset-p1062-01.png` · [Original PDF p. 1062 — check-p1062 no Drive](https://drive.google.com/file/d/1YdV136PL95qZd-65jmWgkTO2xjbqEWIG/view?usp=drivesdk) `Imagens/computer-security/check-p1062.png`
 
 <!-- PDF_PAGE: 1063 -->
 
@@ -398,7 +398,7 @@ and decryption going in opposite vertical directions. At each horizontal
 
                              Page 1063 of 1641
 
-[Original PDF p. 1063 — check-p1063](../figures/check-p1063.png)
+[Original PDF p. 1063 — check-p1063 no Drive](https://drive.google.com/file/d/1R3ANZiLex7iBoLpdHyA2FLcKwwk2UH8h/view?usp=drivesdk) `Imagens/computer-security/check-p1063.png`
 
 <!-- PDF_PAGE: 1064 -->
 
@@ -429,7 +429,7 @@ AES S-Boxes
 
                                 Page 1064 of 1641
 
-[Original PDF p. 1064 — check-p1064](../figures/check-p1064.png)
+[Original PDF p. 1064 — check-p1064 no Drive](https://drive.google.com/file/d/1zcryLeBY2N74zXkCK-jlJDxy_NCEXEX8/view?usp=drivesdk) `Imagens/computer-security/check-p1064.png`
 
 <!-- PDF_PAGE: 1065 -->
 
@@ -487,7 +487,7 @@ Page 1065 of 1641
 
 The source prints the AES S-box and inverse S-box as two hexadecimal lookup grids.
 
-[Original PDF p. 1065 — asset-p1065-01](../figures/asset-p1065-01.png) · [Original PDF p. 1065 — check-p1065](../figures/check-p1065.png)
+[Original PDF p. 1065 — asset-p1065-01 no Drive](https://drive.google.com/file/d/1wVhkilWibOFkWaiiZ51sIYXQ7auY2AlN/view?usp=drivesdk) `Imagens/computer-security/asset-p1065-01.png` · [Original PDF p. 1065 — check-p1065 no Drive](https://drive.google.com/file/d/1gxnptJmN7CdLBmFv6GG8zX3AXlCQw5LW/view?usp=drivesdk) `Imagens/computer-security/check-p1065.png`
 
 <!-- PDF_PAGE: 1066 -->
 
@@ -556,7 +556,7 @@ The AES worked example displays the input state and the output of Sub Bytes.
 
 The same AES state is rearranged by Shift Rows.
 
-[Original PDF p. 1066 — asset-p1066-01](../figures/asset-p1066-01.png) · [Original PDF p. 1066 — asset-p1066-02](../figures/asset-p1066-02.png) · [Original PDF p. 1066 — check-p1066](../figures/check-p1066.png)
+[Original PDF p. 1066 — asset-p1066-01 no Drive](https://drive.google.com/file/d/1FJFBieEgeOv-n-8yWPgoWNfZXWteFITT/view?usp=drivesdk) `Imagens/computer-security/asset-p1066-01.png` · [Original PDF p. 1066 — asset-p1066-02 no Drive](https://drive.google.com/file/d/1zc0QBeyaoWnvB4AgQQTjdTXgW_mFwnGD/view?usp=drivesdk) `Imagens/computer-security/asset-p1066-02.png` · [Original PDF p. 1066 — check-p1066 no Drive](https://drive.google.com/file/d/1gu-cvzyQwMib-aPxzL4FcjnIInx9_ZIz/view?usp=drivesdk) `Imagens/computer-security/check-p1066.png`
 
 <!-- PDF_PAGE: 1067 -->
 
@@ -614,7 +614,7 @@ level operation. The following is an example of AddRoundKey:
 
 The Mix Columns example mixes each post-shift column using the AES transform.
 
-[Original PDF p. 1067 — asset-p1067-01](../figures/asset-p1067-01.png) · [Original PDF p. 1067 — check-p1067](../figures/check-p1067.png)
+[Original PDF p. 1067 — asset-p1067-01 no Drive](https://drive.google.com/file/d/1dABBgV1IueyD7kiIg3Nxw5jiOJhClcN9/view?usp=drivesdk) `Imagens/computer-security/asset-p1067-01.png` · [Original PDF p. 1067 — check-p1067 no Drive](https://drive.google.com/file/d/1_B9vL7YxnqzdxWj17aphj0PotJEBQxEA/view?usp=drivesdk) `Imagens/computer-security/check-p1067.png`
 
 <!-- PDF_PAGE: 1068 -->
 
@@ -674,7 +674,7 @@ State after adding the round key:
 
 The Add Round Key example XORs the intermediate state with a round-key matrix.
 
-[Original PDF p. 1068 — asset-p1068-01](../figures/asset-p1068-01.png) · [Original PDF p. 1068 — check-p1068](../figures/check-p1068.png)
+[Original PDF p. 1068 — asset-p1068-01 no Drive](https://drive.google.com/file/d/1XQ8m94kaLHX0QqreLAMufy0rLke6QBNg/view?usp=drivesdk) `Imagens/computer-security/asset-p1068-01.png` · [Original PDF p. 1068 — check-p1068 no Drive](https://drive.google.com/file/d/1bhc4PJIXE-tdAQAkW8eGby4tY6mZHsyd/view?usp=drivesdk) `Imagens/computer-security/check-p1068.png`
 
 <!-- PDF_PAGE: 1069 -->
 
@@ -749,7 +749,7 @@ might be the better alternative. For applications that deal with blocks of data,
 11001100
 ```
 
-[Original PDF p. 1070 — check-p1070](../figures/check-p1070.png)
+[Original PDF p. 1070 — check-p1070 no Drive](https://drive.google.com/file/d/1OzB3O0tSovTOHhkkpNnVTvwLCF3PRw3p/view?usp=drivesdk) `Imagens/computer-security/check-p1070.png`
 
 <!-- PDF_PAGE: 1071 -->
 
@@ -764,7 +764,7 @@ application
 
                                 Page 1071 of 1641
 
-[Original PDF p. 1071 — check-p1071](../figures/check-p1071.png)
+[Original PDF p. 1071 — check-p1071 no Drive](https://drive.google.com/file/d/1f8FmVWf0wnN0bcxhMeelpQ1yuMBT9pe4/view?usp=drivesdk) `Imagens/computer-security/check-p1071.png`
 
 <!-- PDF_PAGE: 1072 -->
 
@@ -823,7 +823,7 @@ ChaCha20 State Matrix Initialization and Indexing
 
                                  Page 1073 of 1641
 
-[Original PDF p. 1073 — check-p1073](../figures/check-p1073.png)
+[Original PDF p. 1073 — check-p1073 no Drive](https://drive.google.com/file/d/14RHMGCv5o6eXL85vBj25maH1clxBau67/view?usp=drivesdk) `Imagens/computer-security/check-p1073.png`
 
 <!-- PDF_PAGE: 1074 -->
 
@@ -871,7 +871,7 @@ iagonal)
 
 The ChaCha20 state layout includes constants, key words, counter, nonce, and indexed word positions.
 
-[Original PDF p. 1074 — asset-p1074-01](../figures/asset-p1074-01.png) · [Original PDF p. 1074 — check-p1074](../figures/check-p1074.png)
+[Original PDF p. 1074 — asset-p1074-01 no Drive](https://drive.google.com/file/d/1oump9Gm9n9x1Zji5xWSv1aGB1hjsXuZY/view?usp=drivesdk) `Imagens/computer-security/asset-p1074-01.png` · [Original PDF p. 1074 — check-p1074 no Drive](https://drive.google.com/file/d/1cpgaHKRmnkc0I_smgXfKUBvylkv7Zdod/view?usp=drivesdk) `Imagens/computer-security/check-p1074.png`
 
 <!-- PDF_PAGE: 1075 -->
 
@@ -927,7 +927,7 @@ Table 20.3 Block Cipher Modes of Operation
 
                                 Page 1076 of 1641
 
-[Original PDF p. 1076 — check-p1076](../figures/check-p1076.png)
+[Original PDF p. 1076 — check-p1076 no Drive](https://drive.google.com/file/d/19qAMMsMbV49XHGXRwRa4FlaF5vgpwF0u/view?usp=drivesdk) `Imagens/computer-security/check-p1076.png`
 
 <!-- PDF_PAGE: 1077 -->
 
@@ -1001,7 +1001,7 @@ $$C_j=E(K,[C_{j-1}\oplus P_j]).$$
 
 CBC feeds the previous ciphertext block into the encryption and decryption relationship.
 
-[Original PDF p. 1080 — asset-p1080-01](../figures/asset-p1080-01.png) · [Original PDF p. 1080 — check-p1080](../figures/check-p1080.png)
+[Original PDF p. 1080 — asset-p1080-01 no Drive](https://drive.google.com/file/d/1DmufBBpzkADdG1Znxj1CBz2aKYfa16ni/view?usp=drivesdk) `Imagens/computer-security/asset-p1080-01.png` · [Original PDF p. 1080 — check-p1080 no Drive](https://drive.google.com/file/d/1NW8nzY_8g7SPPVy0kWjIekOvH_E-NL_p/view?usp=drivesdk) `Imagens/computer-security/check-p1080.png`
 
 <!-- PDF_PAGE: 1081 -->
 
@@ -1037,7 +1037,7 @@ P1
 
 CFB shows a shift-register feedback relationship for encryption and decryption.
 
-[Original PDF p. 1082 — asset-p1082-01](../figures/asset-p1082-01.png) · [Original PDF p. 1082 — check-p1082](../figures/check-p1082.png)
+[Original PDF p. 1082 — asset-p1082-01 no Drive](https://drive.google.com/file/d/1w9p_rhCIm7NjGNOU2-UcpYP5A0gJjEt2/view?usp=drivesdk) `Imagens/computer-security/asset-p1082-01.png` · [Original PDF p. 1082 — check-p1082 no Drive](https://drive.google.com/file/d/1PELACTux50mazhBspuwwjb9ChUdPT87g/view?usp=drivesdk) `Imagens/computer-security/check-p1082.png`
 
 <!-- PDF_PAGE: 1083 -->
 
@@ -1073,7 +1073,7 @@ The same reasoning holds for subsequent steps in the process .
 
 $$C_1=P_1\oplus S_s[E(K,\mathrm{IV})],\qquad P_1=C_1\oplus S_s[E(K,\mathrm{IV})].$$
 
-[Original PDF p. 1083 — check-p1083](../figures/check-p1083.png)
+[Original PDF p. 1083 — check-p1083 no Drive](https://drive.google.com/file/d/1pg8z23R2S4KE1MqO_IGPxzIGKX5icZoo/view?usp=drivesdk) `Imagens/computer-security/check-p1083.png`
 
 <!-- PDF_PAGE: 1084 -->
 
@@ -1097,7 +1097,7 @@ Figure 20.8 Counter (CTR) Mode
 
 CTR combines distinct counter blocks with plaintext or ciphertext through the same keystream operation.
 
-[Original PDF p. 1084 — asset-p1084-01](../figures/asset-p1084-01.png) · [Original PDF p. 1084 — check-p1084](../figures/check-p1084.png)
+[Original PDF p. 1084 — asset-p1084-01 no Drive](https://drive.google.com/file/d/1JEVUFmSlKLkJv_kOFybRcI9VwBEvhqI1/view?usp=drivesdk) `Imagens/computer-security/asset-p1084-01.png` · [Original PDF p. 1084 — check-p1084 no Drive](https://drive.google.com/file/d/14cTaqrjlStcHqhhBbgAyeWmZD_WX-TIB/view?usp=drivesdk) `Imagens/computer-security/check-p1084.png`
 
 <!-- PDF_PAGE: 1085 -->
 
@@ -1151,7 +1151,7 @@ The automated key distribution approach provides the flexibility and dynamic cha
 
 A key distribution center provides a session key in the textbook symmetric key distribution model.
 
-[Original PDF p. 1087 — asset-p1087-01](../figures/asset-p1087-01.png) · [Original PDF p. 1087 — check-p1087](../figures/check-p1087.png)
+[Original PDF p. 1087 — asset-p1087-01 no Drive](https://drive.google.com/file/d/1VCtN4XhdV4WidMnLIE9vqffcZL8SvFXa/view?usp=drivesdk) `Imagens/computer-security/asset-p1087-01.png` · [Original PDF p. 1087 — check-p1087 no Drive](https://drive.google.com/file/d/1bKILCgfQjlqM7_cCwmexIlAakn7e0Cgh/view?usp=drivesdk) `Imagens/computer-security/check-p1087.png`
 
 <!-- PDF_PAGE: 1088 -->
 
@@ -1305,7 +1305,7 @@ used in Internet of Things devices?
 
                                    Page 1092 of 1641
 
-[Original PDF p. 1092 — check-p1092](../figures/check-p1092.png)
+[Original PDF p. 1092 — check-p1092 no Drive](https://drive.google.com/file/d/1JXUclNtvP5VaFqiXiSVOBoQmP4XF0TTr/view?usp=drivesdk) `Imagens/computer-security/check-p1092.png`
 
 <!-- PDF_PAGE: 1093 -->
 
@@ -1340,7 +1340,7 @@ Use of Triple DES in CBC Mode
 
 The exercise compares one-loop CBC and three-loop CBC arrangements.
 
-[Original PDF p. 1094 — asset-p1094-01](../figures/asset-p1094-01.png) · [Original PDF p. 1094 — check-p1094](../figures/check-p1094.png)
+[Original PDF p. 1094 — asset-p1094-01 no Drive](https://drive.google.com/file/d/1MBZAHlnPupq0a8-ZEnAHt4vXlaRAUtxM/view?usp=drivesdk) `Imagens/computer-security/asset-p1094-01.png` · [Original PDF p. 1094 — check-p1094 no Drive](https://drive.google.com/file/d/1iOmev-3_WSB2UctTnV-x0KDp-l48z-FY/view?usp=drivesdk) `Imagens/computer-security/check-p1094.png`
 
 <!-- PDF_PAGE: 1095 -->
 
@@ -1383,4 +1383,4 @@ Figure 20.11
 
 The exercise compares ciphertext stealing for a partial block with an alternative construction.
 
-[Original PDF p. 1096 — asset-p1096-01](../figures/asset-p1096-01.png) · [Original PDF p. 1096 — check-p1096](../figures/check-p1096.png)
+[Original PDF p. 1096 — asset-p1096-01 no Drive](https://drive.google.com/file/d/1n5ldyVkjb84w5R92KpF7mMZdMjMr-Pyv/view?usp=drivesdk) `Imagens/computer-security/asset-p1096-01.png` · [Original PDF p. 1096 — check-p1096 no Drive](https://drive.google.com/file/d/1Q0YCnBEM2NQZfaBBzbkgwZabCdX6QURD/view?usp=drivesdk) `Imagens/computer-security/check-p1096.png`

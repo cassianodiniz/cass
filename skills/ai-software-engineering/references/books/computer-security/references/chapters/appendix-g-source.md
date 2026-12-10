@@ -21,7 +21,7 @@ Table G.1 Radix-64 Encoding
 |---------------|----------------------|---------------|----------------------|---------------|----------------------|---------------|----------------------|
 |             0 | A                    |            16 | Q                    |            32 | g                    |            48 | w                    |
 
-[Original PDF p. 1394 — check-p1394](../figures/check-p1394.png)
+[Original PDF p. 1394 — check-p1394 no Drive](https://drive.google.com/file/d/1a1DyWt0og99oMu4ZltlkBeWRneRduENf/view?usp=drivesdk) `Imagens/computer-security/check-p1394.png`
 
 <!-- PDF_PAGE: 1395 -->
 
@@ -67,4 +67,4 @@ The extracted 6-bit decimal values are 8, 53, 50, and 17. Looking these up in Ta
 
 Radix-64 encodes three input bytes as four output characters in the illustrated process.
 
-[Original PDF p. 1396 — asset-p1396-01](../figures/asset-p1396-01.png) · [Original PDF p. 1396 — check-p1396](../figures/check-p1396.png)
+[Original PDF p. 1396 — asset-p1396-01 no Drive](https://drive.google.com/file/d/1eVlC7J8INlfDrQBwz4cjx_n4vLxEJc_o/view?usp=drivesdk) `Imagens/computer-security/asset-p1396-01.png` · [Original PDF p. 1396 — check-p1396 no Drive](https://drive.google.com/file/d/1zxm7BjFip1Qt-bncVrQhj4QmedOMrPPL/view?usp=drivesdk) `Imagens/computer-security/check-p1396.png`

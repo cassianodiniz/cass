@@ -74,7 +74,7 @@ gets married. The initiating event is sent to an event channel in the event
 
 A request orchestrator coordinates processors and shares request state in a request-based model.
 
-[Original PDF p. 416 — asset-p0416-01](../figures/asset-p0416-01.png)
+[Original PDF p. 416 — asset-p0416-01 no Drive](https://drive.google.com/file/d/1V-we_GEUeF-uTmaHK42qZRPnZ-XyW3pE/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0416-01.png`
 
 <!-- PDF_PAGE: 417 -->
 
@@ -101,7 +101,7 @@ have been processed. Figure 15-2 illustrates this event-processing flow.
 
 An initiating event starts event processors; derived events are sent through event channels to subsequent processors.
 
-[Original PDF p. 417 — asset-p0417-01](../figures/asset-p0417-01.png)
+[Original PDF p. 417 — asset-p0417-01 no Drive](https://drive.google.com/file/d/1KpocQiK-dPiftmlOkeFagFbXM7hvoolQ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0417-01.png`
 
 <!-- PDF_PAGE: 418 -->
 
@@ -129,7 +129,7 @@ the ability for future event processors to respond to the derived event
 
 An online book purchase flows through order placement, inventory, payment, fulfillment, warehouse, notification and shipping using derived events.
 
-[Original PDF p. 419 — asset-p0419-01](../figures/asset-p0419-01.png)
+[Original PDF p. 419 — asset-p0419-01 no Drive](https://drive.google.com/file/d/1yx3Eo_X9HNgNXvswrkiYMQapp2ynu_Al/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0419-01.png`
 
 <!-- PDF_PAGE: 420 -->
 
@@ -354,7 +354,7 @@ further actions depending on the outcome of the fraud detection.
 
 Payment applied can drive independent fraud and credit-limit evaluations with different result events.
 
-[Original PDF p. 426 — asset-p0426-01](../figures/asset-p0426-01.png)
+[Original PDF p. 426 — asset-p0426-01 no Drive](https://drive.google.com/file/d/1iTjNVDcrNkpV69wil-Qx1ReHYBTka_b8/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0426-01.png`
 
 <!-- PDF_PAGE: 427 -->
 
@@ -399,7 +399,7 @@ not indicating abusive text (such as “slow thinker” or “unable to think
 
 Order placed fans out to payment, inventory and notification; Email sent has no downstream responder in this diagram.
 
-[Original PDF p. 429 — asset-p0429-01](../figures/asset-p0429-01.png)
+[Original PDF p. 429 — asset-p0429-01 no Drive](https://drive.google.com/file/d/1XqiNerP9IjWIF_IiIjUti-ToRq9YghdL/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0429-01.png`
 
 <!-- PDF_PAGE: 430 -->
 
@@ -429,7 +429,7 @@ actually been posted yet).
 
 The producer blocks roughly 3,100 ms on the illustrative synchronous exchange but resumes after the 25 ms asynchronous send while the consumer works.
 
-[Original PDF p. 430 — asset-p0430-01](../figures/asset-p0430-01.png)
+[Original PDF p. 430 — asset-p0430-01 no Drive](https://drive.google.com/file/d/1XYXuaa_Ln0GMeft0fiyYMLUO34fUlgQh/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0430-01.png`
 
 <!-- PDF_PAGE: 431 -->
 
@@ -501,7 +501,7 @@ Management system can’t scale as needed.
 
 Synchronous portfolio and trade-order systems form a single architectural quantum in the example.
 
-[Original PDF p. 433 — asset-p0433-01](../figures/asset-p0433-01.png)
+[Original PDF p. 433 — asset-p0433-01 no Drive](https://drive.google.com/file/d/1Nu5DZqbDEcKX9aC36TgnBqEmq7UqhzCk/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0433-01.png`
 
 <!-- PDF_PAGE: 434 -->
 
@@ -519,7 +519,7 @@ By using asynchronous communication, the Portfolio Management system can send th
 
 Asynchronous interaction allows portfolio management and trade orders to have separate architectural quanta.
 
-[Original PDF p. 434 — asset-p0434-01](../figures/asset-p0434-01.png)
+[Original PDF p. 434 — asset-p0434-01 no Drive](https://drive.google.com/file/d/1AYjB75VJROUD8noQgfu8ByO7fXv5BIRM/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0434-01.png`
 
 <!-- PDF_PAGE: 435 -->
 
@@ -546,7 +546,7 @@ eventual consistency and complex event processing (CEP). For example,
 
 An event channel broadcasts an event to three processor endpoints.
 
-[Original PDF p. 435 — asset-p0435-01](../figures/asset-p0435-01.png)
+[Original PDF p. 435 — asset-p0435-01 no Drive](https://drive.google.com/file/d/1V8iiLYYF-pINi7I1cSeCXdoiH3GqPesp/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0435-01.png`
 
 <!-- PDF_PAGE: 436 -->
 
@@ -609,7 +609,7 @@ queries the database, the better its performance, responsiveness, and
 
 A data-rich payload lets payment and inventory process an order without retrieving its details from the database.
 
-[Original PDF p. 437 — asset-p0437-01](../figures/asset-p0437-01.png)
+[Original PDF p. 437 — asset-p0437-01 no Drive](https://drive.google.com/file/d/1wENS5wJHKt-wt27V7HyNMf3poqQyrdEG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0437-01.png`
 
 <!-- PDF_PAGE: 438 -->
 
@@ -723,7 +723,7 @@ orders per second, sending a single 500-KB event to the Inventory
 
 A whole-order event forces inventory to accept fields it does not use, so schema changes can affect both services.
 
-[Original PDF p. 441 — asset-p0441-01](../figures/asset-p0441-01.png)
+[Original PDF p. 441 — asset-p0441-01 no Drive](https://drive.google.com/file/d/15CuSJa47sUlZltuHv789tVBr6IjSaRcx/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0441-01.png`
 
 <!-- PDF_PAGE: 442 -->
 
@@ -803,7 +803,7 @@ However, using key-based event payloads carries many advantages, some of which m
 
 A key-only payload contains the order ID; payment and inventory then query actual order data.
 
-[Original PDF p. 444 — asset-p0444-01](../figures/asset-p0444-01.png)
+[Original PDF p. 444 — asset-p0444-01 no Drive](https://drive.google.com/file/d/1lk5aoFXITJtBejoZVbce4--SCuUjnzHi/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0444-01.png`
 
 <!-- PDF_PAGE: 445 -->
 
@@ -864,7 +864,7 @@ spectrum, not a simple binary. That’s why it’s important to be careful to
 | Restricted database access | Good | Bad |
 | Overall system fragility | Bad | Good |
 
-[Original PDF p. 446 — check-p446](../figures/check-p446.png)
+[Original PDF p. 446 — check-p446 no Drive](https://drive.google.com/file/d/1D3hiDgdu9OgliiiVo2lfCuKfbCSsUpmZ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p446.png`
 
 <!-- PDF_PAGE: 447 -->
 
@@ -929,7 +929,7 @@ information, thus avoiding the anemic derived event problem.
 
 A generic Profile updated event containing only an ID leaves consumers asking what changed and whether they should react.
 
-[Original PDF p. 448 — asset-p0448-01](../figures/asset-p0448-01.png)
+[Original PDF p. 448 — asset-p0448-01 no Drive](https://drive.google.com/file/d/1vv4vad4QAvdVcGywX7zjoiEW902w1fFx/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0448-01.png`
 
 <!-- PDF_PAGE: 449 -->
 
@@ -964,7 +964,7 @@ triggered, all of these event processors must respond to the event, check the
 
 A broad Fraud checked event leaves several potential listeners uncertain about whether it applies to them.
 
-[Original PDF p. 450 — asset-p0450-01](../figures/asset-p0450-01.png)
+[Original PDF p. 450 — asset-p0450-01 no Drive](https://drive.google.com/file/d/1CTX1SCurALlxxRfbPrK92n_fhcpJJn_W/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0450-01.png`
 
 <!-- PDF_PAGE: 451 -->
 
@@ -1008,7 +1008,7 @@ changes, the Customer Profile event processor receives the update
 
 Explicit Fraud detected and No fraud detected events let interested processors subscribe to appropriate outcomes.
 
-[Original PDF p. 452 — asset-p0452-01](../figures/asset-p0452-01.png)
+[Original PDF p. 452 — asset-p0452-01 no Drive](https://drive.google.com/file/d/1wIxc1ha4dQcpb75GtJXedyTnoYty21bm/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0452-01.png`
 
 <!-- PDF_PAGE: 453 -->
 
@@ -1041,7 +1041,7 @@ efficient approach is illustrated in Figure 15-17.
 
 Separate bill-to, ship-to and phone-change events can be excessively fine-grained.
 
-[Original PDF p. 453 — asset-p0453-01](../figures/asset-p0453-01.png)
+[Original PDF p. 453 — asset-p0453-01 no Drive](https://drive.google.com/file/d/1Gh4nVH9S9_auI9NnibMzD9R_u-n9QMst/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0453-01.png`
 
 <!-- PDF_PAGE: 454 -->
 
@@ -1078,7 +1078,7 @@ responsiveness remains the same. If the event consumer were to spend time
 
 A single profile-update event can carry all changes from the same operation.
 
-[Original PDF p. 454 — asset-p0454-01](../figures/asset-p0454-01.png)
+[Original PDF p. 454 — asset-p0454-01 no Drive](https://drive.google.com/file/d/1gtsJsNqm9htMgRuwOpAcHJeiEvVibWeN/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0454-01.png`
 
 <!-- PDF_PAGE: 455 -->
 
@@ -1111,7 +1111,7 @@ adhere to the following:
 
 A workflow processor follows what the consumer did, supports a dashboard and can trigger follow-up communication.
 
-[Original PDF p. 456 — asset-p0456-01](../figures/asset-p0456-01.png) · [Original PDF p. 456 — clipped-p0456](../figures/clipped-p0456.png)
+[Original PDF p. 456 — asset-p0456-01 no Drive](https://drive.google.com/file/d/1Ith4OVI7w3clcFZTRZdm3Mjw2S0WIVek/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0456-01.png` · [Original PDF p. 456 — clipped-p0456 no Drive](https://drive.google.com/file/d/1xyLDFj89ckwOLhLvyBBoB5prbpQA7Cf8/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0456.png`
 
 <!-- PDF_PAGE: 457 -->
 
@@ -1143,7 +1143,7 @@ Exception in thread "main" java.lang.NumberFormat
 
 > Original source layout: The trade sample is visible, with the fourth line appending SHARES; the related Java exception stack trace loses the ends of long lines.
 
-[Original PDF p. 457 — clipped-p0457](../figures/clipped-p0457.png)
+[Original PDF p. 457 — clipped-p0457 no Drive](https://drive.google.com/file/d/1KLnXmKgxFG30bRxd90ddyZaDzNRMKyhA/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0457.png`
 
 <!-- PDF_PAGE: 458 -->
 
@@ -1192,7 +1192,7 @@ Trade Placed: 764980974R2,BUY,AAPL,1211
 ...
 ```
 
-[Original PDF p. 458 — clipped-p0458](../figures/clipped-p0458.png)
+[Original PDF p. 458 — clipped-p0458 no Drive](https://drive.google.com/file/d/1MO4yaJWvOA6iKlN4eXrrnDw6D-3mb9Jv/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0458.png`
 
 <!-- PDF_PAGE: 459 -->
 
@@ -1232,7 +1232,7 @@ trade placed: 1533G658HD8,BUY,AAPL,2654
 trade placed: 2WE35HF6DHF,BUY,AAPL,8756 <-- this
 ```
 
-[Original PDF p. 459 — clipped-p0459](../figures/clipped-p0459.png)
+[Original PDF p. 459 — clipped-p0459 no Drive](https://drive.google.com/file/d/1_psRn3WpKx64TzIdDlEeWReSjr3blq2u/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0459.png`
 
 <!-- PDF_PAGE: 460 -->
 
@@ -1248,7 +1248,7 @@ One consequence of using the Workflow Event pattern is that messages that are se
 
 A bad trade goes to an error queue, is corrected in a workflow, then is sent to the original path for successful processing.
 
-[Original PDF p. 460 — asset-p0460-01](../figures/asset-p0460-01.png)
+[Original PDF p. 460 — asset-p0460-01 no Drive](https://drive.google.com/file/d/1BGBoG6x-faK81itjatMlXOKSm5WemRZD/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0460-01.png`
 
 <!-- PDF_PAGE: 461 -->
 
@@ -1344,7 +1344,7 @@ database. These two basic techniques prevent data loss between the event
 
 Data loss can happen between the producer and channel, channel and consumer, or consumer and database.
 
-[Original PDF p. 463 — asset-p0463-01](../figures/asset-p0463-01.png)
+[Original PDF p. 463 — asset-p0463-01 no Drive](https://drive.google.com/file/d/1bpubo0jUU7qkXx0yz3NjcexTRSE2jl1K/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0463-01.png`
 
 <!-- PDF_PAGE: 464 -->
 
@@ -1401,7 +1401,7 @@ The message producer then does additional processing, and eventually
 
 Synchronous confirmation, persistent queues, client acknowledgement, last participant support and ACID are shown at different data loss boundaries.
 
-[Original PDF p. 465 — asset-p0465-01](../figures/asset-p0465-01.png)
+[Original PDF p. 465 — asset-p0465-01 no Drive](https://drive.google.com/file/d/10Wlr8ks1g8zaWe2_zwxC6Di2W3vOT8l2/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0465-01.png`
 
 <!-- PDF_PAGE: 466 -->
 
@@ -1429,7 +1429,7 @@ like this:
 
 Asynchronous request/reply uses a request queue and a reply queue, with an explicit wait for the returned response.
 
-[Original PDF p. 466 — asset-p0466-01](../figures/asset-p0466-01.png)
+[Original PDF p. 466 — asset-p0466-01 no Drive](https://drive.google.com/file/d/1dQ0ZNQq_43vpOeP-o2KnQ7GWVl0jObPI/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0466-01.png`
 
 <!-- PDF_PAGE: 467 -->
 
@@ -1458,7 +1458,7 @@ The other way to implement request-reply messaging is to use a temporary queue f
 
 The request/reply example uses a correlation ID equal to the originating message ID to locate the correct response.
 
-[Original PDF p. 468 — asset-p0468-01](../figures/asset-p0468-01.png)
+[Original PDF p. 468 — asset-p0468-01 no Drive](https://drive.google.com/file/d/18bbRhyuLoIv_KoPwGBxBQ5NhCtTWFmUy/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0468-01.png`
 
 <!-- PDF_PAGE: 469 -->
 
@@ -1489,7 +1489,7 @@ overall performance and responsiveness, particularly for large message
 
 A temporary queue address in REPLY-TO lets the consumer send a response to the specific producer.
 
-[Original PDF p. 469 — asset-p0469-01](../figures/asset-p0469-01.png)
+[Original PDF p. 469 — asset-p0469-01 no Drive](https://drive.google.com/file/d/1C1F6Xmr6ngc3X_gtBKWHaZBU6Z22xOFr/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0469-01.png`
 
 <!-- PDF_PAGE: 470 -->
 
@@ -1578,7 +1578,7 @@ suite.
 
 A mediator consumes the initiating event, tracks the process, and sends events through channels to processors.
 
-[Original PDF p. 472 — asset-p0472-01](../figures/asset-p0472-01.png)
+[Original PDF p. 472 — asset-p0472-01 no Drive](https://drive.google.com/file/d/1ZrRLADE8STcSh0soxO62M_eVhP3TaLiV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0472-01.png`
 
 <!-- PDF_PAGE: 473 -->
 
@@ -1632,7 +1632,7 @@ event is classified as hard or complex, the Simple Event Mediator
 
 A simple code mediator can delegate hard or complex coordination to BPEL and BPM mediators.
 
-[Original PDF p. 474 — asset-p0474-01](../figures/asset-p0474-01.png)
+[Original PDF p. 474 — asset-p0474-01 no Drive](https://drive.google.com/file/d/1iwgi9qV8MsuMXdexxoIF_5ABtC0fdNj8/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0474-01.png`
 
 <!-- PDF_PAGE: 475 -->
 
@@ -1669,7 +1669,7 @@ steps. In other words, step 3 (fulfill order) must be completed and
 
 Order workflow has five ordered steps, with independent activities within several steps executed concurrently.
 
-[Original PDF p. 476 — asset-p0476-01](../figures/asset-p0476-01.png)
+[Original PDF p. 476 — asset-p0476-01 no Drive](https://drive.google.com/file/d/1TYgGjyPSaGKo6Co8WZhGGOxLK0zajF5l/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0476-01.png`
 
 <!-- PDF_PAGE: 477 -->
 
@@ -1700,7 +1700,7 @@ Figure 15-28. Step 1 of the mediator example
 
 The mediator begins by placing the order and tracks context for payment, inventory, fulfillment, warehouse, shipping and notifications.
 
-[Original PDF p. 478 — asset-p0478-01](../figures/asset-p0478-01.png)
+[Original PDF p. 478 — asset-p0478-01 no Drive](https://drive.google.com/file/d/1XRcuY1BwBpBp98aoRRzCF-PmwILqtWyw/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0478-01.png`
 
 <!-- PDF_PAGE: 479 -->
 
@@ -1720,7 +1720,7 @@ Figure 15-29. Step 2 of the mediator example
 
 After creating the order, the mediator concurrently initiates customer notification, payment and inventory adjustment.
 
-[Original PDF p. 480 — asset-p0480-01](../figures/asset-p0480-01.png)
+[Original PDF p. 480 — asset-p0480-01 no Drive](https://drive.google.com/file/d/1L0WpzB6Auy2370F8Wa9As8S3Jg6rTvPV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0480-01.png`
 
 <!-- PDF_PAGE: 481 -->
 
@@ -1740,7 +1740,7 @@ Figure 15-30. Step 3 of the mediator example
 
 After processing an order, the mediator directs fulfillment and replenishment activities.
 
-[Original PDF p. 482 — asset-p0482-01](../figures/asset-p0482-01.png)
+[Original PDF p. 482 — asset-p0482-01 no Drive](https://drive.google.com/file/d/1uZgJ8HcHcWJ7LQRtkjhgwxMHm_aEntMT/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0482-01.png`
 
 <!-- PDF_PAGE: 483 -->
 
@@ -1760,7 +1760,7 @@ Figure 15-31. Step 4 of the mediator example
 
 After fulfilling the order, the mediator initiates fulfilled notification and shipping.
 
-[Original PDF p. 484 — asset-p0484-01](../figures/asset-p0484-01.png)
+[Original PDF p. 484 — asset-p0484-01 no Drive](https://drive.google.com/file/d/1SN5B8dujJySGC5JDi1ASlJfjVVPitJDa/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0484-01.png`
 
 <!-- PDF_PAGE: 485 -->
 
@@ -1780,7 +1780,7 @@ Figure 15-32. Step 5 of the mediator example
 
 After shipping, the mediator sends the final confirmation notification.
 
-[Original PDF p. 486 — asset-p0486-01](../figures/asset-p0486-01.png)
+[Original PDF p. 486 — asset-p0486-01 no Drive](https://drive.google.com/file/d/1kW6ixD-Xwde2tgnasuY5eekLG3IygXdq/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0486-01.png`
 
 <!-- PDF_PAGE: 487 -->
 
@@ -1812,7 +1812,7 @@ One complication of EDA is that the Order Placement event processor needs to kno
 
 Broker topology uses a chain of derived events from order placement through payment, fulfillment and shipping.
 
-[Original PDF p. 489 — asset-p0489-01](../figures/asset-p0489-01.png)
+[Original PDF p. 489 — asset-p0489-01 no Drive](https://drive.google.com/file/d/1qvWSTOiK0R7lETdSePxSD5XVR3-gXGTP/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0489-01.png`
 
 <!-- PDF_PAGE: 490 -->
 
@@ -1843,7 +1843,7 @@ asynchronous communication, each event processor can scale
 
 A single shared order database makes inventory and shipping information queryable from the same physical store.
 
-[Original PDF p. 491 — asset-p0491-01](../figures/asset-p0491-01.png)
+[Original PDF p. 491 — asset-p0491-01 no Drive](https://drive.google.com/file/d/1KsK3tkjq0UF_ZJ7uQXSAi-jjXUNaOPKV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0491-01.png`
 
 <!-- PDF_PAGE: 492 -->
 
@@ -1876,7 +1876,7 @@ orders. The event channel containing the payment applied derived
 
 Order and shipment activities can use two separate databases with different data ownership.
 
-[Original PDF p. 493 — asset-p0493-01](../figures/asset-p0493-01.png)
+[Original PDF p. 493 — asset-p0493-01 no Drive](https://drive.google.com/file/d/1WNP0n20CXqB6676v2qFdlsd0eHPCRiEo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0493-01.png`
 
 <!-- PDF_PAGE: 494 -->
 
@@ -1911,7 +1911,7 @@ Architects should try to avoid synchronous coupling in a highly dynamic, decoupl
 
 A split storage topology lets order placement query inventory locally but requires a synchronous call to Shipping.
 
-[Original PDF p. 495 — asset-p0495-01](../figures/asset-p0495-01.png)
+[Original PDF p. 495 — asset-p0495-01 no Drive](https://drive.google.com/file/d/1b9iXLfwwFmo2feCsit6A5SAcM47Ds25p/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0495-01.png`
 
 <!-- PDF_PAGE: 496 -->
 
@@ -1936,7 +1936,7 @@ illustrated in Figure 15-37.
 
 Services each own their database in the separately deployed event-driven flow.
 
-[Original PDF p. 496 — asset-p0496-01](../figures/asset-p0496-01.png)
+[Original PDF p. 496 — asset-p0496-01 no Drive](https://drive.google.com/file/d/15u7AVTX9m_vDHEJEqH_TaY6gZ66xgqnl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0496-01.png`
 
 <!-- PDF_PAGE: 497 -->
 
@@ -1978,7 +1978,7 @@ The dedicated database topology is a good choice when event processors are mostl
 
 Order placement obtains inventory and shipping information through synchronous calls when those services own separate data.
 
-[Original PDF p. 498 — asset-p0498-01](../figures/asset-p0498-01.png)
+[Original PDF p. 498 — asset-p0498-01 no Drive](https://drive.google.com/file/d/1L8WZ_ySKAZA04Il1wX-5_49j4oL6S0P2/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0498-01.png`
 
 <!-- PDF_PAGE: 499 -->
 
@@ -2187,7 +2187,7 @@ system uses request-reply processing. Even though communication in an
 
 Event-driven style rating chart gives five stars for evolvability, responsiveness and fault tolerance; four for modularity, maintainability and scalability.
 
-[Original PDF p. 506 — asset-p0506-01](../figures/asset-p0506-01.png)
+[Original PDF p. 506 — asset-p0506-01 no Drive](https://drive.google.com/file/d/1NxyWez30OTklsiniY5czQ8_BamplGW2c/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0506-01.png`
 
 <!-- PDF_PAGE: 507 -->
 
@@ -2327,7 +2327,7 @@ system (either internal or external) is a good candidate for EDA. The order-
 | Better real-time decision making |  |
 | Better reaction to situational awareness |  |
 
-[Original PDF p. 511 — check-p511](../figures/check-p511.png)
+[Original PDF p. 511 — check-p511 no Drive](https://drive.google.com/file/d/1vcodd0Nfer8XZcl8h3EoxJdfnH8VLpdW/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p511.png`
 
 <!-- PDF_PAGE: 512 -->
 
@@ -2390,7 +2390,7 @@ Chapter 18) instead.
 
 A new bid reaches the Bid Capture service, which emits Bid placed to an auctioneer, bid streaming and bidder tracking.
 
-[Original PDF p. 513 — asset-p0513-01](../figures/asset-p0513-01.png)
+[Original PDF p. 513 — asset-p0513-01 no Drive](https://drive.google.com/file/d/1Ks1hshGDMFgvQl_bPvsnVspH6NW176Hl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0513-01.png`
 
 <!-- PDF_PAGE: 514 -->
 

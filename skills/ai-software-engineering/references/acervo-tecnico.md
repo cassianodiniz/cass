@@ -2,7 +2,7 @@
 
 ## Escolha as fontes pelo problema
 
-Abra o guia de cada fonte escolhida. Os livros têm `GUIA.md` em `references/books/`. O sumário e o índice dão o nome do capítulo ou requisito, os assuntos e o caminho para ler. Confirme no PDF ou na linha do Markdown original do ASVS. Busque siglas, termos em inglês e traduções usuais.
+Abra o guia de cada fonte escolhida. Os livros têm `GUIA.md` em `references/books/`. O sumário e o índice dão o nome do capítulo ou requisito, os assuntos e o caminho para ler. Confirme no Markdown da fonte. Para conferir a edição ou um detalhe visual, consulte o [PDF ou recorte disponível](midia-no-drive.md). Busque siglas, termos em inglês e traduções usuais.
 
 | Pergunta | Onde buscar primeiro | Onde complementar |
 |---|---|---|

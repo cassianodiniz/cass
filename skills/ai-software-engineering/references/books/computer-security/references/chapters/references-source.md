@@ -393,7 +393,7 @@ DDoS-attack-Mirai-IoT-botnet
 
                                 Page 1463 of 1641
 
-[Original PDF p. 1463 — check-p1463](../figures/check-p1463.png)
+[Original PDF p. 1463 — check-p1463 no Drive](https://drive.google.com/file/d/12Vf6zXl0kV-o85TtLYDqoZuWN5BalNbx/view?usp=drivesdk) `Imagens/computer-security/check-p1463.png`
 
 <!-- PDF_PAGE: 1464 -->
 
@@ -454,7 +454,7 @@ BuildSecurityIn, Cigital, December 2005.
 
                                 Page 1464 of 1641
 
-[Original PDF p. 1464 — check-p1464](../figures/check-p1464.png)
+[Original PDF p. 1464 — check-p1464 no Drive](https://drive.google.com/file/d/1VJmziAcoAF2BP1tOIRtbI-iMDX9di4Ir/view?usp=drivesdk) `Imagens/computer-security/check-p1464.png`
 
 <!-- PDF_PAGE: 1465 -->
 

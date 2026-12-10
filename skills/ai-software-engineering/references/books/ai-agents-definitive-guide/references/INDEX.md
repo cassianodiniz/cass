@@ -2,7 +2,7 @@
 
 Chapter titles and headings follow the English PDF outline. Page numbers are physical PDF pages.
 
-- [Original English PDF](source/ai-agents-definitive-guide-en.pdf)
+- [Original English PDF no Drive](https://drive.google.com/file/d/13FAWud4ZRNLt_gNurGPgdTfeJ4zIBYoH/view?usp=drivesdk)
 - [Full text by PDF page](source/full-text.md)
 - [Front matter and preface](chapters/front-matter-source.md)
 - [Index and end matter](chapters/end-matter-source.md)

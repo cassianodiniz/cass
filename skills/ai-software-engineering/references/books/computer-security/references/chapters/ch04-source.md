@@ -118,7 +118,7 @@ CUI = controlled unclassified information
 
                                       Page 190 of 1641
 
-[Original PDF p. 190 — check-p0190](../figures/check-p0190.png)
+[Original PDF p. 190 — check-p0190 no Drive](https://drive.google.com/file/d/1719YbEMHilV1YHi3bgDI7ZaLyN41FvsP/view?usp=drivesdk) `Imagens/computer-security/check-p0190.png`
 
 <!-- PDF_PAGE: 191 -->
 
@@ -154,7 +154,7 @@ An access control mechanism mediates between a user (or a process executing on b
 
 The access-control context separates authentication, authorization, resource access, administration, and auditing.
 
-[Original PDF p. 192 — asset-p0192-01](../figures/asset-p0192-01.png) · [Original PDF p. 192 — check-p0192](../figures/check-p0192.png)
+[Original PDF p. 192 — asset-p0192-01 no Drive](https://drive.google.com/file/d/1kHr6f7TI3VIUHuzIwPgHUz8XhEnRO4pQ/view?usp=drivesdk) `Imagens/computer-security/asset-p0192-01.png` · [Original PDF p. 192 — check-p0192 no Drive](https://drive.google.com/file/d/1obpbMzybiQe8WWq6YE1GwW7p7HuG9nxn/view?usp=drivesdk) `Imagens/computer-security/check-p0192.png`
 
 <!-- PDF_PAGE: 193 -->
 
@@ -306,7 +306,7 @@ W
 
 The figure represents the same permissions as an access matrix, access-control lists, and capability lists.
 
-[Original PDF p. 197 — asset-p0197-01](../figures/asset-p0197-01.png) · [Original PDF p. 197 — check-p0197](../figures/check-p0197.png)
+[Original PDF p. 197 — asset-p0197-01 no Drive](https://drive.google.com/file/d/1xTh03bHgx7xz3-m9mjc3xfuDWPcsEZv3/view?usp=drivesdk) `Imagens/computer-security/asset-p0197-01.png` · [Original PDF p. 197 — check-p0197 no Drive](https://drive.google.com/file/d/1a5tnVxUNSU22T1nmBwv372Cowr9yckt3/view?usp=drivesdk) `Imagens/computer-security/check-p0197.png`
 
 <!-- PDF_PAGE: 198 -->
 
@@ -341,7 +341,7 @@ Table 4.2 Authorization Table for Files in Figure 4.2
 | C         | Read          | File 4   |
 | C         | Write         | File 4   |
 
-[Original PDF p. 198 — check-p0198](../figures/check-p0198.png)
+[Original PDF p. 198 — check-p0198 no Drive](https://drive.google.com/file/d/1pkVlgp2AF7G1Jo9NwON7WlL0VGzZbYHj/view?usp=drivesdk) `Imagens/computer-security/check-p0198.png`
 
 <!-- PDF_PAGE: 199 -->
 
@@ -401,7 +401,7 @@ The asterisk denotes that the copy flag is set.
 
 An access control matrix assigns rights for subjects, files, processes, and disks.
 
-[Original PDF p. 199 — asset-p0199-01](../figures/asset-p0199-01.png) · [Original PDF p. 199 — check-p0199](../figures/check-p0199.png)
+[Original PDF p. 199 — asset-p0199-01 no Drive](https://drive.google.com/file/d/1JM8D-z_9BUEuSjgPbBHQDa4abBicUpOe/view?usp=drivesdk) `Imagens/computer-security/asset-p0199-01.png` · [Original PDF p. 199 — check-p0199 no Drive](https://drive.google.com/file/d/19W8Mejc-f-XXuuwY3psIvy-lgdRjuwf2/view?usp=drivesdk) `Imagens/computer-security/check-p0199.png`
 
 <!-- PDF_PAGE: 200 -->
 
@@ -421,7 +421,7 @@ Figure 4.4 suggests that every access by a subject to an object is mediated by t
 
 System mechanisms apply permission checks before granting access to file, process, memory, or device objects.
 
-[Original PDF p. 200 — asset-p0200-01](../figures/asset-p0200-01.png) · [Original PDF p. 200 — check-p0200](../figures/check-p0200.png)
+[Original PDF p. 200 — asset-p0200-01 no Drive](https://drive.google.com/file/d/16qNY2mU4kuDGXwCNNBPWVDZlxiATfTGi/view?usp=drivesdk) `Imagens/computer-security/asset-p0200-01.png` · [Original PDF p. 200 — check-p0200 no Drive](https://drive.google.com/file/d/1KJpOA9AoqVHPk-d6bJV-CSeousxCSBOT/view?usp=drivesdk) `Imagens/computer-security/check-p0200.png`
 
 <!-- PDF_PAGE: 201 -->
 
@@ -450,7 +450,7 @@ The table inset shows alternative right symbols for the copy flag and ordinary r
 
 The table inset shows the access-matrix precondition using the control or owner right.
 
-[Original PDF p. 201 — asset-p0201-01](../figures/asset-p0201-01.png) · [Original PDF p. 201 — asset-p0201-05](../figures/asset-p0201-05.png) · [Original PDF p. 201 — check-p0201](../figures/check-p0201.png)
+[Original PDF p. 201 — asset-p0201-01 no Drive](https://drive.google.com/file/d/1-T8QqBGsyCNdloc4q7etwIUxVB9Wh3U2/view?usp=drivesdk) `Imagens/computer-security/asset-p0201-01.png` · [Original PDF p. 201 — asset-p0201-05 no Drive](https://drive.google.com/file/d/1O3oNq0mC0SUpC-wELcrG6SKPuM6z03KW/view?usp=drivesdk) `Imagens/computer-security/asset-p0201-05.png` · [Original PDF p. 201 — check-p0201 no Drive](https://drive.google.com/file/d/1rS8U414bVioO507iOlQoGO9dYlpnBItp/view?usp=drivesdk) `Imagens/computer-security/check-p0201.png`
 
 <!-- PDF_PAGE: 202 -->
 
@@ -506,7 +506,7 @@ Figure 4.5 UNIX File Access Control
 
 The figure compares traditional UNIX permission classes with an extended access-control list and mask.
 
-[Original PDF p. 205 — asset-p0205-01](../figures/asset-p0205-01.png) · [Original PDF p. 205 — check-p0205](../figures/check-p0205.png)
+[Original PDF p. 205 — asset-p0205-01 no Drive](https://drive.google.com/file/d/1LhLEw2ZQ64P9LqNeK7y4YPxe8dwGhA_p/view?usp=drivesdk) `Imagens/computer-security/asset-p0205-01.png` · [Original PDF p. 205 — check-p0205 no Drive](https://drive.google.com/file/d/1AkKddlzSI_im5eBcSJu-16jTGKx5El-S/view?usp=drivesdk) `Imagens/computer-security/check-p0205.png`
 
 <!-- PDF_PAGE: 206 -->
 
@@ -635,7 +635,7 @@ the DAC access control matrix, with roles as subjects. Typically, there are few 
 
 RBAC assigns users to roles and roles to resources instead of assigning every permission individually.
 
-[Original PDF p. 211 — asset-p0211-01](../figures/asset-p0211-01.png) · [Original PDF p. 211 — check-p0211](../figures/check-p0211.png)
+[Original PDF p. 211 — asset-p0211-01 no Drive](https://drive.google.com/file/d/1iytfWSiaP3-RRKUDFGatC0h73ozRbO0N/view?usp=drivesdk) `Imagens/computer-security/asset-p0211-01.png` · [Original PDF p. 211 — check-p0211 no Drive](https://drive.google.com/file/d/1JGflOVv1Cqi1A7MUYrNW48MGc68MsP_n/view?usp=drivesdk) `Imagens/computer-security/check-p0211.png`
 
 <!-- PDF_PAGE: 212 -->
 
@@ -666,7 +666,7 @@ RBAC Reference Models
 
 One matrix maps users to roles and a second applies roles to objects.
 
-[Original PDF p. 212 — asset-p0212-01](../figures/asset-p0212-01.png) · [Original PDF p. 212 — check-p0212](../figures/check-p0212.png)
+[Original PDF p. 212 — asset-p0212-01 no Drive](https://drive.google.com/file/d/1o40b9eeUrPT4O9v2s8fq4EiyBtECAfNq/view?usp=drivesdk) `Imagens/computer-security/asset-p0212-01.png` · [Original PDF p. 212 — check-p0212 no Drive](https://drive.google.com/file/d/1gwb2vE7Irgen8FmZrEX2qJa6HyqMVXNJ/view?usp=drivesdk) `Imagens/computer-security/check-p0212.png`
 
 <!-- PDF_PAGE: 213 -->
 
@@ -717,7 +717,7 @@ Base Model—
 
 The RBAC model separates base, hierarchy, constraints, and consolidated models and shows user, role, session, and permission relationships.
 
-[Original PDF p. 213 — asset-p0213-01](../figures/asset-p0213-01.png) · [Original PDF p. 213 — verified-table-0213](../figures/verified-table-0213.png) · [Original PDF p. 213 — check-p0213](../figures/check-p0213.png)
+[Original PDF p. 213 — asset-p0213-01 no Drive](https://drive.google.com/file/d/1WWqWOVjgwTnsl3psSV_Zo36HrhA0AG6L/view?usp=drivesdk) `Imagens/computer-security/asset-p0213-01.png` · [Original PDF p. 213 — verified-table-0213 no Drive](https://drive.google.com/file/d/1hRfW6Q05ntU6fyKoa0VKEfO31hMuPszW/view?usp=drivesdk) `Imagens/computer-security/verified-table-0213.png` · [Original PDF p. 213 — check-p0213 no Drive](https://drive.google.com/file/d/1rAww8xKbocBjtPmLQDLWXsU_sUVolWoS/view?usp=drivesdk) `Imagens/computer-security/check-p0213.png`
 
 <!-- PDF_PAGE: 214 -->
 
@@ -782,7 +782,7 @@ of roles a user can activate for a single session. Another form of constraint is
 
 The role hierarchy for the engineering department includes a director, project leads, engineering specializations, and engineer roles.
 
-[Original PDF p. 215 — asset-p0215-01](../figures/asset-p0215-01.png) · [Original PDF p. 215 — check-p0215](../figures/check-p0215.png)
+[Original PDF p. 215 — asset-p0215-01 no Drive](https://drive.google.com/file/d/19gtWW3DIXb9ye6NoHOqJMaqpFuaGA32b/view?usp=drivesdk) `Imagens/computer-security/asset-p0215-01.png` · [Original PDF p. 215 — check-p0215 no Drive](https://drive.google.com/file/d/1Y4iTAA7mfd0bomdBdPBRXAvWkJKBsiD_/view?usp=drivesdk) `Imagens/computer-security/check-p0215.png`
 
 <!-- PDF_PAGE: 216 -->
 
@@ -807,7 +807,7 @@ the          model.
 
                                        Page 216 of 1641
 
-[Original PDF p. 216 — check-p0216](../figures/check-p0216.png)
+[Original PDF p. 216 — check-p0216 no Drive](https://drive.google.com/file/d/1BQd1KFCjYQC94AfaNcaW8_mV0H9vkPiY/view?usp=drivesdk) `Imagens/computer-security/check-p0216.png`
 
 <!-- PDF_PAGE: 217 -->
 
@@ -868,7 +868,7 @@ The system designer or other authority can then define access control policies, 
 
 ABAC reaches permit or deny by evaluating subject, object, and environmental attributes against policy.
 
-[Original PDF p. 219 — asset-p0219-01](../figures/asset-p0219-01.png) · [Original PDF p. 219 — check-p0219](../figures/check-p0219.png)
+[Original PDF p. 219 — asset-p0219-01 no Drive](https://drive.google.com/file/d/1kaU8lroWqK-l7sBnUjuNt66GYA1Ls1VT/view?usp=drivesdk) `Imagens/computer-security/asset-p0219-01.png` · [Original PDF p. 219 — check-p0219 no Drive](https://drive.google.com/file/d/1cw4PpbY1vidrNZeKoPBNsi4oHm3qvlV1/view?usp=drivesdk) `Imagens/computer-security/check-p0219.png`
 
 <!-- PDF_PAGE: 220 -->
 
@@ -910,7 +910,7 @@ Figure 4.11 ACL and ABAC Trust Relationships
 
                                       Page 220 of 1641
 
-[Original PDF p. 220 — check-p0220](../figures/check-p0220.png)
+[Original PDF p. 220 — check-p0220 no Drive](https://drive.google.com/file/d/1U-fXBGEJNQUcOvXiEb-QkrYI-psCPK3b/view?usp=drivesdk) `Imagens/computer-security/check-p0220.png`
 
 <!-- PDF_PAGE: 221 -->
 
@@ -920,7 +920,7 @@ Figure 4.11 ACL and ABAC Trust Relationships
 
 The trust chains separate identity, authentication, authorization decisions, and enforcement, with ABAC adding attributes beyond ACLs.
 
-[Original PDF p. 221 — asset-p0221-01](../figures/asset-p0221-01.png) · [Original PDF p. 221 — check-p0221](../figures/check-p0221.png)
+[Original PDF p. 221 — asset-p0221-01 no Drive](https://drive.google.com/file/d/1Asv5QRSoqo0vbrU3uUpPJs5irgZajX3_/view?usp=drivesdk) `Imagens/computer-security/asset-p0221-01.png` · [Original PDF p. 221 — check-p0221 no Drive](https://drive.google.com/file/d/1rkRFRpTSlvTr4MDEJYfpEheXzME5XQ5p/view?usp=drivesdk) `Imagens/computer-security/check-p0221.png`
 
 <!-- PDF_PAGE: 222 -->
 
@@ -1030,7 +1030,7 @@ e(u) = Regular ∧ MovieType(m) = OldRelease)R3:can_access(u, m, e) ← R1 ∧ R
 |---------|--------------------|
 | G       | Everyone           |
 
-[Original PDF p. 223 — check-p0223](../figures/check-p0223.png)
+[Original PDF p. 223 — check-p0223 no Drive](https://drive.google.com/file/d/1PBF4Z5cDU1qMEKNf1RnRZpQ0c8qvj11c/view?usp=drivesdk) `Imagens/computer-security/check-p0223.png`
 
 <!-- PDF_PAGE: 224 -->
 
@@ -1062,7 +1062,7 @@ Figure 4.12 Identity, Credential, and Access Management (ICAM)
 
 Identity, Credential, and Access Management (ICAM) connects credential issuance, identity lifecycle, access management, and federation.
 
-[Original PDF p. 225 — asset-p0225-01](../figures/asset-p0225-01.png) · [Original PDF p. 225 — check-p0225](../figures/check-p0225.png)
+[Original PDF p. 225 — asset-p0225-01 no Drive](https://drive.google.com/file/d/1AEHlQmEO8jW1i_tiLT7sNF0tYjMTVwSb/view?usp=drivesdk) `Imagens/computer-security/asset-p0225-01.png` · [Original PDF p. 225 — check-p0225 no Drive](https://drive.google.com/file/d/1RkZ0_SAxuJ4fxax8xRD3FMotJoQZb473/view?usp=drivesdk) `Imagens/computer-security/check-p0225.png`
 
 <!-- PDF_PAGE: 226 -->
 
@@ -1164,7 +1164,7 @@ sensitive information and that they will abide by the user’s preferences and r
 
 Identity trust frameworks add providers, accreditation, and dispute handling to the identity information exchange.
 
-[Original PDF p. 232 — asset-p0232-01](../figures/asset-p0232-01.png) · [Original PDF p. 232 — check-p0232](../figures/check-p0232.png)
+[Original PDF p. 232 — asset-p0232-01 no Drive](https://drive.google.com/file/d/11h3fjpSgP7iOyq1ek_rj_Y7H5lkveqoG/view?usp=drivesdk) `Imagens/computer-security/asset-p0232-01.png` · [Original PDF p. 232 — check-p0232 no Drive](https://drive.google.com/file/d/1bj4qbOuU64GBO8e0qNsHYTlIwrFlRaht/view?usp=drivesdk) `Imagens/computer-security/check-p0232.png`
 
 <!-- PDF_PAGE: 233 -->
 
@@ -1178,7 +1178,7 @@ parties are actually those implemented by the parties, and how reliable those pa
 
                                        Page 233 of 1641
 
-[Original PDF p. 233 — check-p0233](../figures/check-p0233.png)
+[Original PDF p. 233 — check-p0233 no Drive](https://drive.google.com/file/d/1wBgoZf1fFlSbWr5zo9L0Q2FjGFRjvvhp/view?usp=drivesdk) `Imagens/computer-security/check-p0233.png`
 
 <!-- PDF_PAGE: 234 -->
 
@@ -1237,7 +1237,7 @@ obligations) to help ensure that commitments are delivered and (2) remedies for 
 
                                         Page 234 of 1641
 
-[Original PDF p. 234 — check-p0234](../figures/check-p0234.png)
+[Original PDF p. 234 — check-p0234 no Drive](https://drive.google.com/file/d/1UMVe6Uw4G4_aP3DmQ-ccyfiMpzM0S5e3/view?usp=drivesdk) `Imagens/computer-security/check-p0234.png`
 
 <!-- PDF_PAGE: 235 -->
 
@@ -1298,7 +1298,7 @@ with them to follow its trust framework requirements when conducting exchanges o
 
                                       Page 235 of 1641
 
-[Original PDF p. 235 — check-p0235](../figures/check-p0235.png)
+[Original PDF p. 235 — check-p0235 no Drive](https://drive.google.com/file/d/1dexf8FCqzrFGLHUtb7eAtNYfVHeu_9VL/view?usp=drivesdk) `Imagens/computer-security/check-p0235.png`
 
 <!-- PDF_PAGE: 236 -->
 
@@ -1312,7 +1312,7 @@ contract interpretation and enforcement.
 
                                        Page 236 of 1641
 
-[Original PDF p. 236 — check-p0236](../figures/check-p0236.png)
+[Original PDF p. 236 — check-p0236 no Drive](https://drive.google.com/file/d/10Bgu2ys34BKsjIo2iWm-IaZ1R7bHl8Rd/view?usp=drivesdk) `Imagens/computer-security/check-p0236.png`
 
 <!-- PDF_PAGE: 237 -->
 
@@ -1339,7 +1339,7 @@ Table 4.5 Functions and Roles for Banking Example
 | X      | share technician   | Clerk               |
 | Y      | support e-commerce | Junior              |
 
-[Original PDF p. 237 — check-p0237](../figures/check-p0237.png)
+[Original PDF p. 237 — check-p0237 no Drive](https://drive.google.com/file/d/134MQn8fpWQ8wFBTkNvZvi7VsBFznXgow/view?usp=drivesdk) `Imagens/computer-security/check-p0237.png`
 
 <!-- PDF_PAGE: 238 -->
 
@@ -1397,7 +1397,7 @@ Some figures about this system are of interest. Within the bank, there are 65 of
 
 The banking example separates HR user-role membership, application rights, and role-to-application authorization.
 
-[Original PDF p. 239 — asset-p0239-01](../figures/asset-p0239-01.png) · [Original PDF p. 239 — check-p0239](../figures/check-p0239.png)
+[Original PDF p. 239 — asset-p0239-01 no Drive](https://drive.google.com/file/d/1-_2gsvqMP6po6CQDAxhfhBinlNa-cFL-/view?usp=drivesdk) `Imagens/computer-security/asset-p0239-01.png` · [Original PDF p. 239 — check-p0239 no Drive](https://drive.google.com/file/d/1oOXaJV_iEOMp3sCtSOfy9EKyVe1k0dFd/view?usp=drivesdk) `Imagens/computer-security/check-p0239.png`
 
 <!-- PDF_PAGE: 240 -->
 
@@ -1471,7 +1471,7 @@ The banking example separates HR user-role membership, application rights, and r
 
                                Page 241 of 1641
 
-[Original PDF p. 241 — check-p0241](../figures/check-p0241.png)
+[Original PDF p. 241 — check-p0241 no Drive](https://drive.google.com/file/d/1rW9stWLtC4OidxAB90c5FnJJOlwgyTxO/view?usp=drivesdk) `Imagens/computer-security/check-p0241.png`
 
 <!-- PDF_PAGE: 242 -->
 
@@ -1543,7 +1543,7 @@ Figure 4.15 VAX/VMS Access Modes
 
 The protection rings place the kernel at the center and user programs in the outer ring.
 
-[Original PDF p. 244 — asset-p0244-01](../figures/asset-p0244-01.png) · [Original PDF p. 244 — check-p0244](../figures/check-p0244.png)
+[Original PDF p. 244 — asset-p0244-01 no Drive](https://drive.google.com/file/d/1UEsDGtSr1SNxGilPjA9d9FLgXkaZX8mI/view?usp=drivesdk) `Imagens/computer-security/asset-p0244-01.png` · [Original PDF p. 244 — check-p0244 no Drive](https://drive.google.com/file/d/1xtym61TU36loLmbVshUHDXn0dDwB1qp4/view?usp=drivesdk) `Imagens/computer-security/check-p0244.png`
 
 <!-- PDF_PAGE: 245 -->
 

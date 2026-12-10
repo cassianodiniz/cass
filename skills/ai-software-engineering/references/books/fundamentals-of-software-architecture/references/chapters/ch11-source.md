@@ -40,7 +40,7 @@ of the component, the namespace might further be divided by technical
 
 A modular monolith is a single deployment container with visually separate domain modules.
 
-[Original PDF p. 306 — asset-p0306-01](../figures/asset-p0306-01.png)
+[Original PDF p. 306 — asset-p0306-01 no Drive](https://drive.google.com/file/d/1UTmTwCHiP7gVqc-nkIzqJlxNaZJZvdT3/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0306-01.png`
 
 <!-- PDF_PAGE: 307 -->
 
@@ -119,7 +119,7 @@ com.orderentry.shipping
 
 Modules can be organized in domain-specific namespaces within the deployment.
 
-[Original PDF p. 308 — asset-p0308-01](../figures/asset-p0308-01.png)
+[Original PDF p. 308 — asset-p0308-01 no Drive](https://drive.google.com/file/d/1y-fhHqGIEtxOSdAuhqPW4u6Gwe86aN10/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0308-01.png`
 
 <!-- PDF_PAGE: 309 -->
 
@@ -154,7 +154,7 @@ Considerations”), many times even within the team’s own dedicated source
 
 A modular monolith can package modules as separate JARs in the same deployment.
 
-[Original PDF p. 309 — asset-p0309-01](../figures/asset-p0309-01.png)
+[Original PDF p. 309 — asset-p0309-01 no Drive](https://drive.google.com/file/d/1RKJqYy-n6UMGQGJ3rAN-0CRDVmDX_85k/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0309-01.png`
 
 <!-- PDF_PAGE: 310 -->
 
@@ -207,7 +207,7 @@ module may be located in separate, external artifacts (JARs or DLL files)
 
 Order Placement can call Inventory Management and Payment Processing directly.
 
-[Original PDF p. 311 — asset-p0311-01](../figures/asset-p0311-01.png)
+[Original PDF p. 311 — asset-p0311-01 no Drive](https://drive.google.com/file/d/1VmNam9OKLi6KYZdcSJAqV-3Cgf46N2qB/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0311-01.png`
 
 <!-- PDF_PAGE: 312 -->
 
@@ -247,7 +247,7 @@ and perform specific functions, they can also have their own databases
 
 A mediator can coordinate interactions among Order Placement, Payment and Inventory modules.
 
-[Original PDF p. 313 — asset-p0313-01](../figures/asset-p0313-01.png)
+[Original PDF p. 313 — asset-p0313-01 no Drive](https://drive.google.com/file/d/1dsam9z4BzoZzSEUnpIB3tVs9aIQzQV0-/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0313-01.png`
 
 <!-- PDF_PAGE: 314 -->
 
@@ -277,7 +277,7 @@ storage, database, and messaging.
 
 Modules in a single deployment can use a common physical database or multiple data stores.
 
-[Original PDF p. 314 — asset-p0314-01](../figures/asset-p0314-01.png)
+[Original PDF p. 314 — asset-p0314-01 no Drive](https://drive.google.com/file/d/1aciDQ4juX3_L9UxdHB4xSXd23e6D6rGn/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0314-01.png`
 
 <!-- PDF_PAGE: 315 -->
 
@@ -341,7 +341,7 @@ FOREACH namespace IN namespace_list {
 }
 ```
 
-[Original PDF p. 317 — clipped-p0317](../figures/clipped-p0317.png)
+[Original PDF p. 317 — clipped-p0317 no Drive](https://drive.google.com/file/d/1827U7YO2i2OPJSDtj4ro_MYglnTtH-nn/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0317.png`
 
 <!-- PDF_PAGE: 318 -->
 
@@ -395,7 +395,7 @@ FOREACH namespace IN namespace_list {
 }
 ```
 
-[Original PDF p. 318 — clipped-p0318](../figures/clipped-p0318.png)
+[Original PDF p. 318 — clipped-p0318 no Drive](https://drive.google.com/file/d/1jxsNLnsaicMk9BKhkxBbuJm18nZNY3O6/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0318.png`
 
 <!-- PDF_PAGE: 319 -->
 
@@ -495,7 +495,7 @@ public void order_placement_cannot_access_shippin
 
 > Original source layout: The dependency-count and ArchUnit module-access examples show their visible source. Long method names and package patterns are cut at the right.
 
-[Original PDF p. 320 — clipped-p0320](../figures/clipped-p0320.png)
+[Original PDF p. 320 — clipped-p0320 no Drive](https://drive.google.com/file/d/1FLtFo0ay_3-PdykKp9qR-GpG6kPW7l6J/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0320.png`
 
 <!-- PDF_PAGE: 321 -->
 
@@ -515,7 +515,7 @@ style: Stream-aligned teams Stream-aligned teams generally own the flow through 
 
 > Original source layout: A scrollbar sits above the Team Topology Considerations heading as a carryover from the previous example; the visible prose and heading are retained.
 
-[Original PDF p. 321 — clipped-p0321](../figures/clipped-p0321.png)
+[Original PDF p. 321 — clipped-p0321 no Drive](https://drive.google.com/file/d/12Lbl0DYQadSg23xj557tXfHqP6hkYquw/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0321.png`
 
 <!-- PDF_PAGE: 322 -->
 
@@ -616,7 +616,7 @@ architecture isn’t well suited.
 
 The modular monolith rating chart gives five stars for simplicity, two for modularity and the four engineering traits, and one for scalability, elasticity and fault tolerance.
 
-[Original PDF p. 324 — asset-p0324-01](../figures/asset-p0324-01.png)
+[Original PDF p. 324 — asset-p0324-01 no Drive](https://drive.google.com/file/d/17ds6j0CaSZJ0dE00yCiuNwbgyyIfj4uz/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0324-01.png`
 
 <!-- PDF_PAGE: 325 -->
 
@@ -688,7 +688,7 @@ Customers access the PlaceOrder and PaymentProcessing modules through a dedicate
 
 Food ordering example has customer and restaurant-staff clients, several domain modules in one deployment and a database.
 
-[Original PDF p. 328 — asset-p0328-01](../figures/asset-p0328-01.png)
+[Original PDF p. 328 — asset-p0328-01 no Drive](https://drive.google.com/file/d/1Y5Jfs6qPnxO76V7QRHDWgRy8-hyKfkt9/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0328-01.png`
 
 <!-- PDF_PAGE: 329 -->
 

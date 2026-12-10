@@ -90,7 +90,7 @@ Source
 
 : ComputerSite Engineering, Inc.
 
-[Original PDF p. 871 — check-p0871](../figures/check-p0871.png)
+[Original PDF p. 871 — check-p0871 no Drive](https://drive.google.com/file/d/1TLXfXClDwVHFmEAcLbG2HMNrrPwH7PLR/view?usp=drivesdk) `Imagens/computer-security/check-p0871.png`
 
 <!-- PDF_PAGE: 872 -->
 
@@ -109,7 +109,7 @@ Table 16.2 Fujita Tornado Intensity Scale
 | F4         | 207 - 260 mph 333 - 418 km/hr | Devastating damage. Well-constructed houses leveled; structures with weak foundation blown off some distance; cars thrown and large missiles generated.                                                |
 | F5         | 261 - 318 mph 419 - 512 km/hr | Incredible damage. Strong frame houses lifted off foundations and carried considerable distance to disintegrate; automobile-sized missiles fly through the air in excess of 100 yards; trees debarked. |
 
-[Original PDF p. 872 — check-p0872](../figures/check-p0872.png)
+[Original PDF p. 872 — check-p0872 no Drive](https://drive.google.com/file/d/1yvTlGO8KT5R2YTjWjdTMDVIFiIED4T3x/view?usp=drivesdk) `Imagens/computer-security/check-p0872.png`
 
 <!-- PDF_PAGE: 873 -->
 
@@ -156,7 +156,7 @@ complete destruction with significant and long-lasting damage to data centers
 
                                  Page 873 of 1641
 
-[Original PDF p. 873 — check-p0873](../figures/check-p0873.png)
+[Original PDF p. 873 — check-p0873 no Drive](https://drive.google.com/file/d/1dghry41obN_1QsdRMq32UzgSuUU9-XEM/view?usp=drivesdk) `Imagens/computer-security/check-p0873.png`
 
 <!-- PDF_PAGE: 874 -->
 
@@ -186,7 +186,7 @@ effects and the need for a major cleanup operation.
 
                                   Page 874 of 1641
 
-[Original PDF p. 874 — check-p0874](../figures/check-p0874.png)
+[Original PDF p. 874 — check-p0874 no Drive](https://drive.google.com/file/d/1yp6FgZ1PmoIPdMfiUzEdSWO2UcceYsdu/view?usp=drivesdk) `Imagens/computer-security/check-p0874.png`
 
 <!-- PDF_PAGE: 875 -->
 
@@ -213,7 +213,7 @@ Table 16.4 Temperature Thresholds for Damage to Computing Resources
 
 Source : Data taken from National Fire Protection Association.
 
-[Original PDF p. 875 — check-p0875](../figures/check-p0875.png)
+[Original PDF p. 875 — check-p0875 no Drive](https://drive.google.com/file/d/1aLW4lw1lHt2zwkXr6bSyMqOvPeZoEk_e/view?usp=drivesdk) `Imagens/computer-security/check-p0875.png`
 
 <!-- PDF_PAGE: 876 -->
 
@@ -273,7 +273,7 @@ Temperature                  Effect
 
 The source plot relates fire exposure duration to temperature for physical security design.
 
-[Original PDF p. 877 — asset-p0877-01](../figures/asset-p0877-01.png) · [Original PDF p. 877 — check-p0877](../figures/check-p0877.png)
+[Original PDF p. 877 — asset-p0877-01 no Drive](https://drive.google.com/file/d/10f6YYxI4HfOk27-HHwJ2gcs0u_J7G8Z9/view?usp=drivesdk) `Imagens/computer-security/asset-p0877-01.png` · [Original PDF p. 877 — check-p0877 no Drive](https://drive.google.com/file/d/1VJcWGkJFEc6MI5HFApxlnzV6ZpQjNJAz/view?usp=drivesdk) `Imagens/computer-security/check-p0877.png`
 
 <!-- PDF_PAGE: 878 -->
 
@@ -472,7 +472,7 @@ walls and locked doors. For example, a parking lot outside of a secure building
 
                                  Page 886 of 1641
 
-[Original PDF p. 886 — check-p0886](../figures/check-p0886.png)
+[Original PDF p. 886 — check-p0886 no Drive](https://drive.google.com/file/d/1dwIrWlvjiXKSeIhLonAXsZB1p3Js0kpr/view?usp=drivesdk) `Imagens/computer-security/check-p0886.png`
 
 <!-- PDF_PAGE: 887 -->
 
@@ -486,7 +486,7 @@ will be discussed in Chapter 24.
 
                                  Page 887 of 1641
 
-[Original PDF p. 887 — check-p0887](../figures/check-p0887.png)
+[Original PDF p. 887 — check-p0887 no Drive](https://drive.google.com/file/d/1wfi9_jEpaZfeEgHy6UMLMqnlVRDd-Kv_/view?usp=drivesdk) `Imagens/computer-security/check-p0887.png`
 
 <!-- PDF_PAGE: 888 -->
 
@@ -562,7 +562,7 @@ Figure 16.2 FIPS 201 PIV System Model
 
                                  Page 891 of 1641
 
-[Original PDF p. 891 — check-p0891](../figures/check-p0891.png)
+[Original PDF p. 891 — check-p0891 no Drive](https://drive.google.com/file/d/1WwZk7gsIMOmKz4Fy4HakViMwUYhjCqmG/view?usp=drivesdk) `Imagens/computer-security/check-p0891.png`
 
 <!-- PDF_PAGE: 892 -->
 
@@ -578,7 +578,7 @@ The other major component of the PIV system is the PIV card issuance and managem
 
 PIV separates card issuance and management, client authentication, and physical and logical relying subsystems.
 
-[Original PDF p. 892 — asset-p0892-01](../figures/asset-p0892-01.png) · [Original PDF p. 892 — check-p0892](../figures/check-p0892.png)
+[Original PDF p. 892 — asset-p0892-01 no Drive](https://drive.google.com/file/d/1kufz33jtvd7hSKJrE1ahaff6Lp_78Wak/view?usp=drivesdk) `Imagens/computer-security/asset-p0892-01.png` · [Original PDF p. 892 — check-p0892 no Drive](https://drive.google.com/file/d/1Ir7d-g6l3GZ2GEW13Lt-h4hpvwdvyW9A/view?usp=drivesdk) `Imagens/computer-security/check-p0892.png`
 
 <!-- PDF_PAGE: 893 -->
 
@@ -600,7 +600,7 @@ If the integration of physical and logical access control extends beyond a unifi
 
 The PIV deployment shows enrollment, card reading, certificates, access control, directories, and connected application services.
 
-[Original PDF p. 893 — asset-p0893-01](../figures/asset-p0893-01.png) · [Original PDF p. 893 — check-p0893](../figures/check-p0893.png)
+[Original PDF p. 893 — asset-p0893-01 no Drive](https://drive.google.com/file/d/1ezp1BwO3Ax6gD7yVlG75PdECFoB4JT_G/view?usp=drivesdk) `Imagens/computer-security/asset-p0893-01.png` · [Original PDF p. 893 — check-p0893 no Drive](https://drive.google.com/file/d/1yKawX9Pnj7XsoKuigQu9aAZbDMC_94U5/view?usp=drivesdk) `Imagens/computer-security/check-p0893.png`
 
 <!-- PDF_PAGE: 894 -->
 
@@ -677,7 +677,7 @@ Exclusion        A restricted area containing a security interest. Uncontrolled 
 
                                            Page 896 of 1641
 
-[Original PDF p. 896 — check-p0896](../figures/check-p0896.png)
+[Original PDF p. 896 — check-p0896 no Drive](https://drive.google.com/file/d/1jIcaJkVMgQujCAmfO_wPo2Gt1mRGzuyt/view?usp=drivesdk) `Imagens/computer-security/check-p0896.png`
 
 <!-- PDF_PAGE: 897 -->
 
@@ -703,7 +703,7 @@ appropriate countermeasure for the limited area. Combined with the
 
 The physical access model compares unrestricted, controlled, limited, and exclusion areas and the corresponding authentication levels.
 
-[Original PDF p. 897 — asset-p0897-01](../figures/asset-p0897-01.png) · [Original PDF p. 897 — check-p0897](../figures/check-p0897.png)
+[Original PDF p. 897 — asset-p0897-01 no Drive](https://drive.google.com/file/d/1nXVRxawSMKpsXY3ftD_9KTa39w9iFBE6/view?usp=drivesdk) `Imagens/computer-security/asset-p0897-01.png` · [Original PDF p. 897 — check-p0897 no Drive](https://drive.google.com/file/d/1ayLjUubQwT-1zWFhExS2Of_bD_izNHw9/view?usp=drivesdk) `Imagens/computer-security/check-p0897.png`
 
 <!-- PDF_PAGE: 898 -->
 
@@ -726,7 +726,7 @@ factors must be employed at the access point.
 
                                    Page 898 of 1641
 
-[Original PDF p. 898 — check-p0898](../figures/check-p0898.png)
+[Original PDF p. 898 — check-p0898 no Drive](https://drive.google.com/file/d/1K_uV3-u1yzKvxSIoZ47CZpe9vMPIAR2W/view?usp=drivesdk) `Imagens/computer-security/check-p0898.png`
 
 <!-- PDF_PAGE: 899 -->
 
@@ -755,7 +755,7 @@ undervoltage
 
                           Page 899 of 1641
 
-[Original PDF p. 899 — check-p0899](../figures/check-p0899.png)
+[Original PDF p. 899 — check-p0899 no Drive](https://drive.google.com/file/d/1EMKJqw2OFMFQ2J22Zpz8V7uLjqJvG5Rh/view?usp=drivesdk) `Imagens/computer-security/check-p0899.png`
 
 <!-- PDF_PAGE: 900 -->
 
@@ -820,7 +820,7 @@ SecurityPolicy.pdf? If so, discuss their significance.
 
                                      Page 901 of 1641
 
-[Original PDF p. 901 — check-p0901](../figures/check-p0901.png)
+[Original PDF p. 901 — check-p0901 no Drive](https://drive.google.com/file/d/1AneVjnRotJoVNe-TiwayNFamCOkncgau/view?usp=drivesdk) `Imagens/computer-security/check-p0901.png`
 
 <!-- PDF_PAGE: 902 -->
 
@@ -849,4 +849,4 @@ Evidence of compromise
 
                              Page 902 of 1641
 
-[Original PDF p. 902 — check-p0902](../figures/check-p0902.png)
+[Original PDF p. 902 — check-p0902 no Drive](https://drive.google.com/file/d/1N1ytqFrchOHE3yiF1d0jpMC1qt315GTv/view?usp=drivesdk) `Imagens/computer-security/check-p0902.png`

@@ -16,7 +16,7 @@ TCP/IP is a result of protocol research and development conducted on the experim
 
 Page 1382 of 1641
 
-[Original PDF p. 1382 — check-p1382](../figures/check-p1382.png)
+[Original PDF p. 1382 — check-p1382 no Drive](https://drive.google.com/file/d/1ptQ35oR0DsOWZc1caVMeVC64PpxeWGW7/view?usp=drivesdk) `Imagens/computer-security/check-p1382.png`
 
 <!-- PDF_PAGE: 1383 -->
 
@@ -56,7 +56,7 @@ destination computer, so the network may route the data to the appropriate
 
                                 Page 1383 of 1641
 
-[Original PDF p. 1383 — check-p1383](../figures/check-p1383.png)
+[Original PDF p. 1383 — check-p1383 no Drive](https://drive.google.com/file/d/1k5q5iDUmPlolp6VVu32c9Ic0CR0uHxMS/view?usp=drivesdk) `Imagens/computer-security/check-p1383.png`
 
 <!-- PDF_PAGE: 1384 -->
 
@@ -99,7 +99,7 @@ separate module is needed that is peculiar to that application.
 
                                  Page 1384 of 1641
 
-[Original PDF p. 1384 — check-p1384](../figures/check-p1384.png)
+[Original PDF p. 1384 — check-p1384 no Drive](https://drive.google.com/file/d/1Oc9C-rMGTwbyPwTDwYXF1rBihxTXGUjs/view?usp=drivesdk) `Imagens/computer-security/check-p1384.png`
 
 <!-- PDF_PAGE: 1385 -->
 
@@ -148,7 +148,7 @@ Word 2: segment length, bits 0 to 16; checksum, bits 16 to 31.
 
 The TCP and UDP headers expose protocol-specific fields and sizes.
 
-[Original PDF p. 1386 — asset-p1386-01](../figures/asset-p1386-01.png) · [Original PDF p. 1386 — check-p1386](../figures/check-p1386.png)
+[Original PDF p. 1386 — asset-p1386-01 no Drive](https://drive.google.com/file/d/1FP9R1IaVDvaA7I7mAYlhbtJObyWXZ5E2/view?usp=drivesdk) `Imagens/computer-security/asset-p1386-01.png` · [Original PDF p. 1386 — check-p1386 no Drive](https://drive.google.com/file/d/1bHhe6zUJf49yMv7s-Q0zUmP6uVlsZC0i/view?usp=drivesdk) `Imagens/computer-security/check-p1386.png`
 
 <!-- PDF_PAGE: 1387 -->
 
@@ -176,7 +176,7 @@ Hosts Ay and B each consist of a T C P with three ports, a global internet addre
 
 The TCP/IP diagram shows host-level logical connections and router-level communication over underlying networks.
 
-[Original PDF p. 1388 — asset-p1388-01](../figures/asset-p1388-01.png) · [Original PDF p. 1388 — check-p1388](../figures/check-p1388.png)
+[Original PDF p. 1388 — asset-p1388-01 no Drive](https://drive.google.com/file/d/1sj-XzEP3wn_0BAzTjwv4WaZMxpcXTDMm/view?usp=drivesdk) `Imagens/computer-security/asset-p1388-01.png` · [Original PDF p. 1388 — check-p1388 no Drive](https://drive.google.com/file/d/1ZyQ6HROEmpdRfVjqfz52SfRqsVaFO8Ah/view?usp=drivesdk) `Imagens/computer-security/check-p1388.png`
 
 <!-- PDF_PAGE: 1389 -->
 
@@ -221,7 +221,7 @@ TCP header (see Figure F.1a), forming a TCP segment. The control
 
                                  Page 1389 of 1641
 
-[Original PDF p. 1389 — check-p1389](../figures/check-p1389.png)
+[Original PDF p. 1389 — check-p1389 no Drive](https://drive.google.com/file/d/1qCXx6CnJy_hvUirdtjDz_vpOzuVvhsnx/view?usp=drivesdk) `Imagens/computer-security/check-p1389.png`
 
 <!-- PDF_PAGE: 1390 -->
 
@@ -254,7 +254,7 @@ by adding the T C P header to the front end of the user data. The I P datagram i
 
 The encapsulation diagram shows application data becoming a TCP segment, IP datagram, and network-level packet.
 
-[Original PDF p. 1390 — asset-p1390-01](../figures/asset-p1390-01.png) · [Original PDF p. 1390 — check-p1390](../figures/check-p1390.png)
+[Original PDF p. 1390 — asset-p1390-01 no Drive](https://drive.google.com/file/d/1Qn2cKUY0iSw_ToAnnHP_8ZrQQ2SyGo7v/view?usp=drivesdk) `Imagens/computer-security/asset-p1390-01.png` · [Original PDF p. 1390 — check-p1390 no Drive](https://drive.google.com/file/d/1qqVCmMW9fCuqo3guRdzaqVsjJTzGMHuK/view?usp=drivesdk) `Imagens/computer-security/check-p1390.png`
 
 <!-- PDF_PAGE: 1391 -->
 
@@ -297,7 +297,7 @@ layer, the corresponding header is removed, and the remainder is
 
                                Page 1391 of 1641
 
-[Original PDF p. 1391 — check-p1391](../figures/check-p1391.png)
+[Original PDF p. 1391 — check-p1391 no Drive](https://drive.google.com/file/d/1F-5CwV_3dcCRUJX5-Es2f2VpoE5qRJY2/view?usp=drivesdk) `Imagens/computer-security/check-p1391.png`
 
 <!-- PDF_PAGE: 1392 -->
 
@@ -311,7 +311,7 @@ delivered to the destination process.
 
                              Page 1392 of 1641
 
-[Original PDF p. 1392 — check-p1392](../figures/check-p1392.png)
+[Original PDF p. 1392 — check-p1392 no Drive](https://drive.google.com/file/d/17ghVa2ZUHH4XiuE0cJYMGe6wvC1md0Xq/view?usp=drivesdk) `Imagens/computer-security/check-p1392.png`
 
 <!-- PDF_PAGE: 1393 -->
 

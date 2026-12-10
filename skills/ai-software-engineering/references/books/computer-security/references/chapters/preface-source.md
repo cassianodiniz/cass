@@ -71,7 +71,7 @@ Table P.1 Coverage of CSEC2017 Cybersecurity Curricula
 | Software Security  | • Fundamental design principles including least privilege, open design, and abstraction • Security requirements and role in design • Implementation issues • Static and dynamic testing • Configuring and patching • Ethics, especially in development, testing and vulnerability disclosure | 1-Overview Part 2-Software Security 19-Legal and Ethical Aspects                                                                   |
 | Component Security | • Vulnerabilities of system components • Component lifecycle                                                                                                                                                                                                                                 | 1-Overview 8-Intrusion Detection 10-Buffer Overflow 11-Software Security                                                           |
 
-[Original PDF p. 12 — check-p0012](../figures/check-p0012.png)
+[Original PDF p. 12 — check-p0012 no Drive](https://drive.google.com/file/d/1p2uedy7Tx2wJXoGsZkrIjL5G93EU9Hgt/view?usp=drivesdk) `Imagens/computer-security/check-p0012.png`
 
 <!-- PDF_PAGE: 13 -->
 
@@ -168,7 +168,7 @@ Instructor Support Materials
 
 Original QR code in the student resources section.
 
-[Original PDF p. 16 — asset-p0016-01](../figures/asset-p0016-01.png) · [Original PDF p. 16 — asset-p0016-02](../figures/asset-p0016-02.png) · [Original PDF p. 16 — check-p0016](../figures/check-p0016.png)
+[Original PDF p. 16 — asset-p0016-01 no Drive](https://drive.google.com/file/d/15DRtBPYkoG-mfqr2xvwlIIPwoopq10R9/view?usp=drivesdk) `Imagens/computer-security/asset-p0016-01.png` · [Original PDF p. 16 — asset-p0016-02 no Drive](https://drive.google.com/file/d/1H0kiIwQS0xuN2NJ27RI_ZuUgABN9VV6p/view?usp=drivesdk) `Imagens/computer-security/asset-p0016-02.png` · [Original PDF p. 16 — check-p0016 no Drive](https://drive.google.com/file/d/1wWXrdHLkeYMGWw1Yap5rPwNhSzUmcWj_/view?usp=drivesdk) `Imagens/computer-security/check-p0016.png`
 
 <!-- PDF_PAGE: 17 -->
 

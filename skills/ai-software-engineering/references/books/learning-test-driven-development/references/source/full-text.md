@@ -18,7 +18,7 @@ Saleem Siddiqui Foreword by Dr. Konstantin Läufer
 
 Original cover illustration and title typography. Bibliographic page; the entire PDF preserves it.
 
-[Original PDF p. 1 — asset-01-p0001](../figures/asset-01-p0001.png)
+[Original PDF p. 1 — asset-01-p0001 no Drive](https://drive.google.com/file/d/14DQ_DSZBK1Lf56gSCA8_y3kXamZ7c6PV/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-01-p0001.png`
 
 <!-- PDF_PAGE: 2 -->
 
@@ -66,7 +66,7 @@ facebook.com/oreilly
 
 Back-cover description. The book teaches TDD in Go, JavaScript and Python, with refactoring, redesign, continuous integration and practical examples. The source image retains the publisher’s full text.
 
-[Original PDF p. 2 — asset-02-p0002](../figures/asset-02-p0002.png)
+[Original PDF p. 2 — asset-02-p0002 no Drive](https://drive.google.com/file/d/1blEn4NZKEy5xb7PDavTFMQSyQe3QRU0c/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-02-p0002.png`
 
 <!-- PDF_PAGE: 3 -->
 
@@ -158,7 +158,7 @@ Dedication line to Ammi, including the Arabic-script word printed alongside the 
 
 Dedication line to Apa, including the Arabic-script word printed alongside the name.
 
-[Original PDF p. 5 — asset-03-p0005](../figures/asset-03-p0005.png) · [Original PDF p. 5 — asset-04-p0005](../figures/asset-04-p0005.png)
+[Original PDF p. 5 — asset-03-p0005 no Drive](https://drive.google.com/file/d/1GC3mO3gM0N1ZgoybXrSHsajoU3lrSl-S/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-03-p0005.png` · [Original PDF p. 5 — asset-04-p0005 no Drive](https://drive.google.com/file/d/1oz668Y6_JEapxd9rLNO6BVp9W9vpSXhR/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-04-p0005.png`
 
 <!-- PDF_PAGE: 6 -->
 
@@ -547,7 +547,7 @@ By way of equipment and technical prowess, you should:
 
 Audience chart: from early-in-career developers through mid-career, seasoned and industry experts; first-time programmers and Kent Beck sit outside the highlighted range.
 
-[Original PDF p. 20 — asset-05-p0020](../figures/asset-05-p0020.png)
+[Original PDF p. 20 — asset-05-p0020 no Drive](https://drive.google.com/file/d/1Qkmqjc-sy3Ojg0IdotPO7pgDRa4ql_4c/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-05-p0020.png`
 
 <!-- PDF_PAGE: 21 -->
 
@@ -590,7 +590,7 @@ Figure P-2. Flowchart on how to read this book Figure P-2. Flowchart on how to r
 
 Reading path: Ch. 0 setup; Part I Ch. 1–3; Part II Ch. 4 then the language-specific Ch. 5 (Go), 6 (JavaScript), or 7 (Python); Part III Ch. 8–11; Part IV Ch. 12–14.
 
-[Original PDF p. 22 — asset-07-p0022](../figures/asset-07-p0022.png)
+[Original PDF p. 22 — asset-07-p0022 no Drive](https://drive.google.com/file/d/1e5nQYf9VhxGeytWiI9bqtZKO-i-DMfUM/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-07-p0022.png`
 
 <!-- PDF_PAGE: 23 -->
 
@@ -774,7 +774,7 @@ Figure P-3. TDD humor: don't cross a bridge you haven't built yet! (Source: http
 
 Test-driven development comic. The characters joke about specifying a failing condition before building the bridge. The source image shows the speech bubbles.
 
-[Original PDF p. 28 — asset-12-p0028](../figures/asset-12-p0028.png)
+[Original PDF p. 28 — asset-12-p0028 no Drive](https://drive.google.com/file/d/1fWjQnrsJ-rD6agyL7HlEl0wPA5YKQN91/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-12-p0028.png`
 
 <!-- PDF_PAGE: 29 -->
 
@@ -830,7 +830,7 @@ I hope this book serves as both a practical guide and a source of inspiration to
 
 Historical survey graphic, % interested among developers not using each language: Python 30.0%, JavaScript 18.5%, Go 17.9%, TypeScript 17.0%, Rust 14.6%, Kotlin 12.6%, Java 8.8%, C++ 8.6%.
 
-[Original PDF p. 30 — asset-13-p0030](../figures/asset-13-p0030.png)
+[Original PDF p. 30 — asset-13-p0030 no Drive](https://drive.google.com/file/d/1umIt9nSCUfgyCxRJP6uCc6wgSOPYOFYJ/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-13-p0030.png`
 
 <!-- PDF_PAGE: 31 -->
 
@@ -918,7 +918,7 @@ The three languages of the book are shown through their Go, Node.js and Python l
 
 Preface’s orange insect icon identifying important information.
 
-[Original PDF p. 33 — asset-14-p0033](../figures/asset-14-p0033.png)
+[Original PDF p. 33 — asset-14-p0033 no Drive](https://drive.google.com/file/d/1UQ7OXFYnKcLxZIb4YCLDnq6EAYyZrhsH/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-14-p0033.png`
 
 <!-- PDF_PAGE: 34 -->
 
@@ -1031,7 +1031,7 @@ Terminal example: git --version reports git version 2.32.0.
 
 Preface’s orange insect icon identifying important information.
 
-[Original PDF p. 36 — asset-15-p0036](../figures/asset-15-p0036.png) · [Original PDF p. 36 — asset-16-p0036](../figures/asset-16-p0036.png)
+[Original PDF p. 36 — asset-15-p0036 no Drive](https://drive.google.com/file/d/1uqHQbTVwuoVrFnI-5vfBver2f_OT9Mwe/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-15-p0036.png` · [Original PDF p. 36 — asset-16-p0036 no Drive](https://drive.google.com/file/d/1BeQf1EDoSV-8YQHs32utXvPugXEu6cEK/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-16-p0036.png`
 
 <!-- PDF_PAGE: 37 -->
 
@@ -1082,7 +1082,7 @@ Terminal example: go version reports go1.17 darwin/amd64.
 
 Preface’s orange insect icon identifying important information. | Go language marker, shown as the Go gopher.
 
-[Original PDF p. 37 — asset-17-p0037](../figures/asset-17-p0037.png)
+[Original PDF p. 37 — asset-17-p0037 no Drive](https://drive.google.com/file/d/1pbltDVZkcQDg4c-pS0AdcyaKEtJCsy-Z/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-17-p0037.png`
 
 <!-- PDF_PAGE: 38 -->
 
@@ -1181,7 +1181,7 @@ Terminal example: node -v reports v16.6.2.
 
 Python language marker, shown with the Python logo.
 
-[Original PDF p. 39 — asset-18-p0039](../figures/asset-18-p0039.png)
+[Original PDF p. 39 — asset-18-p0039 no Drive](https://drive.google.com/file/d/1UwfAzu7e4uVM9k3f9l0fiH9s99kOZBaC/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-18-p0039.png`
 
 <!-- PDF_PAGE: 40 -->
 
@@ -1221,7 +1221,7 @@ Python 2 versus Python 3 illustration expresses the author’s preference for fo
 
 Preface’s orange insect icon identifying important information.
 
-[Original PDF p. 40 — asset-19-p0040](../figures/asset-19-p0040.png) · [Original PDF p. 40 — asset-20-p0040](../figures/asset-20-p0040.png)
+[Original PDF p. 40 — asset-19-p0040 no Drive](https://drive.google.com/file/d/1XKa98Z142TB0wc8JZnB-rWoX0qHjqUk_/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-19-p0040.png` · [Original PDF p. 40 — asset-20-p0040 no Drive](https://drive.google.com/file/d/18AIWGGt-Gz0HAgosBfnpUXomzDbsvUw_/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-20-p0040.png`
 
 <!-- PDF_PAGE: 41 -->
 
@@ -1289,7 +1289,7 @@ Red: write a failing test. Green: write production code necessary and sufficient
 
 Preface’s orange insect icon identifying important information.
 
-[Original PDF p. 44 — asset-21-p0044](../figures/asset-21-p0044.png)
+[Original PDF p. 44 — asset-21-p0044 no Drive](https://drive.google.com/file/d/12vHfwgXlC2gVBo0zE8cO4Pj8r7UKTPMy/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-21-p0044.png`
 
 <!-- PDF_PAGE: 45 -->
 
@@ -3512,7 +3512,7 @@ Combined Everything module: test and production code are in a single module with
 
 Preface’s orange insect icon identifying important information.
 
-[Original PDF p. 88 — asset-23-p0088](../figures/asset-23-p0088.png)
+[Original PDF p. 88 — asset-23-p0088 no Drive](https://drive.google.com/file/d/1ydxuv_auRQ4L8Cj04EXZCD-8BsZEaCHe/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-23-p0088.png`
 
 <!-- PDF_PAGE: 89 -->
 
@@ -3544,7 +3544,7 @@ When application code is packaged for deployment, the test code is almost always
 
 Defensive counterexample shows harm when production behavior is affected by test detection. It illustrates why tests should not control behavior in production.
 
-[Original PDF p. 89 — asset-24-p0089](../figures/asset-24-p0089.png)
+[Original PDF p. 89 — asset-24-p0089 no Drive](https://drive.google.com/file/d/1JEkcnH01-lHMBvW9joGG5k51rW9OEWzY/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-24-p0089.png`
 
 <!-- PDF_PAGE: 90 -->
 
@@ -3566,7 +3566,7 @@ The first thing we'll do is to separate the test code from the production code. 
 
 Developer commits to version control; build server produces test and production packages; non-production receives both, production receives the production package.
 
-[Original PDF p. 90 — asset-25-p0090](../figures/asset-25-p0090.png)
+[Original PDF p. 90 — asset-25-p0090 no Drive](https://drive.google.com/file/d/1J6Uk1l0v8xGZDT2gNlmGF0E0qX6d7sX4/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-25-p0090.png`
 
 <!-- PDF_PAGE: 91 -->
 
@@ -3596,7 +3596,7 @@ There is seldom an ironclad 'yes' or 'no' answer to this. We could argue that th
 
 Separated modules: test module explicitly depends on the production module.
 
-[Original PDF p. 91 — asset-26-p0091](../figures/asset-26-p0091.png)
+[Original PDF p. 91 — asset-26-p0091 no Drive](https://drive.google.com/file/d/14XdsxFx3q5NjSqbfzwUD5y5ypdTEOqqW/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-26-p0091.png`
 
 <!-- PDF_PAGE: 92 -->
 
@@ -3766,7 +3766,7 @@ Go hierarchy: a program has a Go module identified by its qualified name; named 
 
 Preface’s orange insect icon identifying important information.
 
-[Original PDF p. 97 — asset-27-p0097](../figures/asset-27-p0097.png)
+[Original PDF p. 97 — asset-27-p0097 no Drive](https://drive.google.com/file/d/17nzxeZMBiUgMrPMZ-GRaXZu2iBavHoWm/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-27-p0097.png`
 
 <!-- PDF_PAGE: 98 -->
 
@@ -3805,7 +3805,7 @@ ok      tdd ...
 
 Before refactor: package main contains money_test.go and Money and Portfolio concepts. The test references them implicitly and imports the standard testing package.
 
-[Original PDF p. 98 — asset-28-p0098](../figures/asset-28-p0098.png)
+[Original PDF p. 98 — asset-28-p0098 no Drive](https://drive.google.com/file/d/1RhdcS1JE6gRmH3imONlRhdjMl-AY9Iuq/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-28-p0098.png`
 
 <!-- PDF_PAGE: 99 -->
 
@@ -4020,7 +4020,7 @@ Figure 5-3. The production code is now in its own package; therefore, the depend
 
 After refactor: package stocks contains Money and Portfolio. money_test.go explicitly imports stocks and the standard testing package.
 
-[Original PDF p. 103 — asset-29-p0103](../figures/asset-29-p0103.png)
+[Original PDF p. 103 — asset-29-p0103 no Drive](https://drive.google.com/file/d/12JNVP6zGeZkY7ScYgTQuXzb4eF6j0fSp/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-29-p0103.png`
 
 <!-- PDF_PAGE: 104 -->
 
@@ -4164,7 +4164,7 @@ CommonJS uses a module.exports statement in each source file (i.e., module) cont
 
 JavaScript test_money.js depends on Money and Portfolio in stocks and on assert from library code; Portfolio uses Money.
 
-[Original PDF p. 107 — asset-30-p0107](../figures/asset-30-p0107.png)
+[Original PDF p. 107 — asset-30-p0107 no Drive](https://drive.google.com/file/d/14ALONEDA2qQ9LNYjUVOOg_ljgteYx1P_/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-30-p0107.png`
 
 <!-- PDF_PAGE: 108 -->
 
@@ -4192,7 +4192,7 @@ Node.js, whose runtime is designed for building server-side apps outside the con
 
 Asynchronous module definition: independent modules can be loaded in parallel instead of waiting for a fixed serial loading order.
 
-[Original PDF p. 108 — asset-31-p0108](../figures/asset-31-p0108.png)
+[Original PDF p. 108 — asset-31-p0108 no Drive](https://drive.google.com/file/d/1Q82cDsYxNOgs_5g5b2jHoIqMbhNvmp4L/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-31-p0108.png`
 
 <!-- PDF_PAGE: 109 -->
 
@@ -4969,7 +4969,7 @@ Python: TestMoney tests Money and Portfolio and extends unittest.TestCase. Portf
 
 Git logo marks a source-control step in the example.
 
-[Original PDF p. 123 — asset-32-p0123](../figures/asset-32-p0123.png)
+[Original PDF p. 123 — asset-32-p0123 no Drive](https://drive.google.com/file/d/1LnmeY7aDbEISLzE1CmaNmuLlKss5R3z4/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-32-p0123.png`
 
 <!-- PDF_PAGE: 124 -->
 
@@ -6716,7 +6716,7 @@ Portfolio aggregates Money, uses Bank in evaluate, and Bank converts Money using
 
 Preface’s green lizard icon identifying a practical tip.
 
-[Original PDF p. 163 — asset-33-p0163](../figures/asset-33-p0163.png)
+[Original PDF p. 163 — asset-33-p0163 no Drive](https://drive.google.com/file/d/1qiSxh7hqowqz3OSVHIQkEs9gLTRMaHDK/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-33-p0163.png`
 
 <!-- PDF_PAGE: 164 -->
 
@@ -7440,7 +7440,7 @@ JavaScript illustration of a stale one-argument test invocation after evaluate s
 
 Preface’s green lizard icon identifying a practical tip.
 
-[Original PDF p. 176 — asset-34-p0176](../figures/asset-34-p0176.png)
+[Original PDF p. 176 — asset-34-p0176 no Drive](https://drive.google.com/file/d/1F_EWBNnCEKP1Aw_Oyvt2hggvKV-Pqnx7/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-34-p0176.png`
 
 <!-- PDF_PAGE: 177 -->
 
@@ -7791,7 +7791,7 @@ After fixing all calls to evaluate in this way, the tests are pristine green. Th
 
 Python illustration: a bound method supplies self, the old positional argument fills bank, and currency is missing.
 
-[Original PDF p. 182 — asset-35-p0182](../figures/asset-35-p0182.png)
+[Original PDF p. 182 — asset-35-p0182 no Drive](https://drive.google.com/file/d/1tUXukCdwNtLUDnQF3E750BrYufsxMWHV/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-35-p0182.png`
 
 <!-- PDF_PAGE: 183 -->
 
@@ -8411,7 +8411,7 @@ Figure 13-1. Continuous integration and continuous deployment are evolutionary p
 
 CI commits and validates source, tests it, and stores artifacts. Continuous deployment validates, deploys and tests artifacts in non-production. Continuous delivery adds a validated production deployment and switching users to the new release.
 
-[Original PDF p. 201 — asset-36-p0201](../figures/asset-36-p0201.png)
+[Original PDF p. 201 — asset-36-p0201 no Drive](https://drive.google.com/file/d/1TMY4pUlqHNDckIFmres9y2IoyxwryDLI/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-36-p0201.png`
 
 <!-- PDF_PAGE: 202 -->
 
@@ -8563,7 +8563,7 @@ Historical GitHub repository screen locating Fork in the repository toolbar.
 
 Preface’s green lizard icon identifying a practical tip.
 
-[Original PDF p. 206 — asset-37-p0206](../figures/asset-37-p0206.png)
+[Original PDF p. 206 — asset-37-p0206 no Drive](https://drive.google.com/file/d/1nibh7JhMG9ybceNT7poaVA5Og5ZGiuq4/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-37-p0206.png`
 
 <!-- PDF_PAGE: 207 -->
 
@@ -8581,7 +8581,7 @@ Figure 13-4 shows the first screen. This is where we enter the repository name. 
 
 git commit records changes in the local Git repository; git push transfers commits to the remote GitHub repository.
 
-[Original PDF p. 207 — asset-38-p0207](../figures/asset-38-p0207.png)
+[Original PDF p. 207 — asset-38-p0207 no Drive](https://drive.google.com/file/d/1pC5p42uwP5jX2bfYcBBeG8j1rV4WhnLa/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-38-p0207.png`
 
 <!-- PDF_PAGE: 208 -->
 
@@ -8599,7 +8599,7 @@ The command-line instructions in this section are already configured for your Gi
 
 Historical GitHub repository creation screen showing name, optional description and private visibility selected.
 
-[Original PDF p. 208 — asset-39-p0208](../figures/asset-39-p0208.png)
+[Original PDF p. 208 — asset-39-p0208 no Drive](https://drive.google.com/file/d/1qB_fRUFXN8_LTYwq7TmRFPl6ETfgL18N/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-39-p0208.png`
 
 <!-- PDF_PAGE: 209 -->
 
@@ -8623,7 +8623,7 @@ Historical GitHub quick-setup screen distinguishes local repository creation fro
 
 Terminal screenshot of adding an origin, naming the main branch, and pushing it, with remote branch-tracking confirmation.
 
-[Original PDF p. 209 — asset-40-p0209](../figures/asset-40-p0209.png) · [Original PDF p. 209 — asset-41-p0209](../figures/asset-41-p0209.png)
+[Original PDF p. 209 — asset-40-p0209 no Drive](https://drive.google.com/file/d/1PQKmy-lNDz-7G6fMKiCk03h0-1eZjg2f/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-40-p0209.png` · [Original PDF p. 209 — asset-41-p0209 no Drive](https://drive.google.com/file/d/1YFwNJgGe_YPWwuESNoA6imC4XZpjn5vy/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-41-p0209.png`
 
 <!-- PDF_PAGE: 210 -->
 
@@ -8707,7 +8707,7 @@ tdd-book-code
 
 Historical GitHub file listing after push, with go, js and py directories.
 
-[Original PDF p. 210 — asset-42-p0210](../figures/asset-42-p0210.png)
+[Original PDF p. 210 — asset-42-p0210 no Drive](https://drive.google.com/file/d/1yX22RnzfRNSvzJTNJf_ISAWqN0P6CXKv/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-42-p0210.png`
 
 <!-- PDF_PAGE: 211 -->
 
@@ -8831,7 +8831,7 @@ The last section lists the steps in  our  build  process.  Each  CI  script  wil
 
 General build-strategy matrix with two compiler versions and three operating systems: Ubuntu, macOS and Windows, six combinations.
 
-[Original PDF p. 213 — asset-43-p0213](../figures/asset-43-p0213.png)
+[Original PDF p. 213 — asset-43-p0213 no Drive](https://drive.google.com/file/d/1fj0KR8DV_hhVpoBZsv8iqmUrF-FFOSrM/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-43-p0213.png`
 
 <!-- PDF_PAGE: 214 -->
 
@@ -9174,7 +9174,7 @@ GitHub Actions lists the separate Go CI, JavaScript CI and Python CI workflows a
 
 Preface’s green lizard icon identifying a practical tip.
 
-[Original PDF p. 218 — asset-44-p0218](../figures/asset-44-p0218.png)
+[Original PDF p. 218 — asset-44-p0218 no Drive](https://drive.google.com/file/d/1nbhZGCEk2sEgLEJKJZk4_PKhS-cbQ0hH/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-44-p0218.png`
 
 <!-- PDF_PAGE: 219 -->
 
@@ -9198,7 +9198,7 @@ Go example matrix: Go 1.16.x and 1.17.x on Ubuntu, macOS and Windows; all six jo
 
 JavaScript example matrix: Node.js 14.x and 16.x on Ubuntu, macOS and Windows; all six jobs complete.
 
-[Original PDF p. 219 — asset-45-p0219](../figures/asset-45-p0219.png) · [Original PDF p. 219 — asset-46-p0219](../figures/asset-46-p0219.png)
+[Original PDF p. 219 — asset-45-p0219 no Drive](https://drive.google.com/file/d/1eXfeHoDoctOXqImTtu2EeawrO__nhKl7/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-45-p0219.png` · [Original PDF p. 219 — asset-46-p0219 no Drive](https://drive.google.com/file/d/1RocRH3OVdxnjMYFsDb7GV-TMCZ2W1IMI/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-46-p0219.png`
 
 <!-- PDF_PAGE: 220 -->
 
@@ -9220,7 +9220,7 @@ What's more, not only have we successfully built and tested all our code once , 
 
 Python example matrix: Python 3.9.x and 3.10.x on Ubuntu, macOS and Windows; all six jobs complete.
 
-[Original PDF p. 220 — asset-47-p0220](../figures/asset-47-p0220.png)
+[Original PDF p. 220 — asset-47-p0220 no Drive](https://drive.google.com/file/d/1vdgTjTBNd2fwCH0oOk9m8b38kNw8MylD/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-47-p0220.png`
 
 <!-- PDF_PAGE: 221 -->
 
@@ -9245,7 +9245,7 @@ Figure 13-13. Details of the Go v1.17 build on the Windows operating system
 
 GitHub Actions detail: selected Go 1.17.x Windows job, with checkout, Go setup and test logging. Consult the original crop for individual log lines.
 
-[Original PDF p. 221 — asset-48-p0221](../figures/asset-48-p0221.png)
+[Original PDF p. 221 — asset-48-p0221 no Drive](https://drive.google.com/file/d/19QJLhvi_Ahqm1cmc2mmF9zcgFld7lLTw/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-48-p0221.png`
 
 <!-- PDF_PAGE: 222 -->
 
@@ -9283,7 +9283,7 @@ There's  something  more  that  we  deserve  and  need:  a  review  of  our  jou
 
 Historical act output shows local Ubuntu jobs and reports unsupported Windows and macOS runners.
 
-[Original PDF p. 223 — asset-49-p0223](../figures/asset-49-p0223.png)
+[Original PDF p. 223 — asset-49-p0223 no Drive](https://drive.google.com/file/d/1wMDZanuKglN23D-rAMOe5oTThNjeaa6p/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-49-p0223.png`
 
 <!-- PDF_PAGE: 224 -->
 
@@ -9409,7 +9409,7 @@ Coupling diagram: TestClass depends on ClassUnderDiscussion. ClassUnderDiscussio
 
 Preface’s green lizard icon identifying a practical tip.
 
-[Original PDF p. 228 — asset-50-p0228](../figures/asset-50-p0228.png)
+[Original PDF p. 228 — asset-50-p0228 no Drive](https://drive.google.com/file/d/1QZtq7AbEiVyZpSWGEtHxvB_l6NMW02Fi/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-50-p0228.png`
 
 <!-- PDF_PAGE: 229 -->
 
@@ -10267,7 +10267,7 @@ Figure A-2 shows a Repl.it window with the JavaScript code we wrote in Chapter 1
 
 Go example in Repl.it: run the multiplication test and see the passing TestMultiplication result.
 
-[Original PDF p. 251 — asset-51-p0251](../figures/asset-51-p0251.png)
+[Original PDF p. 251 — asset-51-p0251 no Drive](https://drive.google.com/file/d/1R-64hYCDu0yn--eGEeY8BHRHT-Lv2-IL/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-51-p0251.png`
 
 <!-- PDF_PAGE: 252 -->
 
@@ -10295,7 +10295,7 @@ JavaScript example in Repl.it: the strict-equality assertion fails when the actu
 
 Python example in Repl.it: the multiplication unit test runs and passes.
 
-[Original PDF p. 252 — asset-52-p0252](../figures/asset-52-p0252.png) · [Original PDF p. 252 — asset-53-p0252](../figures/asset-53-p0252.png)
+[Original PDF p. 252 — asset-52-p0252 no Drive](https://drive.google.com/file/d/1UkuRvTEGvukCckWs4Xd-rURrq-Zr_MRf/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-52-p0252.png` · [Original PDF p. 252 — asset-53-p0252 no Drive](https://drive.google.com/file/d/1BN4nIK3gw3c1qVSGdSLD5w12-f7nnfky/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-53-p0252.png`
 
 <!-- PDF_PAGE: 253 -->
 
@@ -10323,7 +10323,7 @@ Figure A-5 shows CoderPad with the JavaScript code from Chapter 1. Again, the co
 
 JavaScript example in LeetCode: the strict-equality test shows a runtime assertion error.
 
-[Original PDF p. 253 — asset-54-p0253](../figures/asset-54-p0253.png)
+[Original PDF p. 253 — asset-54-p0253 no Drive](https://drive.google.com/file/d/19iqUHRyszsoEIV8L_44V9K1LNxuwJcV2/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-54-p0253.png`
 
 <!-- PDF_PAGE: 254 -->
 
@@ -10353,7 +10353,7 @@ JavaScript example in CoderPad: a strict-equality assertion fails when actual an
 
 Python example in CoderPad: a multiplication unit test runs and passes.
 
-[Original PDF p. 254 — asset-55-p0254](../figures/asset-55-p0254.png) · [Original PDF p. 254 — asset-56-p0254](../figures/asset-56-p0254.png)
+[Original PDF p. 254 — asset-55-p0254 no Drive](https://drive.google.com/file/d/1XT_637jR-PDz1miPd_L6DcX9yYoPmydz/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-55-p0254.png` · [Original PDF p. 254 — asset-56-p0254 no Drive](https://drive.google.com/file/d/137fjSAdx0j8OF3t8OJldQczfFlEubWA8/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-56-p0254.png`
 
 <!-- PDF_PAGE: 255 -->
 
@@ -10375,7 +10375,7 @@ Joël Franusic maintains a list of online REPLs. I haven't tried all of them-the
 
 Go Playground runs the USD multiplication, EUR multiplication, and KRW division tests from Chapter 2 and reports all tests passed.
 
-[Original PDF p. 255 — asset-57-p0255](../figures/asset-57-p0255.png)
+[Original PDF p. 255 — asset-57-p0255 no Drive](https://drive.google.com/file/d/1u3YoqW1_TLliIJ3SdgO3qfaNS7bFgJWX/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-57-p0255.png`
 
 <!-- PDF_PAGE: 256 -->
 
@@ -11343,4 +11343,4 @@ Learn more at oreilly.com/online-learning
 
 O’Reilly publisher advertising on the final page. No book content.
 
-[Original PDF p. 280 — asset-58-p0280](../figures/asset-58-p0280.png)
+[Original PDF p. 280 — asset-58-p0280 no Drive](https://drive.google.com/file/d/1W0scalF93wK1ZaD5byc-BCFnG5fmzaFO/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-58-p0280.png`

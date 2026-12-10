@@ -16,7 +16,7 @@ Al Applications Shreya Shankar &amp; Hamel Husain
 
 O’Reilly cover. Title: Evals for AI Engineers. Subtitle: Systematically Measuring and Improving AI Applications. Shreya Shankar and Hamel Husain.
 
-[Original PDF p. 1 — figure-p0001-01](../figures/figure-p0001-01.png)
+[Original PDF p. 1 — figure-p0001-01 no Drive](https://drive.google.com/file/d/1-pXE6uZpERaCf1pUTbpAF3XaCz6oMBT-/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0001-01.png`
 
 <!-- PDF_PAGE: 2 -->
 
@@ -66,7 +66,7 @@ O'REILLY®
 
 O’Reilly publisher’s mark.
 
-[Original PDF p. 4 — figure-p0004-01](../figures/figure-p0004-01.png)
+[Original PDF p. 4 — figure-p0004-01 no Drive](https://drive.google.com/file/d/1t4kLgNVVTSDfvjBAQfCPK_h88lutfR3g/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0004-01.png`
 
 <!-- PDF_PAGE: 5 -->
 
@@ -140,7 +140,7 @@ This book is written for engineers and technical product managers building softw
 
 The preface QR code accompanies the references for the book; the original square is preserved as a crop.
 
-[Original PDF p. 9 — figure-p0009-01](../figures/figure-p0009-01.png)
+[Original PDF p. 9 — figure-p0009-01 no Drive](https://drive.google.com/file/d/113Ryb265v3rebJhSBsChBsuB3zbSdOZ_/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0009-01.png`
 
 <!-- PDF_PAGE: 10 -->
 

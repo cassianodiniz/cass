@@ -20,7 +20,7 @@ HADOOP REGION
 
 Illustrated storage map contrasts log-structured storage, B-trees and analytic storage.
 
-[Original PDF p. 102 — asset-p0102-01](../figures/asset-p0102-01.png)
+[Original PDF p. 102 — asset-p0102-01 no Drive](https://drive.google.com/file/d/1CgDEezO-xf6q7wM_XCybdzpjovIDxCb4/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0102-01.png`
 
 <!-- PDF_PAGE: 103 -->
 
@@ -184,7 +184,7 @@ This may sound simplistic, but it is a viable approach. In fact, this is essenti
 
 In-memory hash map points into byte offsets of a log-structured file on disk.
 
-[Original PDF p. 107 — asset-p0107-01](../figures/asset-p0107-01.png)
+[Original PDF p. 107 — asset-p0107-01 no Drive](https://drive.google.com/file/d/1PrT1734sVkf-hlSKdQGY8GkJVBJfFrFu/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0107-01.png`
 
 <!-- PDF_PAGE: 108 -->
 
@@ -208,7 +208,7 @@ Compaction keeps the latest value per key in a segment, retaining yawn at 511, m
 
 Merging two compacted log segments selects the most recent mew and purr values while retaining yawn and scratch.
 
-[Original PDF p. 108 — asset-p0108-01](../figures/asset-p0108-01.png) · [Original PDF p. 108 — asset-p0108-02](../figures/asset-p0108-02.png)
+[Original PDF p. 108 — asset-p0108-01 no Drive](https://drive.google.com/file/d/1JYPrzWd2i7lM_178AOJBvigQd9ko8wi2/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0108-01.png` · [Original PDF p. 108 — asset-p0108-02 no Drive](https://drive.google.com/file/d/1OEUuB5JXix517EoZZmq14mTrJMcp9AWQ/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0108-02.png`
 
 <!-- PDF_PAGE: 109 -->
 
@@ -259,7 +259,7 @@ What if the same key appears in several input segments? Remember that each segme
 
 Sorted segments can be merged in key order, with the newest value retained where a key appears in more than one segment.
 
-[Original PDF p. 112 — asset-p0112-01](../figures/asset-p0112-01.png)
+[Original PDF p. 112 — asset-p0112-01 no Drive](https://drive.google.com/file/d/1COT-00PodueIwKEf7I0UFZTdwG2-D0XK/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0112-01.png`
 
 <!-- PDF_PAGE: 113 -->
 
@@ -282,7 +282,7 @@ Fine so far-but how do you get your data to be sorted by key in the first place?
 
 Sparse in-memory index identifies a nearby offset in an SSTable compressed block for a forward lookup.
 
-[Original PDF p. 113 — asset-p0113-01](../figures/asset-p0113-01.png)
+[Original PDF p. 113 — asset-p0113-01 no Drive](https://drive.google.com/file/d/15bOsZwD1lcOerc0MFRLMb4L6Y4oOQJ1g/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0113-01.png`
 
 <!-- PDF_PAGE: 114 -->
 
@@ -426,7 +426,7 @@ hundred.
 
 B-tree search follows key ranges through internal pages to a leaf containing user_id 251.
 
-[Original PDF p. 117 — asset-p0117-01](../figures/asset-p0117-01.png)
+[Original PDF p. 117 — asset-p0117-01 no Drive](https://drive.google.com/file/d/1MeRLRfcOGH1FoD60rHQYZ_2NXEvvzFeH/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0117-01.png`
 
 <!-- PDF_PAGE: 118 -->
 
@@ -448,7 +448,7 @@ The basic underlying write operation of a B-tree is to overwrite a page on disk 
 
 A full B-tree leaf splits after insertion, and separator key 337 is added to the parent page.
 
-[Original PDF p. 118 — asset-p0118-01](../figures/asset-p0118-01.png)
+[Original PDF p. 118 — asset-p0118-01 no Drive](https://drive.google.com/file/d/1Jy5-RHRy-wD1hfAo9FTh4rdqj_34Yt9U/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0118-01.png`
 
 <!-- PDF_PAGE: 119 -->
 
@@ -913,7 +913,7 @@ each other.
 | What data represents | Latest state of data (current point in time) | History of events that happened over time |
 | Dataset size | Gigabytes to terabytes | Terabytes to petabytes |
 
-[Original PDF p. 131 — check-p131](../figures/check-p131.png)
+[Original PDF p. 131 — check-p131 no Drive](https://drive.google.com/file/d/1csxooizIcDJEwA0bEcxreA661UjCTtwk/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/check-p131.png`
 
 <!-- PDF_PAGE: 132 -->
 
@@ -948,7 +948,7 @@ companies don’t have so many different OLTP systems, and most small
 
 ETL loads a data warehouse from separate sales, inventory and geographic OLTP systems for analysts to query.
 
-[Original PDF p. 132 — asset-p0132-01](../figures/asset-p0132-01.png)
+[Original PDF p. 132 — asset-p0132-01 no Drive](https://drive.google.com/file/d/1riDhb41lPZK6uwOI9wQt2xq9h9cz9TyA/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0132-01.png`
 
 <!-- PDF_PAGE: 133 -->
 
@@ -1085,7 +1085,7 @@ who, what, where, when, how, and why of the event.
 
 Star schema diagram links a fact_sales row to product, store, date, customer and promotion dimension tables.
 
-[Original PDF p. 135 — asset-p0135-01](../figures/asset-p0135-01.png)
+[Original PDF p. 135 — asset-p0135-01 no Drive](https://drive.google.com/file/d/1GtyE40v289kflCFKgCo8NBcAbsIJ3_FN/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0135-01.png`
 
 <!-- PDF_PAGE: 136 -->
 
@@ -1197,7 +1197,7 @@ the rows in the same order. Thus, if you need to reassemble an entire row,
 
 The fact_sales values are rearranged from rows into aligned files, one value sequence per column.
 
-[Original PDF p. 138 — asset-p0138-01](../figures/asset-p0138-01.png)
+[Original PDF p. 138 — asset-p0138-01 no Drive](https://drive.google.com/file/d/1TOMEO6k9ixdKnYO0VTi5xPaHr-Dqk9CT/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0138-01.png`
 
 <!-- PDF_PAGE: 139 -->
 
@@ -1245,7 +1245,7 @@ transactions, but only 100,000 distinct products). We can now take a
 
 Bitmap index represents each product key as a bit vector and shows how run-length encoding compresses each vector.
 
-[Original PDF p. 139 — asset-p0139-01](../figures/asset-p0139-01.png)
+[Original PDF p. 139 — asset-p0139-01 no Drive](https://drive.google.com/file/d/1fiSm4w5z6StBLxwZayvVqWzQSSKyUnmd/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0139-01.png`
 
 <!-- PDF_PAGE: 140 -->
 
@@ -1421,7 +1421,7 @@ querying the raw data. For example, there is no way of calculating which
 
 Materialized cube computes SUM(net_price) for combinations of date_key and product_sk and stores partial and grand aggregates.
 
-[Original PDF p. 145 — asset-p0145-01](../figures/asset-p0145-01.png)
+[Original PDF p. 145 — asset-p0145-01 no Drive](https://drive.google.com/file/d/1aU-o7k9ExIIdYFiIPStZFHpVFa3sVv5h/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0145-01.png`
 
 <!-- PDF_PAGE: 146 -->
 

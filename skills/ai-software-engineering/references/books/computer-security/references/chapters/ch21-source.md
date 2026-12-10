@@ -34,7 +34,7 @@ Public-Key Cryptography and Message Authentication
 
                                   Page 1097 of 1641
 
-[Original PDF p. 1097 — check-p1097](../figures/check-p1097.png)
+[Original PDF p. 1097 — check-p1097 no Drive](https://drive.google.com/file/d/1a1ckQlswWJU7PX7oIZMj610IXpaL10xH/view?usp=drivesdk) `Imagens/computer-security/check-p1097.png`
 
 <!-- PDF_PAGE: 1098 -->
 
@@ -120,7 +120,7 @@ $$C_i=b_{i1}\oplus b_{i2}\oplus\cdots\oplus b_{im}.$$
 
 The example illustrates how to combine the \(i\)th position across \(m\) input blocks. The following page explains why such a simple operation is unsuitable as a security hash.
 
-[Original PDF p. 1100 — check-p1100](../figures/check-p1100.png)
+[Original PDF p. 1100 — check-p1100 no Drive](https://drive.google.com/file/d/1InTX1aWGU4uYtD_HQ_Tu9IR8T8s2QxdQ/view?usp=drivesdk) `Imagens/computer-security/check-p1100.png`
 
 <!-- PDF_PAGE: 1101 -->
 
@@ -152,7 +152,7 @@ Although a simple XOR or rotated XOR (RXOR) is insufficient if only the hash cod
 
 The bit-wise XOR example combines message blocks to produce a simple illustrative hash code.
 
-[Original PDF p. 1101 — asset-p1101-01](../figures/asset-p1101-01.png) · [Original PDF p. 1101 — check-p1101](../figures/check-p1101.png)
+[Original PDF p. 1101 — asset-p1101-01 no Drive](https://drive.google.com/file/d/1HFuFiLYeaQthFfU4RgYif4TjjC4dlLG-/view?usp=drivesdk) `Imagens/computer-security/asset-p1101-01.png` · [Original PDF p. 1101 — check-p1101 no Drive](https://drive.google.com/file/d/1UMMRKN4kayySAR1x0DDG3wlP9qGkrpb1/view?usp=drivesdk) `Imagens/computer-security/check-p1101.png`
 
 <!-- PDF_PAGE: 1102 -->
 
@@ -175,7 +175,7 @@ permuted.
 
                                 Page 1102 of 1641
 
-[Original PDF p. 1102 — check-p1102](../figures/check-p1102.png)
+[Original PDF p. 1102 — check-p1102 no Drive](https://drive.google.com/file/d/1Swa5spaRZqpl-P_eyj_zc8yq1W1Y4MoU/view?usp=drivesdk) `Imagens/computer-security/check-p1102.png`
 
 <!-- PDF_PAGE: 1103 -->
 
@@ -240,7 +240,7 @@ Security           80          112        128           192         256         
            quite similar. The algorithm takes as input a message with a maximum length of
                                            Page 1104 of 1641
 
-[Original PDF p. 1104 — check-p1104](../figures/check-p1104.png)
+[Original PDF p. 1104 — check-p1104 no Drive](https://drive.google.com/file/d/1lKUYEQ3Jj7NsfU7IXDiOULxz02DFAHgf/view?usp=drivesdk) `Imagens/computer-security/check-p1104.png`
 
 <!-- PDF_PAGE: 1105 -->
 
@@ -310,7 +310,7 @@ Boolean functions based on AND, OR, NOT, and XOR.
 
 The image prints the eight initial SHA-512 hash words in hexadecimal.
 
-[Original PDF p. 1105 — asset-p1105-01](../figures/asset-p1105-01.png) · [Original PDF p. 1105 — check-p1105](../figures/check-p1105.png)
+[Original PDF p. 1105 — asset-p1105-01 no Drive](https://drive.google.com/file/d/1TDkqCncsLkg889z8gJcpUaKbRW8U5818/view?usp=drivesdk) `Imagens/computer-security/asset-p1105-01.png` · [Original PDF p. 1105 — check-p1105 no Drive](https://drive.google.com/file/d/1RJLsJ5QyWftzUZ6rKg2HvtRgYV9Ngq82/view?usp=drivesdk) `Imagens/computer-security/check-p1105.png`
 
 <!-- PDF_PAGE: 1106 -->
 
@@ -333,7 +333,7 @@ X
 
 SHA-512 pads and divides the input into 1,024-bit blocks before chaining the compression results.
 
-[Original PDF p. 1106 — asset-p1106-01](../figures/asset-p1106-01.png) · [Original PDF p. 1106 — check-p1106](../figures/check-p1106.png)
+[Original PDF p. 1106 — asset-p1106-01 no Drive](https://drive.google.com/file/d/139UlG8Za47fGE8fEXcJZoNN28lLGQZRF/view?usp=drivesdk) `Imagens/computer-security/asset-p1106-01.png` · [Original PDF p. 1106 — check-p1106 no Drive](https://drive.google.com/file/d/1xMrRkyaW9qwDM_FBo0aWKzM9u0m9eR-w/view?usp=drivesdk) `Imagens/computer-security/check-p1106.png`
 
 <!-- PDF_PAGE: 1107 -->
 
@@ -349,7 +349,7 @@ produces results that are well mixed; that is, it is unlikely that two messages
 
 The SHA-512 compression diagram shows the message schedule and 80 rounds.
 
-[Original PDF p. 1107 — asset-p1107-01](../figures/asset-p1107-01.png) · [Original PDF p. 1107 — check-p1107](../figures/check-p1107.png)
+[Original PDF p. 1107 — asset-p1107-01 no Drive](https://drive.google.com/file/d/1ZorL4IBEvSlkxlROAMYCqAL8H8i-n6cb/view?usp=drivesdk) `Imagens/computer-security/asset-p1107-01.png` · [Original PDF p. 1107 — check-p1107 no Drive](https://drive.google.com/file/d/1ALdDnP4hlcTMsnRbHFlSRVVTRtGw_4WR/view?usp=drivesdk) `Imagens/computer-security/check-p1107.png`
 
 <!-- PDF_PAGE: 1108 -->
 
@@ -445,7 +445,7 @@ The HMAC notation panel defines the embedded hash, key, blocks, pads, and length
 
 A second source rendering repeats the HMAC notation panel.
 
-[Original PDF p. 1112 — asset-p1112-01](../figures/asset-p1112-01.png) · [Original PDF p. 1112 — asset-p1112-02](../figures/asset-p1112-02.png) · [Original PDF p. 1112 — check-p1112](../figures/check-p1112.png)
+[Original PDF p. 1112 — asset-p1112-01 no Drive](https://drive.google.com/file/d/1ggSzr5CntXCsW8yLCyTXJ8obXqFbLJBk/view?usp=drivesdk) `Imagens/computer-security/asset-p1112-01.png` · [Original PDF p. 1112 — asset-p1112-02 no Drive](https://drive.google.com/file/d/1WE3qaYoIBvHLOAbeKU36f5BOdalNac6q/view?usp=drivesdk) `Imagens/computer-security/asset-p1112-02.png` · [Original PDF p. 1112 — check-p1112 no Drive](https://drive.google.com/file/d/1zWHPVTVKVjXBK4D4UmhAfwiBvK50IKZh/view?usp=drivesdk) `Imagens/computer-security/check-p1112.png`
 
 <!-- PDF_PAGE: 1113 -->
 
@@ -471,7 +471,7 @@ The HMAC diagram uses inner and outer keyed hash operations and the two pads.
 
 The displayed HMAC equation combines the padded key, two pad constants, and message.
 
-[Original PDF p. 1113 — asset-p1113-01](../figures/asset-p1113-01.png) · [Original PDF p. 1113 — asset-p1113-02](../figures/asset-p1113-02.png) · [Original PDF p. 1113 — check-p1113](../figures/check-p1113.png)
+[Original PDF p. 1113 — asset-p1113-01 no Drive](https://drive.google.com/file/d/1n-yq8cDv0Z8671E7OUGq1-Z8TElIGy-k/view?usp=drivesdk) `Imagens/computer-security/asset-p1113-01.png` · [Original PDF p. 1113 — asset-p1113-02 no Drive](https://drive.google.com/file/d/1o1i2l8Ck2faRNCGLD9k4a-pKnZIYPBKI/view?usp=drivesdk) `Imagens/computer-security/asset-p1113-02.png` · [Original PDF p. 1113 — check-p1113 no Drive](https://drive.google.com/file/d/16AyYnu5pKQIQoRzj9GqZmLSdKFuWtZHv/view?usp=drivesdk) `Imagens/computer-security/check-p1113.png`
 
 <!-- PDF_PAGE: 1114 -->
 
@@ -537,7 +537,7 @@ requires 264 observed blocks (272 bits) generated using the same key. On a 1-
 
                                  Page 1115 of 1641
 
-[Original PDF p. 1115 — check-p1115](../figures/check-p1115.png)
+[Original PDF p. 1115 — check-p1115 no Drive](https://drive.google.com/file/d/1GjGMAq9OcKtZSEuNfROlZHdsDAOfHR7Z/view?usp=drivesdk) `Imagens/computer-security/check-p1115.png`
 
 <!-- PDF_PAGE: 1116 -->
 
@@ -553,7 +553,7 @@ function for HMAC, although use of MD5 is now uncommon.
 
                                Page 1116 of 1641
 
-[Original PDF p. 1116 — check-p1116](../figures/check-p1116.png)
+[Original PDF p. 1116 — check-p1116 no Drive](https://drive.google.com/file/d/1XXNpFM1Atji468L80CeNGQ2ujLuv-EP-/view?usp=drivesdk) `Imagens/computer-security/check-p1116.png`
 
 <!-- PDF_PAGE: 1117 -->
 
@@ -581,7 +581,7 @@ The diagram uses the following terms. n refers to block length in bits. UpperCas
 
 OCB authenticated encryption offsets message blocks and supplies a final tag.
 
-[Original PDF p. 1118 — asset-p1118-01](../figures/asset-p1118-01.png) · [Original PDF p. 1118 — check-p1118](../figures/check-p1118.png)
+[Original PDF p. 1118 — asset-p1118-01 no Drive](https://drive.google.com/file/d/1u0K-65xlI6gixTdfk6STZ2x_p4-tZizE/view?usp=drivesdk) `Imagens/computer-security/asset-p1118-01.png` · [Original PDF p. 1118 — check-p1118 no Drive](https://drive.google.com/file/d/1F4w4XwyuJeUf6so9hacKn3TGSsusUtYk/view?usp=drivesdk) `Imagens/computer-security/check-p1118.png`
 
 <!-- PDF_PAGE: 1119 -->
 
@@ -639,7 +639,7 @@ in a manner outside the scope of the specification.
 
                                   Page 1120 of 1641
 
-[Original PDF p. 1120 — check-p1120](../figures/check-p1120.png)
+[Original PDF p. 1120 — check-p1120 no Drive](https://drive.google.com/file/d/1VyDyZuHl54rhRXOWv6rUOK91nH8DUuzi/view?usp=drivesdk) `Imagens/computer-security/check-p1120.png`
 
 <!-- PDF_PAGE: 1121 -->
 
@@ -684,7 +684,7 @@ easy to see that decryption is the inverse of encryption. We have
 
                                   Page 1121 of 1641
 
-[Original PDF p. 1121 — check-p1121](../figures/check-p1121.png)
+[Original PDF p. 1121 — check-p1121 no Drive](https://drive.google.com/file/d/1RxaItgcEpw0lERfimoYwwrxFhiQO9zvr/view?usp=drivesdk) `Imagens/computer-security/check-p1121.png`
 
 <!-- PDF_PAGE: 1122 -->
 
@@ -706,7 +706,7 @@ algorithm OCB-Decrypt K (N, M) Partition M into M[1] . . . M[m] L←L(0)←EK(0�
 
 The figure displays the textbook OCB encryption and decryption algorithms.
 
-[Original PDF p. 1122 — asset-p1122-01](../figures/asset-p1122-01.png) · [Original PDF p. 1122 — check-p1122](../figures/check-p1122.png)
+[Original PDF p. 1122 — asset-p1122-01 no Drive](https://drive.google.com/file/d/1aEHzswKj9hc6ThIzMbe_8a2JxGTLkZu8/view?usp=drivesdk) `Imagens/computer-security/asset-p1122-01.png` · [Original PDF p. 1122 — check-p1122 no Drive](https://drive.google.com/file/d/1cuT0NPoAowrpemwxmsxGlJ4mowPSCJlv/view?usp=drivesdk) `Imagens/computer-security/check-p1122.png`
 
 <!-- PDF_PAGE: 1123 -->
 
@@ -766,7 +766,7 @@ This is equivalent to saying
 
                                  Page 1124 of 1641
 
-[Original PDF p. 1124 — check-p1124](../figures/check-p1124.png)
+[Original PDF p. 1124 — check-p1124 no Drive](https://drive.google.com/file/d/1yoDoh4w-Y9szZdKRns2jEE5n1o3GfaOG/view?usp=drivesdk) `Imagens/computer-security/check-p1124.png`
 
 <!-- PDF_PAGE: 1125 -->
 
@@ -816,7 +816,7 @@ An example, from [SING99], is shown in Figure 21.8. For this example, the keys w
 
 The RSA overview distinguishes key generation, public and private components, encryption, and decryption.
 
-[Original PDF p. 1125 — asset-p1125-01](../figures/asset-p1125-01.png) · [Original PDF p. 1125 — check-p1125](../figures/check-p1125.png)
+[Original PDF p. 1125 — asset-p1125-01 no Drive](https://drive.google.com/file/d/1AX-60r7clHYCqceuPFUCc0zO68tUqye6/view?usp=drivesdk) `Imagens/computer-security/asset-p1125-01.png` · [Original PDF p. 1125 — check-p1125 no Drive](https://drive.google.com/file/d/1nfy50injaSFG-saF7zda_hmQ-IZOHYB8/view?usp=drivesdk) `Imagens/computer-security/check-p1125.png`
 
 <!-- PDF_PAGE: 1126 -->
 
@@ -865,7 +865,7 @@ For decryption, we calculate 𝑀 = 1123 mod 187:
 
 The small RSA example maps plaintext 88 to ciphertext 11 and back to plaintext 88.
 
-[Original PDF p. 1126 — asset-p1126-01](../figures/asset-p1126-01.png) · [Original PDF p. 1126 — check-p1126](../figures/check-p1126.png)
+[Original PDF p. 1126 — asset-p1126-01 no Drive](https://drive.google.com/file/d/153BeM8RAu1bGKL2dzO4hOll_1Zy0Zvj-/view?usp=drivesdk) `Imagens/computer-security/asset-p1126-01.png` · [Original PDF p. 1126 — check-p1126 no Drive](https://drive.google.com/file/d/1ktHSVckEUuCuxdQrqGWxhxY4Ue9CfeyO/view?usp=drivesdk) `Imagens/computer-security/check-p1126.png`
 
 <!-- PDF_PAGE: 1127 -->
 
@@ -912,7 +912,7 @@ Table 21.2 Progress in Factorization
 
                                 Page 1127 of 1641
 
-[Original PDF p. 1127 — check-p1127](../figures/check-p1127.png)
+[Original PDF p. 1127 — check-p1127 no Drive](https://drive.google.com/file/d/1arkoV8mK3eq3W9AjGj4ephjttJRpEyGT/view?usp=drivesdk) `Imagens/computer-security/check-p1127.png`
 
 <!-- PDF_PAGE: 1128 -->
 
@@ -993,7 +993,7 @@ RSA Data Security reports a 2 to 10% performance penalty for blinding.
 
                                  Page 1131 of 1641
 
-[Original PDF p. 1131 — check-p1131](../figures/check-p1131.png)
+[Original PDF p. 1131 — check-p1131 no Drive](https://drive.google.com/file/d/1tgH4CsuHWS2rtgWY43Up8gKnuRo_nWIa/view?usp=drivesdk) `Imagens/computer-security/check-p1131.png`
 
 <!-- PDF_PAGE: 1132 -->
 
@@ -1042,7 +1042,7 @@ We denote this value as
 
                                        Page 1132 of 1641
 
-[Original PDF p. 1132 — check-p1132](../figures/check-p1132.png)
+[Original PDF p. 1132 — check-p1132 no Drive](https://drive.google.com/file/d/17yn5nl6SCfe2-piw0TScKxfDO4FwpnQv/view?usp=drivesdk) `Imagens/computer-security/check-p1132.png`
 
 <!-- PDF_PAGE: 1133 -->
 
@@ -1072,7 +1072,7 @@ two calculations produce identical results:
 
                                        Page 1133 of 1641
 
-[Original PDF p. 1133 — check-p1133](../figures/check-p1133.png)
+[Original PDF p. 1133 — check-p1133 no Drive](https://drive.google.com/file/d/1XLxERmrINtO5UGB6Km8skVEpAuBVhbQq/view?usp=drivesdk) `Imagens/computer-security/check-p1133.png`
 
 <!-- PDF_PAGE: 1134 -->
 
@@ -1098,7 +1098,7 @@ For example, to determine the private key of user B, an adversary must compute
 
 The Diffie-Hellman figure separates shared public parameters, each party’s private/public key pair, and shared-secret computation.
 
-[Original PDF p. 1134 — asset-p1134-01](../figures/asset-p1134-01.png) · [Original PDF p. 1134 — check-p1134](../figures/check-p1134.png)
+[Original PDF p. 1134 — asset-p1134-01 no Drive](https://drive.google.com/file/d/1aqDpKwarDt1GPh_Kg4w2Xw6UVnKNqpK-/view?usp=drivesdk) `Imagens/computer-security/asset-p1134-01.png` · [Original PDF p. 1134 — check-p1134 no Drive](https://drive.google.com/file/d/1WJL0fiuigTr1L_UBDJv9ySiU_ahnMXcl/view?usp=drivesdk) `Imagens/computer-security/check-p1134.png`
 
 <!-- PDF_PAGE: 1135 -->
 
@@ -1145,7 +1145,7 @@ Figure 21.10 shows a simple key exchange protocol that makes use of the
 Diffie-Hellman calculation. Suppose user A wishes to set up a connection with
                                       Page 1135 of 1641
 
-[Original PDF p. 1135 — check-p1135](../figures/check-p1135.png)
+[Original PDF p. 1135 — check-p1135 no Drive](https://drive.google.com/file/d/1ZIDio8j3Ij9OSUG-c5CHADiKru3N2LB5/view?usp=drivesdk) `Imagens/computer-security/check-p1135.png`
 
 <!-- PDF_PAGE: 1136 -->
 
@@ -1170,7 +1170,7 @@ Diffie-Hellman Key Exchange
 
 The Alice and Bob diagram illustrates a textbook Diffie-Hellman exchange and independent shared-secret derivation.
 
-[Original PDF p. 1136 — asset-p1136-01](../figures/asset-p1136-01.png) · [Original PDF p. 1136 — check-p1136](../figures/check-p1136.png)
+[Original PDF p. 1136 — asset-p1136-01 no Drive](https://drive.google.com/file/d/1jzWo2G-GpDiE75UjKddUWrmSWMBejrho/view?usp=drivesdk) `Imagens/computer-security/asset-p1136-01.png` · [Original PDF p. 1136 — check-p1136 no Drive](https://drive.google.com/file/d/1Zz6k6NcUg3yVZ9fyq_sb77wv1RJQLwE2/view?usp=drivesdk) `Imagens/computer-security/check-p1136.png`
 
 <!-- PDF_PAGE: 1137 -->
 
@@ -1212,7 +1212,7 @@ digital signatures and public-key certificates; as mentioned in Chapter 2.
 
                                 Page 1138 of 1641
 
-[Original PDF p. 1138 — check-p1138](../figures/check-p1138.png)
+[Original PDF p. 1138 — check-p1138 no Drive](https://drive.google.com/file/d/1Rgpj4buZXWjm7bu1w9V0AK1xbTl8rved/view?usp=drivesdk) `Imagens/computer-security/check-p1138.png`
 
 <!-- PDF_PAGE: 1139 -->
 
@@ -1254,7 +1254,7 @@ it is only recently that products have begun to appear, and that there has been
 
                                 Page 1139 of 1641
 
-[Original PDF p. 1139 — check-p1139](../figures/check-p1139.png)
+[Original PDF p. 1139 — check-p1139 no Drive](https://drive.google.com/file/d/16hLFdQZu7Z8fkcmbQzmajH8ZkVv979WE/view?usp=drivesdk) `Imagens/computer-security/check-p1139.png`
 
 <!-- PDF_PAGE: 1140 -->
 
@@ -1288,7 +1288,7 @@ include these new algorithms as they become accepted and standardized.
 
                                 Page 1140 of 1641
 
-[Original PDF p. 1140 — check-p1140](../figures/check-p1140.png)
+[Original PDF p. 1140 — check-p1140 no Drive](https://drive.google.com/file/d/14K3fSfniJm9AJDSA4_cembCWVGQWVStW/view?usp=drivesdk) `Imagens/computer-security/check-p1140.png`
 
 <!-- PDF_PAGE: 1141 -->
 
@@ -1323,7 +1323,7 @@ Key Terms
 
                          Page 1141 of 1641
 
-[Original PDF p. 1141 — check-p1141](../figures/check-p1141.png)
+[Original PDF p. 1141 — check-p1141 no Drive](https://drive.google.com/file/d/1vcgQkCfWRLFHHOU0XBjTGrFjijJRuzC3/view?usp=drivesdk) `Imagens/computer-security/check-p1141.png`
 
 <!-- PDF_PAGE: 1142 -->
 
@@ -1394,7 +1394,7 @@ The exercise image shows a hash-like sum reduced modulo n.
 
 The exercise image shows the sum of squared components reduced modulo n.
 
-[Original PDF p. 1143 — asset-p1143-01](../figures/asset-p1143-01.png) · [Original PDF p. 1143 — asset-p1143-02](../figures/asset-p1143-02.png) · [Original PDF p. 1143 — check-p1143](../figures/check-p1143.png)
+[Original PDF p. 1143 — asset-p1143-01 no Drive](https://drive.google.com/file/d/1bvNCwesVZDfeY5NjwfSDH0IMxmTUV_EX/view?usp=drivesdk) `Imagens/computer-security/asset-p1143-01.png` · [Original PDF p. 1143 — asset-p1143-02 no Drive](https://drive.google.com/file/d/11EasNENxPRG7eKJOP5Z82uWMAVAMwYST/view?usp=drivesdk) `Imagens/computer-security/asset-p1143-02.png` · [Original PDF p. 1143 — check-p1143 no Drive](https://drive.google.com/file/d/1BvlCLARkz4cQ_7d7CgvAwWsDl9kIB7z9/view?usp=drivesdk) `Imagens/computer-security/check-p1143.png`
 
 <!-- PDF_PAGE: 1144 -->
 
@@ -1445,7 +1445,7 @@ sent to a user whose public key is          What is the plaintext M?
 
 The HMAC diagram separates the state precomputed for a key from the operations computed for each message.
 
-[Original PDF p. 1145 — asset-p1145-01](../figures/asset-p1145-01.png) · [Original PDF p. 1145 — check-p1145](../figures/check-p1145.png)
+[Original PDF p. 1145 — asset-p1145-01 no Drive](https://drive.google.com/file/d/16atC694MxtNnGFcfHV-mvcHaknn9P5Sa/view?usp=drivesdk) `Imagens/computer-security/asset-p1145-01.png` · [Original PDF p. 1145 — check-p1145 no Drive](https://drive.google.com/file/d/1R0IYWMQ7SXYGq7a59ZyG2BNK_87kWw-P/view?usp=drivesdk) `Imagens/computer-security/check-p1145.png`
 
 <!-- PDF_PAGE: 1146 -->
 
@@ -1505,4 +1505,4 @@ This is an expression from the exercise with its stated assumptions and example 
 
 The RSA exercise inset displays the textbook expression for D in the specified example.
 
-[Original PDF p. 1146 — asset-p1146-01](../figures/asset-p1146-01.png) · [Original PDF p. 1146 — check-p1146](../figures/check-p1146.png)
+[Original PDF p. 1146 — asset-p1146-01 no Drive](https://drive.google.com/file/d/1sFk-Cf9mlAOMBPZGAuujwyB0JQX79ZpP/view?usp=drivesdk) `Imagens/computer-security/asset-p1146-01.png` · [Original PDF p. 1146 — check-p1146 no Drive](https://drive.google.com/file/d/1QC_1Y3xg56hZwEofjtddb7ToQmKEO2m3/view?usp=drivesdk) `Imagens/computer-security/check-p1146.png`

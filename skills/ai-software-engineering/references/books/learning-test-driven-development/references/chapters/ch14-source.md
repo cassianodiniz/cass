@@ -118,7 +118,7 @@ Coupling diagram: TestClass depends on ClassUnderDiscussion. ClassUnderDiscussio
 
 Preface’s green lizard icon identifying a practical tip.
 
-[Original PDF p. 228 — asset-50-p0228](../figures/asset-50-p0228.png)
+[Original PDF p. 228 — asset-50-p0228 no Drive](https://drive.google.com/file/d/1QZtq7AbEiVyZpSWGEtHxvB_l6NMW02Fi/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-50-p0228.png`
 
 <!-- PDF_PAGE: 229 -->
 

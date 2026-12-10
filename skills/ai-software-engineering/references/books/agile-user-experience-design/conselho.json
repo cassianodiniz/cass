@@ -1,0 +1,29 @@
+{
+  "skill": "agile-user-experience-design",
+  "fonte": {
+    "tipo": "livro",
+    "titulo": "Agile User Experience Design: A Practitioner’s Guide to Making It Work",
+    "autor": "Diana DeMarco Brown",
+    "referencia": "references/INDEX.md"
+  },
+  "dominio": [
+    "experiência do usuário",
+    "design de interação",
+    "desenvolvimento de software"
+  ],
+  "intended_use": [
+    "Organizar pesquisa, design e testes com usuários dentro do ciclo de desenvolvimento.",
+    "Escolher entregáveis de UX e formas de colaboração conforme a equipe, seus projetos e a cadência."
+  ],
+  "out_of_scope_uses": [
+    "Estado atual de ferramentas, produtos e APIs"
+  ],
+  "verificavel": true,
+  "provenance": {
+    "papel": "Pesquisa com usuários, colaboração entre UX e desenvolvimento, Kanban, Lean UX e planejamento de sprints.",
+    "edicao": "1ª edição em inglês (2013)"
+  },
+  "limitations": [
+    "Cite o capítulo e a página física do PDF original."
+  ]
+}

@@ -49,7 +49,7 @@ Figure 3-1. Rollout timeline showing initialization, sequential actions, reward 
 
 A rollout starts with initialization, advances through actions 1–3, and assigns reward. The trajectory records messages, actions, and tool calls.
 
-[Original figure 1 from PDF p. 104](../figures/page-0104-figure-1.png)
+[Original figure 1 from PDF p. 104 no Drive](https://drive.google.com/file/d/1w6SEpG38VbP9hlLyINqJn0kUhav-4U1B/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0104-figure-1.png`
 
 <!-- PDF_PAGE: 105 -->
 
@@ -65,7 +65,7 @@ When you collect multiple trajectories, you get rollouts. Each rollout is one co
 
 A prompt or environment feeds the agent. Action and evaluation produce a trajectory record. Rollouts are compared for reward, which feeds the policy update and loops back to the prompt/environment.
 
-[Original figure 1 from PDF p. 105](../figures/page-0105-figure-1.png)
+[Original figure 1 from PDF p. 105 no Drive](https://drive.google.com/file/d/1juW8UyLwNznJm3sOHeY_XxqWdfwxO2wu/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0105-figure-1.png`
 
 <!-- PDF_PAGE: 106 -->
 
@@ -136,7 +136,7 @@ The process begins by sampling prompts and generating multiple completions from 
 
 GRPO mechanics: sample prompts, generate completions, compute rewards, and compare relatively. The estimated KL divergence between policy and reference policy is subtracted before the mean GRPO loss.
 
-[Original figure 1 from PDF p. 109](../figures/page-0109-figure-1.png)
+[Original figure 1 from PDF p. 109 no Drive](https://drive.google.com/file/d/1Vp1eBrKVBPAnWHFKrz9dOFaj6zDlNr0B/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0109-figure-1.png`
 
 <!-- PDF_PAGE: 110 -->
 
@@ -261,7 +261,7 @@ where | oi | denotes the number of tokens in the response. This length normaliza
 
 GSPO computes sequence rewards and relative comparisons on full sequences. The KL comparison is also over the full sequence. Clipping and optimization operate on sequence likelihood.
 
-[Original figure 1 from PDF p. 114](../figures/page-0114-figure-1.png)
+[Original figure 1 from PDF p. 114 no Drive](https://drive.google.com/file/d/1VAcEQND9FUmOc8VGy06F2GB3ufOkkpOw/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0114-figure-1.png`
 
 <!-- PDF_PAGE: 115 -->
 
@@ -351,7 +351,7 @@ Let me give you a concrete coding example to understand how simple RULER actuall
 
 N agent rollouts → deduplicate shared prefix → rank trajectories → GRPO within group → policy update → repeat.
 
-[Original figure 1 from PDF p. 119](../figures/page-0119-figure-1.png)
+[Original figure 1 from PDF p. 119 no Drive](https://drive.google.com/file/d/1DJbA5b1Qbfh0OLgNbZ6oQfukxSAF6UgC/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0119-figure-1.png`
 
 <!-- PDF_PAGE: 120 -->
 
@@ -627,7 +627,7 @@ MCTS builds on this concept by building a search tree through four recurring ste
 
 Repeated sampling draws n answers independently from the same prompt. Sequential sampling refines an initial answer n times.
 
-[Original figure 1 from PDF p. 133](../figures/page-0133-figure-1.png)
+[Original figure 1 from PDF p. 133 no Drive](https://drive.google.com/file/d/1HQHoa8NOdntYuDZbuC1cMFXikb1qLUnU/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0133-figure-1.png`
 
 <!-- PDF_PAGE: 134 -->
 
@@ -673,7 +673,7 @@ This flexibility is essential for your agents, because even a single prompt can 
 
 MCTS phases: selection, expansion, evaluation, simulation, and backpropagation. The evaluation panel maps a state via an LLM to a value. Backpropagation returns simulated output along visited nodes.
 
-[Original figure 1 from PDF p. 135](../figures/page-0135-figure-1.png)
+[Original figure 1 from PDF p. 135 no Drive](https://drive.google.com/file/d/1fFugveIrj6Q9rGdjFbdYfGIzcLWkiHtc/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0135-figure-1.png`
 
 <!-- PDF_PAGE: 136 -->
 
@@ -691,7 +691,7 @@ have not yet been explored, enabling principled decision making with limited dat
 
 Standard MCTS uses a fixed branching factor of three in this example. Adaptive branching MCTS expands different nodes when appropriate.
 
-[Original figure 1 from PDF p. 136](../figures/page-0136-figure-1.png)
+[Original figure 1 from PDF p. 136 no Drive](https://drive.google.com/file/d/19Q_0NG_SmtpWG_tkBTMkDmVXh5cARTmF/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0136-figure-1.png`
 
 <!-- PDF_PAGE: 137 -->
 
@@ -707,7 +707,7 @@ The second variant, AB-MCTS-A (node aggregation), is simpler and closer to stand
 
 AB-MCTS-M: root N can generate via a₀ or choose subtrees N₁, N₂, N₃ with root rewards 0.8, 0, and 0.2. Their colored regions identify separate subtree predictive distributions. The displayed descendants include GEN and rewards 0.8, 1.0, and 0.3.
 
-[Original figure 1 from PDF p. 137](../figures/page-0137-figure-1.png)
+[Original figure 1 from PDF p. 137 no Drive](https://drive.google.com/file/d/1Cveus-QTVzkkZCjmSyktyrEwjJ0nKgNS/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0137-figure-1.png`
 
 <!-- PDF_PAGE: 138 -->
 
@@ -721,7 +721,7 @@ Both AB-MCTS variants rely on Bayesian updating to guide the search. The LLM gen
 
 AB-MCTS-A: N chooses GEN or CONT. CONT exposes a₁, a₂, a₃ with rewards 0.8, 0, and 0.2. Descendant CONT branches can extend the search, while GEN creates a new candidate.
 
-[Original figure 1 from PDF p. 138](../figures/page-0138-figure-1.png)
+[Original figure 1 from PDF p. 138 no Drive](https://drive.google.com/file/d/1AwB6VeMbZp4pUxmOqFIB367M-BSnXnTH/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0138-figure-1.png`
 
 <!-- PDF_PAGE: 139 -->
 

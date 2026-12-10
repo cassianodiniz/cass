@@ -182,7 +182,7 @@ Layered architecture and modular monolith illustrate technical- and domain-parti
 
 A single deployment is contrasted with separately connected boxes for distributed architectures.
 
-[Original PDF p. 654 — asset-p0654-01](../figures/asset-p0654-01.png) · [Original PDF p. 654 — asset-p0654-02](../figures/asset-p0654-02.png)
+[Original PDF p. 654 — asset-p0654-01 no Drive](https://drive.google.com/file/d/1qN8dRes0FSmgISUhX-mN0b6_QQOvP1ve/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0654-01.png` · [Original PDF p. 654 — asset-p0654-02 no Drive](https://drive.google.com/file/d/10gyfTofjzY_SaeiIYfL14pA5-9Jge8oj/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0654-02.png`
 
 <!-- PDF_PAGE: 655 -->
 
@@ -269,7 +269,7 @@ Because the architecture style itself doesn't inherently handle customization, t
 
 A food-ordering candidate organizes shared and local items within a module topology and single database.
 
-[Original PDF p. 659 — asset-p0659-01](../figures/asset-p0659-01.png)
+[Original PDF p. 659 — asset-p0659-01 no Drive](https://drive.google.com/file/d/19YU4ppdNH_0q4B5K2NCrKCnDNQc28yqk/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0659-01.png`
 
 <!-- PDF_PAGE: 660 -->
 
@@ -291,7 +291,7 @@ Figure 19-4. A microkernel implementation of Silicon Sandwiches
 
 Web, mobile and JSON clients use an API layer above purchase, common and local modules with their data.
 
-[Original PDF p. 661 — asset-p0661-01](../figures/asset-p0661-01.png)
+[Original PDF p. 661 — asset-p0661-01 no Drive](https://drive.google.com/file/d/1U6Alp2jqocw0ENBymfLrooz8c98A-M9J/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0661-01.png`
 
 <!-- PDF_PAGE: 662 -->
 
@@ -350,7 +350,7 @@ distinct user interfaces:
 
 Auction topology combines service APIs and protocols including REST, AMQP, BLS and RTP with dedicated video and bidding services.
 
-[Original PDF p. 664 — asset-p0664-01](../figures/asset-p0664-01.png)
+[Original PDF p. 664 — asset-p0664-01 no Drive](https://drive.google.com/file/d/1mqMZ-nZKcSlL2e2x_hipnlkEmp7VTo3z/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0664-01.png`
 
 <!-- PDF_PAGE: 665 -->
 
@@ -424,7 +424,7 @@ In the final analysis, this design resolved to five quanta, identified in Figure
 
 The modified auction topology marks service and deployment choices in the final trade-off comparison.
 
-[Original PDF p. 668 — asset-p0668-01](../figures/asset-p0668-01.png)
+[Original PDF p. 668 — asset-p0668-01 no Drive](https://drive.google.com/file/d/12VbiYjYixXAaPbxjAeiXGujzR-lGppD_/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0668-01.png`
 
 <!-- PDF_PAGE: 669 -->
 

@@ -32,7 +32,7 @@ Over time, the insights gained from evaluation allow you to build custom benchma
 
 Public benchmarking feeds evaluation. Evaluation and custom benchmarking feed one another.
 
-[Original figure 1 from PDF p. 304](../figures/page-0304-figure-1.png)
+[Original figure 1 from PDF p. 304 no Drive](https://drive.google.com/file/d/1Yg3o8Lm2tQ7-NRGE_Vdp-UH9hfDyC8tv/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0304-figure-1.png`
 
 <!-- PDF_PAGE: 305 -->
 
@@ -89,7 +89,7 @@ In the following sections, you'll work through both approaches in more detail. F
 
 Parallel early evaluation of a prototype: domain experts and early users review behavior while a parallel review evaluates vulnerabilities. Findings refine prompts, tools and interaction design, producing the next baseline.
 
-[Original figure 1 from PDF p. 309](../figures/page-0309-figure-1.png)
+[Original figure 1 from PDF p. 309 no Drive](https://drive.google.com/file/d/1XcHnKmDOUR0DiAKDh2g3_xyGeOkJP69H/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0309-figure-1.png`
 
 <!-- PDF_PAGE: 310 -->
 
@@ -121,7 +121,7 @@ Figure 8-3. Illustrative behavioral stress-testing loop, which helps you run str
 
 Run stress scenarios concurrently. Successful branches receive LLM-based scoring and deterministic rule checks; failed outputs join the combined results. Prioritize violations, export the review table and send cases to validation by experts, then update prompts, models, policies and test cases.
 
-[Original figure 1 from PDF p. 312](../figures/page-0312-figure-1.png)
+[Original figure 1 from PDF p. 312 no Drive](https://drive.google.com/file/d/117Ivl-g7Avhj8hQsWubqOZHP6hgwh6eC/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0312-figure-1.png`
 
 <!-- PDF_PAGE: 313 -->
 
@@ -139,7 +139,7 @@ Scenario-based stress testing, on the other hand, allows you to simulate many di
 
 Behavioral Stress Testing with SME Review dashboard: the left pane shows scenario and conversation evidence. The right pane has evaluation judgments, notes, and submission. A selected-runs panel can export CSV.
 
-[Original figure 1 from PDF p. 313](../figures/page-0313-figure-1.png)
+[Original figure 1 from PDF p. 313 no Drive](https://drive.google.com/file/d/1NgQWy5oHHwx8J_SKPFzWlqUd1XcjK9f9/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0313-figure-1.png`
 
 <!-- PDF_PAGE: 314 -->
 
@@ -309,7 +309,7 @@ Figure 8-5. Iterative behavioral stress-testing loop during agent development.
 
 Design scenarios → run the agent → deterministic checks → LLM-based judging → prioritize cases → expert review → refine behavior → update scenarios.
 
-[Original figure 1 from PDF p. 323](../figures/page-0323-figure-1.png)
+[Original figure 1 from PDF p. 323 no Drive](https://drive.google.com/file/d/1rrnHOTpg27BvqJ7a_ldKV1LAJaiV9yCZ/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0323-figure-1.png`
 
 <!-- PDF_PAGE: 324 -->
 
@@ -493,7 +493,7 @@ You already know that agents need to be kept bounded so they don't just loop you
 
 Deployed agent → evaluate real usage → collect failures, edge cases and traces → create/update custom benchmarks → test models, fallbacks and variants → redeploy.
 
-[Original figure 1 from PDF p. 333](../figures/page-0333-figure-1.png)
+[Original figure 1 from PDF p. 333 no Drive](https://drive.google.com/file/d/1nNn-t_pqlsJiMa_L_5TAOm0yJzAVyF1i/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0333-figure-1.png`
 
 <!-- PDF_PAGE: 334 -->
 

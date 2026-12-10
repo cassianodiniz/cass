@@ -122,7 +122,7 @@ Go hierarchy: a program has a Go module identified by its qualified name; named 
 
 Preface’s orange insect icon identifying important information.
 
-[Original PDF p. 97 — asset-27-p0097](../figures/asset-27-p0097.png)
+[Original PDF p. 97 — asset-27-p0097 no Drive](https://drive.google.com/file/d/17nzxeZMBiUgMrPMZ-GRaXZu2iBavHoWm/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-27-p0097.png`
 
 <!-- PDF_PAGE: 98 -->
 
@@ -161,7 +161,7 @@ ok      tdd ...
 
 Before refactor: package main contains money_test.go and Money and Portfolio concepts. The test references them implicitly and imports the standard testing package.
 
-[Original PDF p. 98 — asset-28-p0098](../figures/asset-28-p0098.png)
+[Original PDF p. 98 — asset-28-p0098 no Drive](https://drive.google.com/file/d/1RhdcS1JE6gRmH3imONlRhdjMl-AY9Iuq/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-28-p0098.png`
 
 <!-- PDF_PAGE: 99 -->
 
@@ -376,7 +376,7 @@ Figure 5-3. The production code is now in its own package; therefore, the depend
 
 After refactor: package stocks contains Money and Portfolio. money_test.go explicitly imports stocks and the standard testing package.
 
-[Original PDF p. 103 — asset-29-p0103](../figures/asset-29-p0103.png)
+[Original PDF p. 103 — asset-29-p0103 no Drive](https://drive.google.com/file/d/12JNVP6zGeZkY7ScYgTQuXzb4eF6j0fSp/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-29-p0103.png`
 
 <!-- PDF_PAGE: 104 -->
 

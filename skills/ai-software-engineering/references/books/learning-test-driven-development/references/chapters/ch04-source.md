@@ -52,7 +52,7 @@ Combined Everything module: test and production code are in a single module with
 
 Preface’s orange insect icon identifying important information.
 
-[Original PDF p. 88 — asset-23-p0088](../figures/asset-23-p0088.png)
+[Original PDF p. 88 — asset-23-p0088 no Drive](https://drive.google.com/file/d/1ydxuv_auRQ4L8Cj04EXZCD-8BsZEaCHe/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-23-p0088.png`
 
 <!-- PDF_PAGE: 89 -->
 
@@ -84,7 +84,7 @@ When application code is packaged for deployment, the test code is almost always
 
 Defensive counterexample shows harm when production behavior is affected by test detection. It illustrates why tests should not control behavior in production.
 
-[Original PDF p. 89 — asset-24-p0089](../figures/asset-24-p0089.png)
+[Original PDF p. 89 — asset-24-p0089 no Drive](https://drive.google.com/file/d/1JEkcnH01-lHMBvW9joGG5k51rW9OEWzY/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-24-p0089.png`
 
 <!-- PDF_PAGE: 90 -->
 
@@ -106,7 +106,7 @@ The first thing we'll do is to separate the test code from the production code. 
 
 Developer commits to version control; build server produces test and production packages; non-production receives both, production receives the production package.
 
-[Original PDF p. 90 — asset-25-p0090](../figures/asset-25-p0090.png)
+[Original PDF p. 90 — asset-25-p0090 no Drive](https://drive.google.com/file/d/1J6Uk1l0v8xGZDT2gNlmGF0E0qX6d7sX4/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-25-p0090.png`
 
 <!-- PDF_PAGE: 91 -->
 
@@ -136,7 +136,7 @@ There is seldom an ironclad 'yes' or 'no' answer to this. We could argue that th
 
 Separated modules: test module explicitly depends on the production module.
 
-[Original PDF p. 91 — asset-26-p0091](../figures/asset-26-p0091.png)
+[Original PDF p. 91 — asset-26-p0091 no Drive](https://drive.google.com/file/d/14XdsxFx3q5NjSqbfzwUD5y5ypdTEOqqW/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-26-p0091.png`
 
 <!-- PDF_PAGE: 92 -->
 

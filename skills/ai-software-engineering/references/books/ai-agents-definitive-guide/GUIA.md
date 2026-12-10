@@ -4,7 +4,7 @@ Nicole Koenigstein. *Design, Deployment, and Evaluation for Production*. O’Rei
 
 Para dúvidas técnicas, rode `python3 scripts/search_book.py "<pergunta>" --json --comprehensive --graph`. Abra a página indicada antes de responder. Cite o título, o capítulo e a página física. Use termos e siglas do livro ao refinar a consulta. Use conexões do Graphify para localizar evidências, com as marcas de confiança do grafo.
 
-Abra [o índice detalhado](references/INDEX.md) para ver seções do sumário e [as tabelas e valores](facts/tabelas.md) para consultar comparações e medidas com página. O [PDF original](references/source/ai-agents-definitive-guide-en.pdf), o [grafo interativo](graphify-out/graph.html) e a [revisão da cobertura](reports/source-coverage.md) ficam nesta referência.
+Abra [o índice detalhado](references/INDEX.md) para ver seções do sumário e [as tabelas e valores](facts/tabelas.md) para consultar comparações e medidas com página. O [PDF original no Drive](https://drive.google.com/file/d/13FAWud4ZRNLt_gNurGPgdTfeJ4zIBYoH/view?usp=drivesdk), o [grafo interativo](graphify-out/graph.html) e a [revisão da cobertura](reports/source-coverage.md) ficam nesta referência.
 
 ## Chapter Index
 

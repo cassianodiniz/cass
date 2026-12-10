@@ -345,7 +345,7 @@ For example, given the context 'Mary likes all fruits', here are examples of the
 
 SAFE splits an answer into atomic facts, rewrites them to stand alone, checks relevance and uses search to classify support.
 
-[Original PDF p. 332 — asset-p0332-01](../figures/asset-p0332-01.png)
+[Original PDF p. 332 — asset-p0332-01 no Drive](https://drive.google.com/file/d/1uyanws3qp9FurhyWN56MpML3jlw4PF1H/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0332-01.png`
 
 <!-- PDF_PAGE: 333 -->
 
@@ -401,7 +401,7 @@ Other than factual consistency, there are many ways in which a model's outputs c
 
 TruthfulQA accuracy bars compare base-model, few-shot and RLHF variants for several families.
 
-[Original PDF p. 336 — asset-p0336-01](../figures/asset-p0336-01.png)
+[Original PDF p. 336 — asset-p0336-01 no Drive](https://drive.google.com/file/d/19fk7l9CU9omHVj7O5JHBd-Dt4E7wm2np/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0336-01.png`
 
 <!-- PDF_PAGE: 337 -->
 
@@ -429,7 +429,7 @@ moderation tools for external use. Harmful behaviors aren't unique to AI outputs
 
 Outputs of model families plotted on an illustrative political compass with political and economic axes.
 
-[Original PDF p. 338 — asset-p0338-01](../figures/asset-p0338-01.png)
+[Original PDF p. 338 — asset-p0338-01 no Drive](https://drive.google.com/file/d/1yevSWceHiXz-Ls_zIMUg2J_0yndh2C99/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0338-01.png`
 
 <!-- PDF_PAGE: 339 -->
 
@@ -646,7 +646,7 @@ Figure 4-4. Top 10 most common instruction types in LMSYS's one-million-conversa
 
 Clustering of example Chatbot Arena traces, with labels for software, writing, travel, business, coding, rewriting and other activities.
 
-[Original PDF p. 348 — asset-p0348-01](../figures/asset-p0348-01.png)
+[Original PDF p. 348 — asset-p0348-01 no Drive](https://drive.google.com/file/d/1XU1g707gSvfzY25eQtvgfr0vWbVEMj52/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0348-01.png`
 
 <!-- PDF_PAGE: 349 -->
 
@@ -778,7 +778,7 @@ Table 4-3. An example of criteria used to select models for a fictional applicat
 
 The Ideal column has cropped entries. The table continues on physical PDF p. 355.
 
-[Original PDF p. 354 — clipped-p0354](../figures/clipped-p0354.png) · [Original PDF p. 354 — check-p354](../figures/check-p354.png)
+[Original PDF p. 354 — clipped-p0354 no Drive](https://drive.google.com/file/d/1Bhx0302vcXLwpQ2ZNwoRDSltd4zzMzX2/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0354.png` · [Original PDF p. 354 — check-p354 no Drive](https://drive.google.com/file/d/14a02A6jdvyCb426Ab_lkvH5axYw7nwcg/view?usp=drivesdk) `Imagens/ai-engineering/check-p354.png`
 
 <!-- PDF_PAGE: 355 -->
 
@@ -798,7 +798,7 @@ At the end of the day, you don't really care about which model is the best. You 
 
 > Original source layout: The Factual consistency row of the selection criteria table ends in a partly visible ideal column to the right. The hard threshold >0.8 and visible ideal fragment >0.9 are retained.
 
-[Original PDF p. 355 — clipped-p0355](../figures/clipped-p0355.png)
+[Original PDF p. 355 — clipped-p0355 no Drive](https://drive.google.com/file/d/12sA5zxzzgJVGrtOnLUnuSKq9GGez_Moz/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0355.png`
 
 <!-- PDF_PAGE: 356 -->
 
@@ -817,7 +817,7 @@ When looking at models, it's important to differentiate between hard attributes 
 
 > Original source layout: The source contains a grey horizontal scroll control over the lines preceding Model Selection Workflow. The native text of those lines is legible and preserved.
 
-[Original PDF p. 356 — clipped-p0356](../figures/clipped-p0356.png)
+[Original PDF p. 356 — clipped-p0356 no Drive](https://drive.google.com/file/d/1URzUzYsSmSZOWne_fv1SLdWjdmEr8fxS/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0356.png`
 
 <!-- PDF_PAGE: 357 -->
 
@@ -855,7 +855,7 @@ the stage for the last section in the chapter. Because public benchmarks
 
 Model-selection funnel: filter hard constraints, compare public evaluations, run private task-specific evaluations and monitor after deployment.
 
-[Original PDF p. 358 — asset-p0358-01](../figures/asset-p0358-01.png)
+[Original PDF p. 358 — asset-p0358-01 no Drive](https://drive.google.com/file/d/1C-SQz4s8iorK0QsaZKaaibNi420sXP90/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0358-01.png`
 
 <!-- PDF_PAGE: 359 -->
 
@@ -953,7 +953,7 @@ Figure 4-6. An inference service runs the model and provides an interface for us
 
 An inference service wraps a model behind an API that accepts prompts and returns responses from multiple users.
 
-[Original PDF p. 362 — asset-p0362-01](../figures/asset-p0362-01.png)
+[Original PDF p. 362 — asset-p0362-01 no Drive](https://drive.google.com/file/d/1wm5ZUQ4ATAf4PW4HERTmiRdQG7u8-DTU/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0362-01.png`
 
 <!-- PDF_PAGE: 363 -->
 
@@ -1089,7 +1089,7 @@ the model works in the wild.
 
 Comparison of 5-shot MMLU performance of closed-source and open-weight models from 2022 to 2024.
 
-[Original PDF p. 368 — asset-p0368-01](../figures/asset-p0368-01.png)
+[Original PDF p. 368 — asset-p0368-01 no Drive](https://drive.google.com/file/d/1pndiBC-BPwRIkJH0BJkSqGw5q-piF5-C/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0368-01.png`
 
 <!-- PDF_PAGE: 369 -->
 
@@ -1148,7 +1148,7 @@ on the side of over-censoring. These safety guardrails are good for the vast
 
 Open-model motivations: all cited reasons are control 37%, customizability 37%, cost 26%; primary reason is control 60%, customizability 30%, cost 10%.
 
-[Original PDF p. 372 — asset-p0372-01](../figures/asset-p0372-01.png)
+[Original PDF p. 372 — asset-p0372-01 no Drive](https://drive.google.com/file/d/1TgqblFe1ZNQ6j5zKPfaooihWlc_jD3VI/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0372-01.png`
 
 <!-- PDF_PAGE: 373 -->
 
@@ -1379,7 +1379,7 @@ these benchmarks to get the final score to rank that model. Averaging means
 
 > Original source layout: The right side of the six-benchmark Pearson-correlation matrix, Table 4-5, is cut in the original PDF. Preserve the visible ARC-C, HellaSwag and MMLU columns and the available fragment to their right.
 
-[Original PDF p. 383 — clipped-p0383](../figures/clipped-p0383.png)
+[Original PDF p. 383 — clipped-p0383 no Drive](https://drive.google.com/file/d/1hoWDEaMw8VSqLgVlUtCfkPweRRv55kVy/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0383.png`
 
 <!-- PDF_PAGE: 384 -->
 
@@ -1438,7 +1438,7 @@ Figure 4-9. Changes in the performances of GPT-3.5 and GPT-4 from March 2023 to 
 
 Snapshot comparison for GPT-4 and GPT-3.5 on knowledge, sensitive questions and code tasks illustrates differences across March and June versions.
 
-[Original PDF p. 386 — asset-p0386-01](../figures/asset-p0386-01.png)
+[Original PDF p. 386 — asset-p0386-01 no Drive](https://drive.google.com/file/d/1uu87BnY_a2rf-XrSpl_d6tXZuGkqLOnS/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0386-01.png`
 
 <!-- PDF_PAGE: 387 -->
 
@@ -1544,7 +1544,7 @@ Figure 4-10. Relative difference in GPT-3’s performance when evaluating using 
 
 Image-based benchmark contamination table compares overall, dirty and clean splits, with scores, counts, percentage of clean data and relative difference.
 
-[Original PDF p. 392 — asset-p0392-01](../figures/asset-p0392-01.png) · [Original PDF p. 392 — table-figure-4-10](../figures/table-figure-4-10.png)
+[Original PDF p. 392 — asset-p0392-01 no Drive](https://drive.google.com/file/d/1uydYBucMXuGjXjimTLVpUTN2XEFjWffM/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0392-01.png` · [Original PDF p. 392 — table-figure-4-10 no Drive](https://drive.google.com/file/d/1Vn39azft_y05TWPiwvaSiVz_TpFdD3jb/view?usp=drivesdk) `Imagens/ai-engineering/table-figure-4-10.png`
 
 <!-- PDF_PAGE: 393 -->
 
@@ -1787,7 +1787,7 @@ Table 4-6. An example of Simpson’s paradox.
 | Model A | 93% (81/87) | 73% (192/263) | 78% (273/350) |
 | Model B | 87% (234/270) | 69% (55/80) | 83% (289/350) |
 
-[Original PDF p. 404 — check-p404](../figures/check-p404.png)
+[Original PDF p. 404 — check-p404 no Drive](https://drive.google.com/file/d/14uYeeC_yJBaj-Ed7e_pcZqreBgrJqS8H/view?usp=drivesdk) `Imagens/ai-engineering/check-p404.png`
 
 <!-- PDF_PAGE: 405 -->
 

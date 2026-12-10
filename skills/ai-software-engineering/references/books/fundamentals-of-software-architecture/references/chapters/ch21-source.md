@@ -80,7 +80,7 @@ should be cached in all service instances needing that information. You
 
 The time-to-decide illustration balances declining uncertainty or risk with increasing cost of delaying action.
 
-[Original PDF p. 694 — asset-p0694-01](../figures/asset-p0694-01.png)
+[Original PDF p. 694 — asset-p0694-01 no Drive](https://drive.google.com/file/d/1hhky3RAwhLSJlL5enzhgzAXXS5VlRX8v/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0694-01.png`
 
 <!-- PDF_PAGE: 695 -->
 
@@ -255,7 +255,7 @@ Figure 21-2. Basic ADR structure
 
 ADR format includes title, status, context, decision, consequences, compliance and metadata notes.
 
-[Original PDF p. 702 — asset-p0702-01](../figures/asset-p0702-01.png)
+[Original PDF p. 702 — asset-p0702-01 no Drive](https://drive.google.com/file/d/1_QC9XXnIxx0PrcZAtj6N--hvimDWUV22/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0702-01.png`
 
 <!-- PDF_PAGE: 703 -->
 
@@ -486,7 +486,7 @@ This architectural decision can be measured and governed using a host of automat
 
 A layered architecture compliance rule isolates a shared service below two business components.
 
-[Original PDF p. 710 — asset-p0710-01](../figures/asset-p0710-01.png)
+[Original PDF p. 710 — asset-p0710-01 no Drive](https://drive.google.com/file/d/1XFnxNwC-FVQqIeEuBCDbBFt6SrOIbI-i/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0710-01.png`
 
 <!-- PDF_PAGE: 711 -->
 
@@ -517,7 +517,7 @@ Another section that is not part of a standard ADR but that we highly recommend 
 
 > Original source layout: The architecture-decision compliance example cuts off the ends of long test names and annotation selectors. Preserve the readable code and the stated SharedService annotation rule.
 
-[Original PDF p. 711 — clipped-p0711](../figures/clipped-p0711.png)
+[Original PDF p. 711 — clipped-p0711 no Drive](https://drive.google.com/file/d/111JI4plmrT9JQhbMqdOyMRjqn8yQkjNo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0711.png`
 
 <!-- PDF_PAGE: 712 -->
 
@@ -545,7 +545,7 @@ The following is an example of an ADR for this architectural decision:
 
 An auction ADR example connects Bid Capture, Bid Streamer and Bid Tracker by messaging channels and records bids.
 
-[Original PDF p. 713 — asset-p0713-01](../figures/asset-p0713-01.png)
+[Original PDF p. 713 — asset-p0713-01 no Drive](https://drive.google.com/file/d/1xzopmh8KtWgOi1ChKXn8UW66hBHkzxih/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0713-01.png`
 
 <!-- PDF_PAGE: 714 -->
 
@@ -635,7 +635,7 @@ Figure 21-5. Example directory structure for storing ADRs
 
 ADR files can be grouped by application, shared, integration and enterprise scope.
 
-[Original PDF p. 718 — asset-p0718-01](../figures/asset-p0718-01.png)
+[Original PDF p. 718 — asset-p0718-01 no Drive](https://drive.google.com/file/d/1v5kajtIyExYv2vdQPYWf7STr_Yr2Yj5e/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0718-01.png`
 
 <!-- PDF_PAGE: 719 -->
 

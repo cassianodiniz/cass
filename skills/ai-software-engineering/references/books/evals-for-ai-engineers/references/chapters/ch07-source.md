@@ -94,7 +94,7 @@ Stage 1: first-pass retrieval
 
 Retrieval stages: initial retrieval measured with Recall@k; reranking with Precision@k, MRR, or NDCG@k; then LLM generation.
 
-[Original PDF p. 181 — figure-p0181-01](../figures/figure-p0181-01.png)
+[Original PDF p. 181 — figure-p0181-01 no Drive](https://drive.google.com/file/d/1H1nSVX8EminuNKufkSSC9f6OuGpLYsNp/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0181-01.png`
 
 <!-- PDF_PAGE: 182 -->
 
@@ -187,7 +187,7 @@ fact alone. Return your output in the following JSON format:
 
 A source document is split into chunks; a synthetic question and answer are generated from each selected chunk and grounded in its content.
 
-[Original PDF p. 183 — figure-p0183-01](../figures/figure-p0183-01.png)
+[Original PDF p. 183 — figure-p0183-01 no Drive](https://drive.google.com/file/d/1d2tl-acrioh35XW_px2rJS_dSdXT9obG/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0183-01.png`
 
 <!-- PDF_PAGE: 184 -->
 
@@ -405,7 +405,7 @@ is far more important than excluding noise.
 
 `Recall@k = (Number of relevant documents in top k results) / (Total number of relevant documents for the query)`
 
-[Original PDF p. 187 — page-p0187](../figures/page-p0187.png)
+[Original PDF p. 187 — page-p0187 no Drive](https://drive.google.com/file/d/1kTf4VkBq9OLuaqHVINrLdXc3jxeZLFcJ/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0187.png`
 
 <!-- PDF_PAGE: 188 -->
 
@@ -421,7 +421,7 @@ A simpler alternative is hit rate@k (also called Success@k in some contexts): th
 
 MRR is especially useful when only one key fact is required to answer a query. Even though the LLM may process multiple retrieved chunks, ranking the correct one first can reduce noise and simplify reasoning. The reason is that LLMs do not attend to their context uniformly. N. F . Liu et al. (2024) ran a multi-document question-answering experiment where the answer was hidden among 20 retrieved documents, and measured accuracy as a function of the answer's position. They found a U-shaped curve: accuracy was highest when the answer was in position 1 or position 20, and dropped by more than 30 percentage points when the answer was in position 10 (the middle). They called this the lost in the middle effect. The implication for RAG is that where a relevant document lands in the retrieval order matters as much as whether it is retrieved at all, which is why MRR (rewarding the top position) is still useful even when we have multiple relevant chunks. For multi-hop questions, meaning questions whose answer requires combining facts from two or more retrieved chunks (e.g.,
 
-[Original PDF p. 188 — page-p0188](../figures/page-p0188.png)
+[Original PDF p. 188 — page-p0188 no Drive](https://drive.google.com/file/d/1S3AIi4RNn2fnri-L2ooNO5WOOarjMCih/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0188.png`
 
 <!-- PDF_PAGE: 189 -->
 
@@ -457,7 +457,7 @@ Figure 7-3. The DCG position discount
 
 Position discount contribution per unit of relevance falls from 1.00 at rank 1 to 0.63 at rank 2, 0.50 at rank 3, and 0.30 at rank 9.
 
-[Original PDF p. 190 — figure-p0190-01](../figures/figure-p0190-01.png) · [Original PDF p. 190 — page-p0190](../figures/page-p0190.png)
+[Original PDF p. 190 — figure-p0190-01 no Drive](https://drive.google.com/file/d/1bmyd2zM24GNyNWeKBGeEW3OrAlAbF6Bv/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0190-01.png` · [Original PDF p. 190 — page-p0190 no Drive](https://drive.google.com/file/d/1VWdANZoz69usmmKCQ1_kGS3j-TvbFgMF/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0190.png`
 
 <!-- PDF_PAGE: 191 -->
 
@@ -481,7 +481,7 @@ If the total size of retrieved documents exceeds the LLM's context limit, only t
 
 One caveat to keep in mind is that NDCG@k can produce counterintuitive scores. A system that retrieves only marginally relevant documents but ranks them in perfect order may score highly, while a system that retrieves a highly relevant document but ranks it lower may score worse. Always interpret NDCG@k alongside recall to get the full picture.
 
-[Original PDF p. 191 — page-p0191](../figures/page-p0191.png)
+[Original PDF p. 191 — page-p0191 no Drive](https://drive.google.com/file/d/1XocbN9xI7KSfln4tz1I92IES-qXlzmTC/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0191.png`
 
 <!-- PDF_PAGE: 192 -->
 
@@ -509,7 +509,7 @@ A practical approach is a grid search: we pick a few candidate values for chunk 
 
 768-token example with 256-token chunks and 128-token stride: tokens 1–256, 129–384, 257–512, and so on.
 
-[Original PDF p. 193 — figure-p0193-01](../figures/figure-p0193-01.png)
+[Original PDF p. 193 — figure-p0193-01 no Drive](https://drive.google.com/file/d/1RZ4bf2cM4jHUPD-VyjyKorwNWAWz-AXE/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0193-01.png`
 
 <!-- PDF_PAGE: 194 -->
 

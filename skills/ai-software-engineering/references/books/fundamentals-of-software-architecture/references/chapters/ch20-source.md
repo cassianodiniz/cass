@@ -93,7 +93,7 @@ the name stuck.
 
 Hexagonal application core exposes business, administration, notification and persistence ports to adapters.
 
-[Original PDF p. 673 — asset-p0673-01](../figures/asset-p0673-01.png)
+[Original PDF p. 673 — asset-p0673-01 no Drive](https://drive.google.com/file/d/1BwrlMkZzfcILfao-REIXoJ9_KmXBxHJk/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0673-01.png`
 
 <!-- PDF_PAGE: 674 -->
 
@@ -152,7 +152,7 @@ Table 20-1. Trade-offs for the Sidecar and Service Mesh patterns
 | Allows consistent infrastructure coordination | Sidecar component may grow large/complex |
 | Ownership per team, centralized, or some combination | Implementation “drift” between independent teams |
 
-[Original PDF p. 676 — check-p676](../figures/check-p676.png)
+[Original PDF p. 676 — check-p676 no Drive](https://drive.google.com/file/d/1e5kGFpONfrYGsPcsh_OCdWN6lU_yctgl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p676.png`
 
 <!-- PDF_PAGE: 677 -->
 
@@ -180,7 +180,7 @@ Figure 20-2. Orchestration and choreography in a microservices architecture
 
 Orchestration uses a coordinator while choreography passes events among the independently operating services.
 
-[Original PDF p. 678 — asset-p0678-01](../figures/asset-p0678-01.png)
+[Original PDF p. 678 — asset-p0678-01 no Drive](https://drive.google.com/file/d/1wXBoF1uohh4Ck_9RIU3kwZCnbYSb3-DS/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0678-01.png`
 
 <!-- PDF_PAGE: 679 -->
 
@@ -292,7 +292,7 @@ Figure 20-3. Client/server versus CQRS
 
 CQRS separates writes and reads into different models connected by propagation, contrasted with one read/write model.
 
-[Original PDF p. 683 — asset-p0683-01](../figures/asset-p0683-01.png)
+[Original PDF p. 683 — asset-p0683-01 no Drive](https://drive.google.com/file/d/1sqnBbqggqK3-fILpVn-YUYZDrENUM3Q7/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0683-01.png`
 
 <!-- PDF_PAGE: 684 -->
 
@@ -353,7 +353,7 @@ Figure 20-4. An order placement workflow implemented in EDA
 
 The order flow uses numerous channels between services in a distributed broker topology.
 
-[Original PDF p. 686 — asset-p0686-01](../figures/asset-p0686-01.png)
+[Original PDF p. 686 — asset-p0686-01 no Drive](https://drive.google.com/file/d/1YDlHr8gGRYyOgT3-_9_KhjWsAD1APS47/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0686-01.png`
 
 <!-- PDF_PAGE: 687 -->
 
@@ -367,7 +367,7 @@ As you've seen, EDA uses events to communicate between services, so event handle
 
 In sender ownership, Order Placement owns the channel Payment subscribes to.
 
-[Original PDF p. 687 — asset-p0687-01](../figures/asset-p0687-01.png)
+[Original PDF p. 687 — asset-p0687-01 no Drive](https://drive.google.com/file/d/19MbDOMT6IYtR8p8SPxE36OMWFpdR4IPm/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0687-01.png`
 
 <!-- PDF_PAGE: 688 -->
 
@@ -383,7 +383,7 @@ However, one of the goals of a distributed architecture is to improve fault tole
 
 Single-Broker centralizes all message channels for the order workflow in one shared broker.
 
-[Original PDF p. 688 — asset-p0688-01](../figures/asset-p0688-01.png)
+[Original PDF p. 688 — asset-p0688-01 no Drive](https://drive.google.com/file/d/18Fwoa1x_tj0qpMwe7zbMA_10asaVIGWp/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0688-01.png`
 
 <!-- PDF_PAGE: 689 -->
 
@@ -399,7 +399,7 @@ In the alternative architecture shown in Figure 20-7, each group of related ser
 
 Domain-Broker groups related services across separate broker instances.
 
-[Original PDF p. 689 — asset-p0689-01](../figures/asset-p0689-01.png)
+[Original PDF p. 689 — asset-p0689-01 no Drive](https://drive.google.com/file/d/1dVwXCCU7aqrHCsM_P_nv_hcrWMvQVg0V/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0689-01.png`
 
 <!-- PDF_PAGE: 690 -->
 
@@ -455,4 +455,4 @@ particular systems.
 | Matches domain boundaries | More infrastructure = more expensive |
 | More scalable | More moving parts to maintain |
 
-[Original PDF p. 690 — check-p690](../figures/check-p690.png)
+[Original PDF p. 690 — check-p690 no Drive](https://drive.google.com/file/d/1algt7GJ4MmSi1kDS64garOFluIAJSi1n/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p690.png`

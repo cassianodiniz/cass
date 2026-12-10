@@ -1,6 +1,6 @@
 # Fundamentals of Software Architecture — Original chapter and section index
 
-- [Original English PDF](source/fundamentals-of-software-architecture-en.pdf)
+- [Original English PDF no Drive](https://drive.google.com/file/d/1I-8gzXTY3TYQ2pKcP2GGSsIprlW8Yy_n/view?usp=drivesdk)
 - [Full source by page](source/full-text.md)
 
 

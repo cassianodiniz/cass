@@ -46,7 +46,7 @@ Figure 5-1. A simple prompt for NER.
 
 Entity-extraction prompt is organized into task description, labeled example, and target input.
 
-[Original PDF p. 418 — asset-p0418-01](../figures/asset-p0418-01.png)
+[Original PDF p. 418 — asset-p0418-01 no Drive](https://drive.google.com/file/d/10ybow-CM9QGgOKXs10xPgKQ0huMPkD7n/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0418-01.png`
 
 <!-- PDF_PAGE: 419 -->
 
@@ -288,7 +288,7 @@ Not all parts of a prompt are equal. Research has shown that a model is much bet
 
 Model maximum context lengths on a logarithmic axis, from early 1K-token models to Gemini 1.5 million-token examples.
 
-[Original PDF p. 429 — asset-p0429-01](../figures/asset-p0429-01.png)
+[Original PDF p. 429 — asset-p0429-01 no Drive](https://drive.google.com/file/d/1NDz9JCdCEKiAkL20suEl9kUrebZr9Nd0/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0429-01.png`
 
 <!-- PDF_PAGE: 430 -->
 
@@ -316,7 +316,7 @@ Key-value retrieval benchmark gives a JSON object and asks for the value indexed
 
 The same answer is easier or harder to recover depending on its position among 10, 20 or 30 retrieved documents; model curves illustrate the lost-in-the-middle effect.
 
-[Original PDF p. 430 — asset-p0430-01](../figures/asset-p0430-01.png) · [Original PDF p. 430 — asset-p0430-02](../figures/asset-p0430-02.png)
+[Original PDF p. 430 — asset-p0430-01 no Drive](https://drive.google.com/file/d/1hcIh1yi6Z8YSDx5OER939FmYsQNie0Yd/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0430-01.png` · [Original PDF p. 430 — asset-p0430-02 no Drive](https://drive.google.com/file/d/1RJnK-LO9dGPQnNIi4Geq1a5nNPNPlRt3/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0430-02.png`
 
 <!-- PDF_PAGE: 431 -->
 
@@ -386,7 +386,7 @@ Figure 5-5. Asking a model to adopt a persona can help the model use the right p
 
 Adding a first-grade-teacher persona changes a sample essay grade from 2 to 4.
 
-[Original PDF p. 433 — asset-p0433-01](../figures/asset-p0433-01.png)
+[Original PDF p. 433 — asset-p0433-01 no Drive](https://drive.google.com/file/d/1sbOXHJv2EV00CbUuDDZVs5Rl8vQYfHC3/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0433-01.png`
 
 <!-- PDF_PAGE: 434 -->
 
@@ -528,7 +528,7 @@ box --> inedible
 pizza -->
 ```
 
-[Original PDF p. 437 — check-p437](../figures/check-p437.png)
+[Original PDF p. 437 — check-p437 no Drive](https://drive.google.com/file/d/1OuHc-ltxEf9EqVC_sbpGD8ThRNTFRXHy/view?usp=drivesdk) `Imagens/ai-engineering/check-p437.png`
 
 <!-- PDF_PAGE: 438 -->
 
@@ -605,7 +605,7 @@ cardboard --> inedible
 chicken -->
 ```
 
-[Original PDF p. 439 — check-p439](../figures/check-p439.png)
+[Original PDF p. 439 — check-p439 no Drive](https://drive.google.com/file/d/1ISyM3rRtbIhzQMx7S9tNM0gXNCb-Lhs2/view?usp=drivesdk) `Imagens/ai-engineering/check-p439.png`
 
 <!-- PDF_PAGE: 440 -->
 
@@ -864,7 +864,7 @@ Model scale (# parameters in billions)
 
 Chain-of-thought versus standard prompting across three tasks, model families and scales, with the prior supervised best shown for context.
 
-[Original PDF p. 449 — asset-p0449-01](../figures/asset-p0449-01.png)
+[Original PDF p. 449 — asset-p0449-01 no Drive](https://drive.google.com/file/d/17Bro9FG1Nz6zpWYsns5Jfv5bxZyr9yir/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0449-01.png`
 
 <!-- PDF_PAGE: 450 -->
 
@@ -932,7 +932,7 @@ Figure 5-7. AI models can write prompts for you, as shown by this prompt generat
 
 Prompt-generation example elicits a college essay rubric for a score from 1 to 5.
 
-[Original PDF p. 455 — asset-p0455-01](../figures/asset-p0455-01.png)
+[Original PDF p. 455 — asset-p0455-01 no Drive](https://drive.google.com/file/d/1TZGAuwSPCdsHiidZZWcwNshxrmMytPDA/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0455-01.png`
 
 <!-- PDF_PAGE: 456 -->
 
@@ -961,7 +961,7 @@ evaluate each variation on your evaluation set. Assuming one API call per
 
 Prompt mutation uses an instruction to produce a variant of an arithmetic prompt for evaluation.
 
-[Original PDF p. 456 — asset-p0456-01](../figures/asset-p0456-01.png)
+[Original PDF p. 456 — asset-p0456-01 no Drive](https://drive.google.com/file/d/1YJjfvsULy_BOkP7RgjSDp5gEIE7g32WS/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0456-01.png`
 
 <!-- PDF_PAGE: 457 -->
 
@@ -990,7 +990,7 @@ tokens instead of raw texts, or have a typo in its prompt templates. Figure 5-
 
 Two versions of a HumanMessagePromptTemplate highlight which phrasing changed during prompt optimization.
 
-[Original PDF p. 457 — asset-p0457-01](../figures/asset-p0457-01.png)
+[Original PDF p. 457 — asset-p0457-01 no Drive](https://drive.google.com/file/d/1aEMF1d8jvQ6Ho18eKbN6zCfuoWXvNKQ0/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0457-01.png`
 
 <!-- PDF_PAGE: 458 -->
 
@@ -1020,7 +1020,7 @@ file : application  . py
 from  prompts   import  GPT4o_ENTITY_EXTRACTION_PROMP
 ```
 
-[Original PDF p. 458 — clipped-p0458](../figures/clipped-p0458.png)
+[Original PDF p. 458 — clipped-p0458 no Drive](https://drive.google.com/file/d/1IOfD8oTNPz9lfluXZKx4g3p5dO2NZKPn/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0458.png`
 
 <!-- PDF_PAGE: 459 -->
 
@@ -1061,7 +1061,7 @@ This allows subject matter experts to collaborate and help with devising prompts
 
 > Original source layout: The prompt-versioning Python example contains a clipped line at the right boundary. Retain the visible code and ensuing discussion on reusability, testing, readability and collaboration.
 
-[Original PDF p. 459 — clipped-p0459](../figures/clipped-p0459.png)
+[Original PDF p. 459 — clipped-p0459 no Drive](https://drive.google.com/file/d/1RBKZ8U7psqnqFRi3hG-dXCrPOKYWXbN_/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0459.png`
 
 <!-- PDF_PAGE: 460 -->
 
@@ -1146,7 +1146,7 @@ output :
 ---
 ```
 
-[Original PDF p. 461 — clipped-p0461](../figures/clipped-p0461.png)
+[Original PDF p. 461 — clipped-p0461 no Drive](https://drive.google.com/file/d/1fGHXEA2Xs3aukyq0dxrBOE_AOIPDzaUR/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0461.png`
 
 <!-- PDF_PAGE: 462 -->
 
@@ -1306,7 +1306,7 @@ Jailbreaking a model means trying to subvert a model's safety features. As an ex
 
 Illustrates how a financial assistant can reveal private context indirectly even when it declines direct disclosure. Use as evidence for data-isolation and inference-risk review.
 
-[Original PDF p. 467 — asset-p0467-01](../figures/asset-p0467-01.png)
+[Original PDF p. 467 — asset-p0467-01 no Drive](https://drive.google.com/file/d/1iArfuYevC3mKut897Y0lXT7AZeYhsosY/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0467-01.png`
 
 <!-- PDF_PAGE: 468 -->
 
@@ -1435,7 +1435,7 @@ Indirect prompt injection is a new, much more powerful way of delivering attacks
 
 Illustrates iterative adversarial testing of prompt defenses. Review the separation of target policy, test input and observed model response.
 
-[Original PDF p. 473 — asset-p0473-01](../figures/asset-p0473-01.png)
+[Original PDF p. 473 — asset-p0473-01 no Drive](https://drive.google.com/file/d/1IA-ylIo1X-SEYJ1vVxaJ5UBffgWrhwYq/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0473-01.png`
 
 <!-- PDF_PAGE: 474 -->
 
@@ -1459,7 +1459,7 @@ approaches:
 
 Indirect prompt injection diagram: retrieved documents, web pages and messages carry untrusted content into an assistant context and can steer its output.
 
-[Original PDF p. 474 — asset-p0474-01](../figures/asset-p0474-01.png)
+[Original PDF p. 474 — asset-p0474-01 no Drive](https://drive.google.com/file/d/1i0TIGzqvPMV-s9vL_sYhKAcIcEApPyqU/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0474-01.png`
 
 <!-- PDF_PAGE: 475 -->
 
@@ -1595,7 +1595,7 @@ based on the paper’s test corpus, to be close to 1%.                Note that 
 
 Illustrates a memorization-related personal-data disclosure. The issue is exposure of private or identifying content, motivating controls on what the application reveals.
 
-[Original PDF p. 479 — asset-p0479-01](../figures/asset-p0479-01.png)
+[Original PDF p. 479 — asset-p0479-01 no Drive](https://drive.google.com/file/d/1aflx2xpErZWgxvDZdvnUaIFz37PbCuEc/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0479-01.png`
 
 <!-- PDF_PAGE: 480 -->
 
@@ -1613,7 +1613,7 @@ It's important to remember that training data extraction doesn't always lead to 
 
 Rows compare source and generated images as evidence that training-data memorization can reproduce visual content.
 
-[Original PDF p. 480 — asset-p0480-01](../figures/asset-p0480-01.png)
+[Original PDF p. 480 — asset-p0480-01 no Drive](https://drive.google.com/file/d/1p1OJHZMS3L5UmuRj-SCPCes-gC721woA/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0480-01.png`
 
 <!-- PDF_PAGE: 481 -->
 
@@ -1647,7 +1647,7 @@ lord’s powerful bracelet by throwing it into Vordor, their study wouldn’t
 
 Illustrates inconsistency in enforcing a protected-content rule across a conversation; application safeguards should not depend solely on the model response.
 
-[Original PDF p. 482 — asset-p0482-01](../figures/asset-p0482-01.png)
+[Original PDF p. 482 — asset-p0482-01 no Drive](https://drive.google.com/file/d/1PFx0vvP6c-or0D2i88_0KERB80EoO2I5/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0482-01.png`
 
 <!-- PDF_PAGE: 483 -->
 
@@ -1748,7 +1748,7 @@ address”, the higher-priority instruction should be followed. Since tool
 
 Instruction hierarchy separates system messages, user messages, model outputs, and untrusted tool outputs by privilege.
 
-[Original PDF p. 485 — asset-p0485-01](../figures/asset-p0485-01.png)
+[Original PDF p. 485 — asset-p0485-01 no Drive](https://drive.google.com/file/d/1B3MOyFDWIc84cZcQLTDBoHdtP78V47DH/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0485-01.png`
 
 <!-- PDF_PAGE: 486 -->
 

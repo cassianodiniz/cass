@@ -53,7 +53,7 @@ and variable scalability architecturally, rather than try to scale out a
 
 A web workload scales from web servers through application servers to databases, with subsequent tiers becoming bottlenecks.
 
-[Original PDF p. 516 — asset-p0516-01](../figures/asset-p0516-01.png)
+[Original PDF p. 516 — asset-p0516-01 no Drive](https://drive.google.com/file/d/1KzLBnFwhKzX2mGCzeATF3EcAMMqvTcGv/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0516-01.png`
 
 <!-- PDF_PAGE: 517 -->
 
@@ -135,7 +135,7 @@ Figure 16-2. Space-based architecture's basic topology
 
 Space-based topology contains replicated in-memory processing units, virtualized middleware, data reader and writer, and backing database.
 
-[Original PDF p. 519 — asset-p0519-01](../figures/asset-p0519-01.png)
+[Original PDF p. 519 — asset-p0519-01 no Drive](https://drive.google.com/file/d/1D54J8QjdUz_YEPfzVHNLH4M0SIgldIWm/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0519-01.png`
 
 <!-- PDF_PAGE: 520 -->
 
@@ -170,7 +170,7 @@ to start and tear down processing unit instances as they are needed and not
 
 A processing unit embeds application components, an in-memory data grid and a replication engine.
 
-[Original PDF p. 521 — asset-p0521-01](../figures/asset-p0521-01.png)
+[Original PDF p. 521 — asset-p0521-01 no Drive](https://drive.google.com/file/d/1s-tKaDA9AaKK8j7VugxkJ8OOxghOX7oi/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0521-01.png`
 
 <!-- PDF_PAGE: 522 -->
 
@@ -226,7 +226,7 @@ is implemented solely within the processing units as an in-memory
 
 The messaging grid receives client requests and directs them to a processing unit.
 
-[Original PDF p. 523 — asset-p0523-01](../figures/asset-p0523-01.png)
+[Original PDF p. 523 — asset-p0523-01 no Drive](https://drive.google.com/file/d/1LlQdRqYFpYhOKVmwN1K4LM7be1ysFNiG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0523-01.png`
 
 <!-- PDF_PAGE: 524 -->
 
@@ -266,7 +266,7 @@ Map<String, CustomerProfile> profileCache =
 
 The data grid and replication engine propagate a cached value among processing units.
 
-[Original PDF p. 525 — asset-p0525-01](../figures/asset-p0525-01.png)
+[Original PDF p. 525 — asset-p0525-01 no Drive](https://drive.google.com/file/d/1RaRcIZMgpuDsh4CYHPSh2YQpwGQlWCwk/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0525-01.png`
 
 <!-- PDF_PAGE: 526 -->
 
@@ -282,7 +282,7 @@ All processing units that need access to customer-profile information should con
 hz.getReplicatedMap("CustomerProfile");
 ```
 
-[Original PDF p. 526 — clipped-p0526](../figures/clipped-p0526.png)
+[Original PDF p. 526 — clipped-p0526 no Drive](https://drive.google.com/file/d/1JiN6kUSWw7duVH3EQXAFC1RElPBbeNI6/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0526.png`
 
 <!-- PDF_PAGE: 527 -->
 
@@ -320,7 +320,7 @@ Instance 2:
 Members {size:2, ver:2} [
 ```
 
-[Original PDF p. 527 — clipped-p0527](../figures/clipped-p0527.png)
+[Original PDF p. 527 — clipped-p0527 no Drive](https://drive.google.com/file/d/1kOEa_6m68Bs5ms_221f1x_s7edpjQiEG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0527.png`
 
 <!-- PDF_PAGE: 528 -->
 
@@ -367,7 +367,7 @@ Members {size:3, ver:3} [
         Member [172.19.248.90]:5702 - ea9e4dd5-5c
 ```
 
-[Original PDF p. 528 — clipped-p0528](../figures/clipped-p0528.png)
+[Original PDF p. 528 — clipped-p0528 no Drive](https://drive.google.com/file/d/1_IoB9_7-5gZcNb7XlR5kfOKrM7NMciUo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0528.png`
 
 <!-- PDF_PAGE: 529 -->
 
@@ -403,7 +403,7 @@ Instance 3:
 Members {size:2, ver:4} [
 ```
 
-[Original PDF p. 529 — clipped-p0529](../figures/clipped-p0529.png)
+[Original PDF p. 529 — clipped-p0529 no Drive](https://drive.google.com/file/d/1d4Qu_vkML9LbXntTyla-NPRlODjpir37/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0529.png`
 
 <!-- PDF_PAGE: 530 -->
 
@@ -439,7 +439,7 @@ updated with the new information.
 ]
 ```
 
-[Original PDF p. 530 — clipped-p0530](../figures/clipped-p0530.png)
+[Original PDF p. 530 — clipped-p0530 no Drive](https://drive.google.com/file/d/1Umz60eCs9fdjVpRgFkA0d8_Bx-doiFk2/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0530.png`
 
 <!-- PDF_PAGE: 531 -->
 
@@ -457,7 +457,7 @@ While replicated caching is the standard caching model for space-based architect
 
 Replicated cache uses local client libraries and asynchronous exchange between processing units.
 
-[Original PDF p. 531 — asset-p0531-01](../figures/asset-p0531-01.png)
+[Original PDF p. 531 — asset-p0531-01 no Drive](https://drive.google.com/file/d/10U4Rj9jBlRQVFE0Cg5xtAi2EkyiFQWY1/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0531-01.png`
 
 <!-- PDF_PAGE: 532 -->
 
@@ -492,7 +492,7 @@ not spread across multiple processing units. However, performance and
 
 A distributed cache server holds the data grid for several processing units that access it synchronously.
 
-[Original PDF p. 533 — asset-p0533-01](../figures/asset-p0533-01.png)
+[Original PDF p. 533 — asset-p0533-01 no Drive](https://drive.google.com/file/d/1TUBxTQojWT4QkQhgEBnZZxakG_ILfFsw/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0533-01.png`
 
 <!-- PDF_PAGE: 534 -->
 
@@ -540,7 +540,7 @@ problem. Different processing units can also use different models. Rather
 | Update frequency | Relatively low | High update rate |
 | Fault tolerance | High | Low |
 
-[Original PDF p. 534 — check-p534](../figures/check-p534.png)
+[Original PDF p. 534 — check-p534 no Drive](https://drive.google.com/file/d/15khlYccohAM3KT035UH9ehuIJq5zQY83/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p534.png`
 
 <!-- PDF_PAGE: 535 -->
 
@@ -597,7 +597,7 @@ within the virtualized middleware that manages orchestrated request
 
 A hybrid cache keeps a partial front cache at each processing unit and a complete backing cache on a server.
 
-[Original PDF p. 536 — asset-p0536-01](../figures/asset-p0536-01.png)
+[Original PDF p. 536 — asset-p0536-01 no Drive](https://drive.google.com/file/d/1LmR-nYflJO98oR3M4Hio0Afoz_Mx_FEZ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0536-01.png`
 
 <!-- PDF_PAGE: 537 -->
 
@@ -618,7 +618,7 @@ those two processing units.
 
 The processing grid coordinates requests that use more than one processing unit.
 
-[Original PDF p. 537 — asset-p0537-01](../figures/asset-p0537-01.png)
+[Original PDF p. 537 — asset-p0537-01 no Drive](https://drive.google.com/file/d/1bMX2O1Z89VNKZuoNr_-wLaSP0fxD1dlC/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0537-01.png`
 
 <!-- PDF_PAGE: 538 -->
 
@@ -654,7 +654,7 @@ Messaging supports not only asynchronous communication, but also guaranteed deli
 
 A component saves a value in its cache and sends it through a data pump to a writer that persists it to the database.
 
-[Original PDF p. 540 — asset-p0540-01](../figures/asset-p0540-01.png)
+[Original PDF p. 540 — asset-p0540-01 no Drive](https://drive.google.com/file/d/1vY5vgtmjvkhLqndZGtrlsYMzchvY4_uo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0540-01.png`
 
 <!-- PDF_PAGE: 541 -->
 
@@ -690,7 +690,7 @@ as Wallet ). While this model tends to produce a lot of data-writer
 
 Four domain processing units each have a data pump and publish to one customer data writer.
 
-[Original PDF p. 543 — asset-p0543-01](../figures/asset-p0543-01.png)
+[Original PDF p. 543 — asset-p0543-01 no Drive](https://drive.google.com/file/d/19JL7nWcX2SByX5LJ0wV8B9nPNRdUG2U3/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0543-01.png`
 
 <!-- PDF_PAGE: 544 -->
 
@@ -708,7 +708,7 @@ the processing unit, data pump, and data writer.
 
 Per-domain data writers instead consume individual data pumps and write to the backing database.
 
-[Original PDF p. 544 — asset-p0544-01](../figures/asset-p0544-01.png)
+[Original PDF p. 544 — asset-p0544-01 no Drive](https://drive.google.com/file/d/1MVDkCvQNlSIa7Y8r48JxOcRJUtEQghTy/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0544-01.png`
 
 <!-- PDF_PAGE: 545 -->
 
@@ -768,7 +768,7 @@ the processing units are coupled to the underlying data structures in the
 
 A processing unit requests missing data from a reader; returned data is cached and can be replicated to other units.
 
-[Original PDF p. 546 — asset-p0546-01](../figures/asset-p0546-01.png)
+[Original PDF p. 546 — asset-p0546-01 no Drive](https://drive.google.com/file/d/18_uOdxakIHEpIoWAUlbWPvoJ24MQLsmw/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0546-01.png`
 
 <!-- PDF_PAGE: 547 -->
 
@@ -851,7 +851,7 @@ analytics stay in secure on-prem environments.
 
 Cloud processing units communicate via data pumps with an on-premises reader, writer and database.
 
-[Original PDF p. 549 — asset-p0549-01](../figures/asset-p0549-01.png)
+[Original PDF p. 549 — asset-p0549-01 no Drive](https://drive.google.com/file/d/1u0ZG_ia_Adx-1NsOF0yd9qk5Tg5fNgk-/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0549-01.png`
 
 <!-- PDF_PAGE: 550 -->
 
@@ -968,7 +968,7 @@ $$\mathrm{CollisionRate}=N\,\frac{\mathrm{UR}^2}{S}\,\mathrm{RL}.$$
 
 Use a consistent time unit when relating the rate to the examples on the next pages. With UR = 20 updates/second, RL = 0.1 second, N = 5 and S = 50,000 rows, the estimated rate is 0.004 per second, or 14.4 per hour.
 
-[Original PDF p. 553 — check-p553](../figures/check-p553.png)
+[Original PDF p. 553 — check-p553 no Drive](https://drive.google.com/file/d/1ROXoHQfiuYASg41Xsw5k0kNWh8F8VC4K/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p553.png`
 
 <!-- PDF_PAGE: 554 -->
 
@@ -1020,7 +1020,7 @@ Replication latency depends on many factors, including the type of network
 | Collision rate | 14.4 per hour |
 | Percentage | 0.02% |
 
-[Original PDF p. 554 — check-p554](../figures/check-p554.png)
+[Original PDF p. 554 — check-p554 no Drive](https://drive.google.com/file/d/1oxyjqm4E4t6iAIjrXb6Rg9IyuC23xOjI/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p554.png`
 
 <!-- PDF_PAGE: 555 -->
 
@@ -1071,7 +1071,7 @@ represented by N) also has a direct proportional relationship to the number
 | Collision rate | 0.1 per hour |
 | Percentage | 0.0002% |
 
-[Original PDF p. 555 — check-p555](../figures/check-p555.png)
+[Original PDF p. 555 — check-p555 no Drive](https://drive.google.com/file/d/1U4-HqoTU59INlK4NM4NkhshcokqFbDxf/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p555.png`
 
 <!-- PDF_PAGE: 556 -->
 
@@ -1121,7 +1121,7 @@ Table 16-5.
 | Collision rate | 5.8 per hour |
 | Percentage | 0.008% |
 
-[Original PDF p. 556 — check-p556](../figures/check-p556.png)
+[Original PDF p. 556 — check-p556 no Drive](https://drive.google.com/file/d/1Ux8eRH3LfBOPcXcA3EZv3I9XWllvkTDb/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p556.png`
 
 <!-- PDF_PAGE: 557 -->
 
@@ -1173,7 +1173,7 @@ ensuring success—especially for controlling memory consumption, given
 | Collision rate | 72.0 per hour |
 | Percentage | 0.1% |
 
-[Original PDF p. 557 — check-p557](../figures/check-p557.png)
+[Original PDF p. 557 — check-p557 no Drive](https://drive.google.com/file/d/1DeBknZX3oh9RCjFgZY74BOjtRwrIEzSt/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p557.png`
 
 <!-- PDF_PAGE: 558 -->
 
@@ -1212,7 +1212,7 @@ a fitness function to associate these request IDs and subtract the timestamps
 
 Replicated cache analysis compares memory consumption across processing units, with Catalog the largest bar and Notification relatively small.
 
-[Original PDF p. 559 — asset-p0559-01](../figures/asset-p0559-01.png)
+[Original PDF p. 559 — asset-p0559-01 no Drive](https://drive.google.com/file/d/1SwtfeVPg64iuYKQ4EzyAKATJ_CWCScDk/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0559-01.png`
 
 <!-- PDF_PAGE: 560 -->
 
@@ -1242,7 +1242,7 @@ writes, data pumps can form a bottleneck in the overall system. To govern
 
 Average synchronization time between cache and database is measured in milliseconds over time.
 
-[Original PDF p. 560 — asset-p0560-01](../figures/asset-p0560-01.png)
+[Original PDF p. 560 — asset-p0560-01 no Drive](https://drive.google.com/file/d/1Pj1XFyrMXGBJX-JmtxgGOPTo1aE2mEQL/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0560-01.png`
 
 <!-- PDF_PAGE: 561 -->
 
@@ -1272,7 +1272,7 @@ the frequency of reads to the database (requests to data readers), which can
 
 The graph shows order-processing queue depth increasing over time, helping identify a data-pump bottleneck.
 
-[Original PDF p. 561 — asset-p0561-01](../figures/asset-p0561-01.png)
+[Original PDF p. 561 — asset-p0561-01 no Drive](https://drive.google.com/file/d/1ya2DMZpbzR3L3uPeQByCdjX3MosPBJgJ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0561-01.png`
 
 <!-- PDF_PAGE: 562 -->
 
@@ -1384,7 +1384,7 @@ the driving characteristics and main advantages of this architecture style.
 
 Space-based style rating chart gives five stars to responsiveness, scalability and elasticity, and one to simplicity and testability.
 
-[Original PDF p. 565 — asset-p0565-01](../figures/asset-p0565-01.png)
+[Original PDF p. 565 — asset-p0565-01 no Drive](https://drive.google.com/file/d/16yjDJkTap8MbAmOcsE0Ngqu7t2jv5TQa/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0565-01.png`
 
 <!-- PDF_PAGE: 566 -->
 

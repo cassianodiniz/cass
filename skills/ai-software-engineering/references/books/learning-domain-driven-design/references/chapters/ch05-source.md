@@ -32,7 +32,7 @@ Figure 5-1. Transaction script interface
 
 The backlog transaction script exposes AddItem, SetPriority, ListItems and Assign operations using a database.
 
-[Original PDF p. 137 — asset-p0137-01](../figures/asset-p0137-01.png)
+[Original PDF p. 137 — asset-p0137-01 no Drive](https://drive.google.com/file/d/1A4RixFNtAfgdWJQivDaZFDj-3xUxsMn5/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0137-01.png`
 
 <!-- PDF_PAGE: 138 -->
 
@@ -222,7 +222,7 @@ public class LogVisit
 
 LogVisit runs a transaction script, updates the database and returns a result to the client.
 
-[Original PDF p. 142 — asset-p0142-01](../figures/asset-p0142-01.png)
+[Original PDF p. 142 — asset-p0142-01 no Drive](https://drive.google.com/file/d/13-JBm2hYhCu_-hkij5VrVGKLGaB-aZ63/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0142-01.png`
 
 <!-- PDF_PAGE: 143 -->
 
@@ -365,7 +365,7 @@ later it’s going to turn into an unmaintainable, big ball of mud. It should be
 
 ETL processing extracts from a source, transforms the records and loads a destination.
 
-[Original PDF p. 145 — asset-p0145-01](../figures/asset-p0145-01.png)
+[Original PDF p. 145 — asset-p0145-01 no Drive](https://drive.google.com/file/d/1n4bB3tQ36zcPgrq1WNDTSrf2m0XttqZu/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0145-01.png`
 
 <!-- PDF_PAGE: 146 -->
 
@@ -404,7 +404,7 @@ Operating on such data structures via a simple transaction script would result i
 
 Advertising active-record model represents the data relations among advertiser, campaign, placement, website, zone and creative.
 
-[Original PDF p. 147 — asset-p0147-01](../figures/asset-p0147-01.png)
+[Original PDF p. 147 — asset-p0147-01 no Drive](https://drive.google.com/file/d/1HqaPbm_9ikYFoBWpYaTFJlFAf_PACxjD/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0147-01.png`
 
 <!-- PDF_PAGE: 148 -->
 

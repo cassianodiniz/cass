@@ -8,7 +8,7 @@
 
 Original O'Reilly cover with the title, subtitle, Martin Kleppmann's name and a wild boar engraving.
 
-[Original PDF p. 1 — asset-p0001-01](../figures/asset-p0001-01.png)
+[Original PDF p. 1 — asset-p0001-01 no Drive](https://drive.google.com/file/d/1Inba587voCI3uDw1lVJPBNGgXBeLXIVQ/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0001-01.png`
 
 <!-- PDF_PAGE: 2 -->
 
@@ -279,7 +279,7 @@ The Internet was done so well that most people think of it as a natural resource
 
 Illustrated chapter compass separates reliability, scalability and maintainability, with examples of each design concern.
 
-[Original PDF p. 18 — asset-p0018-01](../figures/asset-p0018-01.png)
+[Original PDF p. 18 — asset-p0018-01 no Drive](https://drive.google.com/file/d/1LqdFJ-ZzcGLwY7PmP5dBQewYlV_Yg3Um/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0018-01.png`
 
 <!-- PDF_PAGE: 19 -->
 
@@ -338,7 +338,7 @@ performance to clients, even when parts of your system are degraded? How
 
 A client-facing application uses an in-memory cache, primary database, full-text index and message queue; captured database changes update derived systems.
 
-[Original PDF p. 21 — asset-p0021-01](../figures/asset-p0021-01.png)
+[Original PDF p. 21 — asset-p0021-01 no Drive](https://drive.google.com/file/d/1MXEVeuheQYyHYmRHjIyRkfukBe5yVTSK/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0021-01.png`
 
 <!-- PDF_PAGE: 22 -->
 
@@ -631,7 +631,7 @@ Relational home-timeline illustration joins follower relationships to tweets and
 
 Twitter fan-out model contrasts one user's write with precomputation of follower timelines and subsequent timeline reads.
 
-[Original PDF p. 30 — asset-p0030-01](../figures/asset-p0030-01.png) · [Original PDF p. 30 — asset-p0030-02](../figures/asset-p0030-02.png)
+[Original PDF p. 30 — asset-p0030-01 no Drive](https://drive.google.com/file/d/1gUiz61Zt0Zg2ti5QERh3PJTfSoyZlDyS/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0030-01.png` · [Original PDF p. 30 — asset-p0030-02 no Drive](https://drive.google.com/file/d/1VMEPYNmBsqnWEQQL9zq5DzZfsdMHdG9i/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0030-02.png`
 
 <!-- PDF_PAGE: 31 -->
 
@@ -727,7 +727,7 @@ slower than the median is much greater than 50%.
 
 Response-time sequence compares mean, p50, p95 and p99 with variation between requests.
 
-[Original PDF p. 33 — asset-p0033-01](../figures/asset-p0033-01.png)
+[Original PDF p. 33 — asset-p0033-01 no Drive](https://drive.google.com/file/d/1ixbrHRtUTW58kipfGk-jJLQnQxGB_x8y/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0033-01.png`
 
 <!-- PDF_PAGE: 34 -->
 
@@ -785,7 +785,7 @@ computing resources when they detect a load increase, whereas other
 
 A web request waits for seven backends; a 487 ms response dominates latency despite much shorter responses from the others.
 
-[Original PDF p. 37 — asset-p0037-01](../figures/asset-p0037-01.png)
+[Original PDF p. 37 — asset-p0037-01 no Drive](https://drive.google.com/file/d/1FXlqoQrQqJO_DLTnnOcI7EQbcVQe5I4p/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0037-01.png`
 
 <!-- PDF_PAGE: 38 -->
 
@@ -1156,7 +1156,7 @@ doi:10.1109/COMPSAC.2008.50
 
 Illustrated map of data-model territory, including relational, document, key-value and graph areas.
 
-[Original PDF p. 49 — asset-p0049-01](../figures/asset-p0049-01.png)
+[Original PDF p. 49 — asset-p0049-01 no Drive](https://drive.google.com/file/d/17XH3LJo-DvXUtjNrxMMs5mj_V2YvIXW3/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0049-01.png`
 
 <!-- PDF_PAGE: 50 -->
 
@@ -1300,7 +1300,7 @@ Example 2-1. Representing a LinkedIn profile as a JSON document
 
 Profile fields spread across a normalized users table and relation tables for regions, industries, positions, education and contact links.
 
-[Original PDF p. 55 — asset-p0055-01](../figures/asset-p0055-01.png)
+[Original PDF p. 55 — asset-p0055-01 no Drive](https://drive.google.com/file/d/1AptxSUe0DB9iqeRqLHglW0PRSkMxdtVD/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0055-01.png`
 
 <!-- PDF_PAGE: 56 -->
 
@@ -1333,7 +1333,7 @@ Figure 2-2. One-to-many relationships forming a tree structure.
 
 The same profile is a hierarchical document with lists of positions and education and repeated child fields.
 
-[Original PDF p. 56 — asset-p0056-01](../figures/asset-p0056-01.png)
+[Original PDF p. 56 — asset-p0056-01 no Drive](https://drive.google.com/file/d/1UrsOS0OtSphDvBPacSmwUwxSx1Q-iNJ6/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0056-01.png`
 
 <!-- PDF_PAGE: 57 -->
 
@@ -1430,7 +1430,7 @@ Figure 2-3. The company name is not just a string, but a link to a company entit
 
 A shared organization record enriches a job entry with a company card, motivating references instead of copying organization data.
 
-[Original PDF p. 59 — asset-p0059-01](../figures/asset-p0059-01.png)
+[Original PDF p. 59 — asset-p0059-01 no Drive](https://drive.google.com/file/d/160fq8_i1l71AOWPE5eLX3PVzPgkJlxUG/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0059-01.png`
 
 <!-- PDF_PAGE: 60 -->
 
@@ -1454,7 +1454,7 @@ model , which has some remarkable similarities to the JSON model used by
 
 Two profiles share organizations and schools and may connect via a recommendation, illustrating many-to-many relationships.
 
-[Original PDF p. 60 — asset-p0060-01](../figures/asset-p0060-01.png)
+[Original PDF p. 60 — asset-p0060-01 no Drive](https://drive.google.com/file/d/1hE3TO4U6bx24mGxNQRczN4UsuKW4RdUk/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0060-01.png`
 
 <!-- PDF_PAGE: 61 -->
 
@@ -2037,7 +2037,7 @@ In the property graph model, each vertex consists of:
 
 A property graph connects Lucy and Alain to places through labeled birth and residence edges and models location containment.
 
-[Original PDF p. 78 — asset-p0078-01](../figures/asset-p0078-01.png)
+[Original PDF p. 78 — asset-p0078-01 no Drive](https://drive.google.com/file/d/14pfIo7dkhr0SazrvMbWpwdVm1P3Venld/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0078-01.png`
 
 <!-- PDF_PAGE: 79 -->
 
@@ -2579,7 +2579,7 @@ look at a broad variety of different models. We didn’t have space to go into
 
 Recursive rules materialize location containment from direct edges to indirect ancestors.
 
-[Original PDF p. 94 — asset-p0094-01](../figures/asset-p0094-01.png)
+[Original PDF p. 94 — asset-p0094-01 no Drive](https://drive.google.com/file/d/1xxn6QRimq_g5bO03CUE-dit_ctpD2wii/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0094-01.png`
 
 <!-- PDF_PAGE: 95 -->
 
@@ -2742,7 +2742,7 @@ HADOOP REGION
 
 Illustrated storage map contrasts log-structured storage, B-trees and analytic storage.
 
-[Original PDF p. 102 — asset-p0102-01](../figures/asset-p0102-01.png)
+[Original PDF p. 102 — asset-p0102-01 no Drive](https://drive.google.com/file/d/1CgDEezO-xf6q7wM_XCybdzpjovIDxCb4/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0102-01.png`
 
 <!-- PDF_PAGE: 103 -->
 
@@ -2906,7 +2906,7 @@ This may sound simplistic, but it is a viable approach. In fact, this is essenti
 
 In-memory hash map points into byte offsets of a log-structured file on disk.
 
-[Original PDF p. 107 — asset-p0107-01](../figures/asset-p0107-01.png)
+[Original PDF p. 107 — asset-p0107-01 no Drive](https://drive.google.com/file/d/1PrT1734sVkf-hlSKdQGY8GkJVBJfFrFu/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0107-01.png`
 
 <!-- PDF_PAGE: 108 -->
 
@@ -2930,7 +2930,7 @@ Compaction keeps the latest value per key in a segment, retaining yawn at 511, m
 
 Merging two compacted log segments selects the most recent mew and purr values while retaining yawn and scratch.
 
-[Original PDF p. 108 — asset-p0108-01](../figures/asset-p0108-01.png) · [Original PDF p. 108 — asset-p0108-02](../figures/asset-p0108-02.png)
+[Original PDF p. 108 — asset-p0108-01 no Drive](https://drive.google.com/file/d/1JYPrzWd2i7lM_178AOJBvigQd9ko8wi2/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0108-01.png` · [Original PDF p. 108 — asset-p0108-02 no Drive](https://drive.google.com/file/d/1OEUuB5JXix517EoZZmq14mTrJMcp9AWQ/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0108-02.png`
 
 <!-- PDF_PAGE: 109 -->
 
@@ -2981,7 +2981,7 @@ What if the same key appears in several input segments? Remember that each segme
 
 Sorted segments can be merged in key order, with the newest value retained where a key appears in more than one segment.
 
-[Original PDF p. 112 — asset-p0112-01](../figures/asset-p0112-01.png)
+[Original PDF p. 112 — asset-p0112-01 no Drive](https://drive.google.com/file/d/1COT-00PodueIwKEf7I0UFZTdwG2-D0XK/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0112-01.png`
 
 <!-- PDF_PAGE: 113 -->
 
@@ -3004,7 +3004,7 @@ Fine so far-but how do you get your data to be sorted by key in the first place?
 
 Sparse in-memory index identifies a nearby offset in an SSTable compressed block for a forward lookup.
 
-[Original PDF p. 113 — asset-p0113-01](../figures/asset-p0113-01.png)
+[Original PDF p. 113 — asset-p0113-01 no Drive](https://drive.google.com/file/d/15bOsZwD1lcOerc0MFRLMb4L6Y4oOQJ1g/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0113-01.png`
 
 <!-- PDF_PAGE: 114 -->
 
@@ -3148,7 +3148,7 @@ hundred.
 
 B-tree search follows key ranges through internal pages to a leaf containing user_id 251.
 
-[Original PDF p. 117 — asset-p0117-01](../figures/asset-p0117-01.png)
+[Original PDF p. 117 — asset-p0117-01 no Drive](https://drive.google.com/file/d/1MeRLRfcOGH1FoD60rHQYZ_2NXEvvzFeH/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0117-01.png`
 
 <!-- PDF_PAGE: 118 -->
 
@@ -3170,7 +3170,7 @@ The basic underlying write operation of a B-tree is to overwrite a page on disk 
 
 A full B-tree leaf splits after insertion, and separator key 337 is added to the parent page.
 
-[Original PDF p. 118 — asset-p0118-01](../figures/asset-p0118-01.png)
+[Original PDF p. 118 — asset-p0118-01 no Drive](https://drive.google.com/file/d/1Jy5-RHRy-wD1hfAo9FTh4rdqj_34Yt9U/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0118-01.png`
 
 <!-- PDF_PAGE: 119 -->
 
@@ -3635,7 +3635,7 @@ each other.
 | What data represents | Latest state of data (current point in time) | History of events that happened over time |
 | Dataset size | Gigabytes to terabytes | Terabytes to petabytes |
 
-[Original PDF p. 131 — check-p131](../figures/check-p131.png)
+[Original PDF p. 131 — check-p131 no Drive](https://drive.google.com/file/d/1csxooizIcDJEwA0bEcxreA661UjCTtwk/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/check-p131.png`
 
 <!-- PDF_PAGE: 132 -->
 
@@ -3670,7 +3670,7 @@ companies don’t have so many different OLTP systems, and most small
 
 ETL loads a data warehouse from separate sales, inventory and geographic OLTP systems for analysts to query.
 
-[Original PDF p. 132 — asset-p0132-01](../figures/asset-p0132-01.png)
+[Original PDF p. 132 — asset-p0132-01 no Drive](https://drive.google.com/file/d/1riDhb41lPZK6uwOI9wQt2xq9h9cz9TyA/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0132-01.png`
 
 <!-- PDF_PAGE: 133 -->
 
@@ -3807,7 +3807,7 @@ who, what, where, when, how, and why of the event.
 
 Star schema diagram links a fact_sales row to product, store, date, customer and promotion dimension tables.
 
-[Original PDF p. 135 — asset-p0135-01](../figures/asset-p0135-01.png)
+[Original PDF p. 135 — asset-p0135-01 no Drive](https://drive.google.com/file/d/1GtyE40v289kflCFKgCo8NBcAbsIJ3_FN/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0135-01.png`
 
 <!-- PDF_PAGE: 136 -->
 
@@ -3919,7 +3919,7 @@ the rows in the same order. Thus, if you need to reassemble an entire row,
 
 The fact_sales values are rearranged from rows into aligned files, one value sequence per column.
 
-[Original PDF p. 138 — asset-p0138-01](../figures/asset-p0138-01.png)
+[Original PDF p. 138 — asset-p0138-01 no Drive](https://drive.google.com/file/d/1TOMEO6k9ixdKnYO0VTi5xPaHr-Dqk9CT/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0138-01.png`
 
 <!-- PDF_PAGE: 139 -->
 
@@ -3967,7 +3967,7 @@ transactions, but only 100,000 distinct products). We can now take a
 
 Bitmap index represents each product key as a bit vector and shows how run-length encoding compresses each vector.
 
-[Original PDF p. 139 — asset-p0139-01](../figures/asset-p0139-01.png)
+[Original PDF p. 139 — asset-p0139-01 no Drive](https://drive.google.com/file/d/1fiSm4w5z6StBLxwZayvVqWzQSSKyUnmd/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0139-01.png`
 
 <!-- PDF_PAGE: 140 -->
 
@@ -4143,7 +4143,7 @@ querying the raw data. For example, there is no way of calculating which
 
 Materialized cube computes SUM(net_price) for combinations of date_key and product_sk and stores partial and grand aggregates.
 
-[Original PDF p. 145 — asset-p0145-01](../figures/asset-p0145-01.png)
+[Original PDF p. 145 — asset-p0145-01 no Drive](https://drive.google.com/file/d/1aU-o7k9ExIIdYFiIPStZFHpVFa3sVv5h/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0145-01.png`
 
 <!-- PDF_PAGE: 146 -->
 
@@ -4256,7 +4256,7 @@ If all keys and values had a fixed size, you could use binary search on a segmen
 
 Illustrated map contrasts text and binary encodings, schemas, RPC and other modes of dataflow.
 
-[Original PDF p. 155 — asset-p0155-01](../figures/asset-p0155-01.png)
+[Original PDF p. 155 — asset-p0155-01 no Drive](https://drive.google.com/file/d/1m0IyHTJPvXRDel7MCGnoYWgdK9xvPpAg/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0155-01.png`
 
 <!-- PDF_PAGE: 156 -->
 
@@ -4454,7 +4454,7 @@ The equivalent schema definition for Protocol Buffers looks very similar:
 
 MessagePack encoding diagram gives a 66-byte sequence for the example object with named fields and two array items.
 
-[Original PDF p. 163 — asset-p0163-01](../figures/asset-p0163-01.png)
+[Original PDF p. 163 — asset-p0163-01 no Drive](https://drive.google.com/file/d/1-Ju_pkrDUUzlIBNseNRz9KXmQQkxIihp/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0163-01.png`
 
 <!-- PDF_PAGE: 164 -->
 
@@ -4500,7 +4500,7 @@ message Person {
 
 Thrift BinaryProtocol encodes field IDs and types in 59 bytes for the example record.
 
-[Original PDF p. 164 — asset-p0164-01](../figures/asset-p0164-01.png)
+[Original PDF p. 164 — asset-p0164-01 no Drive](https://drive.google.com/file/d/1kke1mXseDHrRVPOJYloMac_UFchM5aAL/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0164-01.png`
 
 <!-- PDF_PAGE: 165 -->
 
@@ -4533,7 +4533,7 @@ Bigger numbers use more bytes.
 
 Thrift CompactProtocol encodes the example in 34 bytes, using compact field tags and variable-length integers where applicable.
 
-[Original PDF p. 165 — asset-p0165-01](../figures/asset-p0165-01.png)
+[Original PDF p. 165 — asset-p0165-01 no Drive](https://drive.google.com/file/d/1cO1FYNocplUOJbMf_SVUukfhu2Orm8kp/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0165-01.png`
 
 <!-- PDF_PAGE: 166 -->
 
@@ -4569,7 +4569,7 @@ omitted from the encoded record. From this you can see that field tags are
 
 Protocol Buffers encodes the example in 33 bytes using wire types and field numbers.
 
-[Original PDF p. 166 — asset-p0166-01](../figures/asset-p0166-01.png)
+[Original PDF p. 166 — asset-p0166-01 no Drive](https://drive.google.com/file/d/1Xh4nbu2KrlK1jtv626sdPUxgeXUzDeef/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0166-01.png`
 
 <!-- PDF_PAGE: 167 -->
 
@@ -4701,7 +4701,7 @@ the application code is relying on-code may have been generated from that schema
 
 Avro encodes the example in 32 bytes without field names or field IDs in the value; the schema supplies structure.
 
-[Original PDF p. 170 — asset-p0170-01](../figures/asset-p0170-01.png)
+[Original PDF p. 170 — asset-p0170-01 no Drive](https://drive.google.com/file/d/1YvWvsEQ4JCFiY0qH3T_N26dd2gyW0VgG/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0170-01.png`
 
 <!-- PDF_PAGE: 171 -->
 
@@ -4742,7 +4742,7 @@ this new field exists in the new schema but not the old one. When a reader
 
 Avro schema resolution matches writer and reader fields by name, uses defaults for missing reader fields and ignores the removed writer field.
 
-[Original PDF p. 171 — asset-p0171-01](../figures/asset-p0171-01.png)
+[Original PDF p. 171 — asset-p0171-01 no Drive](https://drive.google.com/file/d/1TkVKdIV8Bu3KA5eCce31_N_VMO6TjNNP/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0171-01.png`
 
 <!-- PDF_PAGE: 172 -->
 
@@ -4927,7 +4927,7 @@ evolution rules [23].
 
 An older program reads a record with photoURL, drops the unknown field in its object model and loses it when writing the record back.
 
-[Original PDF p. 179 — asset-p0179-01](../figures/asset-p0179-01.png)
+[Original PDF p. 179 — asset-p0179-01 no Drive](https://drive.google.com/file/d/1lShPUuTmbsgKC9md4Lk2p790JheaK4Nc/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0179-01.png`
 
 <!-- PDF_PAGE: 180 -->
 
@@ -5568,7 +5568,7 @@ nonuniform memory access, or NUMA [1]). To make efficient use of this
 
 Two distinct data partitions each have two replicas; the different subsets and the copies of each subset serve different purposes.
 
-[Original PDF p. 201 — asset-p0201-01](../figures/asset-p0201-01.png)
+[Original PDF p. 201 — asset-p0201-01 no Drive](https://drive.google.com/file/d/1wBeNhvImKFeRjxelMx3V0ZmlkJW2Mnls/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0201-01.png`
 
 <!-- PDF_PAGE: 202 -->
 
@@ -5610,7 +5610,7 @@ The major difference between a thing that might go wrong and a thing that cannot
 
 Illustrated replication map lists leader-based, multi-leader and leaderless approaches.
 
-[Original PDF p. 204 — asset-p0204-01](../figures/asset-p0204-01.png)
+[Original PDF p. 204 — asset-p0204-01 no Drive](https://drive.google.com/file/d/1fqM1vUVjxtsvJ8kSOai1jofJqFTcQf0G/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0204-01.png`
 
 <!-- PDF_PAGE: 205 -->
 
@@ -5712,7 +5712,7 @@ system: the user's client, the leader, and two followers. Time flows from left t
 
 A leader accepts writes and ships changes to followers; client reads can be sent to a follower.
 
-[Original PDF p. 207 — asset-p0207-01](../figures/asset-p0207-01.png)
+[Original PDF p. 207 — asset-p0207-01 no Drive](https://drive.google.com/file/d/1eHNs1g5io4kiY6Rrw_xD4-ovY8Rer_BP/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0207-01.png`
 
 <!-- PDF_PAGE: 208 -->
 
@@ -5749,7 +5749,7 @@ means that one of the followers is synchronous, and the others are
 
 The leader replies after acknowledging a synchronous follower; another follower applies the change asynchronously.
 
-[Original PDF p. 208 — asset-p0208-01](../figures/asset-p0208-01.png)
+[Original PDF p. 208 — asset-p0208-01 no Drive](https://drive.google.com/file/d/1Pt7WihNqCUGsD1BdbyAaqgGgn-pi3cCr/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0208-01.png`
 
 <!-- PDF_PAGE: 209 -->
 
@@ -6046,7 +6046,7 @@ a few:
 
 A user reads from a lagging follower after submitting a comment to the leader, and cannot yet see the comment.
 
-[Original PDF p. 219 — asset-p0219-01](../figures/asset-p0219-01.png)
+[Original PDF p. 219 — asset-p0219-01 no Drive](https://drive.google.com/file/d/1Vi6ySICpwdyW_5e1lW2PPmfdDtVYKPqm/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0219-01.png`
 
 <!-- PDF_PAGE: 220 -->
 
@@ -6101,7 +6101,7 @@ Mrs. Cake
 
 A user moves from an up-to-date follower to a lagging one and the result goes backward in time.
 
-[Original PDF p. 222 — asset-p0222-01](../figures/asset-p0222-01.png)
+[Original PDF p. 222 — asset-p0222-01 no Drive](https://drive.google.com/file/d/1SNQ7IRWgqgoX7vkkD3aztvyYs08h7xzv/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0222-01.png`
 
 <!-- PDF_PAGE: 223 -->
 
@@ -6135,7 +6135,7 @@ consistent prefix reads [23]. This guarantee says that if a sequence of writes
 
 Independent partitions replicate a question and its answer at different speeds, so an observer sees the answer first.
 
-[Original PDF p. 223 — asset-p0223-01](../figures/asset-p0223-01.png)
+[Original PDF p. 223 — asset-p0223-01 no Drive](https://drive.google.com/file/d/1DwFa_idPi02ZV93gnPYfr0zDL9ixrSyx/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0223-01.png`
 
 <!-- PDF_PAGE: 224 -->
 
@@ -6226,7 +6226,7 @@ Tolerance of datacenter outages
 
 Multi-leader replication accepts writes in both datacenters, with conflict resolution at each end.
 
-[Original PDF p. 226 — asset-p0226-01](../figures/asset-p0226-01.png)
+[Original PDF p. 226 — asset-p0226-01 no Drive](https://drive.google.com/file/d/13i715p0B5ckrW_wAY4Du4K-0_nXeUse3/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0226-01.png`
 
 <!-- PDF_PAGE: 227 -->
 
@@ -6292,7 +6292,7 @@ Figure 5-7. A write conflict caused by two leaders concurrently updating the sam
 
 Two leaders concurrently assign different titles to the same page, then each receives the other change as a conflict.
 
-[Original PDF p. 229 — asset-p0229-01](../figures/asset-p0229-01.png)
+[Original PDF p. 229 — asset-p0229-01 no Drive](https://drive.google.com/file/d/1dK-beSSDeuap0gdMkyULrLe9rtXSCfqm/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0229-01.png`
 
 <!-- PDF_PAGE: 230 -->
 
@@ -6364,7 +6364,7 @@ Figure 5-8. Three example topologies in which multi-leader replication can be se
 
 Circular, star and all-to-all multi-leader replication topologies differ in which leaders forward changes.
 
-[Original PDF p. 234 — asset-p0234-01](../figures/asset-p0234-01.png)
+[Original PDF p. 234 — asset-p0234-01 no Drive](https://drive.google.com/file/d/1hJSHEUUcV2s91eYtY2ao-Yhqhtaf0uCF/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0234-01.png`
 
 <!-- PDF_PAGE: 235 -->
 
@@ -6402,7 +6402,7 @@ aware of these issues, carefully reading the documentation, and thoroughly
 
 A dependent update can arrive ahead of the preceding insert at a third node, illustrating causality under multi-leader replication.
 
-[Original PDF p. 236 — asset-p0236-01](../figures/asset-p0236-01.png)
+[Original PDF p. 236 — asset-p0236-01 no Drive](https://drive.google.com/file/d/1Ne-Al3FVJExto32WjpLMBG5Eprcueq9k/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0236-01.png`
 
 <!-- PDF_PAGE: 237 -->
 
@@ -6476,7 +6476,7 @@ to every replica. After an unavailable node comes back online, how does it
 
 Leaderless reads find the latest object version across replicas and repair an older replica when it is reachable again.
 
-[Original PDF p. 238 — asset-p0238-01](../figures/asset-p0238-01.png)
+[Original PDF p. 238 — asset-p0238-01 no Drive](https://drive.google.com/file/d/1umruNtTwduwInkzcv2rYYoFM0kjaOC93/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0238-01.png`
 
 <!-- PDF_PAGE: 239 -->
 
@@ -6553,7 +6553,7 @@ If you have n replicas, and you choose w and r such that w + r &gt; n , you can 
 
 For n = 5, w = 3 and r = 3, a read quorum intersects the write quorum.
 
-[Original PDF p. 241 — asset-p0241-01](../figures/asset-p0241-01.png)
+[Original PDF p. 241 — asset-p0241-01 no Drive](https://drive.google.com/file/d/11qTZdr0UgPk9CKcHa_H5G7qWMGETDxcR/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0241-01.png`
 
 <!-- PDF_PAGE: 242 -->
 
@@ -6705,7 +6705,7 @@ If each node simply overwrote the value for a key whenever it received a write r
 
 Concurrent writes may reach three replicas in different orders, prompting version tracking.
 
-[Original PDF p. 247 — asset-p0247-01](../figures/asset-p0247-01.png)
+[Original PDF p. 247 — asset-p0247-01 no Drive](https://drive.google.com/file/d/1wD1HIxWTlDYjY_qHBs2OdSKBg9jOzaWW/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0247-01.png`
 
 <!-- PDF_PAGE: 248 -->
 
@@ -6786,7 +6786,7 @@ A shopping-cart trace tracks sibling values and the client-supplied version for 
 
 Directed dependencies in the shopping-cart history show which operations follow and which are concurrent.
 
-[Original PDF p. 252 — asset-p0252-01](../figures/asset-p0252-01.png) · [Original PDF p. 252 — asset-p0252-02](../figures/asset-p0252-02.png)
+[Original PDF p. 252 — asset-p0252-01 no Drive](https://drive.google.com/file/d/1GbQu2cQq4VVGlH976sXnuFP64F2ZwBTI/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0252-01.png` · [Original PDF p. 252 — asset-p0252-02 no Drive](https://drive.google.com/file/d/1QYvu64Qev-L_FcOQ7tJ3JpNQdJCZi34O/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0252-02.png`
 
 <!-- PDF_PAGE: 253 -->
 
@@ -7094,7 +7094,7 @@ Clearly, we must break away from the sequential and not limit the computers. We 
 
 Illustrated partitioning map references hash partitioning, key ranges, secondary indexes, rebalancing and request routing.
 
-[Original PDF p. 265 — asset-p0265-01](../figures/asset-p0265-01.png)
+[Original PDF p. 265 — asset-p0265-01 no Drive](https://drive.google.com/file/d/1KD1s1Vyk6HakeDsujTMSbYr7r40I654X/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0265-01.png`
 
 <!-- PDF_PAGE: 266 -->
 
@@ -7178,7 +7178,7 @@ Say you have a large amount of data, and you want to partition it. How do you de
 
 Four nodes can each lead a partition and follow other partitions; arrows show per-partition change streams.
 
-[Original PDF p. 268 — asset-p0268-01](../figures/asset-p0268-01.png)
+[Original PDF p. 268 — asset-p0268-01 no Drive](https://drive.google.com/file/d/12MqW2P2w-tV_PKcT2UhaPHpI_sp0VqzI/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0268-01.png`
 
 <!-- PDF_PAGE: 269 -->
 
@@ -7219,7 +7219,7 @@ partition boundaries in more detail in “Rebalancing Partitions”). This
 
 An encyclopedia's alphabetic volumes illustrate key-range partitioning and the possibility of uneven ranges.
 
-[Original PDF p. 269 — asset-p0269-01](../figures/asset-p0269-01.png)
+[Original PDF p. 269 — asset-p0269-01 no Drive](https://drive.google.com/file/d/1ZdVLrXeh25ds5qiZVxGIYraUn-fdKRJd/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0269-01.png`
 
 <!-- PDF_PAGE: 270 -->
 
@@ -7247,7 +7247,7 @@ This technique is good at distributing keys fairly among the partitions. The par
 
 Hashing timestamp-shaped keys spreads records among eight partitions rather than concentrating recent keys in one contiguous range.
 
-[Original PDF p. 271 — asset-p0271-01](../figures/asset-p0271-01.png)
+[Original PDF p. 271 — asset-p0271-01 no Drive](https://drive.google.com/file/d/1hMAiMcIdBe_1HT-NXQ5LJGeXFeyuu1il/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0271-01.png`
 
 <!-- PDF_PAGE: 272 -->
 
@@ -7359,7 +7359,7 @@ In this indexing approach, each partition is completely separate: each partition
 
 Document-partitioned local secondary indexes require a scatter-gather read for red cars across document partitions.
 
-[Original PDF p. 275 — asset-p0275-01](../figures/asset-p0275-01.png)
+[Original PDF p. 275 — asset-p0275-01 no Drive](https://drive.google.com/file/d/1im2v2x6BAFSO4Af06in3nTAHu3QcyL6z/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0275-01.png`
 
 <!-- PDF_PAGE: 276 -->
 
@@ -7398,7 +7398,7 @@ colors starting with the letters a to r appear in partition 0 and colors startin
 
 Term-partitioned global secondary indexes can route a red-car query to the partition responsible for the term.
 
-[Original PDF p. 276 — asset-p0276-01](../figures/asset-p0276-01.png)
+[Original PDF p. 276 — asset-p0276-01 no Drive](https://drive.google.com/file/d/1WGJwekloF7EchPH9GzacYjSP3BDuwkRl/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0276-01.png`
 
 <!-- PDF_PAGE: 277 -->
 
@@ -7544,7 +7544,7 @@ data, the size of each partition grows proportionally to the total amount of
 
 When a fifth node joins, existing partitions are reassigned without changing the keys belonging to each partition.
 
-[Original PDF p. 280 — asset-p0280-01](../figures/asset-p0280-01.png)
+[Original PDF p. 280 — asset-p0280-01 no Drive](https://drive.google.com/file/d/1eOMFcQ8yE5lOhCvMmd3zMogk_2HlYVkZ/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0280-01.png`
 
 <!-- PDF_PAGE: 281 -->
 
@@ -7712,7 +7712,7 @@ This is a challenging problem, because it is important that all participants agr
 
 Routing options include forwarding at a cluster node, a separate routing tier and a partition-aware client.
 
-[Original PDF p. 285 — asset-p0285-01](../figures/asset-p0285-01.png)
+[Original PDF p. 285 — asset-p0285-01 no Drive](https://drive.google.com/file/d/1M3RMBvQI5eV5SnVhVbO8wAVY-Tc5qQBj/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0285-01.png`
 
 <!-- PDF_PAGE: 286 -->
 
@@ -7765,7 +7765,7 @@ Parallel Query Execution
 
 Example routing tier consults ZooKeeper-maintained assignments; the diagram also shows key ranges, nodes and IP addresses.
 
-[Original PDF p. 286 — asset-p0286-01](../figures/asset-p0286-01.png)
+[Original PDF p. 286 — asset-p0286-01 no Drive](https://drive.google.com/file/d/1poShKNOdcvredwMKQojyxrOWhpMpyPD_/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0286-01.png`
 
 <!-- PDF_PAGE: 287 -->
 
@@ -7853,7 +7853,7 @@ transactions as bottlenecks arise, rather than always coding around the lack of 
 
 Illustrated transactions map moves from SQL isolation levels toward serial execution and serializable snapshot isolation.
 
-[Original PDF p. 294 — asset-p0294-01](../figures/asset-p0294-01.png)
+[Original PDF p. 294 — asset-p0294-01 no Drive](https://drive.google.com/file/d/13oxnGFF_0cfMvsA1gpIZRQ5E41EcuXu2/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0294-01.png`
 
 <!-- PDF_PAGE: 295 -->
 
@@ -8061,7 +8061,7 @@ even implement it. In Oracle there is an isolation level called 'serializable,' 
 
 Two increments in a read-modify-write sequence both read 42 and both write 43, losing one increment.
 
-[Original PDF p. 301 — asset-p0301-01](../figures/asset-p0301-01.png)
+[Original PDF p. 301 — asset-p0301-01 no Drive](https://drive.google.com/file/d/1wn1o2EUmUR1wHOn5kDbzj4dhTNNwLHfT/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0301-01.png`
 
 <!-- PDF_PAGE: 302 -->
 
@@ -8115,7 +8115,7 @@ SELECT COUNT(*) FROM emails WHERE recipient_id = 2 AND unread_flag = true
 
 Reading email and unread-count records during a partial update returns mutually inconsistent state.
 
-[Original PDF p. 304 — asset-p0304-01](../figures/asset-p0304-01.png)
+[Original PDF p. 304 — asset-p0304-01 no Drive](https://drive.google.com/file/d/1HnltqMLn9-itdu6yGxbaGEGUd0UhAGSU/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0304-01.png`
 
 <!-- PDF_PAGE: 305 -->
 
@@ -8137,7 +8137,7 @@ Atomicity and isolation also apply when a single object is being changed. For ex
 
 A failure between writing the email and updating the unread counter leaves a partial multi-object write unless atomicity applies.
 
-[Original PDF p. 305 — asset-p0305-01](../figures/asset-p0305-01.png)
+[Original PDF p. 305 — asset-p0305-01 no Drive](https://drive.google.com/file/d/1AQ0x92VDThoJudh-UukaoITjSxu0wZbS/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0305-01.png`
 
 <!-- PDF_PAGE: 306 -->
 
@@ -8264,7 +8264,7 @@ There are a few reasons why it's useful to prevent dirty reads:
 
 Read committed prevents visibility of uncommitted writes; a reader sees old committed values until the other transaction commits.
 
-[Original PDF p. 311 — asset-p0311-01](../figures/asset-p0311-01.png)
+[Original PDF p. 311 — asset-p0311-01 no Drive](https://drive.google.com/file/d/1G3f2kMVGj9PIGueJDimMCd5Ug6KFJOPk/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0311-01.png`
 
 <!-- PDF_PAGE: 312 -->
 
@@ -8314,7 +8314,7 @@ This harms the response time of read-only transactions and is bad for
 
 Two concurrent buyers update the same listing and related invoice, causing cross-object inconsistency if dirty writes are allowed.
 
-[Original PDF p. 313 — asset-p0313-01](../figures/asset-p0313-01.png)
+[Original PDF p. 313 — asset-p0313-01 no Drive](https://drive.google.com/file/d/1OqTa6VLf53Kg_ulFATnMT-5yMHgHaDac/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0313-01.png`
 
 <!-- PDF_PAGE: 314 -->
 
@@ -8351,7 +8351,7 @@ problem that can occur with read committed.
 
 Alice reads 500 before a transfer and 400 after it and mistakenly observes only 900 total, illustrating read skew.
 
-[Original PDF p. 314 — asset-p0314-01](../figures/asset-p0314-01.png)
+[Original PDF p. 314 — asset-p0314-01 no Drive](https://drive.google.com/file/d/1SEBEYL83BBsre3PBlQ-wBUqUBoTgt6qS/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0314-01.png`
 
 <!-- PDF_PAGE: 315 -->
 
@@ -8491,7 +8491,7 @@ Visibility rules for observing a consistent snapshot
 
 MVCC snapshot chooses visible account versions by creation and deletion transaction IDs, keeping both observed balances at 500.
 
-[Original PDF p. 318 — asset-p0318-01](../figures/asset-p0318-01.png)
+[Original PDF p. 318 — asset-p0318-01 no Drive](https://drive.google.com/file/d/1FJ5sffIi96hSF3nlxP-F51vSrZvT68AA/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0318-01.png`
 
 <!-- PDF_PAGE: 319 -->
 
@@ -8783,7 +8783,7 @@ conflict occurred here, but it’s definitely a race condition: if the two
 
 Two doctors read an invariant separately, both go off call and together violate the minimum-staffing rule despite writing separate records.
 
-[Original PDF p. 327 — asset-p0327-01](../figures/asset-p0327-01.png)
+[Original PDF p. 327 — asset-p0327-01 no Drive](https://drive.google.com/file/d/13Vc5dh_FYzJO_JHw-xG_PdewktTUanjc/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0327-01.png`
 
 <!-- PDF_PAGE: 328 -->
 
@@ -9075,7 +9075,7 @@ Stored procedures have existed for some time in relational databases, and they h
 
 Interactive transactions incur multiple round trips, while submitting a stored procedure moves the whole transaction to the database.
 
-[Original PDF p. 336 — asset-p0336-01](../figures/asset-p0336-01.png)
+[Original PDF p. 336 — asset-p0336-01 no Drive](https://drive.google.com/file/d/17frdLk3RljZf_goDTc8TBNFXfdJ_bR9j/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0336-01.png`
 
 <!-- PDF_PAGE: 337 -->
 
@@ -9482,7 +9482,7 @@ Detecting writes that affect prior reads
 
 Serializable snapshot isolation can detect a read based on an obsolete version and abort the second transaction.
 
-[Original PDF p. 348 — asset-p0348-01](../figures/asset-p0348-01.png)
+[Original PDF p. 348 — asset-p0348-01 no Drive](https://drive.google.com/file/d/1rWv24TETQoTFBTap4Ahz3Y3ULpC4WIm8/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0348-01.png`
 
 <!-- PDF_PAGE: 349 -->
 
@@ -9532,7 +9532,7 @@ blocking until the readers have committed, the lock acts as a tripwire: it
 
 An index-range read boundary allows SSI to detect a concurrent write after a read and reject the unsafe schedule.
 
-[Original PDF p. 349 — asset-p0349-01](../figures/asset-p0349-01.png)
+[Original PDF p. 349 — asset-p0349-01 no Drive](https://drive.google.com/file/d/1giTaYS5FO5hQxyqr3YwIASShdylssMEP/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0349-01.png`
 
 <!-- PDF_PAGE: 350 -->
 
@@ -9843,7 +9843,7 @@ December 10, 2014.
 
 Chapter illustration depicts the hazards of distributed systems, including unreliable networks, clocks and knowledge of other nodes.
 
-[Original PDF p. 361 — asset-p0361-01](../figures/asset-p0361-01.png)
+[Original PDF p. 361 — asset-p0361-01 no Drive](https://drive.google.com/file/d/1aygwbT1d9NTez4ATrS6NOmfzeU4r4q6I/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0361-01.png`
 
 <!-- PDF_PAGE: 362 -->
 
@@ -9995,7 +9995,7 @@ We have been building computer networks for decades-one might hope that by now w
 
 A timeout cannot distinguish loss of a request, a failed server or loss of a successful response.
 
-[Original PDF p. 369 — asset-p0369-01](../figures/asset-p0369-01.png)
+[Original PDF p. 369 — asset-p0369-01 no Drive](https://drive.google.com/file/d/15eIg_L4-Xoia-I2nFepL6iQgBqngrzxn/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0369-01.png`
 
 <!-- PDF_PAGE: 370 -->
 
@@ -10152,7 +10152,7 @@ retransmitted packet to be acknowledged).
 
 Contention from several switch input ports fills a single output queue, producing network delay.
 
-[Original PDF p. 375 — asset-p0375-01](../figures/asset-p0375-01.png)
+[Original PDF p. 375 — asset-p0375-01 no Drive](https://drive.google.com/file/d/11Iv6DOqZQCeBKDKjiqIN7dcS3aogLnrE/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0375-01.png`
 
 <!-- PDF_PAGE: 376 -->
 
@@ -10461,7 +10461,7 @@ replicated to node 2.
 
 Differing physical clocks assign timestamps that reverse the order of a causal sequence of writes at different nodes.
 
-[Original PDF p. 386 — asset-p0386-01](../figures/asset-p0386-01.png)
+[Original PDF p. 386 — asset-p0386-01 no Drive](https://drive.google.com/file/d/1quoQHdADNLWcAQiPq1xKMaG_A5bFEKMY/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0386-01.png`
 
 <!-- PDF_PAGE: 387 -->
 
@@ -10936,7 +10936,7 @@ Fencing tokens
 
 A long stop-the-world pause outlasts a lease, so a holder resumes writing after another client acquires the lock.
 
-[Original PDF p. 400 — asset-p0400-01](../figures/asset-p0400-01.png)
+[Original PDF p. 400 — asset-p0400-01 no Drive](https://drive.google.com/file/d/1zK61O1avfbDW6EABMVQS_XyoPaPbg-98/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0400-01.png`
 
 <!-- PDF_PAGE: 401 -->
 
@@ -10977,7 +10977,7 @@ in checking tokens by rejecting any writes with an older token than one that
 
 A monotonically increasing fencing token lets storage reject token 33 after accepting the newer token 34.
 
-[Original PDF p. 401 — asset-p0401-01](../figures/asset-p0401-01.png)
+[Original PDF p. 401 — asset-p0401-01 no Drive](https://drive.google.com/file/d/10lV-qoe_QQxdi-s18hVyTHEuAGhSvZqe/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0401-01.png`
 
 <!-- PDF_PAGE: 402 -->
 
@@ -11563,7 +11563,7 @@ cinnober.com, November 24, 2013.
 
 Illustrated map of consistency and consensus, including linearizability, causality, total order broadcast and distributed transactions.
 
-[Original PDF p. 424 — asset-p0424-01](../figures/asset-p0424-01.png)
+[Original PDF p. 424 — asset-p0424-01 no Drive](https://drive.google.com/file/d/1Wi8oBF9eQuq7Hcxo2Pgs0uko1SM97Dd3/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0424-01.png`
 
 <!-- PDF_PAGE: 425 -->
 
@@ -11746,7 +11746,7 @@ fact that his query returned a stale result is a violation of linearizability.
 
 Two readers querying different asynchronous followers disagree about a final World Cup score.
 
-[Original PDF p. 429 — asset-p0429-01](../figures/asset-p0429-01.png)
+[Original PDF p. 429 — asset-p0429-01 no Drive](https://drive.google.com/file/d/1MNkJq9zzMQDV9gsKcaLiCJXcsqpdiwA8/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0429-01.png`
 
 <!-- PDF_PAGE: 430 -->
 
@@ -11769,7 +11769,7 @@ For simplicity, Figure 9-2 shows only the requests from the clients' point of v
 
 While a write overlaps reads, a read may initially return either value; subsequent reads after the completed write must see the new value.
 
-[Original PDF p. 430 — asset-p0430-01](../figures/asset-p0430-01.png)
+[Original PDF p. 430 — asset-p0430-01 no Drive](https://drive.google.com/file/d/11c8Vx8WCEMLMOaTQ4SrC3QWx7zoShTQJ/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0430-01.png`
 
 <!-- PDF_PAGE: 431 -->
 
@@ -11820,7 +11820,7 @@ Those markers are joined up in a sequential order, and the result must be a
 
 Once one read returns the new value, later nonoverlapping reads cannot return the old value in a linearizable system.
 
-[Original PDF p. 432 — asset-p0432-01](../figures/asset-p0432-01.png)
+[Original PDF p. 432 — asset-p0432-01 no Drive](https://drive.google.com/file/d/1p7g6xbKGglCQLsaGY3El6wNWrCtgK1u6/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0432-01.png`
 
 <!-- PDF_PAGE: 433 -->
 
@@ -11858,7 +11858,7 @@ There are a few interesting details to point out in Figure 9-4:
 
 Labeled read, write and compare-and-set operations illustrate which histories satisfy one ordered register and point out a stale read violating it.
 
-[Original PDF p. 433 — asset-p0433-01](../figures/asset-p0433-01.png)
+[Original PDF p. 433 — asset-p0433-01 no Drive](https://drive.google.com/file/d/1hyS0acHHANlx0Mo0JcCGROvUU3SBSHvW/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0433-01.png`
 
 <!-- PDF_PAGE: 434 -->
 
@@ -11972,7 +11972,7 @@ If the file storage service is linearizable, then this system should work fine. 
 
 Image upload stores a file and then queues a resize task; the worker reads storage independently from the web server.
 
-[Original PDF p. 438 — asset-p0438-01](../figures/asset-p0438-01.png)
+[Original PDF p. 438 — asset-p0438-01 no Drive](https://drive.google.com/file/d/1CKe385r0BJ8ZMuQ2UQ70PZp_slbjTqsX/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0438-01.png`
 
 <!-- PDF_PAGE: 439 -->
 
@@ -12069,7 +12069,7 @@ In Figure 9-6, the initial value of x is 0, and a writer client is updating x t
 
 Even an intersecting quorum may permit a new value to be seen and then an older value to be seen during an incomplete write without stronger protocol rules.
 
-[Original PDF p. 441 — asset-p0441-01](../figures/asset-p0441-01.png)
+[Original PDF p. 441 — asset-p0441-01 no Drive](https://drive.google.com/file/d/1O2bobV7LsEQF2-xbpYIpovxGA8gP8C7d/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0441-01.png`
 
 <!-- PDF_PAGE: 442 -->
 
@@ -12114,7 +12114,7 @@ since the application continues to work normally there. But clients that can
 
 A network partition interrupts replication between datacenters while local applications are reachable.
 
-[Original PDF p. 443 — asset-p0443-01](../figures/asset-p0443-01.png)
+[Original PDF p. 443 — asset-p0443-01 no Drive](https://drive.google.com/file/d/1XVkVtNJwrbeIK5S6Sng1dcqBKi8q5M6H/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0443-01.png`
 
 <!-- PDF_PAGE: 444 -->
 
@@ -12493,7 +12493,7 @@ described in the last section. The key idea about Lamport timestamps,
 
 Lamport timestamps combine logical counters and node IDs to order operations, even when individual node counters advance at different rates.
 
-[Original PDF p. 456 — asset-p0456-01](../figures/asset-p0456-01.png)
+[Original PDF p. 456 — asset-p0456-01 no Drive](https://drive.google.com/file/d/1G9gCjNzWaoIvmX7MjfTTSznMz43y4Wwr/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0456-01.png`
 
 <!-- PDF_PAGE: 457 -->
 
@@ -12768,7 +12768,7 @@ in 2PC is split into two phases (hence the name).
 
 Two-phase commit writes at participants, collects prepare votes and sends the commit decision, with locks held through the applicable phase.
 
-[Original PDF p. 469 — asset-p0469-01](../figures/asset-p0469-01.png)
+[Original PDF p. 469 — asset-p0469-01 no Drive](https://drive.google.com/file/d/1NQAIUhLEYeZbwBYIZA3bFHxy5llQSjl8/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0469-01.png`
 
 <!-- PDF_PAGE: 470 -->
 
@@ -12875,7 +12875,7 @@ don’t have a commit record in the coordinator’s log are aborted. Thus, the
 
 After the coordinator crashes, one participant that has voted yes remains prepared while another has received the commit decision.
 
-[Original PDF p. 473 — asset-p0473-01](../figures/asset-p0473-01.png)
+[Original PDF p. 473 — asset-p0473-01 no Drive](https://drive.google.com/file/d/10icTyh5BMm0SNzsjt5mvTNUGdiqCpv3b/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0473-01.png`
 
 <!-- PDF_PAGE: 474 -->
 
@@ -13903,7 +13903,7 @@ A system cannot be successful if it is too strongly influenced by a single perso
 
 Illustrated batch processing landscape features MapReduce, sorting and large-scale dataflow.
 
-[Original PDF p. 513 — asset-p0513-01](../figures/asset-p0513-01.png)
+[Original PDF p. 513 — asset-p0513-01 no Drive](https://drive.google.com/file/d/1eG6C8dyzCVo8hhsmMA424fJ71jm5Yc4b/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0513-01.png`
 
 <!-- PDF_PAGE: 514 -->
 
@@ -14500,7 +14500,7 @@ The key-value pairs must be sorted, but the dataset is likely too large to be so
 
 Map tasks partition intermediate outputs and send them to reducers, where matching partitions are merged.
 
-[Original PDF p. 529 — asset-p0529-01](../figures/asset-p0529-01.png)
+[Original PDF p. 529 — asset-p0529-01 no Drive](https://drive.google.com/file/d/1oaTDrgKVEWWbyvJpwV-9h9p_GLAwuxgT/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0529-01.png`
 
 <!-- PDF_PAGE: 530 -->
 
@@ -14618,7 +14618,7 @@ example, extracted from a database backup using an ETL process—see
 
 User activity depends on profile attributes such as date of birth, motivating a join with the user database by user ID.
 
-[Original PDF p. 533 — asset-p0533-01](../figures/asset-p0533-01.png)
+[Original PDF p. 533 — asset-p0533-01 no Drive](https://drive.google.com/file/d/1_vy4QjSF66GJ0hlxYg_VvE4EB3CvMkRl/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0533-01.png`
 
 <!-- PDF_PAGE: 534 -->
 
@@ -14658,7 +14658,7 @@ the first value is expected to be the date-of-birth record from the user
 
 A sort-merge join sends clickstream events and table records to the same reducer partition per user ID.
 
-[Original PDF p. 534 — asset-p0534-01](../figures/asset-p0534-01.png)
+[Original PDF p. 534 — asset-p0534-01 no Drive](https://drive.google.com/file/d/1qQhwLkRdlenckIPeQnDuxEP_PNXpYoCK/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0534-01.png`
 
 <!-- PDF_PAGE: 535 -->
 
@@ -15716,7 +15716,7 @@ A complex system that works is invariably found to have evolved from a simple sy
 
 Illustrated stream processing landscape links event logs, stream joins, processing time and event time.
 
-[Original PDF p. 578 — asset-p0578-01](../figures/asset-p0578-01.png)
+[Original PDF p. 578 — asset-p0578-01 no Drive](https://drive.google.com/file/d/1nXl4HFD38MKlAAL5M-gMG07HR2QRDGIW/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0578-01.png`
 
 <!-- PDF_PAGE: 579 -->
 
@@ -15907,7 +15907,7 @@ consumers may each subscribe to a topic, such that each group collectively
 
 Load balancing distributes each message to one consumer; fan-out sends messages independently to multiple consumers.
 
-[Original PDF p. 586 — asset-p0586-01](../figures/asset-p0586-01.png)
+[Original PDF p. 586 — asset-p0586-01 no Drive](https://drive.google.com/file/d/1x83pAoO1ginEMuVu_luu8w3gL--cawQE/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0586-01.png`
 
 <!-- PDF_PAGE: 587 -->
 
@@ -15958,7 +15958,7 @@ Sending a packet over a network or making a request to a network service is norm
 
 A broker redelivers an unacknowledged message after a consumer crashes, which can alter processing order.
 
-[Original PDF p. 588 — asset-p0588-01](../figures/asset-p0588-01.png)
+[Original PDF p. 588 — asset-p0588-01 no Drive](https://drive.google.com/file/d/1_P1M7sidOKF_Pk2hOSLEaNNwmFVuDcO_/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0588-01.png`
 
 <!-- PDF_PAGE: 589 -->
 
@@ -16032,7 +16032,7 @@ balancing across a group of consumers, instead of assigning individual
 
 Append-only topic partitions hold ordered messages; members of a consumer group track offsets per assigned partition.
 
-[Original PDF p. 590 — asset-p0590-01](../figures/asset-p0590-01.png)
+[Original PDF p. 590 — asset-p0590-01 no Drive](https://drive.google.com/file/d/1yBMIUw2PpRaB8JCjo9PauqhCbilnz-xj/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0590-01.png`
 
 <!-- PDF_PAGE: 591 -->
 
@@ -16228,7 +16228,7 @@ silently overwrite another value.
 
 Concurrent writes to a database and search index can be seen in different orders and leave the two systems with different results.
 
-[Original PDF p. 596 — asset-p0596-01](../figures/asset-p0596-01.png)
+[Original PDF p. 596 — asset-p0596-01 no Drive](https://drive.google.com/file/d/1VEiqiKu9q4Ha6RKCsq09bwZ0SRPMwA6y/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0596-01.png`
 
 <!-- PDF_PAGE: 597 -->
 
@@ -16277,7 +16277,7 @@ they tend to be fragile and have significant performance overheads. Parsing
 
 Change data capture streams database writes into a single log from which a search index and data warehouse can independently consume updates.
 
-[Original PDF p. 598 — asset-p0598-01](../figures/asset-p0598-01.png)
+[Original PDF p. 598 — asset-p0598-01 no Drive](https://drive.google.com/file/d/1baVd42JcgzCir4CH2A6KFCXJ3FVuqjW4/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0598-01.png`
 
 <!-- PDF_PAGE: 599 -->
 
@@ -16526,7 +16526,7 @@ $$\mathrm{state}(\mathrm{now}) = \int_{t=0}^{\mathrm{now}} \mathrm{stream}(t)\,d
 
 The image writes state(now) as the integral of stream(t) from 0 to now, and stream(t) as the time derivative of state(t).
 
-[Original PDF p. 606 — asset-p0606-01](../figures/asset-p0606-01.png) · [Original PDF p. 606 — check-p606](../figures/check-p606.png)
+[Original PDF p. 606 — asset-p0606-01 no Drive](https://drive.google.com/file/d/1Ui0sY1bvg-mhXyUl4OdG_4UgT150NPu1/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0606-01.png` · [Original PDF p. 606 — check-p606 no Drive](https://drive.google.com/file/d/1T6istnEUNOK90GJdzUgpz5rpicRvtNoH/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/check-p606.png`
 
 <!-- PDF_PAGE: 607 -->
 
@@ -16859,7 +16859,7 @@ A tricky problem when defining windows in terms of event time is that you can ne
 
 A stream processor restart distorts counts in processing-time windows even though original request frequency stays steady.
 
-[Original PDF p. 619 — asset-p0619-01](../figures/asset-p0619-01.png)
+[Original PDF p. 619 — asset-p0619-01 no Drive](https://drive.google.com/file/d/1sORo35r1IdIsKcEkFoWk9gqO6qzVTfaR/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0619-01.png`
 
 <!-- PDF_PAGE: 620 -->
 
@@ -17370,7 +17370,7 @@ If a thing be ordained to another as to its end, its last end cannot consist in 
 
 Illustrated future data systems map covers unbundling, derived data, correctness and feedback to people.
 
-[Original PDF p. 643 — asset-p0643-01](../figures/asset-p0643-01.png)
+[Original PDF p. 643 — asset-p0643-01 no Drive](https://drive.google.com/file/d/1IUAEs7-2bj5fhwH5i6ExMWjVU1mS7iuR/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0643-01.png`
 
 <!-- PDF_PAGE: 644 -->
 
@@ -18011,7 +18011,7 @@ updating a search index.
 
 Text search write path uses linguistic analysis before indexing; read path transforms the query and looks up postings in the same index.
 
-[Original PDF p. 670 — asset-p0670-01](../figures/asset-p0670-01.png)
+[Original PDF p. 670 — asset-p0670-01 no Drive](https://drive.google.com/file/d/1DkCRNZhLs_vPEJGCbcsHz9-29FtLpaUO/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0670-01.png`
 
 <!-- PDF_PAGE: 671 -->
 

@@ -117,7 +117,7 @@ $$CC=E-N+2.$$
 
 The source describes `E` as edges and `N` as nodes.
 
-[Original PDF p. 165 — check-p165](../figures/check-p165.png)
+[Original PDF p. 165 — check-p165 no Drive](https://drive.google.com/file/d/1iNldqSg_5vExyzygpOo_vRfiCCUjdGOo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p165.png`
 
 <!-- PDF_PAGE: 166 -->
 
@@ -143,7 +143,7 @@ The source uses `P` for the number of connected components and reports `CC = 3` 
 
 The conditional code is drawn as a graph of decision nodes, returns and edges for cyclomatic complexity.
 
-[Original PDF p. 166 — asset-p0166-01](../figures/asset-p0166-01.png) · [Original PDF p. 166 — check-p166](../figures/check-p166.png)
+[Original PDF p. 166 — asset-p0166-01 no Drive](https://drive.google.com/file/d/1wcHJZf2dMVvGIYSOGdqyDXjh05tryRJ7/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0166-01.png` · [Original PDF p. 166 — check-p166 no Drive](https://drive.google.com/file/d/1X4A1oFl9BT-MO2F9r4MerfH1xtKD9e_X/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p166.png`
 
 <!-- PDF_PAGE: 167 -->
 
@@ -259,7 +259,7 @@ modularity. However, on many platforms, there are forces working against
 
 Fitness functions gather measures from metrics, monitors, unit tests, chaos engineering and other mechanisms.
 
-[Original PDF p. 173 — asset-p0173-01](../figures/asset-p0173-01.png)
+[Original PDF p. 173 — asset-p0173-01 no Drive](https://drive.google.com/file/d/1UEKmDY3kBizARDQaux4KC1C3OwkRYGoZ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0173-01.png`
 
 <!-- PDF_PAGE: 174 -->
 
@@ -320,7 +320,7 @@ void init() {
 
 Three code modules are connected as cyclic dependencies.
 
-[Original PDF p. 175 — asset-p0175-01](../figures/asset-p0175-01.png)
+[Original PDF p. 175 — asset-p0175-01 no Drive](https://drive.google.com/file/d/1HA7qumrdkpWExgUzWgJeHjFoVdS36eEL/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0175-01.png`
 
 <!-- PDF_PAGE: 176 -->
 
@@ -354,7 +354,7 @@ In 'Coupling', we introduced the more esoteric metric of Distance from the Main 
 }
 ```
 
-[Original PDF p. 176 — clipped-p0176](../figures/clipped-p0176.png)
+[Original PDF p. 176 — clipped-p0176 no Drive](https://drive.google.com/file/d/1xjeDdoBc7wnr5SCrJgQ1r-0c6nsklI63/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0176.png`
 
 <!-- PDF_PAGE: 177 -->
 
@@ -381,7 +381,7 @@ This code uses JDepend to establish a threshold for acceptable values, failing t
 
 > Original source layout: The Distance from the Main Sequence fitness-function block truncates long lines. Preserve the visible 0.0 ideal and 0.5 tolerance and the PDF rendering.
 
-[Original PDF p. 177 — clipped-p0177](../figures/clipped-p0177.png)
+[Original PDF p. 177 — clipped-p0177 no Drive](https://drive.google.com/file/d/1G2M3M1imFxbuPVy0u8aEeKc8uCBUiE3T/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0177.png`
 
 <!-- PDF_PAGE: 178 -->
 
@@ -412,7 +412,7 @@ overriding local concern, such as performance. But allowing them to erode
 
 Presentation, controller, service and persistence form the layers of an example system with a separate database.
 
-[Original PDF p. 179 — asset-p0179-01](../figures/asset-p0179-01.png)
+[Original PDF p. 179 — asset-p0179-01 no Drive](https://drive.google.com/file/d/1tLsDqDLNApLL0Rz3mkJKnH8AGXZaJKPb/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0179-01.png`
 
 <!-- PDF_PAGE: 180 -->
 
@@ -461,7 +461,7 @@ layeredArchitecture()
 .whereLayer("Persistence").mayOnlyBeAccessedB
 ```
 
-[Original PDF p. 180 — clipped-p0180](../figures/clipped-p0180.png)
+[Original PDF p. 180 — clipped-p0180 no Drive](https://drive.google.com/file/d/1xlNSfFRo31JR5DYHIyP843nviSRPLfFr/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0180.png`
 
 <!-- PDF_PAGE: 181 -->
 
@@ -511,7 +511,7 @@ var result = Types.InCurrentDomain()
     .IsSuccessful;
 ```
 
-[Original PDF p. 181 — clipped-p0181](../figures/clipped-p0181.png)
+[Original PDF p. 181 — clipped-p0181 no Drive](https://drive.google.com/file/d/133Lg6TBDVXdkN7pJNdI_YV0YOMGLjIxe/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0181.png`
 
 <!-- PDF_PAGE: 182 -->
 

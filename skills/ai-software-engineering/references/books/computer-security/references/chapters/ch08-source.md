@@ -225,7 +225,7 @@ IDSs are often classified based on the source and type of data analyzed as:
 
                              Page 428 of 1641
 
-[Original PDF p. 428 — check-p0428](../figures/check-p0428.png)
+[Original PDF p. 428 — check-p0428 no Drive](https://drive.google.com/file/d/1ctojdqSzkSRUUk6HlCUiqMvs7xxrq1r3/view?usp=drivesdk) `Imagens/computer-security/check-p0428.png`
 
 <!-- PDF_PAGE: 429 -->
 
@@ -255,7 +255,7 @@ In an important early study of intrusion [ANDE80], Anderson postulated that one 
 
 Overlap in authorized and intruder behavior creates a detection trade-off.
 
-[Original PDF p. 430 — asset-p0430-01](../figures/asset-p0430-01.png) · [Original PDF p. 430 — check-p0430](../figures/check-p0430.png)
+[Original PDF p. 430 — asset-p0430-01 no Drive](https://drive.google.com/file/d/16lm2r1SAOagZ7sgydQKC0DPGOU8ZCRDm/view?usp=drivesdk) `Imagens/computer-security/asset-p0430-01.png` · [Original PDF p. 430 — check-p0430 no Drive](https://drive.google.com/file/d/1srSEeVmECSGZHV7xpgQmd7S_Qm6C083K/view?usp=drivesdk) `Imagens/computer-security/check-p0430.png`
 
 <!-- PDF_PAGE: 431 -->
 
@@ -343,7 +343,7 @@ Anomaly Detection
 
                                      Page 434 of 1641
 
-[Original PDF p. 434 — check-p0434](../figures/check-p0434.png)
+[Original PDF p. 434 — check-p0434 no Drive](https://drive.google.com/file/d/1ndH21DaUsvHbE1RZoLaZsMKmSq0Q33A1/view?usp=drivesdk) `Imagens/computer-security/check-p0434.png`
 
 <!-- PDF_PAGE: 435 -->
 
@@ -393,7 +393,7 @@ characterize the observed training data into distinct classes. Formal tools
 
                                     Page 435 of 1641
 
-[Original PDF p. 435 — check-p0435](../figures/check-p0435.png)
+[Original PDF p. 435 — check-p0435 no Drive](https://drive.google.com/file/d/1thrOPpS3KZv2qQ15hjT94LkGIfXwEh0i/view?usp=drivesdk) `Imagens/computer-security/check-p0435.png`
 
 <!-- PDF_PAGE: 436 -->
 
@@ -407,7 +407,7 @@ above.
 
                                  Page 436 of 1641
 
-[Original PDF p. 436 — check-p0436](../figures/check-p0436.png)
+[Original PDF p. 436 — check-p0436 no Drive](https://drive.google.com/file/d/1w9MyLrWQirc82t8UaWbKwzuO-VHwRsl4/view?usp=drivesdk) `Imagens/computer-security/check-p0436.png`
 
 <!-- PDF_PAGE: 437 -->
 
@@ -497,7 +497,7 @@ particularly as seen in anti-virus (A/V), more correctly viewed as anti-malware,
 
                                  Page 441 of 1641
 
-[Original PDF p. 441 — check-p0441](../figures/check-p0441.png)
+[Original PDF p. 441 — check-p0441 no Drive](https://drive.google.com/file/d/1NywW65F_buQ0XSG4wxYpOILDU74mgl2W/view?usp=drivesdk) `Imagens/computer-security/check-p0441.png`
 
 <!-- PDF_PAGE: 442 -->
 
@@ -518,7 +518,7 @@ Windows systems, which continue to be targeted by intruders.
 
                                 Page 442 of 1641
 
-[Original PDF p. 442 — check-p0442](../figures/check-p0442.png)
+[Original PDF p. 442 — check-p0442 no Drive](https://drive.google.com/file/d/17-dYlxx2zNLxpP0NcebQ7Ut__YFiFWWh/view?usp=drivesdk) `Imagens/computer-security/check-p0442.png`
 
 <!-- PDF_PAGE: 443 -->
 
@@ -550,7 +550,7 @@ Figure 8.3 Agent Architecture
 
 A distributed IDS architecture sends host and LAN monitor observations to a central manager.
 
-[Original PDF p. 444 — asset-p0444-01](../figures/asset-p0444-01.png) · [Original PDF p. 444 — check-p0444](../figures/check-p0444.png)
+[Original PDF p. 444 — asset-p0444-01 no Drive](https://drive.google.com/file/d/1TF5I8m81F28N86QXfYCgMVebB38GZTLe/view?usp=drivesdk) `Imagens/computer-security/asset-p0444-01.png` · [Original PDF p. 444 — check-p0444 no Drive](https://drive.google.com/file/d/146Bow4tFi4UMH-8erGHc6zhN-8OkRhJS/view?usp=drivesdk) `Imagens/computer-security/check-p0444.png`
 
 <!-- PDF_PAGE: 445 -->
 
@@ -566,7 +566,7 @@ The LAN monitor agent also supplies information to the central manager. The LAN 
 
 The host audit record pipeline filters raw audit information, applies logic and analysis, and sends meaningful alerts to a manager.
 
-[Original PDF p. 445 — asset-p0445-01](../figures/asset-p0445-01.png) · [Original PDF p. 445 — check-p0445](../figures/check-p0445.png)
+[Original PDF p. 445 — asset-p0445-01 no Drive](https://drive.google.com/file/d/1_HWDfZveZpuu5fZCn8lYEinSnl2gPe7M/view?usp=drivesdk) `Imagens/computer-security/asset-p0445-01.png` · [Original PDF p. 445 — check-p0445 no Drive](https://drive.google.com/file/d/1HXSNiVD1c3H1qGo7cJWe5kEp_qFU-y9K/view?usp=drivesdk) `Imagens/computer-security/check-p0445.png`
 
 <!-- PDF_PAGE: 446 -->
 
@@ -583,7 +583,7 @@ otherwise remain undetected.
 
                                   Page 446 of 1641
 
-[Original PDF p. 446 — check-p0446](../figures/check-p0446.png)
+[Original PDF p. 446 — check-p0446 no Drive](https://drive.google.com/file/d/1inAnzmII_7BTRExK9dMP-9S6PnFK5Djx/view?usp=drivesdk) `Imagens/computer-security/check-p0446.png`
 
 <!-- PDF_PAGE: 447 -->
 
@@ -621,7 +621,7 @@ Another distinction is whether the sensor is monitoring a wired or wireless netw
 
 The NIDS sensor separates traffic monitoring from the management interface.
 
-[Original PDF p. 449 — asset-p0449-01](../figures/asset-p0449-01.png) · [Original PDF p. 449 — check-p0449](../figures/check-p0449.png)
+[Original PDF p. 449 — asset-p0449-01 no Drive](https://drive.google.com/file/d/1kwr1xNxxU5qSbqe_JCzV4FIMgcUgEtOe/view?usp=drivesdk) `Imagens/computer-security/asset-p0449-01.png` · [Original PDF p. 449 — check-p0449 no Drive](https://drive.google.com/file/d/1ss0G4aaZMbEtK255EaFXFUpQ6nOSBYaV/view?usp=drivesdk) `Imagens/computer-security/check-p0449.png`
 
 <!-- PDF_PAGE: 450 -->
 
@@ -647,7 +647,7 @@ A common location for a NIDS sensor is just inside the external firewall (locati
 
 The perimeter example compares placements on external, DMZ, internal-server, and workstation segments.
 
-[Original PDF p. 450 — asset-p0450-01](../figures/asset-p0450-01.png) · [Original PDF p. 450 — check-p0450](../figures/check-p0450.png)
+[Original PDF p. 450 — asset-p0450-01 no Drive](https://drive.google.com/file/d/1hWcb62APtGu99sE9QI-c6sxTbZqJPLSo/view?usp=drivesdk) `Imagens/computer-security/asset-p0450-01.png` · [Original PDF p. 450 — check-p0450 no Drive](https://drive.google.com/file/d/1ahXOJIrCl1YcqwFsMRQOGMChuA16t4pq/view?usp=drivesdk) `Imagens/computer-security/check-p0450.png`
 
 <!-- PDF_PAGE: 451 -->
 
@@ -763,7 +763,7 @@ The Intel designers provide the following motivation for this approach:
 
 Distributed detection combines network and platform events with policy enforcement and feedback.
 
-[Original PDF p. 456 — asset-p0456-01](../figures/asset-p0456-01.png) · [Original PDF p. 456 — check-p0456](../figures/check-p0456.png)
+[Original PDF p. 456 — asset-p0456-01 no Drive](https://drive.google.com/file/d/12vSA-6eMi2SFDuhub7q16XN-py60gNcc/view?usp=drivesdk) `Imagens/computer-security/asset-p0456-01.png` · [Original PDF p. 456 — check-p0456 no Drive](https://drive.google.com/file/d/1HMa-FQPA1CYb8c0cnuY_gcO_yCqlm5Dv/view?usp=drivesdk) `Imagens/computer-security/check-p0456.png`
 
 <!-- PDF_PAGE: 457 -->
 
@@ -837,7 +837,7 @@ of responses include logging the activity; recording the raw data (from the data
 
 Sensors emit events to an analyzer and manager, and operators receive notifications and support approved responses.
 
-[Original PDF p. 461 — asset-p0461-01](../figures/asset-p0461-01.png) · [Original PDF p. 461 — check-p0461](../figures/check-p0461.png)
+[Original PDF p. 461 — asset-p0461-01 no Drive](https://drive.google.com/file/d/1e_3ozBvXQ__M_Gut-yJOa7RhSUoMPLpp/view?usp=drivesdk) `Imagens/computer-security/asset-p0461-01.png` · [Original PDF p. 461 — check-p0461 no Drive](https://drive.google.com/file/d/1zGhLeQyeuOzqVDVFD-OyXJvIp6ViTqe6/view?usp=drivesdk) `Imagens/computer-security/check-p0461.png`
 
 <!-- PDF_PAGE: 462 -->
 
@@ -858,7 +858,7 @@ and exchange protocols for communication of intrusion detection information.
 
                                  Page 462 of 1641
 
-[Original PDF p. 462 — check-p0462](../figures/check-p0462.png)
+[Original PDF p. 462 — check-p0462 no Drive](https://drive.google.com/file/d/1jusU2ILJhAjT7aHFebEJtH9ZXOPzTNNP/view?usp=drivesdk) `Imagens/computer-security/check-p0462.png`
 
 <!-- PDF_PAGE: 463 -->
 
@@ -905,7 +905,7 @@ The network of externally available services, such as Web and mail, often called
 
 Honeypot placement alternatives appear before the external firewall, in a service network, and internally.
 
-[Original PDF p. 465 — asset-p0465-01](../figures/asset-p0465-01.png) · [Original PDF p. 465 — check-p0465](../figures/check-p0465.png)
+[Original PDF p. 465 — asset-p0465-01 no Drive](https://drive.google.com/file/d/1pFLduL1EKeFpTsC0JEYlqbs6Kb1OSeR6/view?usp=drivesdk) `Imagens/computer-security/asset-p0465-01.png` · [Original PDF p. 465 — check-p0465 no Drive](https://drive.google.com/file/d/1C5dL0v9uc6IyI8qpDbLYSOXoUFwBlCqE/view?usp=drivesdk) `Imagens/computer-security/check-p0465.png`
 
 <!-- PDF_PAGE: 466 -->
 
@@ -974,7 +974,7 @@ Snort Architecture
 
 The Snort pipeline decodes a packet, evaluates detection rules, and generates logs or alerts.
 
-[Original PDF p. 468 — asset-p0468-01](../figures/asset-p0468-01.png) · [Original PDF p. 468 — check-p0468](../figures/check-p0468.png)
+[Original PDF p. 468 — asset-p0468-01 no Drive](https://drive.google.com/file/d/1JGSQAV85o2c8mfh0VIX4JmHBY4jnS19x/view?usp=drivesdk) `Imagens/computer-security/asset-p0468-01.png` · [Original PDF p. 468 — check-p0468 no Drive](https://drive.google.com/file/d/1RNdKC6VnolumMxSzKUKkQzRhfURaBot6/view?usp=drivesdk) `Imagens/computer-security/check-p0468.png`
 
 <!-- PDF_PAGE: 469 -->
 
@@ -989,7 +989,7 @@ intrusion prevention to Chapter 9.
 
                                  Page 469 of 1641
 
-[Original PDF p. 469 — check-p0469](../figures/check-p0469.png)
+[Original PDF p. 469 — check-p0469 no Drive](https://drive.google.com/file/d/1ljhDpzQnn7-ghisVHfYZt7zqnmxGwk6Y/view?usp=drivesdk) `Imagens/computer-security/check-p0469.png`
 
 <!-- PDF_PAGE: 470 -->
 
@@ -1046,7 +1046,7 @@ Table 8.2 Snort Rule Actions
 
 A Snort rule header separates action, protocol, source, direction, and destination from rule options.
 
-[Original PDF p. 471 — asset-p0471-01](../figures/asset-p0471-01.png) · [Original PDF p. 471 — check-p0471](../figures/check-p0471.png)
+[Original PDF p. 471 — asset-p0471-01 no Drive](https://drive.google.com/file/d/1xft6LHXtYkJ45ARYPpmR90qkssmD_5ds/view?usp=drivesdk) `Imagens/computer-security/asset-p0471-01.png` · [Original PDF p. 471 — check-p0471 no Drive](https://drive.google.com/file/d/1ZWK8McFImszs1fsXEs0TLVTiYEZ-uwIh/view?usp=drivesdk) `Imagens/computer-security/check-p0471.png`
 
 <!-- PDF_PAGE: 472 -->
 
@@ -1083,7 +1083,7 @@ Table 8.3 Examples of Snort Rule Options
 | ttl         | Check the IP time-to-live value. This option was intended for use in the detection of traceroute attempts.                                                                                                            |
 | id          | Check the IP ID field for a specific value. Some tools (exploits, scanners, and other odd programs) set this field specifically for various purposes; for example, the value 31337 is very popular with some hackers. |
 
-[Original PDF p. 473 — check-p0473](../figures/check-p0473.png)
+[Original PDF p. 473 — check-p0473 no Drive](https://drive.google.com/file/d/1_DvHi4rk2zct_00D_u_kwITD_MyAsSjt/view?usp=drivesdk) `Imagens/computer-security/check-p0473.png`
 
 <!-- PDF_PAGE: 474 -->
 
@@ -1222,7 +1222,7 @@ techniques, or both used in NIDSs?
 
                                 Page 477 of 1641
 
-[Original PDF p. 477 — check-p0477](../figures/check-p0477.png)
+[Original PDF p. 477 — check-p0477 no Drive](https://drive.google.com/file/d/1zQ3fdwIdCkkZiFFO2cCyYqSUSXFcR356/view?usp=drivesdk) `Imagens/computer-security/check-p0477.png`
 
 <!-- PDF_PAGE: 478 -->
 
@@ -1240,7 +1240,7 @@ techniques, or both used in NIDSs?
 
 The axes show the relation between signature restrictiveness and alert frequency in a review exercise.
 
-[Original PDF p. 478 — asset-p0478-01](../figures/asset-p0478-01.png) · [Original PDF p. 478 — check-p0478](../figures/check-p0478.png)
+[Original PDF p. 478 — asset-p0478-01 no Drive](https://drive.google.com/file/d/1EbiTfyj57QubRM5vZKarODsU0eyGTXBx/view?usp=drivesdk) `Imagens/computer-security/asset-p0478-01.png` · [Original PDF p. 478 — check-p0478 no Drive](https://drive.google.com/file/d/1F5BbHFVyro9SvpNZUyaXLakNxEmhJ4bE/view?usp=drivesdk) `Imagens/computer-security/check-p0478.png`
 
 <!-- PDF_PAGE: 479 -->
 

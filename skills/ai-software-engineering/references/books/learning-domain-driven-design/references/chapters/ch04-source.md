@@ -42,7 +42,7 @@ The coordination of integration here is two-way. No one team dictates the langua
 
 The partnership line indicates coordinated changes by the teams of both contexts.
 
-[Original PDF p. 112 — asset-p0112-01](../figures/asset-p0112-01.png)
+[Original PDF p. 112 — asset-p0112-01 no Drive](https://drive.google.com/file/d/1xePzHBNNaSjo5Q4QF3KTyRDcw0wnmdI_/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0112-01.png`
 
 <!-- PDF_PAGE: 113 -->
 
@@ -75,7 +75,7 @@ contexts. A change made to the shared model has an immediate effect on all
 
 The overlap shows one shared authorization model within both bounded contexts.
 
-[Original PDF p. 113 — asset-p0113-01](../figures/asset-p0113-01.png)
+[Original PDF p. 113 — asset-p0113-01 no Drive](https://drive.google.com/file/d/10cYriLJZG2v-K30D5hDWXDWs1CRjDwqo/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0113-01.png`
 
 <!-- PDF_PAGE: 114 -->
 
@@ -141,7 +141,7 @@ The second group of collaboration patterns we'll examine is the customersupplier
 
 Customer–supplier context mapping distinguishes upstream supplier U from downstream customer D.
 
-[Original PDF p. 116 — asset-p0116-01](../figures/asset-p0116-01.png)
+[Original PDF p. 116 — asset-p0116-01 no Drive](https://drive.google.com/file/d/1VN-erL2vMfThCVDByeAMus7aLj6Grk8Y/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0116-01.png`
 
 <!-- PDF_PAGE: 117 -->
 
@@ -163,7 +163,7 @@ The downstream team's decision to give up some of its autonomy can be justified 
 
 The conformist downstream context adopts the upstream model.
 
-[Original PDF p. 117 — asset-p0117-01](../figures/asset-p0117-01.png)
+[Original PDF p. 117 — asset-p0117-01 no Drive](https://drive.google.com/file/d/1h8n_MasXGkybUXIRO4SYpfbqKTkbDZ5L/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0117-01.png`
 
 <!-- PDF_PAGE: 118 -->
 
@@ -193,7 +193,7 @@ If a bounded context conforms to a mess, it risks becoming a mess itself. That i
 
 The downstream anticorruption layer translates the upstream model to protect its own language.
 
-[Original PDF p. 118 — asset-p0118-01](../figures/asset-p0118-01.png)
+[Original PDF p. 118 — asset-p0118-01 no Drive](https://drive.google.com/file/d/1nPjfYbSVF-FEQnkZf8LqE6MOuPjOqazF/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0118-01.png`
 
 <!-- PDF_PAGE: 119 -->
 
@@ -221,7 +221,7 @@ and public models at different rates, as shown in Figure 4-6. Figure 4-6. Integ
 
 The upstream open-host service exposes a published model at its boundary.
 
-[Original PDF p. 120 — asset-p0120-01](../figures/asset-p0120-01.png)
+[Original PDF p. 120 — asset-p0120-01 no Drive](https://drive.google.com/file/d/1ZKDnMvnjEmsDGgMSf_auRWJsBL6KSqVK/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0120-01.png`
 
 <!-- PDF_PAGE: 121 -->
 
@@ -239,7 +239,7 @@ Figure 4-7. Open-host service exposing multiple versions of the published langua
 
 An open-host service can provide two versions of its published language to different downstream contexts.
 
-[Original PDF p. 121 — asset-p0121-01](../figures/asset-p0121-01.png)
+[Original PDF p. 121 — asset-p0121-01 no Drive](https://drive.google.com/file/d/1NiqPF62i2aOeN_FcXfqzQ5i_NbMGHEmq/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0121-01.png`
 
 <!-- PDF_PAGE: 122 -->
 
@@ -309,7 +309,7 @@ A context map depicts the communication patterns among teams-for example, which 
 
 Context map marks CRM partnerships, conformist dependencies, translation boundaries and an open-host interface.
 
-[Original PDF p. 126 — asset-p0126-01](../figures/asset-p0126-01.png)
+[Original PDF p. 126 — asset-p0126-01 no Drive](https://drive.google.com/file/d/1tQhQcB0aeos0rbRuHxicoZ7wztK4kVmX/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0126-01.png`
 
 <!-- PDF_PAGE: 127 -->
 
@@ -353,7 +353,7 @@ Moreover, even if bounded contexts are limited to a single subdomain, there stil
 
 A context map can show distinct integration patterns for different subdomains within the same contexts.
 
-[Original PDF p. 129 — asset-p0129-01](../figures/asset-p0129-01.png)
+[Original PDF p. 129 — asset-p0129-01 no Drive](https://drive.google.com/file/d/1FXFFkbub_jHaVLcHkzkdbZIXJud5Pb-X/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0129-01.png`
 
 <!-- PDF_PAGE: 130 -->
 

@@ -16,7 +16,7 @@ A complex system that works is invariably found to have evolved from a simple sy
 
 Illustrated stream processing landscape links event logs, stream joins, processing time and event time.
 
-[Original PDF p. 578 — asset-p0578-01](../figures/asset-p0578-01.png)
+[Original PDF p. 578 — asset-p0578-01 no Drive](https://drive.google.com/file/d/1nXl4HFD38MKlAAL5M-gMG07HR2QRDGIW/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0578-01.png`
 
 <!-- PDF_PAGE: 579 -->
 
@@ -207,7 +207,7 @@ consumers may each subscribe to a topic, such that each group collectively
 
 Load balancing distributes each message to one consumer; fan-out sends messages independently to multiple consumers.
 
-[Original PDF p. 586 — asset-p0586-01](../figures/asset-p0586-01.png)
+[Original PDF p. 586 — asset-p0586-01 no Drive](https://drive.google.com/file/d/1x83pAoO1ginEMuVu_luu8w3gL--cawQE/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0586-01.png`
 
 <!-- PDF_PAGE: 587 -->
 
@@ -258,7 +258,7 @@ Sending a packet over a network or making a request to a network service is norm
 
 A broker redelivers an unacknowledged message after a consumer crashes, which can alter processing order.
 
-[Original PDF p. 588 — asset-p0588-01](../figures/asset-p0588-01.png)
+[Original PDF p. 588 — asset-p0588-01 no Drive](https://drive.google.com/file/d/1_P1M7sidOKF_Pk2hOSLEaNNwmFVuDcO_/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0588-01.png`
 
 <!-- PDF_PAGE: 589 -->
 
@@ -332,7 +332,7 @@ balancing across a group of consumers, instead of assigning individual
 
 Append-only topic partitions hold ordered messages; members of a consumer group track offsets per assigned partition.
 
-[Original PDF p. 590 — asset-p0590-01](../figures/asset-p0590-01.png)
+[Original PDF p. 590 — asset-p0590-01 no Drive](https://drive.google.com/file/d/1yBMIUw2PpRaB8JCjo9PauqhCbilnz-xj/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0590-01.png`
 
 <!-- PDF_PAGE: 591 -->
 
@@ -528,7 +528,7 @@ silently overwrite another value.
 
 Concurrent writes to a database and search index can be seen in different orders and leave the two systems with different results.
 
-[Original PDF p. 596 — asset-p0596-01](../figures/asset-p0596-01.png)
+[Original PDF p. 596 — asset-p0596-01 no Drive](https://drive.google.com/file/d/1VEiqiKu9q4Ha6RKCsq09bwZ0SRPMwA6y/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0596-01.png`
 
 <!-- PDF_PAGE: 597 -->
 
@@ -577,7 +577,7 @@ they tend to be fragile and have significant performance overheads. Parsing
 
 Change data capture streams database writes into a single log from which a search index and data warehouse can independently consume updates.
 
-[Original PDF p. 598 — asset-p0598-01](../figures/asset-p0598-01.png)
+[Original PDF p. 598 — asset-p0598-01 no Drive](https://drive.google.com/file/d/1baVd42JcgzCir4CH2A6KFCXJ3FVuqjW4/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0598-01.png`
 
 <!-- PDF_PAGE: 599 -->
 
@@ -826,7 +826,7 @@ $$\mathrm{state}(\mathrm{now}) = \int_{t=0}^{\mathrm{now}} \mathrm{stream}(t)\,d
 
 The image writes state(now) as the integral of stream(t) from 0 to now, and stream(t) as the time derivative of state(t).
 
-[Original PDF p. 606 — asset-p0606-01](../figures/asset-p0606-01.png) · [Original PDF p. 606 — check-p606](../figures/check-p606.png)
+[Original PDF p. 606 — asset-p0606-01 no Drive](https://drive.google.com/file/d/1Ui0sY1bvg-mhXyUl4OdG_4UgT150NPu1/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0606-01.png` · [Original PDF p. 606 — check-p606 no Drive](https://drive.google.com/file/d/1T6istnEUNOK90GJdzUgpz5rpicRvtNoH/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/check-p606.png`
 
 <!-- PDF_PAGE: 607 -->
 
@@ -1159,7 +1159,7 @@ A tricky problem when defining windows in terms of event time is that you can ne
 
 A stream processor restart distorts counts in processing-time windows even though original request frequency stays steady.
 
-[Original PDF p. 619 — asset-p0619-01](../figures/asset-p0619-01.png)
+[Original PDF p. 619 — asset-p0619-01 no Drive](https://drive.google.com/file/d/1sORo35r1IdIsKcEkFoWk9gqO6qzVTfaR/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0619-01.png`
 
 <!-- PDF_PAGE: 620 -->
 

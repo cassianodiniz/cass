@@ -186,7 +186,7 @@ away and the whole structure may fall down. That said, we can leverage the inher
 
 Subdomain classification places business logic complexity on the vertical axis and business differentiation on the horizontal axis.
 
-[Original PDF p. 38 — asset-p0038-01](../figures/asset-p0038-01.png)
+[Original PDF p. 38 — asset-p0038-01 no Drive](https://drive.google.com/file/d/1GDNb-VZ-uzwBxkX_eSdrwolSPRFtUgDM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0038-01.png`
 
 <!-- PDF_PAGE: 39 -->
 
@@ -242,7 +242,7 @@ Supporting       No             Low             Low                In-house/outs
 | Generic | No | High | Low | Buy/adopt | Solved |
 | Supporting | No | Low | Low | In-house/outsource | Obvious |
 
-[Original PDF p. 39 — check-p39](../figures/check-p39.png)
+[Original PDF p. 39 — check-p39 no Drive](https://drive.google.com/file/d/1qNtzh9E2H_Gc1giWZwLCwcRi4EHRNC4b/view?usp=drivesdk) `Imagens/learning-domain-driven-design/check-p39.png`
 
 <!-- PDF_PAGE: 40 -->
 
@@ -322,7 +322,7 @@ Figure 1-3. The use cases are tightly bound by the data they are working
 
 Customer service decomposes into core case routing, generic help desk and telephony, and supporting shift management.
 
-[Original PDF p. 42 — asset-p0042-01](../figures/asset-p0042-01.png)
+[Original PDF p. 42 — asset-p0042-01 no Drive](https://drive.google.com/file/d/1gOfGyNTAyWpvH8tXi2N3Eb5NDLiiKrg8/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0042-01.png`
 
 <!-- PDF_PAGE: 43 -->
 
@@ -355,7 +355,7 @@ of the same type as the original subdomain.
 
 Credit-card gateway shows the merchant's operations with both the merchant bank and customer bank.
 
-[Original PDF p. 43 — asset-p0043-01](../figures/asset-p0043-01.png)
+[Original PDF p. 43 — asset-p0043-01 no Drive](https://drive.google.com/file/d/1gF90McopwmZfMVHN-XFIN2_7NTkr3Xbu/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0043-01.png`
 
 <!-- PDF_PAGE: 44 -->
 
@@ -381,7 +381,7 @@ working on.
 
 A generic help desk decomposes into generic ticket lifecycle, search, knowledge base and alert functions.
 
-[Original PDF p. 44 — asset-p0044-01](../figures/asset-p0044-01.png)
+[Original PDF p. 44 — asset-p0044-01 no Drive](https://drive.google.com/file/d/1bnhhFUDweg3Me_IC4hj0cc0XEiWcb64e/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0044-01.png`
 
 <!-- PDF_PAGE: 45 -->
 

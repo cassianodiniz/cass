@@ -38,7 +38,7 @@ How do we formulate a ubiquitous language in the case of this telemarketing comp
 
 The telemarketing example progresses from advertisement to lead, call and sale.
 
-[Original PDF p. 80 — asset-p0080-01](../figures/asset-p0080-01.png)
+[Original PDF p. 80 — asset-p0080-01 no Drive](https://drive.google.com/file/d/1XDwEESG88f70UVifIlzJshVBr9PNEYGP/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0080-01.png`
 
 <!-- PDF_PAGE: 81 -->
 
@@ -64,7 +64,7 @@ Let's turn to the domain-driven design pattern for tackling such scenarios: the 
 
 One all-purpose model has many tangled relationships and illustrates excessive complexity.
 
-[Original PDF p. 82 — asset-p0082-01](../figures/asset-p0082-01.png)
+[Original PDF p. 82 — asset-p0082-01 no Drive](https://drive.google.com/file/d/1kbIVxEK3jpHwFXvynhwfr0memW3Z14qv/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0082-01.png`
 
 <!-- PDF_PAGE: 83 -->
 
@@ -92,7 +92,7 @@ In a sense, terminology conflicts and implicit contexts are an inherent part of 
 
 The word lead represents an event to marketing and a complex entity to sales.
 
-[Original PDF p. 84 — asset-p0084-01](../figures/asset-p0084-01.png)
+[Original PDF p. 84 — asset-p0084-01 no Drive](https://drive.google.com/file/d/1Pnm_9Ka02LiP3g2RnoWe70Zg33yc5nJd/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0084-01.png`
 
 <!-- PDF_PAGE: 85 -->
 
@@ -146,7 +146,7 @@ shouldn’t necessarily be big or small. Models need to be useful. The wider
 
 Separate boundaries group different mixes of subdomains, including CRM, billing, authorization and campaigns.
 
-[Original PDF p. 87 — asset-p0087-01](../figures/asset-p0087-01.png)
+[Original PDF p. 87 — asset-p0087-01 no Drive](https://drive.google.com/file/d/1d7NX0pQlgbzyixVc4jfJayc0yoCP39qI/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0087-01.png`
 
 <!-- PDF_PAGE: 88 -->
 
@@ -232,7 +232,7 @@ When conflicting models arise, we can follow the domain experts' mental models a
 
 Coarse-grained monolithic bounded context contains several functional subdomains in one model.
 
-[Original PDF p. 92 — asset-p0092-01](../figures/asset-p0092-01.png)
+[Original PDF p. 92 — asset-p0092-01 no Drive](https://drive.google.com/file/d/12rIGpI6hrXP6TBqAFYW8J_y5CvgyAjx1/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0092-01.png`
 
 <!-- PDF_PAGE: 93 -->
 
@@ -258,7 +258,7 @@ Marketing and Sales can be distinct bounded contexts.
 
 Finer boundaries place individual concerns, such as CRM and authorization, in separate contexts.
 
-[Original PDF p. 93 — asset-p0093-01](../figures/asset-p0093-01.png) · [Original PDF p. 93 — asset-p0093-02](../figures/asset-p0093-02.png)
+[Original PDF p. 93 — asset-p0093-01 no Drive](https://drive.google.com/file/d/1lyLVXaM0A-ZoV45bDfxn86xc2gM5yKCM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0093-01.png` · [Original PDF p. 93 — asset-p0093-02 no Drive](https://drive.google.com/file/d/1QPZ0b4opF62WJaX2mSKNR0RC7-u5PLy0/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0093-02.png`
 
 <!-- PDF_PAGE: 94 -->
 
@@ -308,7 +308,7 @@ Figure 3-8. Team 1 working on the Marketing and Optimization bounded contexts, w
 
 One team owns the Marketing and Optimization contexts; a second owns Sales.
 
-[Original PDF p. 98 — asset-p0098-01](../figures/asset-p0098-01.png)
+[Original PDF p. 98 — asset-p0098-01 no Drive](https://drive.google.com/file/d/1c-H4ZU9mYYAT2IheQOPNjK6t5FkTbWsh/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0098-01.png`
 
 <!-- PDF_PAGE: 99 -->
 
@@ -364,7 +364,7 @@ Although that's true, it's not relevant. As we've discussed, a model is not supp
 
 Cardboard on an open floor has no contextual cue for what it represents.
 
-[Original PDF p. 103 — asset-p0103-01](../figures/asset-p0103-01.png)
+[Original PDF p. 103 — asset-p0103-01 no Drive](https://drive.google.com/file/d/104nbDyv-Lr_PWQqy01nJZxCZSwQicLvj/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0103-01.png`
 
 <!-- PDF_PAGE: 104 -->
 
@@ -382,7 +382,7 @@ Despite the cardboard not looking anything like the fridge, it proved extremely 
 
 The same cardboard placed by the gate acts as a contextual model of a doormat.
 
-[Original PDF p. 104 — asset-p0104-01](../figures/asset-p0104-01.png)
+[Original PDF p. 104 — asset-p0104-01 no Drive](https://drive.google.com/file/d/1Rj8XZnkVorabh0-cir3pxMEKCmjeisgs/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0104-01.png`
 
 <!-- PDF_PAGE: 105 -->
 

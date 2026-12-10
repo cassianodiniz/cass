@@ -1,6 +1,6 @@
 # Método do Conselho
 
-Use este método quando houver uma decisão técnica com trade-offs e pelo menos duas fontes pertinentes da biblioteca. Para uma pergunta factual ou uma única fonte, faça a consulta direta indicada no [guia de busca](acervo-tecnico.md). Cada afirmação atribuída a uma fonte precisa de um local conferível neste pacote.
+Use este método quando houver uma decisão técnica com trade-offs e pelo menos duas fontes pertinentes da biblioteca. Para uma pergunta factual ou uma única fonte, faça a consulta direta indicada no [busca e verificação da skill](../SKILL.md#busca-e-verificação). Cada afirmação atribuída a uma fonte precisa de um local conferível neste pacote.
 
 ## Rodada 0 — Enquadramento e convocação
 
@@ -8,13 +8,13 @@ Formule a decisão, o contexto informado pelo usuário e o que está em jogo. D�
 
 ## Rodada 1 — Pareceres independentes
 
-Use a rodada 1 dos [prompts](prompts.md). Cada parecer deve ser produzido em contexto isolado, com o guia e as fontes internas indicadas para uma única fonte. Envie a mesma pergunta a cada leitor e registre seu parecer fundamentado ou sua abstenção. Se o ambiente não permitir isolamento, identifique a análise como uma comparação direta de fontes.
+Use a rodada 1 dos [prompts](prompts.md). Cada parecer deve ser produzido em contexto isolado, com o guia e as fontes internas indicadas para um único livro ou padrão técnico. Envie a mesma pergunta a cada leitor e registre seu parecer fundamentado ou sua abstenção. Se o ambiente não permitir isolamento, identifique a análise como uma comparação direta de fontes.
 
 ## Rodada 2 — Cruzamento
 
 Para cada tese, envie o enunciado sem autoria a um novo contexto para cada outra fonte pertinente. Use a rodada 2 dos [prompts](prompts.md). Os resultados possíveis são CONFIRMA, CONTRADIZ e SILENTE. Os dois primeiros exigem citação verificável. Registre as teses sem cruzamento e o motivo.
 
-Confirme primeiro se a formulação está no guia ou na síntese citada. Para uma citação literal, um número ou um detalhe contestado, consulte o PDF original ou o Markdown do requisito correspondente. Busque também por uma variante presente na linguagem da fonte. Quando a biblioteca for insuficiente, aponte a lacuna.
+Confirme primeiro se a formulação está no guia ou na síntese citada. Para uma citação literal, um número ou um detalhe contestado, consulte o PDF ou a transcrição local correspondente. Busque também por uma variante presente na linguagem da fonte. Quando a biblioteca for insuficiente, aponte a lacuna.
 
 ## Rodada 3 — Apuração
 
@@ -34,4 +34,4 @@ Confirme primeiro se a formulação está no guia ou na síntese citada. Para um
 6. **A recomendação.** Uma orientação com os pressupostos pertinentes.
 7. **O primeiro passo.** Uma ação que ajude o usuário a verificar a decisão.
 
-Apure o resultado antes de redigir. Para livros, cite capítulo e página física. Para o OWASP ASVS, cite a versão e o ID do requisito.
+Apure o resultado antes de redigir. Para livros, cite capítulo e página física. Para o OWASP ASVS, cite versão, ID e nível do requisito.

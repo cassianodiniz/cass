@@ -20,7 +20,7 @@ Figure 2-1. Single-step (left) versus ReAct (right) agent workflows. The single-
 
 The single-step path calls the LLM, parses and executes tool calls, and returns the result. The ReAct path combines prompt and memory, calls the LLM, parses and executes calls, then either returns a solved result or appends observations to memory and repeats.
 
-[Original figure 1 from PDF p. 57](../figures/page-0057-figure-1.png)
+[Original figure 1 from PDF p. 57 no Drive](https://drive.google.com/file/d/1Fn9LWRUGcYEOJZDpEhBnbWEYhGxyvcY4/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0057-figure-1.png`
 
 <!-- PDF_PAGE: 58 -->
 
@@ -206,7 +206,7 @@ Figure 2-2. Control-flow diagram comparing CoT and ToT.
 
 The first flow is __start__ → Agent → __end__. The branching/planning comparison shows __start__ → Propose agent → Reflect agent → Research agent → Draft agent → __end__.
 
-[Original figure 1 from PDF p. 66](../figures/page-0066-figure-1.png)
+[Original figure 1 from PDF p. 66 no Drive](https://drive.google.com/file/d/12g1pjLq_PVCoph5493iGwTVDVW7JH1d_/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0066-figure-1.png`
 
 <!-- PDF_PAGE: 67 -->
 
@@ -245,7 +245,7 @@ The process begins at \_\_start\_\_ ; this hands control to the agent, and then 
 
 __start__ → Agent. The end branch terminates; the continue branch calls Tools and returns to Agent.
 
-[Original figure 1 from PDF p. 68](../figures/page-0068-figure-1.png)
+[Original figure 1 from PDF p. 68 no Drive](https://drive.google.com/file/d/1PfBzzsMNJ3G-vHO4vOWh5Xl71cN-coa0/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0068-figure-1.png`
 
 <!-- PDF_PAGE: 69 -->
 
@@ -646,7 +646,7 @@ To make the idea of supervisors and subagents concrete, let's walk through an ex
 
 Single agent: LLM interacts directly with tools. Supervisor: one LLM coordinates multiple LLM agents with tools. Hierarchical: the upper supervisor delegates through intermediate teams with their own agents.
 
-[Original figure 1 from PDF p. 85](../figures/page-0085-figure-1.png)
+[Original figure 1 from PDF p. 85 no Drive](https://drive.google.com/file/d/1xuaSNkkr4OSU-Pi68YpLjlf_fplhrdwY/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0085-figure-1.png`
 
 <!-- PDF_PAGE: 86 -->
 
@@ -668,7 +668,7 @@ I'll leave out the details of how to create tools, since you already learned thi
 
 The top supervisor chooses research_team, writing_team, or __end__, with return arrows from both teams. The research supervisor can route to exa_search, patent_research, search, web_scraper, or __end__.
 
-[Original figure 1 from PDF p. 86](../figures/page-0086-figure-1.png) · [Original figure 2 from PDF p. 86](../figures/page-0086-figure-2.png)
+[Original figure 1 from PDF p. 86 no Drive](https://drive.google.com/file/d/15Qhs19jZUFnUy3s6ME_WZbPmSPijF4hE/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0086-figure-1.png` · [Original figure 2 from PDF p. 86 no Drive](https://drive.google.com/file/d/18ladWPYyLY5CW8TcDvcFlv3tuJpjrE1E/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0086-figure-2.png`
 
 <!-- PDF_PAGE: 87 -->
 
@@ -808,7 +808,7 @@ super_builder = StateGraph(State) super_builder.add_node("supervisor", teams_sup
 
 The writing supervisor can route to chart_generator, doc_writer, note_taker, or __end__. The tool roles return to the supervisor.
 
-[Original figure 1 from PDF p. 92](../figures/page-0092-figure-1.png)
+[Original figure 1 from PDF p. 92 no Drive](https://drive.google.com/file/d/1_icQy63wRr-XjlEe_KRei223at_HCtZC/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0092-figure-1.png`
 
 <!-- PDF_PAGE: 93 -->
 
@@ -840,7 +840,7 @@ Figure 2-8. Handoff flow between a swarm of agents.
 
 __start__ can route to research_assistant or writer_assistant. The assistants can hand off in both directions.
 
-[Original figure 1 from PDF p. 94](../figures/page-0094-figure-1.png)
+[Original figure 1 from PDF p. 94 no Drive](https://drive.google.com/file/d/1_X-8znatH3YLtBxL_MIuA1c3FG032uq7/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0094-figure-1.png`
 
 <!-- PDF_PAGE: 95 -->
 

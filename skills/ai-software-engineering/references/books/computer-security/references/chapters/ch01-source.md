@@ -99,7 +99,7 @@ Figure 1.1 Essential Network and Computer Security Requirements
 
 Figure 1.1 places confidentiality, integrity, availability, authenticity, and accountability around data and services.
 
-[Original PDF p. 40 — asset-p0040-01](../figures/asset-p0040-01.png) · [Original PDF p. 40 — check-p0040](../figures/check-p0040.png)
+[Original PDF p. 40 — asset-p0040-01 no Drive](https://drive.google.com/file/d/1HwtUOnc_pA6oYKKu3T-vqh2xYWLxMvfy/view?usp=drivesdk) `Imagens/computer-security/asset-p0040-01.png` · [Original PDF p. 40 — check-p0040 no Drive](https://drive.google.com/file/d/1AOIXQ2gs_UM41AnU1VvTa7LpIIW7-l6R/view?usp=drivesdk) `Imagens/computer-security/check-p0040.png`
 
 <!-- PDF_PAGE: 41 -->
 
@@ -158,7 +158,7 @@ database needs to be restored to a trusted state quickly, and it should be possi
 
                                          Page 41 of 1641
 
-[Original PDF p. 41 — check-p0041](../figures/check-p0041.png)
+[Original PDF p. 41 — check-p0041 no Drive](https://drive.google.com/file/d/1fFeK3SNsT3W3VXUAx0pEAQQ9ldNYdkZu/view?usp=drivesdk) `Imagens/computer-security/check-p0041.png`
 
 <!-- PDF_PAGE: 42 -->
 
@@ -202,7 +202,7 @@ other ways to access the information, such as a hardcopy directory or the operat
 
                                         Page 42 of 1641
 
-[Original PDF p. 42 — check-p0042](../figures/check-p0042.png)
+[Original PDF p. 42 — check-p0042 no Drive](https://drive.google.com/file/d/1vx_Vkuo5E627wIEaZrRF9zSfd0Mz7zjP/view?usp=drivesdk) `Imagens/computer-security/check-p0042.png`
 
 <!-- PDF_PAGE: 43 -->
 
@@ -283,7 +283,7 @@ Threat
 
                                          Page 44 of 1641
 
-[Original PDF p. 44 — check-p0044](../figures/check-p0044.png)
+[Original PDF p. 44 — check-p0044 no Drive](https://drive.google.com/file/d/1CIuztTVq1Zb9O8BukSXveE8eeiT6ZCzi/view?usp=drivesdk) `Imagens/computer-security/check-p0044.png`
 
 <!-- PDF_PAGE: 45 -->
 
@@ -313,7 +313,7 @@ These three general types of vulnerability correspond to the concepts of integri
 
 Owners value assets and apply countermeasures to reduce risk. Threat agents cause threats that increase risk.
 
-[Original PDF p. 45 — asset-p0045-01](../figures/asset-p0045-01.png) · [Original PDF p. 45 — check-p0045](../figures/check-p0045.png)
+[Original PDF p. 45 — asset-p0045-01 no Drive](https://drive.google.com/file/d/1vN5jOIJdQVYZEhPJCNLUBc3kf7_TsV8g/view?usp=drivesdk) `Imagens/computer-security/asset-p0045-01.png` · [Original PDF p. 45 — check-p0045 no Drive](https://drive.google.com/file/d/11iXrvcFYXhkgPvVi778L_x_8VvtMHVUA/view?usp=drivesdk) `Imagens/computer-security/check-p0045.png`
 
 <!-- PDF_PAGE: 46 -->
 
@@ -351,7 +351,7 @@ Table 1.2
 | Deception A circumstance or event that may result in an authorized entity receiving false data and believing it to be true. | Masquerade: An unauthorized entity gains access to a system or performs a malicious act by posing as an authorized entity. Falsification: False data deceive an authorized entity. Repudiation: An entity deceives another by falsely denying responsibility for an act.                                                                                                                                                                                                                                                                                 |
 | Disruption A circumstance or event that interrupts or prevents the correct operation of system services and functions.      | Incapacitation: Prevents or interrupts system operation by disabling a system component. Corruption: Undesirably alters system operation by adversely modifying system functions or data.                                                                                                                                                                                                                                                                                                                                                                |
 
-[Original PDF p. 47 — check-p0047](../figures/check-p0047.png)
+[Original PDF p. 47 — check-p0047 no Drive](https://drive.google.com/file/d/1evZwt8_pYMWc_v1JU9GKMg_VF53t2oUM/view?usp=drivesdk) `Imagens/computer-security/check-p0047.png`
 
 <!-- PDF_PAGE: 48 -->
 
@@ -411,7 +411,7 @@ result in this threat consequence:
 
                                         Page 48 of 1641
 
-[Original PDF p. 48 — check-p0048](../figures/check-p0048.png)
+[Original PDF p. 48 — check-p0048 no Drive](https://drive.google.com/file/d/1RefmCW2UXOnQ_jrRX-9yRCXQElu9rbc6/view?usp=drivesdk) `Imagens/computer-security/check-p0048.png`
 
 <!-- PDF_PAGE: 49 -->
 
@@ -484,7 +484,7 @@ database needs to be restored to a trusted state quickly, and it should be possi
 
                                          Page 50 of 1641
 
-[Original PDF p. 50 — check-p0050](../figures/check-p0050.png)
+[Original PDF p. 50 — check-p0050 no Drive](https://drive.google.com/file/d/1Ym4483jyEG0m_K6MTl54CCDUSSyzaPnT/view?usp=drivesdk) `Imagens/computer-security/check-p0050.png`
 
 <!-- PDF_PAGE: 51 -->
 
@@ -530,7 +530,7 @@ other ways to access the information, such as a hardcopy directory or the operat
 
                                         Page 51 of 1641
 
-[Original PDF p. 51 — check-p0051](../figures/check-p0051.png)
+[Original PDF p. 51 — check-p0051 no Drive](https://drive.google.com/file/d/1OZm4NyCkkKDttMysZeZiBpNPwvlVJ5Cw/view?usp=drivesdk) `Imagens/computer-security/check-p0051.png`
 
 <!-- PDF_PAGE: 52 -->
 
@@ -549,7 +549,7 @@ Table 1.2 Threat Consequences and the Types of Threat Actions that Cause Each Co
 | Disruption A circumstance or event that interrupts or prevents the correct operation of system services and functions.      | Incapacitation: Prevents or interrupts system operation by disabling a system component. Corruption: Undesirably alters system operation by adversely modifying system functions or data. Obstruction: A threat action that interrupts delivery of system services by hindering system operation.                                                                                                                                                                                                                                                        |
 | Usurpation A circumstance or event that results in control of system services or functions by an unauthorized entity.       | Misappropriation: An entity assumes unauthorized logical or physical control of a system resource.                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
-[Original PDF p. 52 — check-p0052](../figures/check-p0052.png)
+[Original PDF p. 52 — check-p0052 no Drive](https://drive.google.com/file/d/1rncL4ow-bxwusUAKTjM8thyYm6XZczgC/view?usp=drivesdk) `Imagens/computer-security/check-p0052.png`
 
 <!-- PDF_PAGE: 53 -->
 
@@ -631,7 +631,7 @@ Table 1.3 Computer and Network Assets, with Examples of Threats
 
 Guards protect computer access and mediate data protection, user authentication, and network security.
 
-[Original PDF p. 55 — asset-p0055-01](../figures/asset-p0055-01.png) · [Original PDF p. 55 — check-p0055](../figures/check-p0055.png)
+[Original PDF p. 55 — asset-p0055-01 no Drive](https://drive.google.com/file/d/1bXNw6qmXkBXKy6FB0Ej9iP1wO-4XYcbd/view?usp=drivesdk) `Imagens/computer-security/asset-p0055-01.png` · [Original PDF p. 55 — check-p0055 no Drive](https://drive.google.com/file/d/17LS2YOMJi8xYlaDx0TubMOmHbDlJLnXs/view?usp=drivesdk) `Imagens/computer-security/check-p0055.png`
 
 <!-- PDF_PAGE: 56 -->
 
@@ -691,7 +691,7 @@ individual concerns of personal computer users. A much more widespread problem i
 
                                        Page 56 of 1641
 
-[Original PDF p. 56 — check-p0056](../figures/check-p0056.png)
+[Original PDF p. 56 — check-p0056 no Drive](https://drive.google.com/file/d/1cSBziNFlvHw6sem85gsnRaTONFHSBgb7/view?usp=drivesdk) `Imagens/computer-security/check-p0056.png`
 
 <!-- PDF_PAGE: 57 -->
 
@@ -752,7 +752,7 @@ communication that was taking place.
 
                                          Page 57 of 1641
 
-[Original PDF p. 57 — check-p0057](../figures/check-p0057.png)
+[Original PDF p. 57 — check-p0057 no Drive](https://drive.google.com/file/d/1LZ44q4nqRSUg5kcodukAGrfL6KEGMqym/view?usp=drivesdk) `Imagens/computer-security/check-p0057.png`
 
 <!-- PDF_PAGE: 58 -->
 
@@ -828,7 +828,7 @@ behalf of users, or devices, and authenticate (or verify) the identities of thos
 or devices, as a prerequisite to allowing access to organizational information systems.
                                         Page 59 of 1641
 
-[Original PDF p. 59 — check-p0059](../figures/check-p0059.png)
+[Original PDF p. 59 — check-p0059 no Drive](https://drive.google.com/file/d/1Grk355DcEQwMcRG9hUwVI47vwsOgVnHL/view?usp=drivesdk) `Imagens/computer-security/check-p0059.png`
 
 <!-- PDF_PAGE: 60 -->
 
@@ -953,7 +953,7 @@ to the users of the system or at most introduce minimal obstruction. In addition
 
                                         Page 63 of 1641
 
-[Original PDF p. 63 — check-p0063](../figures/check-p0063.png)
+[Original PDF p. 63 — check-p0063 no Drive](https://drive.google.com/file/d/1OpwknZNInww9c1M0RtzMICxMqxFoPsB4/view?usp=drivesdk) `Imagens/computer-security/check-p0063.png`
 
 <!-- PDF_PAGE: 64 -->
 
@@ -1014,7 +1014,7 @@ protected information or services. This technique is often referred to as defens
 
                                          Page 64 of 1641
 
-[Original PDF p. 64 — check-p0064](../figures/check-p0064.png)
+[Original PDF p. 64 — check-p0064 no Drive](https://drive.google.com/file/d/1khGmXVlHclAsN6Pwwn2uBoxd_VRpllnv/view?usp=drivesdk) `Imagens/computer-security/check-p0064.png`
 
 <!-- PDF_PAGE: 65 -->
 
@@ -1030,7 +1030,7 @@ the security goals map to the provided security mechanism.
 
                                       Page 65 of 1641
 
-[Original PDF p. 65 — check-p0065](../figures/check-p0065.png)
+[Original PDF p. 65 — check-p0065 no Drive](https://drive.google.com/file/d/1RoNebHISQyIFltVT9gzdFeAi_M2VZHwp/view?usp=drivesdk) `Imagens/computer-security/check-p0065.png`
 
 <!-- PDF_PAGE: 66 -->
 
@@ -1072,7 +1072,7 @@ Figure 1.4 Defense in Depth and Attack Surface
 
 Defense in depth and a smaller attack surface lower relative security risk in the matrix.
 
-[Original PDF p. 67 — asset-p0067-01](../figures/asset-p0067-01.png) · [Original PDF p. 67 — check-p0067](../figures/check-p0067.png)
+[Original PDF p. 67 — asset-p0067-01 no Drive](https://drive.google.com/file/d/11w6oXfcqcxpxwdit-ZNVwZBxTFexGBK5/view?usp=drivesdk) `Imagens/computer-security/asset-p0067-01.png` · [Original PDF p. 67 — check-p0067 no Drive](https://drive.google.com/file/d/1xObhPoqz8nKURhB6UzCSDMVTUNLdE1d2/view?usp=drivesdk) `Imagens/computer-security/check-p0067.png`
 
 <!-- PDF_PAGE: 68 -->
 
@@ -1106,7 +1106,7 @@ Five overall attack strategies can be identified, each of which exploits one or 
 
 Bank account compromise threat tree groups credential compromise, injection, credential guessing, policy violations, and session risks for threat modeling.
 
-[Original PDF p. 69 — asset-p0069-01](../figures/asset-p0069-01.png) · [Original PDF p. 69 — check-p0069](../figures/check-p0069.png)
+[Original PDF p. 69 — asset-p0069-01 no Drive](https://drive.google.com/file/d/1N_uP6nFYWl2k10VgCRGtE07_I-pFnsG0/view?usp=drivesdk) `Imagens/computer-security/asset-p0069-01.png` · [Original PDF p. 69 — check-p0069 no Drive](https://drive.google.com/file/d/1fRm8knQAWid2ray-OWC9p0fLFFN16KV5/view?usp=drivesdk) `Imagens/computer-security/check-p0069.png`
 
 <!-- PDF_PAGE: 70 -->
 
@@ -1134,7 +1134,7 @@ security. [LAMP04] suggests that a comprehensive security strategy involves thre
 
                                       Page 71 of 1641
 
-[Original PDF p. 71 — check-p0071](../figures/check-p0071.png)
+[Original PDF p. 71 — check-p0071 no Drive](https://drive.google.com/file/d/1KQkk9-fVR0bTOmSN0u39JeYZzQ3hyU4h/view?usp=drivesdk) `Imagens/computer-security/check-p0071.png`
 
 <!-- PDF_PAGE: 72 -->
 
@@ -1262,7 +1262,7 @@ A more detailed discussion of these organizations is contained in Appendix C. A 
 
                                   Page 76 of 1641
 
-[Original PDF p. 76 — check-p0076](../figures/check-p0076.png)
+[Original PDF p. 76 — check-p0076 no Drive](https://drive.google.com/file/d/1V3BvbmdJsIIazM1m7f5PjIMbZIv1qMXb/view?usp=drivesdk) `Imagens/computer-security/check-p0076.png`
 
 <!-- PDF_PAGE: 77 -->
 
@@ -1280,7 +1280,7 @@ Review Questions
 
                                        Page 77 of 1641
 
-[Original PDF p. 77 — check-p0077](../figures/check-p0077.png)
+[Original PDF p. 77 — check-p0077 no Drive](https://drive.google.com/file/d/1cKOi3DpFRNS7_twXXzkeky2pM1FU-Jzd/view?usp=drivesdk) `Imagens/computer-security/check-p0077.png`
 
 <!-- PDF_PAGE: 78 -->
 
@@ -1339,4 +1339,4 @@ Hint : Consider the design principle of fail-safe defaults.
 
 Opening graphic for Part 1, Computer Security Technology and Principles.
 
-[Original PDF p. 80 — asset-p0080-01](../figures/asset-p0080-01.png) · [Original PDF p. 80 — check-p0080](../figures/check-p0080.png)
+[Original PDF p. 80 — asset-p0080-01 no Drive](https://drive.google.com/file/d/1Q88Wq5738ZnD6JohP_T7cSYcZUHKKDJP/view?usp=drivesdk) `Imagens/computer-security/asset-p0080-01.png` · [Original PDF p. 80 — check-p0080 no Drive](https://drive.google.com/file/d/14qItKisU4r1q9t4yIgvojYrCNjezsVd_/view?usp=drivesdk) `Imagens/computer-security/check-p0080.png`

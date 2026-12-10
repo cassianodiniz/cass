@@ -97,7 +97,7 @@ Figure 13.1 Cloud Computing Elements
 
 NIST cloud model categories include essential characteristics, service models, and deployment models.
 
-[Original PDF p. 728 — asset-p0728-01](../figures/asset-p0728-01.png) · [Original PDF p. 728 — check-p0728](../figures/check-p0728.png)
+[Original PDF p. 728 — asset-p0728-01 no Drive](https://drive.google.com/file/d/1_aeHq7QtLtn45j2Tj9VdeYFNdRyZ4CB3/view?usp=drivesdk) `Imagens/computer-security/asset-p0728-01.png` · [Original PDF p. 728 — check-p0728 no Drive](https://drive.google.com/file/d/1egXZhmctf_5nCm1jYdp0mD7k1p6SG8fx/view?usp=drivesdk) `Imagens/computer-security/check-p0728.png`
 
 <!-- PDF_PAGE: 729 -->
 
@@ -146,7 +146,7 @@ of the underlying cloud infrastructure. The cloud service user does not manage
 
                                  Page 729 of 1641
 
-[Original PDF p. 729 — check-p0729](../figures/check-p0729.png)
+[Original PDF p. 729 — check-p0729 no Drive](https://drive.google.com/file/d/15J3I5AZo2vnAjcxU4mw9GyM4Eo4UquIT/view?usp=drivesdk) `Imagens/computer-security/check-p0729.png`
 
 <!-- PDF_PAGE: 730 -->
 
@@ -177,7 +177,7 @@ Figure 13.2 Separation of Responsibilities in Cloud Service Models
 
                                  Page 730 of 1641
 
-[Original PDF p. 730 — check-p0730](../figures/check-p0730.png)
+[Original PDF p. 730 — check-p0730 no Drive](https://drive.google.com/file/d/1aSEG8mVZMf9D9w1iWC6NkGptFYxOwNPB/view?usp=drivesdk) `Imagens/computer-security/check-p0730.png`
 
 <!-- PDF_PAGE: 731 -->
 
@@ -187,7 +187,7 @@ Figure 13.2 Separation of Responsibilities in Cloud Service Models
 
 The service stack compares customer and provider responsibility in on-premises, IaaS, PaaS, and SaaS deployments.
 
-[Original PDF p. 731 — asset-p0731-01](../figures/asset-p0731-01.png) · [Original PDF p. 731 — check-p0731](../figures/check-p0731.png)
+[Original PDF p. 731 — asset-p0731-01 no Drive](https://drive.google.com/file/d/1NoMV-naoNYjYynQUDKNFldaSkGsQHGmS/view?usp=drivesdk) `Imagens/computer-security/asset-p0731-01.png` · [Original PDF p. 731 — check-p0731 no Drive](https://drive.google.com/file/d/1wBmL-3yN-40YA3gL2VPPEVeY9K8L3kGe/view?usp=drivesdk) `Imagens/computer-security/check-p0731.png`
 
 <!-- PDF_PAGE: 732 -->
 
@@ -243,7 +243,7 @@ Table 13.1 Comparison of Cloud Deployment Models
 | Reliability | Very high          | Very high   | Medium            | Medium to high |
 | Cost        | High               | Medium      | Low               | Medium         |
 
-[Original PDF p. 734 — check-p0734](../figures/check-p0734.png)
+[Original PDF p. 734 — check-p0734 no Drive](https://drive.google.com/file/d/1tUVarlM4LjbhWgZpRw9Oj_q1JaB4gq0D/view?usp=drivesdk) `Imagens/computer-security/check-p0734.png`
 
 <!-- PDF_PAGE: 735 -->
 
@@ -302,7 +302,7 @@ Cloud consumers of PaaS can employ the tools and execution resources
 
 The cloud reference architecture separates consumer, provider, carrier, broker, and auditor responsibilities.
 
-[Original PDF p. 736 — asset-p0736-01](../figures/asset-p0736-01.png) · [Original PDF p. 736 — check-p0736](../figures/check-p0736.png)
+[Original PDF p. 736 — asset-p0736-01 no Drive](https://drive.google.com/file/d/16Rx_4pxApJa13PJ-z6sw0YkqKDTGlOVy/view?usp=drivesdk) `Imagens/computer-security/asset-p0736-01.png` · [Original PDF p. 736 — check-p0736 no Drive](https://drive.google.com/file/d/1rgXrlDCLNBRmHel_tZUHxogTMyP2c7uf/view?usp=drivesdk) `Imagens/computer-security/check-p0736.png`
 
 <!-- PDF_PAGE: 737 -->
 
@@ -352,7 +352,7 @@ number of LANs, servers, workstations, PCs, and mobile devices with a broad
 
                                  Page 737 of 1641
 
-[Original PDF p. 737 — check-p0737](../figures/check-p0737.png)
+[Original PDF p. 737 — check-p0737 no Drive](https://drive.google.com/file/d/1E_l8rMx36oYdlfGQilHvQM4s4otvU46u/view?usp=drivesdk) `Imagens/computer-security/check-p0737.png`
 
 <!-- PDF_PAGE: 738 -->
 
@@ -377,7 +377,7 @@ Figure 13.4 Interactions between Actors in Cloud Computing
 
 Cloud consumer and producer networks interact through a carrier, with broker and auditor roles shown.
 
-[Original PDF p. 738 — asset-p0738-01](../figures/asset-p0738-01.png) · [Original PDF p. 738 — check-p0738](../figures/check-p0738.png)
+[Original PDF p. 738 — asset-p0738-01 no Drive](https://drive.google.com/file/d/16HHGiZZHDc0cLNLb3BfPMAzfBnBb3p8R/view?usp=drivesdk) `Imagens/computer-security/asset-p0738-01.png` · [Original PDF p. 738 — check-p0738 no Drive](https://drive.google.com/file/d/15i1XtOC6E0OTn4H7kV1EPHgqELo8hW2b/view?usp=drivesdk) `Imagens/computer-security/check-p0738.png`
 
 <!-- PDF_PAGE: 739 -->
 
@@ -424,7 +424,7 @@ Recommendations
 
                                  Page 739 of 1641
 
-[Original PDF p. 739 — check-p0739](../figures/check-p0739.png)
+[Original PDF p. 739 — check-p0739 no Drive](https://drive.google.com/file/d/11sxsif9QM4ox7Mr4ty9MI3KBSHxEapoS/view?usp=drivesdk) `Imagens/computer-security/check-p0739.png`
 
 <!-- PDF_PAGE: 740 -->
 
@@ -522,7 +522,7 @@ code to access to sensitive portions of the provider’s infrastructure or the
 
                                  Page 742 of 1641
 
-[Original PDF p. 742 — check-p0742](../figures/check-p0742.png)
+[Original PDF p. 742 — check-p0742 no Drive](https://drive.google.com/file/d/19UbFdIZxBFppntwK__wGDCDZIG-CIw68/view?usp=drivesdk) `Imagens/computer-security/check-p0742.png`
 
 <!-- PDF_PAGE: 743 -->
 
@@ -546,7 +546,7 @@ that other protections are in place to avoid inadvertent data loss.
 
                                  Page 743 of 1641
 
-[Original PDF p. 743 — check-p0743](../figures/check-p0743.png)
+[Original PDF p. 743 — check-p0743 no Drive](https://drive.google.com/file/d/1ll5cDVRUA36P2OpSxqWMWBNRdeHkvgFV/view?usp=drivesdk) `Imagens/computer-security/check-p0743.png`
 
 <!-- PDF_PAGE: 744 -->
 
@@ -564,7 +564,7 @@ Table 13.3 Control Functions and Classes
 
 Another useful reference is [ACSC21c], which provides a list of cloud computing security considerations that both senior managers and technical staff should address. This list includes questions that address the following topics:
 
-[Original PDF p. 744 — check-p0744](../figures/check-p0744.png)
+[Original PDF p. 744 — check-p0744 no Drive](https://drive.google.com/file/d/1vqBaFdI1v9X75Vlbu9qQTFl7Fq7ZXDuf/view?usp=drivesdk) `Imagens/computer-security/check-p0744.png`
 
 <!-- PDF_PAGE: 745 -->
 
@@ -625,7 +625,7 @@ developed by the European Network and Information Security Agency
 
                                  Page 748 of 1641
 
-[Original PDF p. 748 — check-p0748](../figures/check-p0748.png)
+[Original PDF p. 748 — check-p0748 no Drive](https://drive.google.com/file/d/1NKpXrZcwUogpJWETtJBV5IT5G915h7qR/view?usp=drivesdk) `Imagens/computer-security/check-p0748.png`
 
 <!-- PDF_PAGE: 749 -->
 
@@ -673,7 +673,7 @@ depending on the service model, the CSP is responsible for the security of a
 
 Cloud asset and management responsibility differs by service model, including accounts, application patches, infrastructure, and facilities.
 
-[Original PDF p. 751 — asset-p0751-01](../figures/asset-p0751-01.png) · [Original PDF p. 751 — check-p0751](../figures/check-p0751.png)
+[Original PDF p. 751 — asset-p0751-01 no Drive](https://drive.google.com/file/d/17fzXuCdIzPwy5ko6nNq6B6ODjjH-dqNK/view?usp=drivesdk) `Imagens/computer-security/asset-p0751-01.png` · [Original PDF p. 751 — check-p0751 no Drive](https://drive.google.com/file/d/14cP9GQBWZfg4aPSYbJ6PzWKboHqVq6hp/view?usp=drivesdk) `Imagens/computer-security/check-p0751.png`
 
 <!-- PDF_PAGE: 752 -->
 
@@ -713,7 +713,7 @@ Figure 13.6 Elements of Cloud Security as a Service
 
                                  Page 752 of 1641
 
-[Original PDF p. 752 — check-p0752](../figures/check-p0752.png)
+[Original PDF p. 752 — check-p0752 no Drive](https://drive.google.com/file/d/1spf1GEjDIMGP5Q1LBa3gLdAC_KAu-mbs/view?usp=drivesdk) `Imagens/computer-security/check-p0752.png`
 
 <!-- PDF_PAGE: 753 -->
 
@@ -729,7 +729,7 @@ Data loss prevention (DLP) is the monitoring, protecting, and verifying the secu
 
 The cloud control map includes encryption, data loss prevention, monitoring, identity, security assessment, and recovery.
 
-[Original PDF p. 753 — asset-p0753-01](../figures/asset-p0753-01.png) · [Original PDF p. 753 — check-p0753](../figures/check-p0753.png)
+[Original PDF p. 753 — asset-p0753-01 no Drive](https://drive.google.com/file/d/11AFrU5KWXEtgrUS9oMS5ecT7w7HiK8mE/view?usp=drivesdk) `Imagens/computer-security/asset-p0753-01.png` · [Original PDF p. 753 — check-p0753 no Drive](https://drive.google.com/file/d/15fJUT4yUhOfehtcWY-I04Suv5YeyQt3L/view?usp=drivesdk) `Imagens/computer-security/check-p0753.png`
 
 <!-- PDF_PAGE: 754 -->
 
@@ -778,7 +778,7 @@ offer obvious benefits to a cloud service client. The CSP can provide backup at
 
                                  Page 754 of 1641
 
-[Original PDF p. 754 — check-p0754](../figures/check-p0754.png)
+[Original PDF p. 754 — check-p0754 no Drive](https://drive.google.com/file/d/1GL5DA7Thjy122VLa6uqVC-5HRTZSxlk2/view?usp=drivesdk) `Imagens/computer-security/check-p0754.png`
 
 <!-- PDF_PAGE: 755 -->
 
@@ -800,7 +800,7 @@ to the network security service.
 
                                   Page 755 of 1641
 
-[Original PDF p. 755 — check-p0755](../figures/check-p0755.png)
+[Original PDF p. 755 — check-p0755 no Drive](https://drive.google.com/file/d/1GZ1SQE_UfG7xrCB5vmPxpfQyHWFA8BZf/view?usp=drivesdk) `Imagens/computer-security/check-p0755.png`
 
 <!-- PDF_PAGE: 756 -->
 
@@ -850,7 +850,7 @@ module that controls VMs within the IaaS cloud computing platform. It
 
                                  Page 756 of 1641
 
-[Original PDF p. 756 — check-p0756](../figures/check-p0756.png)
+[Original PDF p. 756 — check-p0756 no Drive](https://drive.google.com/file/d/1BYuNKrifaJYOXXtDTFDGlg0b8KWOaULC/view?usp=drivesdk) `Imagens/computer-security/check-p0756.png`
 
 <!-- PDF_PAGE: 757 -->
 
@@ -878,7 +878,7 @@ Figure 13.7 Launching a Virtual Machine in OpenStack
 
 The OpenStack example shows Nova, Keystone, Glance, and Swift responsibilities during VM launch.
 
-[Original PDF p. 757 — asset-p0757-01](../figures/asset-p0757-01.png) · [Original PDF p. 757 — check-p0757](../figures/check-p0757.png)
+[Original PDF p. 757 — asset-p0757-01 no Drive](https://drive.google.com/file/d/1vMa2xP-wTBQETeHCBmvgEkRdYQ_sP04J/view?usp=drivesdk) `Imagens/computer-security/asset-p0757-01.png` · [Original PDF p. 757 — check-p0757 no Drive](https://drive.google.com/file/d/1EA8d6CMW5pT8eRTFQ4JKKX3YXfUD7Qbj/view?usp=drivesdk) `Imagens/computer-security/check-p0757.png`
 
 <!-- PDF_PAGE: 758 -->
 
@@ -895,7 +895,7 @@ has gone before. This section provides a brief overview of the Internet of thing
 
                                  Page 758 of 1641
 
-[Original PDF p. 758 — check-p0758](../figures/check-p0758.png)
+[Original PDF p. 758 — check-p0758 no Drive](https://drive.google.com/file/d/1c7zdPTbw_Ksa00zjVxTkUASV9fR9SOlg/view?usp=drivesdk) `Imagens/computer-security/check-p0758.png`
 
 <!-- PDF_PAGE: 759 -->
 
@@ -947,7 +947,7 @@ IoT Device
 
 The IoT device diagram separates sensors, actuators, microcontrollers, transceivers, and RFID.
 
-[Original PDF p. 761 — asset-p0761-01](../figures/asset-p0761-01.png) · [Original PDF p. 761 — check-p0761](../figures/check-p0761.png)
+[Original PDF p. 761 — asset-p0761-01 no Drive](https://drive.google.com/file/d/1a2dLcy35Ah2Yze8phH9IqZDNIJMqfxhR/view?usp=drivesdk) `Imagens/computer-security/asset-p0761-01.png` · [Original PDF p. 761 — check-p0761 no Drive](https://drive.google.com/file/d/1pT_6B5vPa1K_6929UHW1Cz4JyhZ2_pSM/view?usp=drivesdk) `Imagens/computer-security/check-p0761.png`
 
 <!-- PDF_PAGE: 762 -->
 
@@ -972,7 +972,7 @@ Edge
 
 The cloud, core, fog, and edge layers support different device counts and response patterns.
 
-[Original PDF p. 762 — asset-p0762-01](../figures/asset-p0762-01.png) · [Original PDF p. 762 — check-p0762](../figures/check-p0762.png)
+[Original PDF p. 762 — asset-p0762-01 no Drive](https://drive.google.com/file/d/1-OC8-zsSGAPPKu28i04390rHTF2LzIxd/view?usp=drivesdk) `Imagens/computer-security/asset-p0762-01.png` · [Original PDF p. 762 — check-p0762 no Drive](https://drive.google.com/file/d/1TU4gwkPlF9YiDFqld1CTKyhDUlDvqYKp/view?usp=drivesdk) `Imagens/computer-security/check-p0762.png`
 
 <!-- PDF_PAGE: 763 -->
 
@@ -1038,7 +1038,7 @@ Table 13.4 Comparison of Cloud and Fog Features
 
                                  Page 764 of 1641
 
-[Original PDF p. 764 — check-p0764](../figures/check-p0764.png)
+[Original PDF p. 764 — check-p0764 no Drive](https://drive.google.com/file/d/1YFprVUg83I1LYvFyuq4r9guLf7pZZcwH/view?usp=drivesdk) `Imagens/computer-security/check-p0764.png`
 
 <!-- PDF_PAGE: 765 -->
 
@@ -1088,7 +1088,7 @@ constrained or unconstrained devices attached to the gateway are outside the
 
 The IoT model distinguishes constrained devices, gateways, platforms, and multiple trust boundaries.
 
-[Original PDF p. 767 — asset-p0767-01](../figures/asset-p0767-01.png) · [Original PDF p. 767 — check-p0767](../figures/check-p0767.png)
+[Original PDF p. 767 — asset-p0767-01 no Drive](https://drive.google.com/file/d/149OwgXEY0DX9wfBlhhVeg65jqd_k0ZK1/view?usp=drivesdk) `Imagens/computer-security/asset-p0767-01.png` · [Original PDF p. 767 — check-p0767 no Drive](https://drive.google.com/file/d/1Ef0ItJX1Gs-9wE5UY-pBjNoWRRIesy0A/view?usp=drivesdk) `Imagens/computer-security/check-p0767.png`
 
 <!-- PDF_PAGE: 768 -->
 
@@ -1104,7 +1104,7 @@ to gateways have no secure communications with central devices.
 
                                 Page 768 of 1641
 
-[Original PDF p. 768 — check-p0768](../figures/check-p0768.png)
+[Original PDF p. 768 — check-p0768 no Drive](https://drive.google.com/file/d/1QNoOlYv1e_e3gFJqMBdOktAmjbZ8ugkR/view?usp=drivesdk) `Imagens/computer-security/check-p0768.png`
 
 <!-- PDF_PAGE: 769 -->
 
@@ -1163,7 +1163,7 @@ Page 772 of 1641
 
 The IoT diagram marks authentication, data transfer, data security, and privacy responsibilities across device and gateway layers.
 
-[Original PDF p. 772 — asset-p0772-01](../figures/asset-p0772-01.png) · [Original PDF p. 772 — check-p0772](../figures/check-p0772.png)
+[Original PDF p. 772 — asset-p0772-01 no Drive](https://drive.google.com/file/d/1J3j3-YKMTGVA6wilqw4hdpJuUgSwblhr/view?usp=drivesdk) `Imagens/computer-security/asset-p0772-01.png` · [Original PDF p. 772 — check-p0772 no Drive](https://drive.google.com/file/d/1sBllTlwYWIKxts0-JAcnhY84X_Sbscgc/view?usp=drivesdk) `Imagens/computer-security/check-p0772.png`
 
 <!-- PDF_PAGE: 773 -->
 
@@ -1213,7 +1213,7 @@ Figure 13.12 IoT Security Environment
 
                                  Page 774 of 1641
 
-[Original PDF p. 774 — check-p0774](../figures/check-p0774.png)
+[Original PDF p. 774 — check-p0774 no Drive](https://drive.google.com/file/d/1VXQJNB6J4zh-TaplY5j0GEHZzPNpflSE/view?usp=drivesdk) `Imagens/computer-security/check-p0774.png`
 
 <!-- PDF_PAGE: 775 -->
 
@@ -1248,7 +1248,7 @@ IoT model. [FRAH15] also proposes a secure IoT framework that defines the
 
 IoT control domains span role-based security, tamper detection, data confidentiality, and IP protection across distinct layers.
 
-[Original PDF p. 775 — asset-p0775-01](../figures/asset-p0775-01.png) · [Original PDF p. 775 — check-p0775](../figures/check-p0775.png)
+[Original PDF p. 775 — asset-p0775-01 no Drive](https://drive.google.com/file/d/1NAIYODzo5Vm3O6pR4sdZr9QN55-jEIJ6/view?usp=drivesdk) `Imagens/computer-security/asset-p0775-01.png` · [Original PDF p. 775 — check-p0775 no Drive](https://drive.google.com/file/d/110ViDwt2-t2Lsn6nAWR8sTuitB3WZst7/view?usp=drivesdk) `Imagens/computer-security/check-p0775.png`
 
 <!-- PDF_PAGE: 776 -->
 
@@ -1288,7 +1288,7 @@ shown in Figure 13.13. The four components are:
 
                                   Page 776 of 1641
 
-[Original PDF p. 776 — check-p0776](../figures/check-p0776.png)
+[Original PDF p. 776 — check-p0776 no Drive](https://drive.google.com/file/d/1c4ES9AZPz9Uyo0Onm_y4m-lUlnmkcq98/view?usp=drivesdk) `Imagens/computer-security/check-p0776.png`
 
 <!-- PDF_PAGE: 777 -->
 
@@ -1316,7 +1316,7 @@ common set of core capabilities for these devices which are useful across a
 
 The trust model layers authentication, authorization, network policy, and security analytics.
 
-[Original PDF p. 777 — asset-p0777-01](../figures/asset-p0777-01.png) · [Original PDF p. 777 — check-p0777](../figures/check-p0777.png)
+[Original PDF p. 777 — asset-p0777-01 no Drive](https://drive.google.com/file/d/1_BRLOEbIaAJjzPXkx8_errgXnRB9SuRz/view?usp=drivesdk) `Imagens/computer-security/asset-p0777-01.png` · [Original PDF p. 777 — check-p0777 no Drive](https://drive.google.com/file/d/1ZuRdmBB4NLrpoismZNskCoXkSVdYhJDu/view?usp=drivesdk) `Imagens/computer-security/check-p0777.png`
 
 <!-- PDF_PAGE: 778 -->
 
@@ -1331,7 +1331,7 @@ comply with NISTIR 8259 and related standards.
 
                                Page 778 of 1641
 
-[Original PDF p. 778 — check-p0778](../figures/check-p0778.png)
+[Original PDF p. 778 — check-p0778 no Drive](https://drive.google.com/file/d/1MczvAWosB-AFxi_BmuXSdpsUnbFvToPj/view?usp=drivesdk) `Imagens/computer-security/check-p0778.png`
 
 <!-- PDF_PAGE: 779 -->
 
@@ -1381,7 +1381,7 @@ these is the encryption algorithm Skipjack. Skipjack was developed in the 1990s
 
                                 Page 779 of 1641
 
-[Original PDF p. 779 — check-p0779](../figures/check-p0779.png)
+[Original PDF p. 779 — check-p0779 no Drive](https://drive.google.com/file/d/1bFKiTDQMVbI8WMImtaYt1uCZ5vLBdStT/view?usp=drivesdk) `Imagens/computer-security/check-p0779.png`
 
 <!-- PDF_PAGE: 780 -->
 
@@ -1430,7 +1430,7 @@ includes the encrypted data block, OCB authentication tag, and MiniSec
 counter.
                                  Page 780 of 1641
 
-[Original PDF p. 780 — check-p0780](../figures/check-p0780.png)
+[Original PDF p. 780 — check-p0780 no Drive](https://drive.google.com/file/d/1I4vZap-A2hciF6YC7Bsi87Ajm-pr9F3c/view?usp=drivesdk) `Imagens/computer-security/check-p0780.png`
 
 <!-- PDF_PAGE: 781 -->
 

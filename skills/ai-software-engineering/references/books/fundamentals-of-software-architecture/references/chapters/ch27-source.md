@@ -90,7 +90,7 @@ created the following list of pertinent factors:
 
 The first reuse option shares a service at runtime; the second packages a shared library with service implementations.
 
-[Original PDF p. 871 — asset-p0871-01](../figures/asset-p0871-01.png)
+[Original PDF p. 871 — asset-p0871-01 no Drive](https://drive.google.com/file/d/1xrD5QYsiXj9NngySTSr7NgxdBhdaIQPP/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0871-01.png`
 
 <!-- PDF_PAGE: 872 -->
 
@@ -173,7 +173,7 @@ details)—but now you and your team have a good idea of the forces at play.
 | Fault tolerance | + | - |
 | Scalability | + | - |
 
-[Original PDF p. 874 — check-p874](../figures/check-p874.png)
+[Original PDF p. 874 — check-p874 no Drive](https://drive.google.com/file/d/16i_6dtEW9X72N3ZFEPfcRs52Mlvki-Jh/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p874.png`
 
 <!-- PDF_PAGE: 875 -->
 
@@ -202,7 +202,7 @@ service about trades, the implementation will appear as in Figure 27-2.
 
 Separate queues convey trades from the Trading service to Notification and Analytics independently.
 
-[Original PDF p. 875 — asset-p0875-01](../figures/asset-p0875-01.png)
+[Original PDF p. 875 — asset-p0875-01 no Drive](https://drive.google.com/file/d/1aXUyGsrqfl1589SIGUxy4Qs0UkjsoElH/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0875-01.png`
 
 <!-- PDF_PAGE: 876 -->
 
@@ -234,7 +234,7 @@ off analysis, of course.
 
 A topic broadcasts a trade from the Trading service to both Notification and Analytics.
 
-[Original PDF p. 876 — asset-p0876-01](../figures/asset-p0876-01.png)
+[Original PDF p. 876 — asset-p0876-01 no Drive](https://drive.google.com/file/d/1EjWtFYBgmA1VO6lKway2MoXQZEzyQfer/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0876-01.png`
 
 <!-- PDF_PAGE: 877 -->
 
@@ -291,7 +291,7 @@ Table 27-3.
 
 **Source note.** The last printed row places lesser extensibility under Advantage and greater extensibility under Disadvantage. The prose following the table describes the topic as the easily extensible option. The table here retains the original row positions.
 
-[Original PDF p. 878 — check-p878](../figures/check-p878.png)
+[Original PDF p. 878 — check-p878 no Drive](https://drive.google.com/file/d/1atfsNDsG9yXvD5Pr4N176SvGelPStgaC/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p878.png`
 
 <!-- PDF_PAGE: 879 -->
 
@@ -340,7 +340,7 @@ Our first law has two corollaries. The first is:
 | More extensible/evolvable | Less secure |
 |  | Less scalability options |
 
-[Original PDF p. 879 — check-p879](../figures/check-p879.png)
+[Original PDF p. 879 — check-p879 no Drive](https://drive.google.com/file/d/1BKZYeqSVIUQCtIh5c63TGOfq0ML_4WCN/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p879.png`
 
 <!-- PDF_PAGE: 880 -->
 

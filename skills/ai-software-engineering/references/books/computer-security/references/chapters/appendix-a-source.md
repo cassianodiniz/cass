@@ -42,7 +42,7 @@ In this text, we have tried to present the concepts of computer security as clea
 
                         Page 1291 of 1641
 
-[Original PDF p. 1291 — check-p1291](../figures/check-p1291.png)
+[Original PDF p. 1291 — check-p1291 no Drive](https://drive.google.com/file/d/16O8-YCWP1qTW9RtaRSjhuRo4FJYJa8Tb/view?usp=drivesdk) `Imagens/computer-security/check-p1291.png`
 
 <!-- PDF_PAGE: 1292 -->
 
@@ -199,7 +199,7 @@ most of these papers in the “Support Files” folder.
 
                                 Page 1304 of 1641
 
-[Original PDF p. 1304 — check-p1304](../figures/check-p1304.png)
+[Original PDF p. 1304 — check-p1304 no Drive](https://drive.google.com/file/d/1D0R-16oKSARrbQssvJOdQQOBbxg9fQn6/view?usp=drivesdk) `Imagens/computer-security/check-p1304.png`
 
 <!-- PDF_PAGE: 1305 -->
 

@@ -20,7 +20,7 @@ transactions as bottlenecks arise, rather than always coding around the lack of 
 
 Illustrated transactions map moves from SQL isolation levels toward serial execution and serializable snapshot isolation.
 
-[Original PDF p. 294 — asset-p0294-01](../figures/asset-p0294-01.png)
+[Original PDF p. 294 — asset-p0294-01 no Drive](https://drive.google.com/file/d/13oxnGFF_0cfMvsA1gpIZRQ5E41EcuXu2/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0294-01.png`
 
 <!-- PDF_PAGE: 295 -->
 
@@ -228,7 +228,7 @@ even implement it. In Oracle there is an isolation level called 'serializable,' 
 
 Two increments in a read-modify-write sequence both read 42 and both write 43, losing one increment.
 
-[Original PDF p. 301 — asset-p0301-01](../figures/asset-p0301-01.png)
+[Original PDF p. 301 — asset-p0301-01 no Drive](https://drive.google.com/file/d/1wn1o2EUmUR1wHOn5kDbzj4dhTNNwLHfT/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0301-01.png`
 
 <!-- PDF_PAGE: 302 -->
 
@@ -282,7 +282,7 @@ SELECT COUNT(*) FROM emails WHERE recipient_id = 2 AND unread_flag = true
 
 Reading email and unread-count records during a partial update returns mutually inconsistent state.
 
-[Original PDF p. 304 — asset-p0304-01](../figures/asset-p0304-01.png)
+[Original PDF p. 304 — asset-p0304-01 no Drive](https://drive.google.com/file/d/1HnltqMLn9-itdu6yGxbaGEGUd0UhAGSU/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0304-01.png`
 
 <!-- PDF_PAGE: 305 -->
 
@@ -304,7 +304,7 @@ Atomicity and isolation also apply when a single object is being changed. For ex
 
 A failure between writing the email and updating the unread counter leaves a partial multi-object write unless atomicity applies.
 
-[Original PDF p. 305 — asset-p0305-01](../figures/asset-p0305-01.png)
+[Original PDF p. 305 — asset-p0305-01 no Drive](https://drive.google.com/file/d/1AQ0x92VDThoJudh-UukaoITjSxu0wZbS/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0305-01.png`
 
 <!-- PDF_PAGE: 306 -->
 
@@ -431,7 +431,7 @@ There are a few reasons why it's useful to prevent dirty reads:
 
 Read committed prevents visibility of uncommitted writes; a reader sees old committed values until the other transaction commits.
 
-[Original PDF p. 311 — asset-p0311-01](../figures/asset-p0311-01.png)
+[Original PDF p. 311 — asset-p0311-01 no Drive](https://drive.google.com/file/d/1G3f2kMVGj9PIGueJDimMCd5Ug6KFJOPk/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0311-01.png`
 
 <!-- PDF_PAGE: 312 -->
 
@@ -481,7 +481,7 @@ This harms the response time of read-only transactions and is bad for
 
 Two concurrent buyers update the same listing and related invoice, causing cross-object inconsistency if dirty writes are allowed.
 
-[Original PDF p. 313 — asset-p0313-01](../figures/asset-p0313-01.png)
+[Original PDF p. 313 — asset-p0313-01 no Drive](https://drive.google.com/file/d/1OqTa6VLf53Kg_ulFATnMT-5yMHgHaDac/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0313-01.png`
 
 <!-- PDF_PAGE: 314 -->
 
@@ -518,7 +518,7 @@ problem that can occur with read committed.
 
 Alice reads 500 before a transfer and 400 after it and mistakenly observes only 900 total, illustrating read skew.
 
-[Original PDF p. 314 — asset-p0314-01](../figures/asset-p0314-01.png)
+[Original PDF p. 314 — asset-p0314-01 no Drive](https://drive.google.com/file/d/1SEBEYL83BBsre3PBlQ-wBUqUBoTgt6qS/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0314-01.png`
 
 <!-- PDF_PAGE: 315 -->
 
@@ -658,7 +658,7 @@ Visibility rules for observing a consistent snapshot
 
 MVCC snapshot chooses visible account versions by creation and deletion transaction IDs, keeping both observed balances at 500.
 
-[Original PDF p. 318 — asset-p0318-01](../figures/asset-p0318-01.png)
+[Original PDF p. 318 — asset-p0318-01 no Drive](https://drive.google.com/file/d/1FJ5sffIi96hSF3nlxP-F51vSrZvT68AA/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0318-01.png`
 
 <!-- PDF_PAGE: 319 -->
 
@@ -950,7 +950,7 @@ conflict occurred here, but it’s definitely a race condition: if the two
 
 Two doctors read an invariant separately, both go off call and together violate the minimum-staffing rule despite writing separate records.
 
-[Original PDF p. 327 — asset-p0327-01](../figures/asset-p0327-01.png)
+[Original PDF p. 327 — asset-p0327-01 no Drive](https://drive.google.com/file/d/13Vc5dh_FYzJO_JHw-xG_PdewktTUanjc/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0327-01.png`
 
 <!-- PDF_PAGE: 328 -->
 
@@ -1242,7 +1242,7 @@ Stored procedures have existed for some time in relational databases, and they h
 
 Interactive transactions incur multiple round trips, while submitting a stored procedure moves the whole transaction to the database.
 
-[Original PDF p. 336 — asset-p0336-01](../figures/asset-p0336-01.png)
+[Original PDF p. 336 — asset-p0336-01 no Drive](https://drive.google.com/file/d/17frdLk3RljZf_goDTc8TBNFXfdJ_bR9j/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0336-01.png`
 
 <!-- PDF_PAGE: 337 -->
 
@@ -1649,7 +1649,7 @@ Detecting writes that affect prior reads
 
 Serializable snapshot isolation can detect a read based on an obsolete version and abort the second transaction.
 
-[Original PDF p. 348 — asset-p0348-01](../figures/asset-p0348-01.png)
+[Original PDF p. 348 — asset-p0348-01 no Drive](https://drive.google.com/file/d/1rWv24TETQoTFBTap4Ahz3Y3ULpC4WIm8/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0348-01.png`
 
 <!-- PDF_PAGE: 349 -->
 
@@ -1699,7 +1699,7 @@ blocking until the readers have committed, the lock acts as a tripwire: it
 
 An index-range read boundary allows SSI to detect a concurrent write after a read and reject the unsafe schedule.
 
-[Original PDF p. 349 — asset-p0349-01](../figures/asset-p0349-01.png)
+[Original PDF p. 349 — asset-p0349-01 no Drive](https://drive.google.com/file/d/1giTaYS5FO5hQxyqr3YwIASShdylssMEP/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0349-01.png`
 
 <!-- PDF_PAGE: 350 -->
 

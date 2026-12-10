@@ -72,7 +72,7 @@ Figure 12-1. Modeling space for EventStorming
 
 EventStorming starts with a large shared modeling surface and room for participants.
 
-[Original PDF p. 344 — asset-p0344-01](../figures/asset-p0344-01.png)
+[Original PDF p. 344 — asset-p0344-01 no Drive](https://drive.google.com/file/d/1tMe2lFi4bVdz_qan1nXHUPbnFWlHuAiA/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0344-01.png`
 
 <!-- PDF_PAGE: 345 -->
 
@@ -108,7 +108,7 @@ The group should continue generating domain events until the rate of adding new 
 
 Participants place an unordered set of domain events written in past tense.
 
-[Original PDF p. 346 — asset-p0346-01](../figures/asset-p0346-01.png)
+[Original PDF p. 346 — asset-p0346-01 no Drive](https://drive.google.com/file/d/1NksnJRW1Te5GnRzMTCpd7jUQl4DuUPLm/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0346-01.png`
 
 <!-- PDF_PAGE: 347 -->
 
@@ -132,7 +132,7 @@ This step is also the time to fix incorrect events, remove duplicates, and of co
 
 Varying outcomes split one timeline into alternative flows.
 
-[Original PDF p. 347 — asset-p0347-01](../figures/asset-p0347-01.png)
+[Original PDF p. 347 — asset-p0347-01 no Drive](https://drive.google.com/file/d/1nT5VAhSJXBg__t3xsltbz-hfzHwfPFO8/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0347-01.png`
 
 <!-- PDF_PAGE: 348 -->
 
@@ -154,7 +154,7 @@ Of course, this step is not the only opportunity to track pain points. As a faci
 
 A pain-point note records how flight prices are compared and leaves the timeline intact.
 
-[Original PDF p. 348 — asset-p0348-01](../figures/asset-p0348-01.png)
+[Original PDF p. 348 — asset-p0348-01 no Drive](https://drive.google.com/file/d/1T2dE1sOY-NqiC2p1eI17jLdeOiDwG_Je/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0348-01.png`
 
 <!-- PDF_PAGE: 349 -->
 
@@ -182,7 +182,7 @@ Pivotal events are an indicator of potential bounded context boundaries.
 
 Pivotal events mark boundaries between narrative sections of the timeline.
 
-[Original PDF p. 350 — asset-p0350-01](../figures/asset-p0350-01.png)
+[Original PDF p. 350 — asset-p0350-01 no Drive](https://drive.google.com/file/d/1SSq1-0DfVj9GEKrNh_3FCrVZQvyBz9iU/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0350-01.png`
 
 <!-- PDF_PAGE: 351 -->
 
@@ -210,7 +210,7 @@ Figure 12-6. The 'Submit Order' command, executed by the customer (actor) and fo
 
 A customer actor submits an order command leading to events on the timeline.
 
-[Original PDF p. 352 — asset-p0352-01](../figures/asset-p0352-01.png)
+[Original PDF p. 352 — asset-p0352-01 no Drive](https://drive.google.com/file/d/111gzcAHfzTu-AS6_6mKXr94SVAj3dd8d/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0352-01.png`
 
 <!-- PDF_PAGE: 353 -->
 
@@ -230,7 +230,7 @@ Figure 12-7. An automation policy that triggers the 'Ship Order' command when th
 
 The shipment-approved event triggers a policy that executes the ship-order command.
 
-[Original PDF p. 353 — asset-p0353-01](../figures/asset-p0353-01.png)
+[Original PDF p. 353 — asset-p0353-01 no Drive](https://drive.google.com/file/d/1Z_DS9xmCGIkzcR02ncAELYQNyyknaNDT/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0353-01.png`
 
 <!-- PDF_PAGE: 354 -->
 
@@ -258,7 +258,7 @@ Figure 12-8. The view of the 'Shopping cart' (read model) needed for the custome
 
 Shopping cart is the read model a customer uses to decide on the Submit order command.
 
-[Original PDF p. 355 — asset-p0355-01](../figures/asset-p0355-01.png)
+[Original PDF p. 355 — asset-p0355-01 no Drive](https://drive.google.com/file/d/1_ElFhrzxt9sQJnGHAbLKssR99zHO88D4/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0355-01.png`
 
 <!-- PDF_PAGE: 356 -->
 
@@ -282,7 +282,7 @@ By the end of this step, all commands should either be executed by actors, trigg
 
 An external CRM can initiate a command or receive a notification through a policy.
 
-[Original PDF p. 356 — asset-p0356-01](../figures/asset-p0356-01.png)
+[Original PDF p. 356 — asset-p0356-01 no Drive](https://drive.google.com/file/d/1UCa9ZfLGUke6ejLjm0o_olo1Ux-IWJ4k/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0356-01.png`
 
 <!-- PDF_PAGE: 357 -->
 
@@ -306,7 +306,7 @@ Figure 12-10. Commands and domain events organized in an aggregate
 
 Commands and resulting events gather around the aggregate that enforces its rules.
 
-[Original PDF p. 357 — asset-p0357-01](../figures/asset-p0357-01.png)
+[Original PDF p. 357 — asset-p0357-01 no Drive](https://drive.google.com/file/d/1ATPgr8fU0rR5ay7e3T5RJ-bmgC-5qbAM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0357-01.png`
 
 <!-- PDF_PAGE: 358 -->
 
@@ -326,7 +326,7 @@ Figure 12-11. A possible decomposition of the resultant system into bounded cont
 
 Relationships among events, policies and commands reveal groups of language, behavior and models.
 
-[Original PDF p. 358 — asset-p0358-01](../figures/asset-p0358-01.png)
+[Original PDF p. 358 — asset-p0358-01 no Drive](https://drive.google.com/file/d/1YiXNNpkQxlztmT5aei49uIvCrKPJ55XA/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0358-01.png`
 
 <!-- PDF_PAGE: 359 -->
 
@@ -380,7 +380,7 @@ Figure 12-12. Legend depicting the various elements of the EventStorming process
 
 EventStorming notation legend includes event, command, actor, policy, read model, aggregate, external system, pain point and pivotal event.
 
-[Original PDF p. 362 — asset-p0362-01](../figures/asset-p0362-01.png)
+[Original PDF p. 362 — asset-p0362-01 no Drive](https://drive.google.com/file/d/11UUvdeY5O7Q5dmO8z2l35XGYOjIpefDx/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0362-01.png`
 
 <!-- PDF_PAGE: 363 -->
 

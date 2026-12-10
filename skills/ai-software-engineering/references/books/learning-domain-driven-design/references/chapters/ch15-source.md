@@ -28,7 +28,7 @@ It's important to highlight the difference between event-driven architecture and
 
 Two services exchange asynchronous event messages in both directions.
 
-[Original PDF p. 426 — asset-p0426-01](../figures/asset-p0426-01.png)
+[Original PDF p. 426 — asset-p0426-01 no Drive](https://drive.google.com/file/d/1dUO2Wvy2JItHEjRgr1g0Q2-caZp2mW9v/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0426-01.png`
 
 <!-- PDF_PAGE: 427 -->
 
@@ -135,7 +135,7 @@ In a sense, integration through event notification messages is similar to the Wi
 
 A paycheck-generated event notifies a consumer which then requests details through the producer API.
 
-[Original PDF p. 432 — asset-p0432-01](../figures/asset-p0432-01.png)
+[Original PDF p. 432 — asset-p0432-01 no Drive](https://drive.google.com/file/d/1kHABkZgLizMg6DUY1zEhpV_UPwBbAXvr/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0432-01.png`
 
 <!-- PDF_PAGE: 433 -->
 
@@ -161,7 +161,7 @@ Furthermore, in the case of concurrent consumers, where only one subscriber shou
 
 The emergency alert includes a full warning and expiry time rather than requiring a follow-up request to understand the warning.
 
-[Original PDF p. 433 — asset-p0433-01](../figures/asset-p0433-01.png)
+[Original PDF p. 433 — asset-p0433-01 no Drive](https://drive.google.com/file/d/1H3MTJCkb-ik75g99gbtARuvgmnVkSHyY/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0433-01.png`
 
 <!-- PDF_PAGE: 434 -->
 
@@ -225,7 +225,7 @@ The third type of event message is the domain event that we described in Chapter
 
 Mobile and web backends for frontends assemble information from CRM, commissions, sales desks and product catalog.
 
-[Original PDF p. 435 — asset-p0435-01](../figures/asset-p0435-01.png)
+[Original PDF p. 435 — asset-p0435-01 no Drive](https://drive.google.com/file/d/1lpvY0WcmCcNTz_jd68Ae0YQlNbEVWnwt/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0435-01.png`
 
 <!-- PDF_PAGE: 436 -->
 
@@ -329,7 +329,7 @@ Interestingly, both the Marketing and AdsOptimization bounded contexts had to pr
 
 CRM domain events couple consumers to implementation structure; Reporting also has temporal dependencies and fetches state from AdsOptimization.
 
-[Original PDF p. 441 — asset-p0441-01](../figures/asset-p0441-01.png)
+[Original PDF p. 441 — asset-p0441-01 no Drive](https://drive.google.com/file/d/10Af6XwQsij8hrdpR0SxZzsSj8PNWFzNh/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0441-01.png`
 
 <!-- PDF_PAGE: 442 -->
 
@@ -391,7 +391,7 @@ Figure 15-6. Refactored system Fiaure 15-6. Refactored system
 
 An open-host service publishes a projected event-carried state transfer for downstream use, separating its contract from internal events.
 
-[Original PDF p. 447 — asset-p0447-01](../figures/asset-p0447-01.png)
+[Original PDF p. 447 — asset-p0447-01 no Drive](https://drive.google.com/file/d/1R7uvpxPFpWbpDtTv5zaAkvDAFDpdV9op/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0447-01.png`
 
 <!-- PDF_PAGE: 448 -->
 

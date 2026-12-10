@@ -112,7 +112,7 @@ anomaly detection Involves the collection of data relating to the behavior of
 legitimate users over a period of time. Then, statistical tests are applied to
                                  Page 1608 of 1641
 
-[Original PDF p. 1608 — check-p1608](../figures/check-p1608.png)
+[Original PDF p. 1608 — check-p1608 no Drive](https://drive.google.com/file/d/1T4ERNMbEGxYVHzO6RY8lzx3-FtL_4c8U/view?usp=drivesdk) `Imagens/computer-security/check-p1608.png`
 
 <!-- PDF_PAGE: 1609 -->
 
@@ -166,7 +166,7 @@ potential approaches to achieving an event in which system security is
 penetrated or compromised in a specified way.
                                   Page 1609 of 1641
 
-[Original PDF p. 1609 — check-p1609](../figures/check-p1609.png)
+[Original PDF p. 1609 — check-p1609 no Drive](https://drive.google.com/file/d/1HYv5F2dqP1kW5w-aEDt_A96JCEVZIHWv/view?usp=drivesdk) `Imagens/computer-security/check-p1609.png`
 
 <!-- PDF_PAGE: 1610 -->
 
@@ -272,7 +272,7 @@ Cloud computingA model for enabling ubiquitous, convenient, on-demand
 network access to a shared pool of configurable computing resources (e.g.,
                                   Page 1612 of 1641
 
-[Original PDF p. 1612 — check-p1612](../figures/check-p1612.png)
+[Original PDF p. 1612 — check-p1612 no Drive](https://drive.google.com/file/d/12Jftx0oV1_C7gNvWqErba1fkCsGGsduD/view?usp=drivesdk) `Imagens/computer-security/check-p1612.png`
 
 <!-- PDF_PAGE: 1613 -->
 
@@ -326,7 +326,7 @@ information.
 
                                 Page 1613 of 1641
 
-[Original PDF p. 1613 — check-p1613](../figures/check-p1613.png)
+[Original PDF p. 1613 — check-p1613 no Drive](https://drive.google.com/file/d/1M3qWSdHARF8ow7szoD54VihfpK_3TTXw/view?usp=drivesdk) `Imagens/computer-security/check-p1613.png`
 
 <!-- PDF_PAGE: 1614 -->
 
@@ -516,7 +516,7 @@ manage or control the underlying cloud infrastructure but has control over
 
                                  Page 1619 of 1641
 
-[Original PDF p. 1619 — check-p1619](../figures/check-p1619.png)
+[Original PDF p. 1619 — check-p1619 no Drive](https://drive.google.com/file/d/1cyfWW6jAHpMJxIXDdLEURYkkt_vgJ5xE/view?usp=drivesdk) `Imagens/computer-security/check-p1619.png`
 
 <!-- PDF_PAGE: 1620 -->
 
@@ -570,7 +570,7 @@ unauthorized access to a host system.
 
                                  Page 1620 of 1641
 
-[Original PDF p. 1620 — check-p1620](../figures/check-p1620.png)
+[Original PDF p. 1620 — check-p1620 no Drive](https://drive.google.com/file/d/1MdrwltBZx1KbnWGYLZqNONp5tBFPUsv5/view?usp=drivesdk) `Imagens/computer-security/check-p1620.png`
 
 <!-- PDF_PAGE: 1621 -->
 
@@ -740,7 +740,7 @@ fiduciary obligations. Premises security provides perimeter security, access
 
                                 Page 1625 of 1641
 
-[Original PDF p. 1625 — check-p1625](../figures/check-p1625.png)
+[Original PDF p. 1625 — check-p1625 no Drive](https://drive.google.com/file/d/1xITu1iZ_GTbf4UwuaBLDhxQDNt-RSuFl/view?usp=drivesdk) `Imagens/computer-security/check-p1625.png`
 
 <!-- PDF_PAGE: 1626 -->
 
@@ -794,7 +794,7 @@ decryption are performed using two different keys, one of which is referred to
 
                                  Page 1626 of 1641
 
-[Original PDF p. 1626 — check-p1626](../figures/check-p1626.png)
+[Original PDF p. 1626 — check-p1626 no Drive](https://drive.google.com/file/d/1qb939D9zzkmSBJlkVktaTWjPaQbLoJCH/view?usp=drivesdk) `Imagens/computer-security/check-p1626.png`
 
 <!-- PDF_PAGE: 1627 -->
 
@@ -848,7 +848,7 @@ Replay An attack in which a service already authorized and completed is forged
 by another, duplicate request in an attempt to repeat authorized
                                  Page 1627 of 1641
 
-[Original PDF p. 1627 — check-p1627](../figures/check-p1627.png)
+[Original PDF p. 1627 — check-p1627 no Drive](https://drive.google.com/file/d/1UTNbjM2jcp6AYDeYppjj6c1JqidXhwgM/view?usp=drivesdk) `Imagens/computer-security/check-p1627.png`
 
 <!-- PDF_PAGE: 1628 -->
 
@@ -901,7 +901,7 @@ specified in FIPS 180 in 1993, and subsequently revised and extended.secure
 hash functionA hash function with certain additional security properties to
                                  Page 1628 of 1641
 
-[Original PDF p. 1628 — check-p1628](../figures/check-p1628.png)
+[Original PDF p. 1628 — check-p1628 no Drive](https://drive.google.com/file/d/1pEA0JhEzHewZCJITmC93dJMkIBHYyIQd/view?usp=drivesdk) `Imagens/computer-security/check-p1628.png`
 
 <!-- PDF_PAGE: 1629 -->
 
@@ -954,7 +954,7 @@ event. A session is bound by use of a session secret that the subscriber’s
 software (a browser, application, or OS) can present to the RP or CSP in lieu of
                                  Page 1629 of 1641
 
-[Original PDF p. 1629 — check-p1629](../figures/check-p1629.png)
+[Original PDF p. 1629 — check-p1629 no Drive](https://drive.google.com/file/d/1q6s6A_aY33o9B3llK2lhGYtNqJTAbIqi/view?usp=drivesdk) `Imagens/computer-security/check-p1629.png`
 
 <!-- PDF_PAGE: 1630 -->
 
@@ -1007,7 +1007,7 @@ intended function in an unimpaired manner, free from deliberate or inadvertent
 unauthorized manipulation of the system.system resourceAnything that needs
                                 Page 1630 of 1641
 
-[Original PDF p. 1630 — check-p1630](../figures/check-p1630.png)
+[Original PDF p. 1630 — check-p1630 no Drive](https://drive.google.com/file/d/1UtwHW2AcHUwwPE5iTbVXDms7y766A0EF/view?usp=drivesdk) `Imagens/computer-security/check-p1630.png`
 
 <!-- PDF_PAGE: 1631 -->
 
@@ -1060,7 +1060,7 @@ functions and assurance that the security policy will be enforced and that can
 process a range of information sensitivities (i.e. classified, controlled
                                  Page 1631 of 1641
 
-[Original PDF p. 1631 — check-p1631](../figures/check-p1631.png)
+[Original PDF p. 1631 — check-p1631 no Drive](https://drive.google.com/file/d/1NVSN7QD6sVjk0048mS4WOQToY8f3betc/view?usp=drivesdk) `Imagens/computer-security/check-p1631.png`
 
 <!-- PDF_PAGE: 1632 -->
 
@@ -1114,7 +1114,7 @@ called a virtual machine (VM).
 
                                  Page 1632 of 1641
 
-[Original PDF p. 1632 — check-p1632](../figures/check-p1632.png)
+[Original PDF p. 1632 — check-p1632 no Drive](https://drive.google.com/file/d/1TQkl6xMtiNkMWRqx9tfoxknxeYXrOt5X/view?usp=drivesdk) `Imagens/computer-security/check-p1632.png`
 
 <!-- PDF_PAGE: 1633 -->
 

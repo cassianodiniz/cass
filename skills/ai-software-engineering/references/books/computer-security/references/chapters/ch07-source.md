@@ -87,7 +87,7 @@ The Nature of Denial-of-Service Attacks
 
                                  Page 374 of 1641
 
-[Original PDF p. 374 — check-p0374](../figures/check-p0374.png)
+[Original PDF p. 374 — check-p0374 no Drive](https://drive.google.com/file/d/1wiUWMVkvoZGl-JihE28whNaIid-Z-hxm/view?usp=drivesdk) `Imagens/computer-security/check-p0374.png`
 
 <!-- PDF_PAGE: 375 -->
 
@@ -471,7 +471,7 @@ addresses, the use of a reverse path filter can help identify some such packets
 
                                   Page 407 of 1641
 
-[Original PDF p. 407 — check-p0407](../figures/check-p0407.png)
+[Original PDF p. 407 — check-p0407 no Drive](https://drive.google.com/file/d/1HAFOVeLtDTqqIVKwaoLHD1hVAUsr2b1D/view?usp=drivesdk) `Imagens/computer-security/check-p0407.png`
 
 <!-- PDF_PAGE: 408 -->
 
@@ -522,7 +522,7 @@ when it overflows, allowing a new connection attempt to proceed. This is
 
                                  Page 408 of 1641
 
-[Original PDF p. 408 — check-p0408](../figures/check-p0408.png)
+[Original PDF p. 408 — check-p0408 no Drive](https://drive.google.com/file/d/1GzUGHHeYDz7RS8uJ3RqIJ9R5FnPWAA9v/view?usp=drivesdk) `Imagens/computer-security/check-p0408.png`
 
 <!-- PDF_PAGE: 409 -->
 
@@ -571,7 +571,7 @@ connections. This is good general practice for high-performance servers and
 
                                   Page 409 of 1641
 
-[Original PDF p. 409 — check-p0409](../figures/check-p0409.png)
+[Original PDF p. 409 — check-p0409 no Drive](https://drive.google.com/file/d/1NSvOjfX-RA_wxzIZZPuVFNBSIZJ_u9Aq/view?usp=drivesdk) `Imagens/computer-security/check-p0409.png`
 
 <!-- PDF_PAGE: 410 -->
 
@@ -585,7 +585,7 @@ response to these types of attack.
 
                                   Page 410 of 1641
 
-[Original PDF p. 410 — check-p0410](../figures/check-p0410.png)
+[Original PDF p. 410 — check-p0410 no Drive](https://drive.google.com/file/d/1aDDdmvMhce6sN1xgKWxOCjeGqs-N0WV2/view?usp=drivesdk) `Imagens/computer-security/check-p0410.png`
 
 <!-- PDF_PAGE: 411 -->
 
@@ -633,7 +633,7 @@ used, this can be difficult and time consuming. Whether this is attempted may
 well depend on whether the organization intends to report the attack to the
                                   Page 411 of 1641
 
-[Original PDF p. 411 — check-p0411](../figures/check-p0411.png)
+[Original PDF p. 411 — check-p0411 no Drive](https://drive.google.com/file/d/1p0DuvW1DnEIKRV3qkl0nClU27szHFLMK/view?usp=drivesdk) `Imagens/computer-security/check-p0411.png`
 
 <!-- PDF_PAGE: 412 -->
 
@@ -662,7 +662,7 @@ We will discuss all these aspects of incident response further in Chapter 17.
 
                                  Page 412 of 1641
 
-[Original PDF p. 412 — check-p0412](../figures/check-p0412.png)
+[Original PDF p. 412 — check-p0412 no Drive](https://drive.google.com/file/d/1OI7X6aAdYEerd_gqveDv0RWQdrY06kCq/view?usp=drivesdk) `Imagens/computer-security/check-p0412.png`
 
 <!-- PDF_PAGE: 413 -->
 

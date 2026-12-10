@@ -22,7 +22,7 @@ Figure 5-1. AI agent lifecycle with explicit control points.
 
 Production lifecycle sequence: setup supplies task specification, criteria, policies, and constraints. Onboarding loads logic and handbook. Execution requests tools from the MCP server and receives results/artifacts. Validation checks outputs/artifacts and returns pass/fail reasons before delivery or controlled failure.
 
-[Original figure 1 from PDF p. 186](../figures/page-0186-figure-1.png)
+[Original figure 1 from PDF p. 186 no Drive](https://drive.google.com/file/d/17TWyq8AEND4y2hRDCODCigYtYHFOhv5N/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0186-figure-1.png`
 
 <!-- PDF_PAGE: 187 -->
 
@@ -373,7 +373,7 @@ If you implement these layers, you end up with a system that fails deliberately 
 
 The Instructor inner loop validates schema and retries with error feedback, then passes a structured object. The outer LangGraph/Pydantic loop advances graph state to node execution and a typed boundary gate; a violation can retry or time travel, and validated data can be persisted.
 
-[Original figure 1 from PDF p. 203](../figures/page-0203-figure-1.png)
+[Original figure 1 from PDF p. 203 no Drive](https://drive.google.com/file/d/115m14HP7lRlULVFaY6erA4I9gyjfOIRK/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0203-figure-1.png`
 
 <!-- PDF_PAGE: 204 -->
 
@@ -523,7 +523,7 @@ In a traditional setup, you might give an agent a send\_email tool. In an MCP-ba
 
 Tool discovery: MCP servers expose file-management and Composio tools over stdio or streamable HTTP. MultiServerMCPClient and ClientSession connect to a LangChain MCP adapter with typed Pydantic I/O, and the agent binds tools.
 
-[Original figure 1 from PDF p. 210](../figures/page-0210-figure-1.png)
+[Original figure 1 from PDF p. 210 no Drive](https://drive.google.com/file/d/1YxVVNToDfIJoHHf5V43QOnDHq_RZvmeC/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0210-figure-1.png`
 
 <!-- PDF_PAGE: 211 -->
 
@@ -645,7 +645,7 @@ Subagents address the context bloat problem directly. Tool-heavy operations such
 
 A deep agent uses filesystem tools backed by state, filesystem, or store, plus a to-do list and subagents. Subagents do isolated work and return the final result.
 
-[Original figure 1 from PDF p. 215](../figures/page-0215-figure-1.png)
+[Original figure 1 from PDF p. 215 no Drive](https://drive.google.com/file/d/1COv_hlevFgTGKKVQsId5bsQ9aJ_EEfAu/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0215-figure-1.png`
 
 <!-- PDF_PAGE: 216 -->
 
@@ -669,7 +669,7 @@ The system prompt complements built-in middleware instructions and defines domai
 
 The main agent uses the Task tool to delegate to a subagent. Research, image, and general jobs work in isolation and return a final result to the main agent.
 
-[Original figure 1 from PDF p. 216](../figures/page-0216-figure-1.png)
+[Original figure 1 from PDF p. 216 no Drive](https://drive.google.com/file/d/15NFQCgAf6Iou2k4w4x9Lij3v_dYrSxOL/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0216-figure-1.png`
 
 <!-- PDF_PAGE: 217 -->
 

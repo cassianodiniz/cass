@@ -93,7 +93,7 @@ means malware uses to spread or propagate and then on the variety of actions or 
 used once the malware has reached a target. Propagation mechanisms include those used by
                                         Page 294 of 1641
 
-[Original PDF p. 294 — check-p0294](../figures/check-p0294.png)
+[Original PDF p. 294 — check-p0294 no Drive](https://drive.google.com/file/d/1hoFCVN1rbzWAJC9389x3zO0Z7umZSMrn/view?usp=drivesdk) `Imagens/computer-security/check-p0294.png`
 
 <!-- PDF_PAGE: 295 -->
 
@@ -107,7 +107,7 @@ and rootkits. The discussion concludes with a review of countermeasure approache
 
                                      Page 295 of 1641
 
-[Original PDF p. 295 — check-p0295](../figures/check-p0295.png)
+[Original PDF p. 295 — check-p0295 no Drive](https://drive.google.com/file/d/1PyJX409K-OiowWzpbypSf6zLhnTDFcP2/view?usp=drivesdk) `Imagens/computer-security/check-p0295.png`
 
 <!-- PDF_PAGE: 296 -->
 
@@ -198,7 +198,7 @@ annoying or disrupting the victim.” Hence, we are concerned with the threat
 
                                       Page 297 of 1641
 
-[Original PDF p. 297 — check-p0297](../figures/check-p0297.png)
+[Original PDF p. 297 — check-p0297 no Drive](https://drive.google.com/file/d/185Rda21Spwslaj7NTunR5CXCSELM4AxK/view?usp=drivesdk) `Imagens/computer-security/check-p0297.png`
 
 <!-- PDF_PAGE: 298 -->
 
@@ -224,7 +224,7 @@ countermeasure approaches.
 
                                 Page 298 of 1641
 
-[Original PDF p. 298 — check-p0298](../figures/check-p0298.png)
+[Original PDF p. 298 — check-p0298 no Drive](https://drive.google.com/file/d/1yZadlTzf7tfPyF8loh0l_cMV6ynJfvJN/view?usp=drivesdk) `Imagens/computer-security/check-p0298.png`
 
 <!-- PDF_PAGE: 299 -->
 
@@ -255,7 +255,7 @@ Table 6.1 Terminology for Malicious Software (Malware)
 | Spammer programs                 | Used to send large volumes of unwanted e-mail.                                                                                                                                                                                                          |
 | Spyware                          | Software that collects information from a computer and transmits it to another system by monitoring keystrokes, screen data, and/or                                                                                                                     |
 
-[Original PDF p. 299 — check-p0299](../figures/check-p0299.png)
+[Original PDF p. 299 — check-p0299 no Drive](https://drive.google.com/file/d/1v8GxZhf_1xkKEgkbRMih7BdS_c4Po9RW/view?usp=drivesdk) `Imagens/computer-security/check-p0299.png`
 
 <!-- PDF_PAGE: 300 -->
 
@@ -358,7 +358,7 @@ likely to succeed [SYMA16, MAND13]. Thus, multiple layers of defense are
 
                                  Page 304 of 1641
 
-[Original PDF p. 304 — check-p0304](../figures/check-p0304.png)
+[Original PDF p. 304 — check-p0304 no Drive](https://drive.google.com/file/d/14WPG_-Z3T_tyxgIJ673VsXbNaCICueFa/view?usp=drivesdk) `Imagens/computer-security/check-p0304.png`
 
 <!-- PDF_PAGE: 305 -->
 
@@ -373,7 +373,7 @@ of exfiltration traffic.
 
                                 Page 305 of 1641
 
-[Original PDF p. 305 — check-p0305](../figures/check-p0305.png)
+[Original PDF p. 305 — check-p0305 no Drive](https://drive.google.com/file/d/1WhcTZ4_opi0pw5LSYYRkcuzsWKEx6KZS/view?usp=drivesdk) `Imagens/computer-security/check-p0305.png`
 
 <!-- PDF_PAGE: 306 -->
 
@@ -638,7 +638,7 @@ horse program or scripting code.
 
                                 Page 329 of 1641
 
-[Original PDF p. 329 — check-p0329](../figures/check-p0329.png)
+[Original PDF p. 329 — check-p0329 no Drive](https://drive.google.com/file/d/1may-gmwBSabDKsU5t9Xd_CxXWAJl7ENe/view?usp=drivesdk) `Imagens/computer-security/check-p0329.png`
 
 <!-- PDF_PAGE: 330 -->
 
@@ -885,7 +885,7 @@ of malware we discuss in this chapter.
 
                                 Page 353 of 1641
 
-[Original PDF p. 353 — check-p0353](../figures/check-p0353.png)
+[Original PDF p. 353 — check-p0353 no Drive](https://drive.google.com/file/d/1F-aWJdvbTs0M1jdT2BTk-cRKLtXRMztt/view?usp=drivesdk) `Imagens/computer-security/check-p0353.png`
 
 <!-- PDF_PAGE: 354 -->
 
@@ -971,7 +971,7 @@ Host-Based Scanners and Signature-Based Anti-Virus
 
                                     Page 356 of 1641
 
-[Original PDF p. 356 — check-p0356](../figures/check-p0356.png)
+[Original PDF p. 356 — check-p0356 no Drive](https://drive.google.com/file/d/1ZFQDDWIsNCCFkN6_mxqoS0VYdRQhAfud/view?usp=drivesdk) `Imagens/computer-security/check-p0356.png`
 
 <!-- PDF_PAGE: 357 -->
 
@@ -1020,7 +1020,7 @@ The most difficult design issue with sandbox analysis is to determine how long
 to run each interpretation. Typically, malware elements are activated soon after
                                  Page 357 of 1641
 
-[Original PDF p. 357 — check-p0357](../figures/check-p0357.png)
+[Original PDF p. 357 — check-p0357 no Drive](https://drive.google.com/file/d/1iQwlhuaIfifruakCJc3fcNhJbVoZBGHe/view?usp=drivesdk) `Imagens/computer-security/check-p0357.png`
 
 <!-- PDF_PAGE: 358 -->
 
@@ -1071,7 +1071,7 @@ a program begins executing, but recent malware increasingly uses evasion
 
                                      Page 358 of 1641
 
-[Original PDF p. 358 — check-p0358](../figures/check-p0358.png)
+[Original PDF p. 358 — check-p0358 no Drive](https://drive.google.com/file/d/1QoHR2JN6tERDnDWPMuZqlWMIoi6qF8dy/view?usp=drivesdk) `Imagens/computer-security/check-p0358.png`
 
 <!-- PDF_PAGE: 359 -->
 
@@ -1120,7 +1120,7 @@ reliable way to recover is to do an entire new OS install on the infected
 
                                   Page 359 of 1641
 
-[Original PDF p. 359 — check-p0359](../figures/check-p0359.png)
+[Original PDF p. 359 — check-p0359 no Drive](https://drive.google.com/file/d/1jFPrSklOzzsc9yikTWVwQVp6OwrKa5_V/view?usp=drivesdk) `Imagens/computer-security/check-p0359.png`
 
 <!-- PDF_PAGE: 360 -->
 
@@ -1134,7 +1134,7 @@ hardware replacement may be needed.
 
                                  Page 360 of 1641
 
-[Original PDF p. 360 — check-p0360](../figures/check-p0360.png)
+[Original PDF p. 360 — check-p0360 no Drive](https://drive.google.com/file/d/1NDRt-V0vzvN6wiviGDTCgGBbmSTZlyhf/view?usp=drivesdk) `Imagens/computer-security/check-p0360.png`
 
 <!-- PDF_PAGE: 361 -->
 
@@ -1185,7 +1185,7 @@ to detect the attack. However, the primary objective is to try to detect and
 disable the botnet during its construction phase, using the various scanning
                                 Page 361 of 1641
 
-[Original PDF p. 361 — check-p0361](../figures/check-p0361.png)
+[Original PDF p. 361 — check-p0361 no Drive](https://drive.google.com/file/d/1K6zSvwGvE-7lxkdVw-tOfQr3m8dXGAuu/view?usp=drivesdk) `Imagens/computer-security/check-p0361.png`
 
 <!-- PDF_PAGE: 362 -->
 
@@ -1199,7 +1199,7 @@ to propagate this type of payload.
 
                                 Page 362 of 1641
 
-[Original PDF p. 362 — check-p0362](../figures/check-p0362.png)
+[Original PDF p. 362 — check-p0362 no Drive](https://drive.google.com/file/d/14k5sRNFpZKec8wac8HUeUah6CZKGE9wA/view?usp=drivesdk) `Imagens/computer-security/check-p0362.png`
 
 <!-- PDF_PAGE: 363 -->
 
@@ -1260,7 +1260,7 @@ The final location where anti-virus software is used is in a distributed configu
 
 - zero-day exploit
 
-[Original PDF p. 365 — check-p0365](../figures/check-p0365.png)
+[Original PDF p. 365 — check-p0365 no Drive](https://drive.google.com/file/d/1RX8u3rkjRnxzUv5_CyUOuOvXGVi8Icf7/view?usp=drivesdk) `Imagens/computer-security/check-p0365.png`
 
 <!-- PDF_PAGE: 366 -->
 

@@ -109,7 +109,7 @@ The outputs of language models are open-ended. A language model can use its fixe
 
 Autoregressive language modeling predicts the next token using earlier tokens; masked language modeling predicts a missing token from surrounding tokens.
 
-[Original PDF p. 38 — asset-p0038-01](../figures/asset-p0038-01.png)
+[Original PDF p. 38 — asset-p0038-01 no Drive](https://drive.google.com/file/d/1pbyZSSv1Dy1_-Pzwri7i1aGER9zu3h2t/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0038-01.png`
 
 <!-- PDF_PAGE: 39 -->
 
@@ -258,7 +258,7 @@ Just like language models, multimodal models need data to scale up. Selfsupervis
 
 Multimodal example combines text tokens “This is a” and visual tokens of a dog to predict “Puppy.”
 
-[Original PDF p. 46 — asset-p0046-01](../figures/asset-p0046-01.png)
+[Original PDF p. 46 — asset-p0046-01 no Drive](https://drive.google.com/file/d/1DC9DqGKd7Jt07iwIpfC-sRFBJ1oSSVjj/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0046-01.png`
 
 <!-- PDF_PAGE: 47 -->
 
@@ -324,7 +324,7 @@ model can leverage to generate better descriptions. Using a database to
 
 Language-task landscape with translation, question answering, sentiment analysis, question generation, information extraction, program execution and other task families.
 
-[Original PDF p. 49 — asset-p0049-01](../figures/asset-p0049-01.png)
+[Original PDF p. 49 — asset-p0049-01 no Drive](https://drive.google.com/file/d/1e4VZ7MnsVZFFG10itSEREJuf6GnyMo9d/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0049-01.png`
 
 <!-- PDF_PAGE: 50 -->
 
@@ -392,7 +392,7 @@ The model as a service approach popularized by OpenAI and other model providers 
 
 Graph of S&P 500 company earnings-call mentions of AI by quarter. The marked series rises to 78, 117, and 177 at the right edge.
 
-[Original PDF p. 53 — asset-p0053-01](../figures/asset-p0053-01.png)
+[Original PDF p. 53 — asset-p0053-01 no Drive](https://drive.google.com/file/d/1iyofIkiX6ENkjKi5zgUtYbaKHt2dLvNh/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0053-01.png`
 
 <!-- PDF_PAGE: 54 -->
 
@@ -414,7 +414,7 @@ Figure 1-6. Open source AI engineering tools are growing faster than any other s
 
 GitHub star histories show several AI projects rising quickly after 2022 alongside reference open source projects Vue, React, and Bitcoin.
 
-[Original PDF p. 55 — asset-p0055-01](../figures/asset-p0055-01.png)
+[Original PDF p. 55 — asset-p0055-01 no Drive](https://drive.google.com/file/d/1oZQhIJv777EjwdTisW9HLhISPK99r-X5/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0055-01.png`
 
 <!-- PDF_PAGE: 56 -->
 
@@ -510,7 +510,7 @@ The enterprise world generally prefers applications with lower risks. For exampl
 
 Distribution among 205 applications. Coding is 30.4%, conversational bots 26.5%, image/video production and information aggregation 12.7% each, workflow automation 11.3%.
 
-[Original PDF p. 63 — asset-p0063-01](../figures/asset-p0063-01.png)
+[Original PDF p. 63 — asset-p0063-01 no Drive](https://drive.google.com/file/d/19W27olHuZEZAT0pGlH-Qcvw5pTyCmAxc/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0063-01.png`
 
 <!-- PDF_PAGE: 64 -->
 
@@ -536,7 +536,7 @@ One of the earliest successes of foundation models in production is the code com
 
 Percentage of experimenting enterprises that deployed each use case. Text summarization 62%, enterprise knowledge management 60%, customer service 59%, marketing and software development 53% each.
 
-[Original PDF p. 64 — asset-p0064-01](../figures/asset-p0064-01.png)
+[Original PDF p. 64 — asset-p0064-01 no Drive](https://drive.google.com/file/d/11N1ThAWin6Vh6miz8XsZMQV5wBSQPPC-/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0064-01.png`
 
 <!-- PDF_PAGE: 65 -->
 
@@ -612,7 +612,7 @@ most successful AI startups are creative applications, such as Midjourney
 
 Reported time reductions by task: code documentation 45–50%, code generation 35–45%, code refactoring 20–30%, high-complexity tasks under 10%.
 
-[Original PDF p. 67 — asset-p0067-01](../figures/asset-p0067-01.png)
+[Original PDF p. 67 — asset-p0067-01 no Drive](https://drive.google.com/file/d/17SKvS1EXymHFxyVbGxR838educPmNVkS/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0067-01.png`
 
 <!-- PDF_PAGE: 68 -->
 
@@ -725,7 +725,7 @@ mistakes.
 
 Curriculum design, raw content, exercise creation, and lesson personalization form a sequence with decreasing human work and increasing AI work.
 
-[Original PDF p. 72 — asset-p0072-01](../figures/asset-p0072-01.png)
+[Original PDF p. 72 — asset-p0072-01 no Drive](https://drive.google.com/file/d/1j2dZ8aHagqvW48v8kv5riWxAmE99AAHQ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0072-01.png`
 
 <!-- PDF_PAGE: 73 -->
 
@@ -1087,7 +1087,7 @@ converge to the same API, it’s becoming easier to swap one model API for
 
 Scatterplot of cost per million tokens versus MMLU accuracy for example 2022–2024 models, with cost on a logarithmic axis and year marked by point color.
 
-[Original PDF p. 89 — asset-p0089-01](../figures/asset-p0089-01.png)
+[Original PDF p. 89 — asset-p0089-01 no Drive](https://drive.google.com/file/d/1urglQfzNRxZcfVtf7muAvzPtlcaNSt4_/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0089-01.png`
 
 <!-- PDF_PAGE: 90 -->
 
@@ -1143,7 +1143,7 @@ engineering and ML engineering.
 
 Examples of postings titled machine learning engineer, AI systems engineer, and AI/ML operations engineer.
 
-[Original PDF p. 92 — asset-p0092-01](../figures/asset-p0092-01.png)
+[Original PDF p. 92 — asset-p0092-01 no Drive](https://drive.google.com/file/d/1kPUSPinEY2kprj8qva3bcqKOgBYFhriY/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0092-01.png`
 
 <!-- PDF_PAGE: 93 -->
 
@@ -1165,7 +1165,7 @@ With models readily available, anyone can use them to develop applications. This
 
 Examples of postings for AI engineers, AI research engineers and generative AI engineers.
 
-[Original PDF p. 93 — asset-p0093-01](../figures/asset-p0093-01.png)
+[Original PDF p. 93 — asset-p0093-01 no Drive](https://drive.google.com/file/d/1H2Vr4jpFy6RyBshNJ3gdgi993ehVjblB/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0093-01.png`
 
 <!-- PDF_PAGE: 94 -->
 
@@ -1207,7 +1207,7 @@ To get a sense of how the landscape has evolved with foundation models, in March
 
 Foundation-model stack: application development depends on model development and infrastructure. The diagram assigns prompting and context construction to applications, and training, dataset engineering and inference optimization to model development.
 
-[Original PDF p. 95 — asset-p0095-01](../figures/asset-p0095-01.png)
+[Original PDF p. 95 — asset-p0095-01 no Drive](https://drive.google.com/file/d/1MsJH8NMQUMdjBsGqH6ivvamoRCn_sCV6/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0095-01.png`
 
 <!-- PDF_PAGE: 96 -->
 
@@ -1235,7 +1235,7 @@ from business metrics to ML metrics and vice versa. You still need to do
 
 Cumulative GitHub repositories by AI development category, annotated with TensorFlow, Transformers, GPT-3, Stable Diffusion and ChatGPT.
 
-[Original PDF p. 96 — asset-p0096-01](../figures/asset-p0096-01.png)
+[Original PDF p. 96 — asset-p0096-01 no Drive](https://drive.google.com/file/d/1RCdSNLKxbQuEe3ULQUDdLJPKXq2llPE_/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0096-01.png`
 
 <!-- PDF_PAGE: 97 -->
 
@@ -1508,7 +1508,7 @@ need to provide the model with a memory management system so that the
 
 > Original source layout: Table 1-5 extends past the right margin. Gemini Ultra, Gemini Pro and GPT-4 are legible; the next model’s heading and settings are partial. Kept visible cells and original view.
 
-[Original PDF p. 109 — clipped-p0109](../figures/clipped-p0109.png)
+[Original PDF p. 109 — clipped-p0109 no Drive](https://drive.google.com/file/d/1lWrxQMOKZBzcoVEaMk9kdCcPv-bSbXfp/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0109.png`
 
 <!-- PDF_PAGE: 110 -->
 
@@ -1607,7 +1607,7 @@ models. Two is to give an overview of the process needed to build
 
 The figure contrasts a data→model→product path for ML engineering with product→data→model for AI engineering.
 
-[Original PDF p. 113 — asset-p0113-01](../figures/asset-p0113-01.png)
+[Original PDF p. 113 — asset-p0113-01 no Drive](https://drive.google.com/file/d/1GCi5CW6ydyau-aBy40rUBJ3xItN-zoAx/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0113-01.png`
 
 <!-- PDF_PAGE: 114 -->
 

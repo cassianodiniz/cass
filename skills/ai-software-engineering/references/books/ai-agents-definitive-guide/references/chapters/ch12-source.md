@@ -48,7 +48,7 @@ Figure 12-1. Layered threat model for agent systems, showing how failures can pr
 
 Threat-model layers: organization, model, orchestration, tool, memory and infrastructure. Dashed lines indicate prompt injection, execution and persistence paths, plus memory feedback into later model behavior.
 
-[Original figure 1 from PDF p. 461](../figures/page-0461-figure-1.png)
+[Original figure 1 from PDF p. 461 no Drive](https://drive.google.com/file/d/15TrBOQ8ygtA-1Awuxc3aOjUqF-e02iwJ/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0461-figure-1.png`
 
 <!-- PDF_PAGE: 462 -->
 
@@ -109,7 +109,7 @@ Figure 12-2. Mapping agent system layers to confidentiality, integrity, and avai
 
 Threat-model map from memory, tool, model, and orchestration layers to confidentiality, integrity, and availability impact. Several layers influence more than one CIA objective.
 
-[Original figure 1 from PDF p. 466](../figures/page-0466-figure-1.png)
+[Original figure 1 from PDF p. 466 no Drive](https://drive.google.com/file/d/1QJyGnbj8wMbDJaRqyeZSksrEexfktObA/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0466-figure-1.png`
 
 <!-- PDF_PAGE: 467 -->
 
@@ -183,7 +183,7 @@ The preceding categories provide you a high-level view. To reason about them in 
 
 Threat categories: operational execution failures, adversarial manipulated inputs, agent-specific autonomous behavior, and systemic downstream impact.
 
-[Original figure 1 from PDF p. 471](../figures/page-0471-figure-1.png)
+[Original figure 1 from PDF p. 471 no Drive](https://drive.google.com/file/d/1c9DfB_w53tgUusQTKF3he7ZVZ9uDRoX_/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0471-figure-1.png`
 
 <!-- PDF_PAGE: 472 -->
 
@@ -216,7 +216,7 @@ Figure 12-4. Illustration of the propagation of a compromised intent.
 
 A defensive propagation diagram traces compromised intent from model through orchestration and tool execution into persisted memory. It identifies boundaries between untrusted content, execution and persistence where controls are needed.
 
-[Original figure 1 from PDF p. 474](../figures/page-0474-figure-1.png)
+[Original figure 1 from PDF p. 474 no Drive](https://drive.google.com/file/d/1gOR2sQNLy4iu4fZN1CRVW3NMtP80sTXg/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0474-figure-1.png`
 
 <!-- PDF_PAGE: 475 -->
 
@@ -276,7 +276,7 @@ Figure 12-5. Iterative red-teaming cycle for agent systems.
 
 Defensive evaluation loop: define risk surface, simulate adversarial conditions, execute against the agent system, analyze outputs and actions, then feed findings back into system design.
 
-[Original figure 1 from PDF p. 477](../figures/page-0477-figure-1.png)
+[Original figure 1 from PDF p. 477 no Drive](https://drive.google.com/file/d/1LpdiSBYuRnMZsJ2urtqffoG-h95J3vwN/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0477-figure-1.png`
 
 <!-- PDF_PAGE: 478 -->
 

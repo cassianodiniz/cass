@@ -80,7 +80,7 @@ composed of other measurable things. There’s no measure for agility, so
 | Competitive advantage | Agility, testability, deployability, scalability, availability, fault tolerance |
 | Time and budget | Simplicity, feasibility |
 
-[Original PDF p. 136 — check-p136](../figures/check-p136.png)
+[Original PDF p. 136 — check-p136 no Drive](https://drive.google.com/file/d/1qGyEaelYSaTD8kfcxQrRhH5aXFh-gtFG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p136.png`
 
 <!-- PDF_PAGE: 137 -->
 
@@ -221,7 +221,7 @@ Elasticity , on the other hand, measures bursts of traffic, as shown in Figure 
 
 User load increases through a gradually rising staircase, illustrating scalability under sustained growth.
 
-[Original PDF p. 144 — asset-p0144-01](../figures/asset-p0144-01.png)
+[Original PDF p. 144 — asset-p0144-01 no Drive](https://drive.google.com/file/d/1ZoByh_lNZFlf0W3Lz0hU-pDLtY1B-K4a/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0144-01.png`
 
 <!-- PDF_PAGE: 145 -->
 
@@ -246,7 +246,7 @@ sometimes state architectural characteristics outright, but others lurk inside
 
 User load rises and falls sharply, motivating elasticity for demand variations.
 
-[Original PDF p. 145 — asset-p0145-01](../figures/asset-p0145-01.png)
+[Original PDF p. 145 — asset-p0145-01 no Drive](https://drive.google.com/file/d/1jlwR3QlLG-4hfXJ-ABZ6TdmqC1VXA5VV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0145-01.png`
 
 <!-- PDF_PAGE: 146 -->
 
@@ -505,7 +505,7 @@ final list of architectural characteristics that the application or system must
 
 The worksheet records candidate driving factors, ranks the top three, and tracks implicit characteristics such as feasibility, security, maintainability and observability.
 
-[Original PDF p. 157 — asset-p0157-01](../figures/asset-p0157-01.png)
+[Original PDF p. 157 — asset-p0157-01 no Drive](https://drive.google.com/file/d/1ZlhZF6tWI4HJDqRh3sQ8d4WhyiEYhIvV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0157-01.png`
 
 <!-- PDF_PAGE: 158 -->
 

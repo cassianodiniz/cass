@@ -1,0 +1,29 @@
+{
+  "skill": "design-for-how-people-think",
+  "fonte": {
+    "tipo": "livro",
+    "titulo": "Design for How People Think: Using Brain Science to Build Better Products",
+    "autor": "John Whalen",
+    "referencia": "references/INDEX.md"
+  },
+  "dominio": [
+    "experiência do usuário",
+    "design de interação",
+    "desenvolvimento de software"
+  ],
+  "intended_use": [
+    "Estruturar pesquisa contextual com as seis dimensões e transformar achados em hipóteses de produto.",
+    "Projetar navegação, conteúdo e apoio à decisão considerando como as pessoas interpretam a interface."
+  ],
+  "out_of_scope_uses": [
+    "Estado atual de ferramentas, produtos e APIs"
+  ],
+  "verificavel": true,
+  "provenance": {
+    "papel": "Six Minds, entrevistas contextuais e decisões de design informadas por atenção, orientação, memória, linguagem, decisão e emoção.",
+    "edicao": "1ª edição em inglês (2019)"
+  },
+  "limitations": [
+    "Cite o capítulo e a página física do PDF original."
+  ]
+}

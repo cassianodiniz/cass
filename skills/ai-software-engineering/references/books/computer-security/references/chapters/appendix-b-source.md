@@ -28,7 +28,7 @@ referenced in this text.
 
                              Page 1306 of 1641
 
-[Original PDF p. 1306 — check-p1306](../figures/check-p1306.png)
+[Original PDF p. 1306 — check-p1306 no Drive](https://drive.google.com/file/d/1WSqUpmHdyw4v8P_M4s37kBlYY90xOk0r/view?usp=drivesdk) `Imagens/computer-security/check-p1306.png`
 
 <!-- PDF_PAGE: 1307 -->
 
@@ -44,7 +44,7 @@ The use of negative integers would introduce no essential differences.
 
                                 Page 1307 of 1641
 
-[Original PDF p. 1307 — check-p1307](../figures/check-p1307.png)
+[Original PDF p. 1307 — check-p1307 no Drive](https://drive.google.com/file/d/1Omz0V8pPVWLYtzxhIwcE3u1fszfbAIXO/view?usp=drivesdk) `Imagens/computer-security/check-p1307.png`
 
 <!-- PDF_PAGE: 1308 -->
 
@@ -127,7 +127,7 @@ $$a=\prod_{p\in P}p^{a_p},\qquad a_p\ge 0.$$
 
 The prime-factorization notation writes an integer as a product of prime powers with nonnegative exponents.
 
-[Original PDF p. 1309 — asset-p1309-01](../figures/asset-p1309-01.png) · [Original PDF p. 1309 — check-p1309](../figures/check-p1309.png)
+[Original PDF p. 1309 — asset-p1309-01 no Drive](https://drive.google.com/file/d/1CGkYQwKM00_GWdJh4KzVeGUGdzY-Usmx/view?usp=drivesdk) `Imagens/computer-security/asset-p1309-01.png` · [Original PDF p. 1309 — check-p1309 no Drive](https://drive.google.com/file/d/1E1qcpKiaf_4rLY0SGnU6Go4Vr0k2_5cx/view?usp=drivesdk) `Imagens/computer-security/check-p1309.png`
 
 <!-- PDF_PAGE: 1310 -->
 
@@ -184,7 +184,7 @@ $$k=\gcd(a,b)\implies k_p=\min(a_p,b_p)\quad\text{for all }p.$$
 
 The GCD relation chooses the minimum of the two prime exponents.
 
-[Original PDF p. 1310 — asset-p1310-01](../figures/asset-p1310-01.png) · [Original PDF p. 1310 — check-p1310](../figures/check-p1310.png)
+[Original PDF p. 1310 — asset-p1310-01 no Drive](https://drive.google.com/file/d/1mqB2HZz5pfi4iNP4cmKoFDN30sh5Qbyq/view?usp=drivesdk) `Imagens/computer-security/asset-p1310-01.png` · [Original PDF p. 1310 — check-p1310 no Drive](https://drive.google.com/file/d/16vsfcZ-HNwoG57A31TGg28b6Lltq6D_P/view?usp=drivesdk) `Imagens/computer-security/check-p1310.png`
 
 <!-- PDF_PAGE: 1311 -->
 
@@ -208,7 +208,7 @@ Figure B.1 The Relationship
 
 The number line explains quotient and remainder and illustrates 70 = 4 × 15 + 10.
 
-[Original PDF p. 1311 — asset-p1311-01](../figures/asset-p1311-01.png) · [Original PDF p. 1311 — check-p1311](../figures/check-p1311.png)
+[Original PDF p. 1311 — asset-p1311-01 no Drive](https://drive.google.com/file/d/1BpmLiPSYipQ3EF6eFjG07Kc28hexyexr/view?usp=drivesdk) `Imagens/computer-security/asset-p1311-01.png` · [Original PDF p. 1311 — check-p1311 no Drive](https://drive.google.com/file/d/1VY8h1J6XSQTf-nzInwDZ4E0L4_I0quYq/view?usp=drivesdk) `Imagens/computer-security/check-p1311.png`
 
 <!-- PDF_PAGE: 1312 -->
 
@@ -250,7 +250,7 @@ $$a=\lfloor a/n\rfloor\times n+(a\bmod n).$$
 
 The modular arithmetic identity decomposes a into a multiple of n and its remainder.
 
-[Original PDF p. 1312 — asset-p1312-01](../figures/asset-p1312-01.png) · [Original PDF p. 1312 — check-p1312](../figures/check-p1312.png)
+[Original PDF p. 1312 — asset-p1312-01 no Drive](https://drive.google.com/file/d/1BY9mVzqyzcQPJAG9NStq2-q62p4ia_o0/view?usp=drivesdk) `Imagens/computer-security/asset-p1312-01.png` · [Original PDF p. 1312 — check-p1312 no Drive](https://drive.google.com/file/d/1H5JomREydDuHnth7rDafRqevMUSnOhhj/view?usp=drivesdk) `Imagens/computer-security/check-p1312.png`
 
 <!-- PDF_PAGE: 1313 -->
 
@@ -303,7 +303,7 @@ The proof rewrites addition using remainders before reducing the sum modulo n.
 
 The source repeats the modular addition proof figure.
 
-[Original PDF p. 1313 — asset-p1313-01](../figures/asset-p1313-01.png) · [Original PDF p. 1313 — asset-p1313-02](../figures/asset-p1313-02.png) · [Original PDF p. 1313 — check-p1313](../figures/check-p1313.png)
+[Original PDF p. 1313 — asset-p1313-01 no Drive](https://drive.google.com/file/d/18cIZ06ULSDYhP_C4n5A2vpXkCxyLBiQe/view?usp=drivesdk) `Imagens/computer-security/asset-p1313-01.png` · [Original PDF p. 1313 — asset-p1313-02 no Drive](https://drive.google.com/file/d/1QMSS-ZE8AtD29jzcDciMluYpZhZNzyV5/view?usp=drivesdk) `Imagens/computer-security/asset-p1313-02.png` · [Original PDF p. 1313 — check-p1313 no Drive](https://drive.google.com/file/d/1zeAJRDJ25aULYlfm1dKCmPAhIL1_9gha/view?usp=drivesdk) `Imagens/computer-security/check-p1313.png`
 
 <!-- PDF_PAGE: 1314 -->
 
@@ -365,7 +365,7 @@ The original inset identifies the condition needed for modular cancellation.
 
 The proof cancels the multiplicative factor using its inverse modulo n.
 
-[Original PDF p. 1314 — asset-p1314-01](../figures/asset-p1314-01.png) · [Original PDF p. 1314 — asset-p1314-02](../figures/asset-p1314-02.png) · [Original PDF p. 1314 — asset-p1314-03](../figures/asset-p1314-03.png) · [Original PDF p. 1314 — check-p1314](../figures/check-p1314.png)
+[Original PDF p. 1314 — asset-p1314-01 no Drive](https://drive.google.com/file/d/1Sd757SrdUEfUesjgUCgYfsnW5u679OOg/view?usp=drivesdk) `Imagens/computer-security/asset-p1314-01.png` · [Original PDF p. 1314 — asset-p1314-02 no Drive](https://drive.google.com/file/d/1jUjSu-xnQpE9CD8ve_kgvDxVFEWqNV9S/view?usp=drivesdk) `Imagens/computer-security/asset-p1314-02.png` · [Original PDF p. 1314 — asset-p1314-03 no Drive](https://drive.google.com/file/d/1fUNJLyxx8gYnwBv_aHoqWW2ijazsqhqN/view?usp=drivesdk) `Imagens/computer-security/asset-p1314-03.png` · [Original PDF p. 1314 — check-p1314 no Drive](https://drive.google.com/file/d/1M6r8hVEdjEYgaoubzITK8LTcbfqlQoyx/view?usp=drivesdk) `Imagens/computer-security/check-p1314.png`
 
 <!-- PDF_PAGE: 1315 -->
 
@@ -380,7 +380,7 @@ Fermat’s theorem and Euler’s theorem.
 
                               Page 1315 of 1641
 
-[Original PDF p. 1315 — check-p1315](../figures/check-p1315.png)
+[Original PDF p. 1315 — check-p1315 no Drive](https://drive.google.com/file/d/1-9E8icNUuwEFVle0o3t6NN3uZH-piPd5/view?usp=drivesdk) `Imagens/computer-security/check-p1315.png`
 
 <!-- PDF_PAGE: 1316 -->
 
@@ -444,7 +444,7 @@ $$a^{p-1}(p-1)!\equiv(p-1)!\pmod p.$$
 
 The displayed equations derive the factorial relation used in the Fermat proof.
 
-[Original PDF p. 1316 — asset-p1316-01](../figures/asset-p1316-01.png) · [Original PDF p. 1316 — check-p1316](../figures/check-p1316.png)
+[Original PDF p. 1316 — asset-p1316-01 no Drive](https://drive.google.com/file/d/1hSjhv8vaiQdRbZSi_LiIc5IruF_AWREK/view?usp=drivesdk) `Imagens/computer-security/asset-p1316-01.png` · [Original PDF p. 1316 — check-p1316 no Drive](https://drive.google.com/file/d/1gYVuPSvUP-Jq9HFkbahnB6MwxIWCs12Q/view?usp=drivesdk) `Imagens/computer-security/check-p1316.png`
 
 <!-- PDF_PAGE: 1317 -->
 
@@ -463,7 +463,7 @@ relatively prime to p, but this form does not.
 
                                  Page 1317 of 1641
 
-[Original PDF p. 1317 — check-p1317](../figures/check-p1317.png)
+[Original PDF p. 1317 — check-p1317 no Drive](https://drive.google.com/file/d/1Jeo_EGgL6mm5YCJ1hmfbmn0cDTYDrL2x/view?usp=drivesdk) `Imagens/computer-security/check-p1317.png`
 
 <!-- PDF_PAGE: 1318 -->
 
@@ -497,7 +497,7 @@ Table B.1 lists the first 30 values of The value is without meaning, but is defi
 
 The image lists the residues used by the example of relatively prime values.
 
-[Original PDF p. 1318 — asset-p1318-01](../figures/asset-p1318-01.png) · [Original PDF p. 1318 — check-p1318](../figures/check-p1318.png)
+[Original PDF p. 1318 — asset-p1318-01 no Drive](https://drive.google.com/file/d/1nuH2LYuziUECN-789-v26OD4bO3CwOYD/view?usp=drivesdk) `Imagens/computer-security/asset-p1318-01.png` · [Original PDF p. 1318 — check-p1318 no Drive](https://drive.google.com/file/d/1x-SpxfNg32CkE0mIcglGbRtYFKhFAATU/view?usp=drivesdk) `Imagens/computer-security/check-p1318.png`
 
 <!-- PDF_PAGE: 1319 -->
 
@@ -580,7 +580,7 @@ The example assumes distinct primes p and q.
 
 The inset gives the displayed algebraic definition of w.
 
-[Original PDF p. 1319 — asset-p1319-01](../figures/asset-p1319-01.png) · [Original PDF p. 1319 — asset-p1319-04](../figures/asset-p1319-04.png) · [Original PDF p. 1319 — asset-p1319-05](../figures/asset-p1319-05.png) · [Original PDF p. 1319 — asset-p1319-06](../figures/asset-p1319-06.png) · [Original PDF p. 1319 — asset-p1319-07](../figures/asset-p1319-07.png) · [Original PDF p. 1319 — asset-p1319-08](../figures/asset-p1319-08.png) · [Original PDF p. 1319 — verified-table-1319](../figures/verified-table-1319.png) · [Original PDF p. 1319 — check-p1319](../figures/check-p1319.png)
+[Original PDF p. 1319 — asset-p1319-01 no Drive](https://drive.google.com/file/d/1Lv-TXJR2A0C4TVM2ADFbuuRaweZxtpFT/view?usp=drivesdk) `Imagens/computer-security/asset-p1319-01.png` · [Original PDF p. 1319 — asset-p1319-04 no Drive](https://drive.google.com/file/d/1nEAVr_jytBo08Q2aoiT18IPz1mVCtkX1/view?usp=drivesdk) `Imagens/computer-security/asset-p1319-04.png` · [Original PDF p. 1319 — asset-p1319-05 no Drive](https://drive.google.com/file/d/1aRMrrQIO2z07rIDMy2yoDguhbY8hoAkN/view?usp=drivesdk) `Imagens/computer-security/asset-p1319-05.png` · [Original PDF p. 1319 — asset-p1319-06 no Drive](https://drive.google.com/file/d/1MATVwMoW6J0PF-ga2wUFJqRNQvTPj3VK/view?usp=drivesdk) `Imagens/computer-security/asset-p1319-06.png` · [Original PDF p. 1319 — asset-p1319-07 no Drive](https://drive.google.com/file/d/1OOIe3hElDI_k62yKFKuajSnZ-fHA_JVV/view?usp=drivesdk) `Imagens/computer-security/asset-p1319-07.png` · [Original PDF p. 1319 — asset-p1319-08 no Drive](https://drive.google.com/file/d/1OBIHNd760sa_PWYpzzbEdZIsOmKwYNbI/view?usp=drivesdk) `Imagens/computer-security/asset-p1319-08.png` · [Original PDF p. 1319 — verified-table-1319 no Drive](https://drive.google.com/file/d/1Gt_jqjVk3NtaSHOrI8gVOkVUKuNk3vd1/view?usp=drivesdk) `Imagens/computer-security/verified-table-1319.png` · [Original PDF p. 1319 — check-p1319 no Drive](https://drive.google.com/file/d/1zSkhfu-ZetSHDSGoHH6T7E3lRSMPJsNa/view?usp=drivesdk) `Imagens/computer-security/check-p1319.png`
 
 <!-- PDF_PAGE: 1320 -->
 
@@ -603,7 +603,7 @@ where the 12 integers are
 
                                   Page 1320 of 1641
 
-[Original PDF p. 1320 — check-p1320](../figures/check-p1320.png)
+[Original PDF p. 1320 — check-p1320 no Drive](https://drive.google.com/file/d/1-AIoJJ0llAiZCD6fBwbb2SIlDXTbWdMi/view?usp=drivesdk) `Imagens/computer-security/check-p1320.png`
 
 <!-- PDF_PAGE: 1321 -->
 
@@ -649,7 +649,7 @@ Therefore,
 
                                   Page 1321 of 1641
 
-[Original PDF p. 1321 — check-p1321](../figures/check-p1321.png)
+[Original PDF p. 1321 — check-p1321 no Drive](https://drive.google.com/file/d/1OEfBdPgyMQ-iaif5_iawGVwgnLBP1tOW/view?usp=drivesdk) `Imagens/computer-security/check-p1321.png`
 
 <!-- PDF_PAGE: 1322 -->
 
@@ -675,4 +675,4 @@ This is the same line of reasoning we applied to the proof of Fermat’s theorem
 
                                     Page 1322 of 1641
 
-[Original PDF p. 1322 — check-p1322](../figures/check-p1322.png)
+[Original PDF p. 1322 — check-p1322 no Drive](https://drive.google.com/file/d/13l42jQWjADU_lnFS1R7SPP4sNBP5287H/view?usp=drivesdk) `Imagens/computer-security/check-p1322.png`

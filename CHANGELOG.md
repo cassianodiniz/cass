@@ -1,5 +1,9 @@
 # Changelog — cass (antigo Titan)
 
+## 4.11.0 — 2026-12-10
+
+- Atualiza `ai-software-engineering` com cinco livros de UX, totalizando 13 livros e o OWASP ASVS. A busca textual usa os índices SQLite e os grafos incluídos na skill. Os PDFs e recortes dos novos livros ficam no Google Drive.
+
 ## 4.10.0 — 2026-12-08
 
 - Adiciona `ai-software-engineering`, com oito livros técnicos em inglês, OWASP ASVS e busca local por SQLite e Graphify.

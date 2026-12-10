@@ -1,0 +1,1570 @@
+{
+  "toc": [
+    [
+      1,
+      "Cover",
+      1
+    ],
+    [
+      1,
+      "Copyright",
+      4
+    ],
+    [
+      1,
+      "Table of Contents",
+      5
+    ],
+    [
+      1,
+      "Preface to the Third Edition",
+      13
+    ],
+    [
+      2,
+      "Why We Wrote This Book",
+      13
+    ],
+    [
+      2,
+      "Design Patterns Remain Relevant",
+      14
+    ],
+    [
+      2,
+      "Software Is Systems Now",
+      14
+    ],
+    [
+      3,
+      "Focus: Screen-Based, Web, and Mobile",
+      15
+    ],
+    [
+      3,
+      "What’s Not in This Edition",
+      15
+    ],
+    [
+      2,
+      "Who This Book Is For",
+      16
+    ],
+    [
+      2,
+      "How This Book Is Organized",
+      17
+    ],
+    [
+      3,
+      "Introduction and Design Discussion",
+      17
+    ],
+    [
+      3,
+      "The Patterns",
+      17
+    ],
+    [
+      2,
+      "Conclusion",
+      18
+    ],
+    [
+      2,
+      "Conventions Used in This Book",
+      18
+    ],
+    [
+      2,
+      "O’Reilly Online Learning",
+      19
+    ],
+    [
+      2,
+      "How to Contact Us",
+      19
+    ],
+    [
+      2,
+      "Acknowledgments",
+      19
+    ],
+    [
+      1,
+      "Chapter 1. Designing for People",
+      21
+    ],
+    [
+      2,
+      "Context",
+      22
+    ],
+    [
+      3,
+      "Know Your Audience",
+      22
+    ],
+    [
+      3,
+      "Interactions Are Conversations",
+      22
+    ],
+    [
+      3,
+      "Match Your Content and Functionality to Your Audience",
+      23
+    ],
+    [
+      3,
+      "Skill Level",
+      24
+    ],
+    [
+      3,
+      "Goals: Your Interface Is Just a Means to Their Ends",
+      26
+    ],
+    [
+      3,
+      "Ask Why",
+      26
+    ],
+    [
+      3,
+      "Design’s Value: Solve the Right Problem, and Then Solve It Right",
+      26
+    ],
+    [
+      2,
+      "Research: Ways to Understand Context and Goals",
+      28
+    ],
+    [
+      3,
+      "Direct Observation",
+      29
+    ],
+    [
+      3,
+      "Case Studies",
+      29
+    ],
+    [
+      3,
+      "Surveys",
+      29
+    ],
+    [
+      3,
+      "Personas",
+      30
+    ],
+    [
+      3,
+      "Design Research Is Not Marketing Research",
+      30
+    ],
+    [
+      2,
+      "The Patterns: Cognition and Behavior Related to Interface Design",
+      31
+    ],
+    [
+      3,
+      "Safe Exploration",
+      32
+    ],
+    [
+      3,
+      "Instant Gratification",
+      33
+    ],
+    [
+      3,
+      "Satisficing",
+      34
+    ],
+    [
+      3,
+      "Changes in Midstream",
+      35
+    ],
+    [
+      3,
+      "Deferred Choices",
+      36
+    ],
+    [
+      3,
+      "Incremental Construction",
+      37
+    ],
+    [
+      3,
+      "Habituation",
+      38
+    ],
+    [
+      3,
+      "Microbreaks",
+      39
+    ],
+    [
+      3,
+      "Spatial Memory",
+      40
+    ],
+    [
+      3,
+      "Prospective Memory",
+      41
+    ],
+    [
+      3,
+      "Streamlined Repetition",
+      43
+    ],
+    [
+      3,
+      "Keyboard Only",
+      44
+    ],
+    [
+      3,
+      "Social Media, Social Proof, and Collaboration",
+      45
+    ],
+    [
+      2,
+      "Conclusion",
+      46
+    ],
+    [
+      1,
+      "Chapter 2. Organizing the Content: Information Architecture and Application Structure",
+      47
+    ],
+    [
+      2,
+      "Purpose",
+      48
+    ],
+    [
+      2,
+      "Definition",
+      49
+    ],
+    [
+      3,
+      "Designing an Information Space for People",
+      49
+    ],
+    [
+      2,
+      "Approach",
+      49
+    ],
+    [
+      3,
+      "Separate Information from Presentation",
+      50
+    ],
+    [
+      2,
+      "Mutually Exclusive, Collectively Exhaustive",
+      51
+    ],
+    [
+      2,
+      "Ways to Organize and Categorize Content",
+      52
+    ],
+    [
+      3,
+      "Alphabetical",
+      52
+    ],
+    [
+      3,
+      "Number",
+      52
+    ],
+    [
+      3,
+      "Time",
+      52
+    ],
+    [
+      3,
+      "Location",
+      53
+    ],
+    [
+      3,
+      "Hierarchy",
+      53
+    ],
+    [
+      3,
+      "Category or Facet",
+      53
+    ],
+    [
+      2,
+      "Designing for Task and Workflow-Dominant Apps",
+      53
+    ],
+    [
+      3,
+      "Make Frequently Used Items Visible",
+      53
+    ],
+    [
+      3,
+      "“Chunk Up” Jobs into a Sequence of Steps",
+      54
+    ],
+    [
+      3,
+      "Multiple Channels and Screen Sizes Are Today’s Reality",
+      54
+    ],
+    [
+      3,
+      "Display Your Information as Cards",
+      54
+    ],
+    [
+      2,
+      "Designing a System of Screen Types",
+      55
+    ],
+    [
+      2,
+      "Overview: Show a List or Grid of Things or Options",
+      56
+    ],
+    [
+      2,
+      "Focus: Show One Single Thing",
+      57
+    ],
+    [
+      2,
+      "Make: Provide Tools to Create a Thing",
+      58
+    ],
+    [
+      2,
+      "Do: Facilitate a Single Task",
+      58
+    ],
+    [
+      2,
+      "The Patterns",
+      59
+    ],
+    [
+      3,
+      "Feature, Search, and Browse",
+      59
+    ],
+    [
+      3,
+      "Mobile Direct Access",
+      71
+    ],
+    [
+      3,
+      "Streams and Feeds",
+      73
+    ],
+    [
+      3,
+      "Media Browser",
+      87
+    ],
+    [
+      3,
+      "Dashboard",
+      98
+    ],
+    [
+      3,
+      "Canvas Plus Palette",
+      102
+    ],
+    [
+      3,
+      "Wizard",
+      106
+    ],
+    [
+      3,
+      "Settings Editor",
+      110
+    ],
+    [
+      3,
+      "Alternative Views",
+      117
+    ],
+    [
+      3,
+      "Many Workspaces",
+      125
+    ],
+    [
+      3,
+      "Help Systems",
+      130
+    ],
+    [
+      3,
+      "Tags",
+      140
+    ],
+    [
+      2,
+      "Conclusion",
+      147
+    ],
+    [
+      1,
+      "Chapter 3. Getting Around: Navigation, Signposts, and Wayfinding",
+      149
+    ],
+    [
+      2,
+      "Understanding the Information and Task Space",
+      150
+    ],
+    [
+      2,
+      "Signposts",
+      150
+    ],
+    [
+      2,
+      "Wayfinding",
+      150
+    ],
+    [
+      2,
+      "Navigation",
+      151
+    ],
+    [
+      3,
+      "Global Navigation",
+      151
+    ],
+    [
+      3,
+      "Utility Navigation",
+      152
+    ],
+    [
+      3,
+      "Associative and Inline Navigation",
+      152
+    ],
+    [
+      3,
+      "Related Content",
+      152
+    ],
+    [
+      3,
+      "Tags",
+      152
+    ],
+    [
+      3,
+      "Social",
+      153
+    ],
+    [
+      2,
+      "Design Considerations",
+      153
+    ],
+    [
+      3,
+      "Separate the Navigation Design from the Visual Design",
+      153
+    ],
+    [
+      3,
+      "Cognitive Load",
+      153
+    ],
+    [
+      3,
+      "Keep Distances Short",
+      154
+    ],
+    [
+      2,
+      "Navigational Models",
+      155
+    ],
+    [
+      3,
+      "Hub and Spoke",
+      156
+    ],
+    [
+      3,
+      "Fully Connected",
+      157
+    ],
+    [
+      3,
+      "Multilevel or Tree",
+      158
+    ],
+    [
+      3,
+      "Step by Step",
+      159
+    ],
+    [
+      3,
+      "Pyramid",
+      160
+    ],
+    [
+      3,
+      "Flat Navigation",
+      161
+    ],
+    [
+      2,
+      "The Patterns",
+      162
+    ],
+    [
+      3,
+      "Clear Entry Points",
+      163
+    ],
+    [
+      3,
+      "Menu Page",
+      168
+    ],
+    [
+      3,
+      "Pyramid",
+      175
+    ],
+    [
+      3,
+      "Modal Panel",
+      178
+    ],
+    [
+      3,
+      "Deep Links",
+      185
+    ],
+    [
+      3,
+      "Escape Hatch",
+      191
+    ],
+    [
+      3,
+      "Fat Menus",
+      194
+    ],
+    [
+      3,
+      "Sitemap Footer",
+      199
+    ],
+    [
+      3,
+      "Sign-In Tools",
+      205
+    ],
+    [
+      3,
+      "Progress Indicator",
+      209
+    ],
+    [
+      3,
+      "Breadcrumbs",
+      213
+    ],
+    [
+      3,
+      "Annotated Scroll Bar",
+      219
+    ],
+    [
+      3,
+      "Animated Transition",
+      222
+    ],
+    [
+      2,
+      "Conclusion",
+      228
+    ],
+    [
+      1,
+      "Chapter 4. Layout of Screen Elements",
+      229
+    ],
+    [
+      2,
+      "The Basics of Layout",
+      229
+    ],
+    [
+      3,
+      "Visual Hierarchy",
+      229
+    ],
+    [
+      3,
+      "What Makes Things Look Important?",
+      231
+    ],
+    [
+      3,
+      "Four Important Gestalt Principles",
+      237
+    ],
+    [
+      3,
+      "Visual Flow",
+      240
+    ],
+    [
+      3,
+      "Using Dynamic Displays",
+      243
+    ],
+    [
+      3,
+      "Responsive Enabling",
+      244
+    ],
+    [
+      3,
+      "Progressive Disclosure",
+      244
+    ],
+    [
+      3,
+      "UI Regions",
+      245
+    ],
+    [
+      2,
+      "The Patterns",
+      246
+    ],
+    [
+      3,
+      "Layout",
+      247
+    ],
+    [
+      3,
+      "Chunking Information",
+      247
+    ],
+    [
+      3,
+      "Visual Framework",
+      248
+    ],
+    [
+      3,
+      "Center Stage",
+      251
+    ],
+    [
+      3,
+      "Grid of Equals",
+      255
+    ],
+    [
+      3,
+      "Titled Sections",
+      258
+    ],
+    [
+      3,
+      "Module Tabs",
+      262
+    ],
+    [
+      3,
+      "Accordion",
+      265
+    ],
+    [
+      3,
+      "Collapsible Panels",
+      269
+    ],
+    [
+      3,
+      "Movable Panels",
+      272
+    ],
+    [
+      1,
+      "Chapter 5. Visual Style and Aesthetics",
+      275
+    ],
+    [
+      2,
+      "The Basics of Visual Design",
+      276
+    ],
+    [
+      3,
+      "Visual Hierarchy",
+      278
+    ],
+    [
+      3,
+      "Composition",
+      278
+    ],
+    [
+      3,
+      "Color",
+      278
+    ],
+    [
+      3,
+      "Typography",
+      285
+    ],
+    [
+      3,
+      "Readability",
+      293
+    ],
+    [
+      3,
+      "Evoking a Feeling",
+      294
+    ],
+    [
+      3,
+      "Images",
+      298
+    ],
+    [
+      2,
+      "Visual Design for Enterprise Applications",
+      301
+    ],
+    [
+      3,
+      "Accessibility",
+      302
+    ],
+    [
+      2,
+      "Ranges of Visual Styles",
+      302
+    ],
+    [
+      3,
+      "Skeuomorphic",
+      302
+    ],
+    [
+      3,
+      "Illustrated",
+      305
+    ],
+    [
+      3,
+      "Flat Design",
+      307
+    ],
+    [
+      3,
+      "Minimalistic",
+      310
+    ],
+    [
+      3,
+      "Adaptive/Parametric",
+      312
+    ],
+    [
+      2,
+      "Conclusion",
+      314
+    ],
+    [
+      1,
+      "Chapter 6. Mobile Interfaces",
+      315
+    ],
+    [
+      2,
+      "The Challenges and Opportunities of Mobile Design",
+      316
+    ],
+    [
+      3,
+      "Tiny Screen Sizes",
+      316
+    ],
+    [
+      3,
+      "Variable Screen Widths",
+      316
+    ],
+    [
+      3,
+      "Touch Screens",
+      317
+    ],
+    [
+      3,
+      "Difficulty of Typing Text",
+      317
+    ],
+    [
+      3,
+      "Challenging Physical Environments",
+      317
+    ],
+    [
+      3,
+      "Location Awareness",
+      318
+    ],
+    [
+      3,
+      "Social Influences and Limited Attention",
+      318
+    ],
+    [
+      2,
+      "How to Approach a Mobile Design",
+      318
+    ],
+    [
+      3,
+      "1. What Do Users in a Mobile Context Actually Need?",
+      318
+    ],
+    [
+      3,
+      "2. Strip the Site or App Down to Its Essence",
+      319
+    ],
+    [
+      3,
+      "3. If You Can, Use the Device’s Hardware",
+      320
+    ],
+    [
+      3,
+      "4. Linearize Your Content",
+      320
+    ],
+    [
+      3,
+      "5. Optimize the Most Common Interaction Sequences",
+      320
+    ],
+    [
+      3,
+      "Some Worthy Examples",
+      321
+    ],
+    [
+      2,
+      "The Patterns",
+      325
+    ],
+    [
+      3,
+      "Vertical Stack",
+      326
+    ],
+    [
+      3,
+      "Filmstrip",
+      330
+    ],
+    [
+      3,
+      "Touch Tools",
+      333
+    ],
+    [
+      3,
+      "Bottom Navigation",
+      336
+    ],
+    [
+      3,
+      "Collections and Cards",
+      338
+    ],
+    [
+      3,
+      "Infinite List",
+      342
+    ],
+    [
+      3,
+      "Generous Borders",
+      345
+    ],
+    [
+      3,
+      "Loading or Progress Indicators",
+      348
+    ],
+    [
+      3,
+      "Richly Connected Apps",
+      351
+    ],
+    [
+      2,
+      "Make It Mobile",
+      354
+    ],
+    [
+      1,
+      "Chapter 7. Lists of Things",
+      355
+    ],
+    [
+      2,
+      "Use Cases for Lists",
+      355
+    ],
+    [
+      2,
+      "Back to Information Architecture",
+      356
+    ],
+    [
+      2,
+      "What Are You Trying to Show?",
+      358
+    ],
+    [
+      3,
+      "“When the user selects an item from a list, where should I show the details of that item?”",
+      358
+    ],
+    [
+      3,
+      "“How can I show a list of items that have heavy visuals?”",
+      359
+    ],
+    [
+      3,
+      "“How can I manage a very long list?”",
+      359
+    ],
+    [
+      3,
+      "“How can I show a list that’s organized into categories or hierarchies?”",
+      360
+    ],
+    [
+      2,
+      "The Patterns",
+      360
+    ],
+    [
+      3,
+      "Two-Panel Selector or Split View",
+      361
+    ],
+    [
+      3,
+      "One-Window Drilldown",
+      366
+    ],
+    [
+      3,
+      "List Inlay",
+      369
+    ],
+    [
+      3,
+      "Cards",
+      373
+    ],
+    [
+      3,
+      "Thumbnail Grid",
+      376
+    ],
+    [
+      3,
+      "Carousel",
+      381
+    ],
+    [
+      3,
+      "Pagination",
+      385
+    ],
+    [
+      3,
+      "Jump to Item",
+      388
+    ],
+    [
+      3,
+      "Alpha/Numeric Scroller",
+      390
+    ],
+    [
+      3,
+      "New-Item Row",
+      392
+    ],
+    [
+      2,
+      "Lists Abound",
+      394
+    ],
+    [
+      1,
+      "Chapter 8. Doing Things: Actions and Commands",
+      395
+    ],
+    [
+      2,
+      "Tap, Swipe, and Pinch",
+      397
+    ],
+    [
+      2,
+      "Rotate and Shake",
+      397
+    ],
+    [
+      2,
+      "Buttons",
+      397
+    ],
+    [
+      2,
+      "Menu Bars",
+      398
+    ],
+    [
+      2,
+      "Pop-Up Menus",
+      398
+    ],
+    [
+      2,
+      "Drop-Down Menus",
+      398
+    ],
+    [
+      2,
+      "Toolbars",
+      398
+    ],
+    [
+      2,
+      "Links",
+      398
+    ],
+    [
+      2,
+      "Action Panels",
+      399
+    ],
+    [
+      2,
+      "Hover Tools",
+      399
+    ],
+    [
+      2,
+      "Single-Clicking Versus Double-Clicking Items",
+      399
+    ],
+    [
+      2,
+      "Keyboard Actions",
+      400
+    ],
+    [
+      3,
+      "Shortcuts",
+      400
+    ],
+    [
+      3,
+      "Tab Order",
+      400
+    ],
+    [
+      2,
+      "Drag-and-Drop",
+      400
+    ],
+    [
+      2,
+      "Typed Commands",
+      401
+    ],
+    [
+      2,
+      "Affordance",
+      401
+    ],
+    [
+      2,
+      "Direct Manipulation of Objects",
+      402
+    ],
+    [
+      2,
+      "The Patterns",
+      403
+    ],
+    [
+      3,
+      "Button Groups",
+      404
+    ],
+    [
+      3,
+      "Hover or Pop-Up Tools",
+      407
+    ],
+    [
+      3,
+      "Action Panel",
+      410
+    ],
+    [
+      3,
+      "Prominent “Done” Button or Assumed Next Step",
+      416
+    ],
+    [
+      3,
+      "Smart Menu Items",
+      422
+    ],
+    [
+      3,
+      "Preview",
+      424
+    ],
+    [
+      3,
+      "Spinners and Loading Indicators",
+      429
+    ],
+    [
+      3,
+      "Cancelability",
+      435
+    ],
+    [
+      3,
+      "Multilevel Undo",
+      438
+    ],
+    [
+      3,
+      "Command History",
+      442
+    ],
+    [
+      3,
+      "Macros",
+      445
+    ],
+    [
+      2,
+      "Conclusion",
+      452
+    ],
+    [
+      1,
+      "Chapter 9. Showing Complex Data",
+      453
+    ],
+    [
+      2,
+      "The Basics of Information Graphics",
+      453
+    ],
+    [
+      3,
+      "Organizational Models: How Is This Data Organized?",
+      454
+    ],
+    [
+      3,
+      "Preattentive Variables: What’s Related to What?",
+      455
+    ],
+    [
+      3,
+      "Navigation and Browsing: How Can I Explore This Data?",
+      459
+    ],
+    [
+      3,
+      "Sorting and Rearranging: Can I Rearrange This Data to See It Differently?",
+      461
+    ],
+    [
+      3,
+      "Searching and Filtering: How Can I See Only the Data That I Need?",
+      463
+    ],
+    [
+      3,
+      "The Actual Data: What Are the Specific Data Values?",
+      465
+    ],
+    [
+      2,
+      "The Patterns",
+      466
+    ],
+    [
+      3,
+      "Datatips",
+      467
+    ],
+    [
+      3,
+      "Data Spotlight",
+      472
+    ],
+    [
+      3,
+      "Dynamic Queries",
+      475
+    ],
+    [
+      3,
+      "Data Brushing",
+      479
+    ],
+    [
+      3,
+      "Multi-Y Graph",
+      482
+    ],
+    [
+      3,
+      "Small Multiples",
+      485
+    ],
+    [
+      3,
+      "The Power of Data Visualization",
+      489
+    ],
+    [
+      1,
+      "Chapter 10. Getting Input from Users: Forms and Controls",
+      491
+    ],
+    [
+      2,
+      "The Basics of Form Design",
+      492
+    ],
+    [
+      3,
+      "Form Design Continues to Evolve",
+      494
+    ],
+    [
+      3,
+      "Further Reading",
+      495
+    ],
+    [
+      2,
+      "The Patterns",
+      496
+    ],
+    [
+      3,
+      "Forgiving Format",
+      497
+    ],
+    [
+      3,
+      "Structured Format",
+      502
+    ],
+    [
+      3,
+      "Fill-in-the-Blanks",
+      505
+    ],
+    [
+      3,
+      "Input Hints",
+      509
+    ],
+    [
+      3,
+      "Input Prompt",
+      514
+    ],
+    [
+      3,
+      "Password Strength Meter",
+      517
+    ],
+    [
+      3,
+      "Autocompletion",
+      522
+    ],
+    [
+      3,
+      "Drop-down Chooser",
+      530
+    ],
+    [
+      3,
+      "List Builder",
+      536
+    ],
+    [
+      3,
+      "Good Defaults and Smart Prefills",
+      539
+    ],
+    [
+      3,
+      "Error Messages",
+      544
+    ],
+    [
+      2,
+      "Conclusion",
+      551
+    ],
+    [
+      1,
+      "Chapter 11. User Interface Systems and Atomic Design",
+      553
+    ],
+    [
+      2,
+      "UI Systems",
+      554
+    ],
+    [
+      3,
+      "An Example Component-Based UI System: Microsoft’s Fluent",
+      554
+    ],
+    [
+      2,
+      "Atomic Design: A Way of Designing Systems",
+      558
+    ],
+    [
+      3,
+      "Overview",
+      559
+    ],
+    [
+      3,
+      "The Atomic Design Hierarchy",
+      560
+    ],
+    [
+      2,
+      "UI Frameworks",
+      561
+    ],
+    [
+      3,
+      "Overview",
+      562
+    ],
+    [
+      3,
+      "Benefits",
+      562
+    ],
+    [
+      3,
+      "The Rise of UI Frameworks",
+      563
+    ],
+    [
+      3,
+      "A Look at Selected UI Frameworks",
+      563
+    ],
+    [
+      2,
+      "Conclusion",
+      576
+    ],
+    [
+      1,
+      "Chapter 12. Beyond and Behind the Screen",
+      577
+    ],
+    [
+      2,
+      "The Ingredients: Smart Systems",
+      578
+    ],
+    [
+      3,
+      "Connected Devices",
+      578
+    ],
+    [
+      3,
+      "Anticipatory Systems",
+      579
+    ],
+    [
+      3,
+      "Assistive Systems",
+      579
+    ],
+    [
+      3,
+      "Natural User Interfaces",
+      579
+    ],
+    [
+      2,
+      "Conclusion",
+      579
+    ],
+    [
+      1,
+      "Index",
+      581
+    ],
+    [
+      1,
+      "About the Authors",
+      600
+    ],
+    [
+      1,
+      "Colophon",
+      600
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Designing for People",
+      "page": 21,
+      "focus": "Identifique contexto, objetivo e comportamento ao desenhar para pessoas.",
+      "practice": "Observe tarefas reais e escolha um padrão que ajude o usuário a corrigi-las ou repeti-las quando necessário."
+    },
+    {
+      "id": "ch02",
+      "title": "Organizing the Content: Information Architecture and Application Structure",
+      "page": 47,
+      "focus": "Estruture conteúdo, tarefas, fluxos e tipos de tela.",
+      "practice": "Separe a organização da informação da apresentação e decida se a tela deve mostrar visão geral, foco, criação ou execução."
+    },
+    {
+      "id": "ch03",
+      "title": "Getting Around: Navigation, Signposts, and Wayfinding",
+      "page": 149,
+      "focus": "Dê sinais de localização e rotas claras de navegação.",
+      "practice": "Escolha a estrutura conforme a profundidade do percurso e teste os meios de entrar, avançar e sair."
+    },
+    {
+      "id": "ch04",
+      "title": "Layout of Screen Elements",
+      "page": 229,
+      "focus": "Use hierarquia visual, alinhamento e agrupamento para tornar o conteúdo legível.",
+      "practice": "Defina o elemento mais importante da tela e verifique como o fluxo visual conduz ao próximo."
+    },
+    {
+      "id": "ch05",
+      "title": "Visual Style and Aesthetics",
+      "page": 275,
+      "focus": "Ajuste cor, tipografia, composição e imagens ao contexto.",
+      "practice": "Avalie legibilidade e acessibilidade antes de fixar um estilo visual."
+    },
+    {
+      "id": "ch06",
+      "title": "Mobile Interfaces",
+      "page": 315,
+      "focus": "Adapte interação e informação a telas pequenas, toque e pouco tempo de atenção.",
+      "practice": "Priorize as tarefas mais comuns, linearize a informação e use os recursos do dispositivo quando forem úteis."
+    },
+    {
+      "id": "ch07",
+      "title": "Lists of Things",
+      "page": 355,
+      "focus": "Escolha padrões de lista, seleção de item e apresentação de detalhes.",
+      "practice": "Use a tarefa para decidir entre split view, drilldown, cards, paginação ou outro padrão."
+    },
+    {
+      "id": "ch08",
+      "title": "Doing Things: Actions and Commands",
+      "page": 395,
+      "focus": "Torne ações visíveis e dê suporte a feedback e recuperação.",
+      "practice": "Compare botões, atalhos, preview, cancelamento e undo segundo frequência, risco e reversibilidade."
+    },
+    {
+      "id": "ch09",
+      "title": "Showing Complex Data",
+      "page": 453,
+      "focus": "Mostre dados complexos com codificação visual e exploração interativa.",
+      "practice": "Preserve os valores exatos por meio de datatips e compare alternativas com escalas compatíveis."
+    },
+    {
+      "id": "ch10",
+      "title": "Getting Input from Users: Forms and Controls",
+      "page": 491,
+      "focus": "Projete formulários com ajuda, feedback e tolerância a formatos de entrada.",
+      "practice": "Escolha o controle a partir da tarefa e use mensagens de erro específicas com indicação de como corrigir o dado."
+    },
+    {
+      "id": "ch11",
+      "title": "User Interface Systems and Atomic Design",
+      "page": 553,
+      "focus": "Organize componentes e padrões de interface como um sistema.",
+      "practice": "Compare a composição do Atomic Design com as necessidades de documentação e adoção da equipe."
+    },
+    {
+      "id": "ch12",
+      "title": "Beyond and Behind the Screen",
+      "page": 577,
+      "focus": "Considere sistemas conectados, antecipatórios e assistivos.",
+      "practice": "Defina o que a interface precisa revelar para que o usuário possa entender e controlar a automação."
+    }
+  ]
+}

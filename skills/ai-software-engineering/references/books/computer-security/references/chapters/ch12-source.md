@@ -125,7 +125,7 @@ maintenance of the operating system and the key applications in use, following
 
                                  Page 657 of 1641
 
-[Original PDF p. 657 — check-p0657](../figures/check-p0657.png)
+[Original PDF p. 657 — check-p0657 no Drive](https://drive.google.com/file/d/1GrRXmG9b3yr8AwJCHhqQU8APuehJHqRD/view?usp=drivesdk) `Imagens/computer-security/check-p0657.png`
 
 <!-- PDF_PAGE: 658 -->
 
@@ -170,7 +170,7 @@ investigated by ASD. The four strategies are:
 
 The operating-system architecture separates applications, kernel/firmware boundaries, and hardware.
 
-[Original PDF p. 658 — asset-p0658-01](../figures/asset-p0658-01.png) · [Original PDF p. 658 — check-p0658](../figures/check-p0658.png)
+[Original PDF p. 658 — asset-p0658-01 no Drive](https://drive.google.com/file/d/1qosts3kFTraeHNSmyYRKrcDEXS2Porh-/view?usp=drivesdk) `Imagens/computer-security/asset-p0658-01.png` · [Original PDF p. 658 — check-p0658 no Drive](https://drive.google.com/file/d/1_hS1hyH-xIAH2D3PyP1m9SddFgj7uiyI/view?usp=drivesdk) `Imagens/computer-security/check-p0658.png`
 
 <!-- PDF_PAGE: 659 -->
 
@@ -291,7 +291,7 @@ strategies we listed previously. Nearly all commonly used systems now provide
 
                                  Page 663 of 1641
 
-[Original PDF p. 663 — check-p0663](../figures/check-p0663.png)
+[Original PDF p. 663 — check-p0663 no Drive](https://drive.google.com/file/d/1wUb4pTJkiTyz5L57fozW8ZoPqMDxw5Nc/view?usp=drivesdk) `Imagens/computer-security/check-p0663.png`
 
 <!-- PDF_PAGE: 664 -->
 
@@ -314,7 +314,7 @@ as timely as possible.
 
                                 Page 664 of 1641
 
-[Original PDF p. 664 — check-p0664](../figures/check-p0664.png)
+[Original PDF p. 664 — check-p0664 no Drive](https://drive.google.com/file/d/1FUrAyaRpqttxooCtDSAw9k7CZ2EN4CLh/view?usp=drivesdk) `Imagens/computer-security/check-p0664.png`
 
 <!-- PDF_PAGE: 665 -->
 
@@ -585,7 +585,7 @@ update support, and these should be enabled for selected applications.
 
                                 Page 686 of 1641
 
-[Original PDF p. 686 — check-p0686](../figures/check-p0686.png)
+[Original PDF p. 686 — check-p0686 no Drive](https://drive.google.com/file/d/1L99XvRHOulZqZEqJU_o18z3lg8E-qdM_/view?usp=drivesdk) `Imagens/computer-security/check-p0686.png`
 
 <!-- PDF_PAGE: 687 -->
 
@@ -634,7 +634,7 @@ required and otherwise access the system as normal users. The User Account
 
                                   Page 687 of 1641
 
-[Original PDF p. 687 — check-p0687](../figures/check-p0687.png)
+[Original PDF p. 687 — check-p0687 no Drive](https://drive.google.com/file/d/1E0JBnw7FEqvORRo1CoKjzp8RdqNDExS_/view?usp=drivesdk) `Imagens/computer-security/check-p0687.png`
 
 <!-- PDF_PAGE: 688 -->
 
@@ -650,7 +650,7 @@ services that do not require elevated privileges.
 
                                Page 688 of 1641
 
-[Original PDF p. 688 — check-p0688](../figures/check-p0688.png)
+[Original PDF p. 688 — check-p0688 no Drive](https://drive.google.com/file/d/1G9C8i97CwMN7rpFbhYk3aGi3PS5IJTBx/view?usp=drivesdk) `Imagens/computer-security/check-p0688.png`
 
 <!-- PDF_PAGE: 689 -->
 
@@ -742,7 +742,7 @@ In mature environments, where virtualization hosts are clustered together for
 
                                  Page 693 of 1641
 
-[Original PDF p. 693 — check-p0693](../figures/check-p0693.png)
+[Original PDF p. 693 — check-p0693 no Drive](https://drive.google.com/file/d/1fTL5DnL9FoYlmXNjODwtgnNwGUan8Cci/view?usp=drivesdk) `Imagens/computer-security/check-p0693.png`
 
 <!-- PDF_PAGE: 694 -->
 
@@ -774,7 +774,7 @@ Key differences between the two hypervisor types are as follows:
 
 The comparison shows type 1 and type 2 hypervisors and application container virtualization.
 
-[Original PDF p. 694 — asset-p0694-01](../figures/asset-p0694-01.png) · [Original PDF p. 694 — check-p0694](../figures/check-p0694.png)
+[Original PDF p. 694 — asset-p0694-01 no Drive](https://drive.google.com/file/d/126vSlQ7fb7TEs8Y5JyKlE-0vWmNFkfb7/view?usp=drivesdk) `Imagens/computer-security/asset-p0694-01.png` · [Original PDF p. 694 — check-p0694 no Drive](https://drive.google.com/file/d/1cxSeSI_n8ElhvmvEHqtzwk8beco5tRT1/view?usp=drivesdk) `Imagens/computer-security/check-p0694.png`
 
 <!-- PDF_PAGE: 695 -->
 
@@ -808,7 +808,7 @@ For containers, only a small container engine is required as support. The contai
 
 Page 697 of 1641
 
-[Original PDF p. 697 — check-p0697](../figures/check-p0697.png)
+[Original PDF p. 697 — check-p0697 no Drive](https://drive.google.com/file/d/16318Up_6oNbAbox1zaLjPrt2kQzZiqUu/view?usp=drivesdk) `Imagens/computer-security/check-p0697.png`
 
 <!-- PDF_PAGE: 698 -->
 
@@ -859,7 +859,7 @@ process to secure and harden these additional layers. In addition to securing
 
                                  Page 698 of 1641
 
-[Original PDF p. 698 — check-p0698](../figures/check-p0698.png)
+[Original PDF p. 698 — check-p0698 no Drive](https://drive.google.com/file/d/1NuMp3Cceo0bEOvQcnzBDwZfGTW4BOnLA/view?usp=drivesdk) `Imagens/computer-security/check-p0698.png`
 
 <!-- PDF_PAGE: 699 -->
 
@@ -873,7 +873,7 @@ the hypervisor must also be secured.
 
                                 Page 699 of 1641
 
-[Original PDF p. 699 — check-p0699](../figures/check-p0699.png)
+[Original PDF p. 699 — check-p0699 no Drive](https://drive.google.com/file/d/1RGmIaHUlvimLQ1SbYEuRUPXlvmpLNKk7/view?usp=drivesdk) `Imagens/computer-security/check-p0699.png`
 
 <!-- PDF_PAGE: 700 -->
 
@@ -961,7 +961,7 @@ However, there may still be a need for some physical firewall systems,
 
                                   Page 702 of 1641
 
-[Original PDF p. 702 — check-p0702](../figures/check-p0702.png)
+[Original PDF p. 702 — check-p0702 no Drive](https://drive.google.com/file/d/1JkgdvPmHM8qfSkZNWifznirtSDTzoVeU/view?usp=drivesdk) `Imagens/computer-security/check-p0702.png`
 
 <!-- PDF_PAGE: 703 -->
 
@@ -993,7 +993,7 @@ managed.
 
                                   Page 703 of 1641
 
-[Original PDF p. 703 — check-p0703](../figures/check-p0703.png)
+[Original PDF p. 703 — check-p0703 no Drive](https://drive.google.com/file/d/15Sdtz70mU2_zpnbzXv9xoHfHoP1SzMJ9/view?usp=drivesdk) `Imagens/computer-security/check-p0703.png`
 
 <!-- PDF_PAGE: 704 -->
 
@@ -1027,7 +1027,7 @@ These are stiff requirements. The requirement for complete mediation means that 
 
 A reference monitor mediates subject-object requests and records audit data while using security policy.
 
-[Original PDF p. 706 — asset-p0706-01](../figures/asset-p0706-01.png) · [Original PDF p. 706 — check-p0706](../figures/check-p0706.png)
+[Original PDF p. 706 — asset-p0706-01 no Drive](https://drive.google.com/file/d/1fRxC7gLEZ0M7GbyC9vuphGgPRr9QsiUF/view?usp=drivesdk) `Imagens/computer-security/asset-p0706-01.png` · [Original PDF p. 706 — check-p0706 no Drive](https://drive.google.com/file/d/1JCcqZrk5HhaxYNXbGi_qjRv_QlYhz1PH/view?usp=drivesdk) `Imagens/computer-security/check-p0706.png`
 
 <!-- PDF_PAGE: 707 -->
 
@@ -1077,7 +1077,7 @@ categories:
    intent. Each of these classes contains a number of families. The requirements
                                  Page 707 of 1641
 
-[Original PDF p. 707 — check-p0707](../figures/check-p0707.png)
+[Original PDF p. 707 — check-p0707 no Drive](https://drive.google.com/file/d/1aYKKCvG-ycl7qFzTDJr8PuTlUbKXqigm/view?usp=drivesdk) `Imagens/computer-security/check-p0707.png`
 
 <!-- PDF_PAGE: 708 -->
 
@@ -1126,7 +1126,7 @@ agency in each country. In the United States, the NIST and the NSA jointly
 operate the Common Criteria Evaluation and Validation Scheme (CCEVS).
                                  Page 708 of 1641
 
-[Original PDF p. 708 — check-p0708](../figures/check-p0708.png)
+[Original PDF p. 708 — check-p0708 no Drive](https://drive.google.com/file/d/1rZXzdU0v7iWhXZZfNWcEErokiCKOv3y1/view?usp=drivesdk) `Imagens/computer-security/check-p0708.png`
 
 <!-- PDF_PAGE: 709 -->
 
@@ -1144,7 +1144,7 @@ countries.
 
                                 Page 709 of 1641
 
-[Original PDF p. 709 — check-p0709](../figures/check-p0709.png)
+[Original PDF p. 709 — check-p0709 no Drive](https://drive.google.com/file/d/1cVkhhalgKytZvtL5d29jCHydcYsqbsdl/view?usp=drivesdk) `Imagens/computer-security/check-p0709.png`
 
 <!-- PDF_PAGE: 710 -->
 
@@ -1225,7 +1225,7 @@ Figure 12.4, based on the most recent TPM specification, is a block diagram of t
 
 The TPM block diagram includes cryptographic engines, random generation, key generation, storage, and I/O.
 
-[Original PDF p. 715 — asset-p0715-01](../figures/asset-p0715-01.png) · [Original PDF p. 715 — check-p0715](../figures/check-p0715.png)
+[Original PDF p. 715 — asset-p0715-01 no Drive](https://drive.google.com/file/d/1z0RcmLbvgf38zW4Q3mayLwqRc0CJmtw7/view?usp=drivesdk) `Imagens/computer-security/asset-p0715-01.png` · [Original PDF p. 715 — check-p0715 no Drive](https://drive.google.com/file/d/1uGx3Ot18nE1BGyzgziLqCIyTo9wVSSWs/view?usp=drivesdk) `Imagens/computer-security/check-p0715.png`
 
 <!-- PDF_PAGE: 716 -->
 
@@ -1268,7 +1268,7 @@ encrypted version of the key to be stored with the file.
 
 A TPM verifies the platform environment before making the protected key available to decrypt a file.
 
-[Original PDF p. 717 — asset-p0717-01](../figures/asset-p0717-01.png) · [Original PDF p. 717 — check-p0717](../figures/check-p0717.png)
+[Original PDF p. 717 — asset-p0717-01 no Drive](https://drive.google.com/file/d/1RZwZ9UpMrYU92xk5H5x-BLrmTCP4W9Fd/view?usp=drivesdk) `Imagens/computer-security/asset-p0717-01.png` · [Original PDF p. 717 — check-p0717 no Drive](https://drive.google.com/file/d/1t8PEkqeDynKnzVExk1AVkqzMW__hLw1m/view?usp=drivesdk) `Imagens/computer-security/check-p0717.png`
 
 <!-- PDF_PAGE: 718 -->
 
@@ -1307,7 +1307,7 @@ virtualization
 
                         Page 718 of 1641
 
-[Original PDF p. 718 — check-p0718](../figures/check-p0718.png)
+[Original PDF p. 718 — check-p0718 no Drive](https://drive.google.com/file/d/1p68IhhxkfZrYUTwf7-btC04AMeUWfK-Y/view?usp=drivesdk) `Imagens/computer-security/check-p0718.png`
 
 <!-- PDF_PAGE: 719 -->
 
@@ -1356,7 +1356,7 @@ virtualization
 
                                Page 720 of 1641
 
-[Original PDF p. 720 — check-p0720](../figures/check-p0720.png)
+[Original PDF p. 720 — check-p0720 no Drive](https://drive.google.com/file/d/1wk73BFBG5tBsgiA4woN_bEvHrBjCOaYp/view?usp=drivesdk) `Imagens/computer-security/check-p0720.png`
 
 <!-- PDF_PAGE: 721 -->
 

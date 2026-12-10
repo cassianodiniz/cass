@@ -410,7 +410,7 @@ Context or system characterization, 480–482
 
                            Page 1501 of 1641
 
-[Original PDF p. 1501 — check-p1501](../figures/check-p1501.png)
+[Original PDF p. 1501 — check-p1501 no Drive](https://drive.google.com/file/d/1aIDzV6EMpdTzIFI-CwznFXg43AWrlIIz/view?usp=drivesdk) `Imagens/computer-security/check-p1501.png`
 
 <!-- PDF_PAGE: 1502 -->
 
@@ -791,7 +791,7 @@ Execute access, 111
 
                             Page 1517 of 1641
 
-[Original PDF p. 1517 — check-p1517](../figures/check-p1517.png)
+[Original PDF p. 1517 — check-p1517 no Drive](https://drive.google.com/file/d/1r6L26_IxWvtpxx2F0NpnVADuoFyFwDCc/view?usp=drivesdk) `Imagens/computer-security/check-p1517.png`
 
 <!-- PDF_PAGE: 1518 -->
 
@@ -1511,7 +1511,7 @@ One-time password (OTP), 68, 85–86
 
                            Page 1552 of 1641
 
-[Original PDF p. 1552 — check-p1552](../figures/check-p1552.png)
+[Original PDF p. 1552 — check-p1552 no Drive](https://drive.google.com/file/d/1sUCEWn2dE7iZeQUL98j7hjYDbrIJF26P/view?usp=drivesdk) `Imagens/computer-security/check-p1552.png`
 
 <!-- PDF_PAGE: 1553 -->
 
@@ -2349,4 +2349,4 @@ Zone distribution area (ZDA), 179
 
                            Page 1604 of 1641
 
-[Original PDF p. 1604 — check-p1604](../figures/check-p1604.png)
+[Original PDF p. 1604 — check-p1604 no Drive](https://drive.google.com/file/d/1Hfssolh_FiVH-ozfz6qvmF5IkkFt7zOt/view?usp=drivesdk) `Imagens/computer-security/check-p1604.png`

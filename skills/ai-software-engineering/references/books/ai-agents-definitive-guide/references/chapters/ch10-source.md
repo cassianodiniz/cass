@@ -161,7 +161,7 @@ tt_graph = tt_wf.compile(checkpointer=InMemorySaver()) tt_cfg: RunnableConfig = 
 
 Checkpointed execution runs State 1 → State 2 → State 3. A fork from State 2 can use a modified state 2a and reach a new outcome.
 
-[Original figure 1 from PDF p. 382](../figures/page-0382-figure-1.png)
+[Original figure 1 from PDF p. 382 no Drive](https://drive.google.com/file/d/1bt5eexhQPgzRVxLto8QmqBViv8zBgJNw/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0382-figure-1.png`
 
 <!-- PDF_PAGE: 383 -->
 
@@ -233,7 +233,7 @@ Figure 10-2. While episodic memory is 'what happened,' procedural memory is 'how
 
 Memory taxonomy: procedural covers agent code and LLM; semantic holds documentation and project information; episodic contains relevant code, examples and history.
 
-[Original figure 1 from PDF p. 386](../figures/page-0386-figure-1.png)
+[Original figure 1 from PDF p. 386 no Drive](https://drive.google.com/file/d/1U-TnxPKu5-sgdSiibNuljts_XNF5uGIB/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0386-figure-1.png`
 
 <!-- PDF_PAGE: 387 -->
 
@@ -514,7 +514,7 @@ def summarize_thread_messages( messages: list[BaseMessage], *, drop_command: Hum
 
 Memory retention policy routes each item to keep/retained, compress/summarized, or delete/removed.
 
-[Original figure 1 from PDF p. 402](../figures/page-0402-figure-1.png)
+[Original figure 1 from PDF p. 402 no Drive](https://drive.google.com/file/d/1EQSUXr8XgP8iURFZd3CNwPyOQ3ZupsWj/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0402-figure-1.png`
 
 <!-- PDF_PAGE: 403 -->
 
@@ -716,7 +716,7 @@ In a local memory setup, each agent maintains its own memory independently. This
 
 Separate stores give agents individual memory. A shared pool supports read/write from agents A, B and C. The hybrid diagram shows local memory for A and B plus synchronization with a global store.
 
-[Original figure 1 from PDF p. 412](../figures/page-0412-figure-1.png) · [Original figure 2 from PDF p. 412](../figures/page-0412-figure-2.png)
+[Original figure 1 from PDF p. 412 no Drive](https://drive.google.com/file/d/1y1BLGFQPqvO-fuM9-OzgtqwZcb2TAGDu/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0412-figure-1.png` · [Original figure 2 from PDF p. 412 no Drive](https://drive.google.com/file/d/1QgFgqY3WG3e87QPiI5wR8FghHfH7vIzz/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0412-figure-2.png`
 
 <!-- PDF_PAGE: 413 -->
 

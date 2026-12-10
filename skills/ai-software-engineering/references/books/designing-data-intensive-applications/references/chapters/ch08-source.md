@@ -16,7 +16,7 @@
 
 Chapter illustration depicts the hazards of distributed systems, including unreliable networks, clocks and knowledge of other nodes.
 
-[Original PDF p. 361 — asset-p0361-01](../figures/asset-p0361-01.png)
+[Original PDF p. 361 — asset-p0361-01 no Drive](https://drive.google.com/file/d/1aygwbT1d9NTez4ATrS6NOmfzeU4r4q6I/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0361-01.png`
 
 <!-- PDF_PAGE: 362 -->
 
@@ -168,7 +168,7 @@ We have been building computer networks for decades-one might hope that by now w
 
 A timeout cannot distinguish loss of a request, a failed server or loss of a successful response.
 
-[Original PDF p. 369 — asset-p0369-01](../figures/asset-p0369-01.png)
+[Original PDF p. 369 — asset-p0369-01 no Drive](https://drive.google.com/file/d/15eIg_L4-Xoia-I2nFepL6iQgBqngrzxn/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0369-01.png`
 
 <!-- PDF_PAGE: 370 -->
 
@@ -325,7 +325,7 @@ retransmitted packet to be acknowledged).
 
 Contention from several switch input ports fills a single output queue, producing network delay.
 
-[Original PDF p. 375 — asset-p0375-01](../figures/asset-p0375-01.png)
+[Original PDF p. 375 — asset-p0375-01 no Drive](https://drive.google.com/file/d/11Iv6DOqZQCeBKDKjiqIN7dcS3aogLnrE/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0375-01.png`
 
 <!-- PDF_PAGE: 376 -->
 
@@ -634,7 +634,7 @@ replicated to node 2.
 
 Differing physical clocks assign timestamps that reverse the order of a causal sequence of writes at different nodes.
 
-[Original PDF p. 386 — asset-p0386-01](../figures/asset-p0386-01.png)
+[Original PDF p. 386 — asset-p0386-01 no Drive](https://drive.google.com/file/d/1quoQHdADNLWcAQiPq1xKMaG_A5bFEKMY/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0386-01.png`
 
 <!-- PDF_PAGE: 387 -->
 
@@ -1109,7 +1109,7 @@ Fencing tokens
 
 A long stop-the-world pause outlasts a lease, so a holder resumes writing after another client acquires the lock.
 
-[Original PDF p. 400 — asset-p0400-01](../figures/asset-p0400-01.png)
+[Original PDF p. 400 — asset-p0400-01 no Drive](https://drive.google.com/file/d/1zK61O1avfbDW6EABMVQS_XyoPaPbg-98/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0400-01.png`
 
 <!-- PDF_PAGE: 401 -->
 
@@ -1150,7 +1150,7 @@ in checking tokens by rejecting any writes with an older token than one that
 
 A monotonically increasing fencing token lets storage reject token 33 after accepting the newer token 34.
 
-[Original PDF p. 401 — asset-p0401-01](../figures/asset-p0401-01.png)
+[Original PDF p. 401 — asset-p0401-01 no Drive](https://drive.google.com/file/d/10lV-qoe_QQxdi-s18hVyTHEuAGhSvZqe/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0401-01.png`
 
 <!-- PDF_PAGE: 402 -->
 

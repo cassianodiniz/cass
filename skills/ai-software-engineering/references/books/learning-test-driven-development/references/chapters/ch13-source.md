@@ -60,7 +60,7 @@ Figure 13-1. Continuous integration and continuous deployment are evolutionary p
 
 CI commits and validates source, tests it, and stores artifacts. Continuous deployment validates, deploys and tests artifacts in non-production. Continuous delivery adds a validated production deployment and switching users to the new release.
 
-[Original PDF p. 201 — asset-36-p0201](../figures/asset-36-p0201.png)
+[Original PDF p. 201 — asset-36-p0201 no Drive](https://drive.google.com/file/d/1TMY4pUlqHNDckIFmres9y2IoyxwryDLI/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-36-p0201.png`
 
 <!-- PDF_PAGE: 202 -->
 
@@ -212,7 +212,7 @@ Historical GitHub repository screen locating Fork in the repository toolbar.
 
 Preface’s green lizard icon identifying a practical tip.
 
-[Original PDF p. 206 — asset-37-p0206](../figures/asset-37-p0206.png)
+[Original PDF p. 206 — asset-37-p0206 no Drive](https://drive.google.com/file/d/1nibh7JhMG9ybceNT7poaVA5Og5ZGiuq4/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-37-p0206.png`
 
 <!-- PDF_PAGE: 207 -->
 
@@ -230,7 +230,7 @@ Figure 13-4 shows the first screen. This is where we enter the repository name. 
 
 git commit records changes in the local Git repository; git push transfers commits to the remote GitHub repository.
 
-[Original PDF p. 207 — asset-38-p0207](../figures/asset-38-p0207.png)
+[Original PDF p. 207 — asset-38-p0207 no Drive](https://drive.google.com/file/d/1pC5p42uwP5jX2bfYcBBeG8j1rV4WhnLa/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-38-p0207.png`
 
 <!-- PDF_PAGE: 208 -->
 
@@ -248,7 +248,7 @@ The command-line instructions in this section are already configured for your Gi
 
 Historical GitHub repository creation screen showing name, optional description and private visibility selected.
 
-[Original PDF p. 208 — asset-39-p0208](../figures/asset-39-p0208.png)
+[Original PDF p. 208 — asset-39-p0208 no Drive](https://drive.google.com/file/d/1qB_fRUFXN8_LTYwq7TmRFPl6ETfgL18N/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-39-p0208.png`
 
 <!-- PDF_PAGE: 209 -->
 
@@ -272,7 +272,7 @@ Historical GitHub quick-setup screen distinguishes local repository creation fro
 
 Terminal screenshot of adding an origin, naming the main branch, and pushing it, with remote branch-tracking confirmation.
 
-[Original PDF p. 209 — asset-40-p0209](../figures/asset-40-p0209.png) · [Original PDF p. 209 — asset-41-p0209](../figures/asset-41-p0209.png)
+[Original PDF p. 209 — asset-40-p0209 no Drive](https://drive.google.com/file/d/1PQKmy-lNDz-7G6fMKiCk03h0-1eZjg2f/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-40-p0209.png` · [Original PDF p. 209 — asset-41-p0209 no Drive](https://drive.google.com/file/d/1YFwNJgGe_YPWwuESNoA6imC4XZpjn5vy/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-41-p0209.png`
 
 <!-- PDF_PAGE: 210 -->
 
@@ -356,7 +356,7 @@ tdd-book-code
 
 Historical GitHub file listing after push, with go, js and py directories.
 
-[Original PDF p. 210 — asset-42-p0210](../figures/asset-42-p0210.png)
+[Original PDF p. 210 — asset-42-p0210 no Drive](https://drive.google.com/file/d/1yX22RnzfRNSvzJTNJf_ISAWqN0P6CXKv/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-42-p0210.png`
 
 <!-- PDF_PAGE: 211 -->
 
@@ -480,7 +480,7 @@ The last section lists the steps in  our  build  process.  Each  CI  script  wil
 
 General build-strategy matrix with two compiler versions and three operating systems: Ubuntu, macOS and Windows, six combinations.
 
-[Original PDF p. 213 — asset-43-p0213](../figures/asset-43-p0213.png)
+[Original PDF p. 213 — asset-43-p0213 no Drive](https://drive.google.com/file/d/1fj0KR8DV_hhVpoBZsv8iqmUrF-FFOSrM/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-43-p0213.png`
 
 <!-- PDF_PAGE: 214 -->
 
@@ -823,7 +823,7 @@ GitHub Actions lists the separate Go CI, JavaScript CI and Python CI workflows a
 
 Preface’s green lizard icon identifying a practical tip.
 
-[Original PDF p. 218 — asset-44-p0218](../figures/asset-44-p0218.png)
+[Original PDF p. 218 — asset-44-p0218 no Drive](https://drive.google.com/file/d/1nbhZGCEk2sEgLEJKJZk4_PKhS-cbQ0hH/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-44-p0218.png`
 
 <!-- PDF_PAGE: 219 -->
 
@@ -847,7 +847,7 @@ Go example matrix: Go 1.16.x and 1.17.x on Ubuntu, macOS and Windows; all six jo
 
 JavaScript example matrix: Node.js 14.x and 16.x on Ubuntu, macOS and Windows; all six jobs complete.
 
-[Original PDF p. 219 — asset-45-p0219](../figures/asset-45-p0219.png) · [Original PDF p. 219 — asset-46-p0219](../figures/asset-46-p0219.png)
+[Original PDF p. 219 — asset-45-p0219 no Drive](https://drive.google.com/file/d/1eXfeHoDoctOXqImTtu2EeawrO__nhKl7/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-45-p0219.png` · [Original PDF p. 219 — asset-46-p0219 no Drive](https://drive.google.com/file/d/1RocRH3OVdxnjMYFsDb7GV-TMCZ2W1IMI/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-46-p0219.png`
 
 <!-- PDF_PAGE: 220 -->
 
@@ -869,7 +869,7 @@ What's more, not only have we successfully built and tested all our code once , 
 
 Python example matrix: Python 3.9.x and 3.10.x on Ubuntu, macOS and Windows; all six jobs complete.
 
-[Original PDF p. 220 — asset-47-p0220](../figures/asset-47-p0220.png)
+[Original PDF p. 220 — asset-47-p0220 no Drive](https://drive.google.com/file/d/1vdgTjTBNd2fwCH0oOk9m8b38kNw8MylD/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-47-p0220.png`
 
 <!-- PDF_PAGE: 221 -->
 
@@ -894,7 +894,7 @@ Figure 13-13. Details of the Go v1.17 build on the Windows operating system
 
 GitHub Actions detail: selected Go 1.17.x Windows job, with checkout, Go setup and test logging. Consult the original crop for individual log lines.
 
-[Original PDF p. 221 — asset-48-p0221](../figures/asset-48-p0221.png)
+[Original PDF p. 221 — asset-48-p0221 no Drive](https://drive.google.com/file/d/19QJLhvi_Ahqm1cmc2mmF9zcgFld7lLTw/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-48-p0221.png`
 
 <!-- PDF_PAGE: 222 -->
 
@@ -932,7 +932,7 @@ There's  something  more  that  we  deserve  and  need:  a  review  of  our  jou
 
 Historical act output shows local Ubuntu jobs and reports unsupported Windows and macOS runners.
 
-[Original PDF p. 223 — asset-49-p0223](../figures/asset-49-p0223.png)
+[Original PDF p. 223 — asset-49-p0223 no Drive](https://drive.google.com/file/d/1wMDZanuKglN23D-rAMOe5oTThNjeaa6p/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-49-p0223.png`
 
 <!-- PDF_PAGE: 224 -->
 

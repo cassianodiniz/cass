@@ -28,7 +28,7 @@ Randy Shoup likens a service's interface to a front door. All data going into or
 
 Two services can communicate synchronously or asynchronously only through their public interfaces.
 
-[Original PDF p. 397 — asset-p0397-01](../figures/asset-p0397-01.png)
+[Original PDF p. 397 — asset-p0397-01 no Drive](https://drive.google.com/file/d/1bboAYu6xXbVu2FCYzCyuqRBb5UH3jIvM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0397-01.png`
 
 <!-- PDF_PAGE: 398 -->
 
@@ -46,7 +46,7 @@ Figure 14-2. A service's public interface This takes us to the definition of mic
 
 Campaign publishing interface groups Publish, Pause, Reschedule, GetStatistics and Deactivate operations.
 
-[Original PDF p. 398 — asset-p0398-01](../figures/asset-p0398-01.png)
+[Original PDF p. 398 — asset-p0398-01 no Drive](https://drive.google.com/file/d/19QFpVEiEpRbcsv1RNlgvmfILJyGrGfEM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0398-01.png`
 
 <!-- PDF_PAGE: 399 -->
 
@@ -76,7 +76,7 @@ Since these are well-behaved microservices, each encapsulates its database. No o
 
 Decomposing each individual backlog operation into its own service creates multiple local databases.
 
-[Original PDF p. 400 — asset-p0400-01](../figures/asset-p0400-01.png)
+[Original PDF p. 400 — asset-p0400-01 no Drive](https://drive.google.com/file/d/1kyNtpKGodzqhOBnqffJPQQ9pbChDM8ch/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0400-01.png`
 
 <!-- PDF_PAGE: 401 -->
 
@@ -92,7 +92,7 @@ Paraphrasing Randy Shoup's metaphor, by decomposing the system to such fine-grai
 
 The per-operation services depend on many interservice events to synchronize their separate states.
 
-[Original PDF p. 401 — asset-p0401-01](../figures/asset-p0401-01.png)
+[Original PDF p. 401 — asset-p0401-01 no Drive](https://drive.google.com/file/d/1P25qE8d8qIR62gKjoennM-wUdrNqlXDx/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0401-01.png`
 
 <!-- PDF_PAGE: 402 -->
 
@@ -174,7 +174,7 @@ itself to balancing global and local complexities.
 
 Finer service granularity reduces local complexity but increases global coordination complexity in the illustrated trade-off.
 
-[Original PDF p. 405 — asset-p0405-01](../figures/asset-p0405-01.png)
+[Original PDF p. 405 — asset-p0405-01 no Drive](https://drive.google.com/file/d/1850vGlVRy_iWM4cGcokbslbSjLQ0U3AN/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0405-01.png`
 
 <!-- PDF_PAGE: 406 -->
 
@@ -207,7 +207,7 @@ This is the extreme case of a shallow module: the public interface (the method's
 
 Deep modules hide more implementation complexity behind a smaller interface than shallow modules.
 
-[Original PDF p. 407 — asset-p0407-01](../figures/asset-p0407-01.png)
+[Original PDF p. 407 — asset-p0407-01 no Drive](https://drive.google.com/file/d/1duXQW0araIdruluUFLtN5UHDSROfyxrK/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0407-01.png`
 
 <!-- PDF_PAGE: 408 -->
 
@@ -233,7 +233,7 @@ Now that we've learned what microservices are, let's take a look at how domain-d
 
 The conceptual cost-of-change curve places microservices between a big ball of mud and a distributed big ball of mud.
 
-[Original PDF p. 409 — asset-p0409-01](../figures/asset-p0409-01.png)
+[Original PDF p. 409 — asset-p0409-01 no Drive](https://drive.google.com/file/d/1GBazlYWnObruMuBwqdqQJOA-jXwbmOHT/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0409-01.png`
 
 <!-- PDF_PAGE: 410 -->
 
@@ -278,7 +278,7 @@ valid in its boundary, as shown in Figure 14-8.
 
 Promotions and Sales use overlapping words such as Lead and Campaign with context-specific meaning.
 
-[Original PDF p. 411 — asset-p0411-01](../figures/asset-p0411-01.png)
+[Original PDF p. 411 — asset-p0411-01 no Drive](https://drive.google.com/file/d/1OmJDspawzbi52AsEc5WqRpFNlfXlZ54a/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0411-01.png`
 
 <!-- PDF_PAGE: 412 -->
 
@@ -306,7 +306,7 @@ in this example are necessarily microservices? No. Especially considering
 
 Three alternative context decompositions distribute sales, marketing and support functions in different ways.
 
-[Original PDF p. 412 — asset-p0412-01](../figures/asset-p0412-01.png)
+[Original PDF p. 412 — asset-p0412-01 no Drive](https://drive.google.com/file/d/1n_CHtDEUMT0EDtFl2uLsgDZSvcSe2_2q/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0412-01.png`
 
 <!-- PDF_PAGE: 413 -->
 
@@ -338,7 +338,7 @@ distributed big ball of mud, respectively.
 
 Bounded contexts and microservices are shown at different points on a spectrum of granularity.
 
-[Original PDF p. 413 — asset-p0413-01](../figures/asset-p0413-01.png)
+[Original PDF p. 413 — asset-p0413-01 no Drive](https://drive.google.com/file/d/1tVZI672qHa1lYFt-qZJSqSE6d-zIh6S_/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0413-01.png`
 
 <!-- PDF_PAGE: 414 -->
 
@@ -394,7 +394,7 @@ subdomain’s description—the function—encapsulates the more complex
 
 Service boundaries should keep simple interfaces while hiding the complexity of campaign optimization, publishing, CRM and commissions.
 
-[Original PDF p. 416 — asset-p0416-01](../figures/asset-p0416-01.png)
+[Original PDF p. 416 — asset-p0416-01 no Drive](https://drive.google.com/file/d/1M-_jpaA7VSqKxTlv_ADed8HeMXKWUtnD/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0416-01.png`
 
 <!-- PDF_PAGE: 417 -->
 
@@ -449,7 +449,7 @@ Figure 14-12. Integrating services through a published language
 
 An upstream open-host service exposes an interface to several downstream contexts.
 
-[Original PDF p. 420 — asset-p0420-01](../figures/asset-p0420-01.png)
+[Original PDF p. 420 — asset-p0420-01 no Drive](https://drive.google.com/file/d/1niIl-2kFPY0QleNuL_z5djkSsbunk6-e/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0420-01.png`
 
 <!-- PDF_PAGE: 421 -->
 
@@ -469,7 +469,7 @@ Figure 14-13. Anticorruption layer as a stand-alone service
 
 The downstream contexts can share an anticorruption layer to translate an upstream context.
 
-[Original PDF p. 421 — asset-p0421-01](../figures/asset-p0421-01.png)
+[Original PDF p. 421 — asset-p0421-01 no Drive](https://drive.google.com/file/d/1UqRxAlSgM_PCD_zfOrJ_cDg0mK7pXspN/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0421-01.png`
 
 <!-- PDF_PAGE: 422 -->
 

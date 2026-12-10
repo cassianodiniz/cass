@@ -16,7 +16,7 @@ If a thing be ordained to another as to its end, its last end cannot consist in 
 
 Illustrated future data systems map covers unbundling, derived data, correctness and feedback to people.
 
-[Original PDF p. 643 — asset-p0643-01](../figures/asset-p0643-01.png)
+[Original PDF p. 643 — asset-p0643-01 no Drive](https://drive.google.com/file/d/1IUAEs7-2bj5fhwH5i6ExMWjVU1mS7iuR/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0643-01.png`
 
 <!-- PDF_PAGE: 644 -->
 
@@ -657,7 +657,7 @@ updating a search index.
 
 Text search write path uses linguistic analysis before indexing; read path transforms the query and looks up postings in the same index.
 
-[Original PDF p. 670 — asset-p0670-01](../figures/asset-p0670-01.png)
+[Original PDF p. 670 — asset-p0670-01 no Drive](https://drive.google.com/file/d/1DkCRNZhLs_vPEJGCbcsHz9-29FtLpaUO/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0670-01.png`
 
 <!-- PDF_PAGE: 671 -->
 

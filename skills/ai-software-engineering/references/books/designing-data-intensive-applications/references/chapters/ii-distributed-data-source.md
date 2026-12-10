@@ -116,7 +116,7 @@ nonuniform memory access, or NUMA [1]). To make efficient use of this
 
 Two distinct data partitions each have two replicas; the different subsets and the copies of each subset serve different purposes.
 
-[Original PDF p. 201 — asset-p0201-01](../figures/asset-p0201-01.png)
+[Original PDF p. 201 — asset-p0201-01 no Drive](https://drive.google.com/file/d/1wBeNhvImKFeRjxelMx3V0ZmlkJW2Mnls/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0201-01.png`
 
 <!-- PDF_PAGE: 202 -->
 

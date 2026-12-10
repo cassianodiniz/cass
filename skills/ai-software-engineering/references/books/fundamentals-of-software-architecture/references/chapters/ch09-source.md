@@ -114,7 +114,7 @@ The problem with Big Ball of Mud architectures isn't just their lack of structur
 
 The big ball of mud illustrates a high density of unstructured dependencies.
 
-[Original PDF p. 251 — asset-p0251-01](../figures/asset-p0251-01.png)
+[Original PDF p. 251 — asset-p0251-01 no Drive](https://drive.google.com/file/d/1qIDZ6VakcMX3u5-2HF37piHefArqjgS3/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0251-01.png`
 
 <!-- PDF_PAGE: 252 -->
 
@@ -200,7 +200,7 @@ Elisabeth Robson (O’Reilly, 2020)), matches with this architectural pattern,
 
 Layered architecture groups technical layers; a modular monolith groups domain modules while remaining one deployment.
 
-[Original PDF p. 258 — asset-p0258-01](../figures/asset-p0258-01.png)
+[Original PDF p. 258 — asset-p0258-01 no Drive](https://drive.google.com/file/d/11WOHv-NUJ_NLdoni0YvzaxnzGOrHOQF6/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0258-01.png`
 
 <!-- PDF_PAGE: 259 -->
 
@@ -231,7 +231,7 @@ organizes components by domain rather than technical capabilities. Domain
 
 Technical partitioning groups presentation, business, service and persistence; domain partitioning groups business capabilities.
 
-[Original PDF p. 259 — asset-p0259-01](../figures/asset-p0259-01.png)
+[Original PDF p. 259 — asset-p0259-01 no Drive](https://drive.google.com/file/d/19fVqIusIYXAzBFzoL6z-z1qCKTNZkzel/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0259-01.png`
 
 <!-- PDF_PAGE: 260 -->
 
@@ -303,7 +303,7 @@ trend over the last few years toward domain partitioning for both monolithic
 
 A checkout change crosses many technical layers in one organization and concentrates in a domain area in the other, with data involvement in each.
 
-[Original PDF p. 263 — asset-p0263-01](../figures/asset-p0263-01.png)
+[Original PDF p. 263 — asset-p0263-01 no Drive](https://drive.google.com/file/d/12OoqVQnnkhBYtN9Jl2sROnxLApwFxXsj/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0263-01.png`
 
 <!-- PDF_PAGE: 264 -->
 
@@ -336,7 +336,7 @@ handle both common and local variations types of customization.
 
 Domain partitioning distinguishes Purchase, Promotion, delivery and inventory capabilities while common and local parts remain within domains.
 
-[Original PDF p. 264 — asset-p0264-01](../figures/asset-p0264-01.png)
+[Original PDF p. 264 — asset-p0264-01 no Drive](https://drive.google.com/file/d/1eDpNjo9rno9XzdbsOkEyHcF9RYpMCkp3/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0264-01.png`
 
 <!-- PDF_PAGE: 265 -->
 
@@ -362,7 +362,7 @@ Domain-partitioned architectures separate top-level components by workflows and/
 
 Regrouping by local and common technical distinctions creates cross-domain dependencies from purchase and delivery.
 
-[Original PDF p. 265 — asset-p0265-01](../figures/asset-p0265-01.png)
+[Original PDF p. 265 — asset-p0265-01 no Drive](https://drive.google.com/file/d/1WXkODkEH9BBSc4gYUGvki7s-Us4kn7TO/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0265-01.png`
 
 <!-- PDF_PAGE: 266 -->
 
@@ -488,7 +488,7 @@ between services. The more a system relies on the network (as
 
 REST calls between services can fail in both directions.
 
-[Original PDF p. 269 — asset-p0269-01](../figures/asset-p0269-01.png)
+[Original PDF p. 269 — asset-p0269-01 no Drive](https://drive.google.com/file/d/1g9_uveepwckPBlbLtFrehjADJOlkbWVE/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0269-01.png`
 
 <!-- PDF_PAGE: 270 -->
 
@@ -522,7 +522,7 @@ Is it 500 milliseconds?
 
 The network-access time of a REST call exceeds an in-memory method call in the illustration.
 
-[Original PDF p. 270 — asset-p0270-01](../figures/asset-p0270-01.png)
+[Original PDF p. 270 — asset-p0270-01 no Drive](https://drive.google.com/file/d/1gxzsQ1BX9a3M4OP_hOwHTMDrpj0hbnbv/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0270-01.png`
 
 <!-- PDF_PAGE: 271 -->
 
@@ -556,7 +556,7 @@ Fallacy #3: Bandwidth Is Infinite
 
 Service A and B send calls across a network, consuming bandwidth even with no depicted failure.
 
-[Original PDF p. 271 — asset-p0271-01](../figures/asset-p0271-01.png)
+[Original PDF p. 271 — asset-p0271-01 no Drive](https://drive.google.com/file/d/1lWZ7sxChLt-cKNqz6zwU2kHEk4wFD34Q/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0271-01.png`
 
 <!-- PDF_PAGE: 272 -->
 
@@ -599,7 +599,7 @@ As shown in Figure 9-10, each and every endpoint to each distributed
 
 A service distinguishes trusted and unwanted clients; a network boundary requires deliberate security.
 
-[Original PDF p. 273 — asset-p0273-01](../figures/asset-p0273-01.png)
+[Original PDF p. 273 — asset-p0273-01 no Drive](https://drive.google.com/file/d/1P8koC6-KTvdNlqtqSCwLgzxEW65ets4p/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0273-01.png`
 
 <!-- PDF_PAGE: 274 -->
 
@@ -633,7 +633,7 @@ fallacy?
 
 Network topology changes between two services can change communication paths.
 
-[Original PDF p. 274 — asset-p0274-01](../figures/asset-p0274-01.png)
+[Original PDF p. 274 — asset-p0274-01 no Drive](https://drive.google.com/file/d/18OkL2c92w3dKMVxNQCC88vPeO6uB3RSO/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0274-01.png`
 
 <!-- PDF_PAGE: 275 -->
 
@@ -657,7 +657,7 @@ Architects fall into this fallacy all the time: assuming they only need to colla
 
 Administrators are plural; one person cannot be assumed to control a distributed network.
 
-[Original PDF p. 276 — asset-p0276-01](../figures/asset-p0276-01.png)
+[Original PDF p. 276 — asset-p0276-01 no Drive](https://drive.google.com/file/d/1jrrnCvU8FNELBpOZfLrGisoo0XC8NZ0u/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0276-01.png`
 
 <!-- PDF_PAGE: 277 -->
 
@@ -675,7 +675,7 @@ Many software architects confuse this fallacy, shown in Figure 9-13, with falla
 
 Remote communication between services can incur monetary costs.
 
-[Original PDF p. 277 — asset-p0277-01](../figures/asset-p0277-01.png)
+[Original PDF p. 277 — asset-p0277-01 no Drive](https://drive.google.com/file/d/1I3wyZTsHiZ_JiztL6_5xrWg18OSUrXzl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0277-01.png`
 
 <!-- PDF_PAGE: 278 -->
 
@@ -695,7 +695,7 @@ with networks (which is inescapable when using distributed architectures).
 
 Network calls cross heterogeneous intermediaries between two services.
 
-[Original PDF p. 278 — asset-p0278-01](../figures/asset-p0278-01.png)
+[Original PDF p. 278 — asset-p0278-01 no Drive](https://drive.google.com/file/d/19actfZmKo62EsxsXTMREV_nAkxs6Bjkl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0278-01.png`
 
 <!-- PDF_PAGE: 279 -->
 

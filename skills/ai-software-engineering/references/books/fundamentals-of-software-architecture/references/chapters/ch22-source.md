@@ -65,7 +65,7 @@ you’re concerned about the availability of your application’s primary
 
 Risk matrix multiplies likelihood and impact scales of 1 through 3, producing the matrix scores 1, 2, 3, 4, 6 and 9.
 
-[Original PDF p. 727 — asset-p0727-01](../figures/asset-p0727-01.png)
+[Original PDF p. 727 — asset-p0727-01 no Drive](https://drive.google.com/file/d/1vW9mulTT0s91UfoFeHsSWU3t1FPcii4F/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0727-01.png`
 
 <!-- PDF_PAGE: 728 -->
 
@@ -163,7 +163,7 @@ standpoint. The accumulated risk for availability is only 10 (the lowest risk
 
 Risk assessment matrix shows scores for five characteristics across registration, checkout, fulfillment and shipment.
 
-[Original PDF p. 730 — asset-p0730-01](../figures/asset-p0730-01.png)
+[Original PDF p. 730 — asset-p0730-01 no Drive](https://drive.google.com/file/d/1_ph-Ka9WVHascBsHinQ4EbeTjGfqJyzx/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0730-01.png`
 
 <!-- PDF_PAGE: 731 -->
 
@@ -225,7 +225,7 @@ indicate that the risk is lessening (in other words, the tip is pointing down to
 
 Filtering to high risks leaves 15 for customer registration, 12 for checkout, 0 for fulfillment and 6 for shipment.
 
-[Original PDF p. 732 — asset-p0732-01](../figures/asset-p0732-01.png)
+[Original PDF p. 732 — asset-p0732-01 no Drive](https://drive.google.com/file/d/1lZIgbSMZD3Lsp19cA2hnzciUqr9CFMyc/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0732-01.png`
 
 <!-- PDF_PAGE: 733 -->
 
@@ -266,7 +266,7 @@ checkout, indicating improvements in those areas.
 
 Risk change tracking adds directional markers to individual scores, while the existing heat-map totals remain visible.
 
-[Original PDF p. 733 — asset-p0733-01](../figures/asset-p0733-01.png)
+[Original PDF p. 733 — asset-p0733-01 no Drive](https://drive.google.com/file/d/1e7gshdJA4RqNR_GQZfCGfsR0pijpmjXe/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0733-01.png`
 
 <!-- PDF_PAGE: 734 -->
 
@@ -341,7 +341,7 @@ that, in this phase, each participant should record their unbiased view of the
 
 Risk-storming example starts with an Elastic Load Balancer, EC2 applications, web servers, MySQL, Redis, MongoDB and platform push services.
 
-[Original PDF p. 736 — asset-p0736-01](../figures/asset-p0736-01.png)
+[Original PDF p. 736 — asset-p0736-01 no Drive](https://drive.google.com/file/d/1nWdvzIWZswFTAdfyg-pDrWnkjSFFwkke/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0736-01.png`
 
 <!-- PDF_PAGE: 737 -->
 
@@ -412,7 +412,7 @@ this session, since all participants agree on their risk levels. However,
 
 Participants independently place colored risk scores next to potential problem areas.
 
-[Original PDF p. 739 — asset-p0739-01](../figures/asset-p0739-01.png)
+[Original PDF p. 739 — asset-p0739-01 no Drive](https://drive.google.com/file/d/1-JkEkz-1lu7DlrM60m5I0bHUNepovdaC/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0739-01.png`
 
 <!-- PDF_PAGE: 740 -->
 
@@ -470,7 +470,7 @@ Once all participants agree on the risk levels of the architecture, the risk mit
 
 Consolidated risk scores highlight Redis and Push Expansion at 9, MySQL and load balancer at 3 and MongoDB at 2.
 
-[Original PDF p. 742 — asset-p0742-01](../figures/asset-p0742-01.png)
+[Original PDF p. 742 — asset-p0742-01 no Drive](https://drive.google.com/file/d/1IXgZC9NHkI_pFo8j33D55t0S39ibzZ3O/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0742-01.png`
 
 <!-- PDF_PAGE: 743 -->
 
@@ -551,7 +551,7 @@ communications use REST, except for proprietary protocols to the external
 
 The medical diagnostics architecture connects users, call routers, authentication, database and external clinical systems.
 
-[Original PDF p. 746 — asset-p0746-01](../figures/asset-p0746-01.png)
+[Original PDF p. 746 — asset-p0746-01 no Drive](https://drive.google.com/file/d/19ixLLtA1FrTlEjIdRsdE7aQldgBYwpzs/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0746-01.png`
 
 <!-- PDF_PAGE: 747 -->
 
@@ -609,7 +609,7 @@ legally binding contractual agreement; an SLO is usually not legally
 
 Availability risks are scored at 6 for the central database, 2 for the records exchange and 9 for the third-party diagnostics engine.
 
-[Original PDF p. 748 — asset-p0748-01](../figures/asset-p0748-01.png)
+[Original PDF p. 748 — asset-p0748-01 no Drive](https://drive.google.com/file/d/1QTqoayqQVbOQ5df6ydGTiNAmjh1BOycO/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0748-01.png`
 
 <!-- PDF_PAGE: 749 -->
 
@@ -635,7 +635,7 @@ the architecture diagram.
 
 Splitting the storage separates nurse profiles and case notes, and the external services are annotated with their availability SLAs.
 
-[Original PDF p. 749 — asset-p0749-01](../figures/asset-p0749-01.png)
+[Original PDF p. 749 — asset-p0749-01 no Drive](https://drive.google.com/file/d/16__S0E0TfExehjn7xSsenDd9CftulKeV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0749-01.png`
 
 <!-- PDF_PAGE: 750 -->
 
@@ -676,7 +676,7 @@ security risk (6). They cite the high impact if administrative staff or self-
 
 Queues and a diagnostics outbreak cache add mitigation options while the two external dependencies retain separate availability SLAs.
 
-[Original PDF p. 752 — asset-p0752-01](../figures/asset-p0752-01.png)
+[Original PDF p. 752 — asset-p0752-01 no Drive](https://drive.google.com/file/d/1BnKyzgsaP4GpooJjAYbUGkJVA88EceLo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0752-01.png`
 
 <!-- PDF_PAGE: 753 -->
 
@@ -702,7 +702,7 @@ architect’s final version of the architecture is shown in Figure 22-12.
 
 After mitigation, separate gateways for admin, nurse, and diagnostics traffic reduce scope of failures, while queues and a cache protect external dependencies.
 
-[Original PDF p. 753 — asset-p0753-01](../figures/asset-p0753-01.png)
+[Original PDF p. 753 — asset-p0753-01 no Drive](https://drive.google.com/file/d/1wA1F-Nvp5LhzYos-ADTZ0oBEDyMohW8s/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0753-01.png`
 
 <!-- PDF_PAGE: 754 -->
 

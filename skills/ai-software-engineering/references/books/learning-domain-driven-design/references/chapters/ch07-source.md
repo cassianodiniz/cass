@@ -92,7 +92,7 @@ lead-id         first-name      last-name       status             phone-number 
 | 19 | Sadie | Edwards | FOLLOWUP_SET | 555-8163 | 2020-10-22T12:40:03.98Z | 2020-10-22T12:40:03.98Z |
 | 20 | William | Smith | PENDING_PAYMENT | 555-9273 | | 2020-11-13T08:14:07.17Z |
 
-[Original PDF p. 191 — check-p191](../figures/check-p191.png)
+[Original PDF p. 191 — check-p191 no Drive](https://drive.google.com/file/d/1N0H6JjrQp6zyACEhCIAs_s2fHn0sIWuM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/check-p191.png`
 
 <!-- PDF_PAGE: 192 -->
 
@@ -513,7 +513,7 @@ The database that stores the system's events is the only strongly consistent sto
 
 The event store rehydrates an aggregate by replaying events, then persists newly committed events.
 
-[Original PDF p. 199 — asset-p0199-01](../figures/asset-p0199-01.png)
+[Original PDF p. 199 — asset-p0199-01 no Drive](https://drive.google.com/file/d/1yZFzsW7dMicAClbEHv-JldtMeaDWeH6H/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0199-01.png`
 
 <!-- PDF_PAGE: 200 -->
 
@@ -769,7 +769,7 @@ The event-sourced model is easy to scale. Since all aggregate-related operations
 
 A snapshot at aggregate 2 event 7 is loaded and later events 8, 9 and 10 are replayed.
 
-[Original PDF p. 211 — asset-p0211-01](../figures/asset-p0211-01.png)
+[Original PDF p. 211 — asset-p0211-01 no Drive](https://drive.google.com/file/d/15bRQAPgIMV4Q590mvuX-3Q3tRyCQ4Z7d/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0211-01.png`
 
 <!-- PDF_PAGE: 212 -->
 
@@ -785,7 +785,7 @@ Figure 7-3. Sharding the event store
 
 The application distributes aggregate event streams across four event-store shards.
 
-[Original PDF p. 212 — asset-p0212-01](../figures/asset-p0212-01.png)
+[Original PDF p. 212 — asset-p0212-01 no Drive](https://drive.google.com/file/d/1yFq9FheaqkPDyCyA6cl4UXCIPNsO6KXS/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0212-01.png`
 
 <!-- PDF_PAGE: 213 -->
 

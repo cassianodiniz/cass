@@ -52,7 +52,7 @@ Red: write a failing test. Green: write production code necessary and sufficient
 
 Preface’s orange insect icon identifying important information.
 
-[Original PDF p. 44 — asset-21-p0044](../figures/asset-21-p0044.png)
+[Original PDF p. 44 — asset-21-p0044 no Drive](https://drive.google.com/file/d/12vHfwgXlC2gVBo0zE8cO4Pj8r7UKTPMy/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-21-p0044.png`
 
 <!-- PDF_PAGE: 45 -->
 

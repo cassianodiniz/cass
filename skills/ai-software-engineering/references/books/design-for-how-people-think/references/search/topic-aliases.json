@@ -1,0 +1,119 @@
+{
+  "topics": [
+    {
+      "canonical": "six-minds",
+      "label": "Six Minds",
+      "home_chapter": "ch01",
+      "aliases": [
+        "Six Minds",
+        "seis mentes"
+      ]
+    },
+    {
+      "canonical": "visual-attention",
+      "label": "Visual Attention",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Visual Attention",
+        "vision and attention",
+        "atenção visual"
+      ]
+    },
+    {
+      "canonical": "automaticity",
+      "label": "Automaticity",
+      "home_chapter": "ch02",
+      "aliases": [
+        "Automaticity",
+        "automaticidade"
+      ]
+    },
+    {
+      "canonical": "wayfinding",
+      "label": "Wayfinding",
+      "home_chapter": "ch03",
+      "aliases": [
+        "Wayfinding",
+        "orientation",
+        "orientação espacial"
+      ]
+    },
+    {
+      "canonical": "memory-semantics",
+      "label": "Memory/Semantics",
+      "home_chapter": "ch04",
+      "aliases": [
+        "Memory/Semantics",
+        "memory and semantics",
+        "memória e semântica"
+      ]
+    },
+    {
+      "canonical": "language",
+      "label": "Language",
+      "home_chapter": "ch05",
+      "aliases": [
+        "Language",
+        "vocabulário",
+        "linguagem"
+      ]
+    },
+    {
+      "canonical": "decision-making",
+      "label": "Decision Making",
+      "home_chapter": "ch06",
+      "aliases": [
+        "Decision Making",
+        "problem solving",
+        "tomada de decisão"
+      ]
+    },
+    {
+      "canonical": "emotion",
+      "label": "Emotion",
+      "home_chapter": "ch07",
+      "aliases": [
+        "Emotion",
+        "emoção"
+      ]
+    },
+    {
+      "canonical": "contextual-interview",
+      "label": "Contextual Interview",
+      "home_chapter": "ch08",
+      "aliases": [
+        "Contextual Interview",
+        "contextual interviews",
+        "contextual inquiry",
+        "entrevista contextual"
+      ]
+    },
+    {
+      "canonical": "sense-making",
+      "label": "Sense-Making",
+      "home_chapter": "ch15",
+      "aliases": [
+        "Sense-Making",
+        "sense making"
+      ]
+    },
+    {
+      "canonical": "appeal-enhance-awaken",
+      "label": "Appeal, Enhance, Awaken",
+      "home_chapter": "ch16",
+      "aliases": [
+        "Appeal, Enhance, Awaken",
+        "appeal enhance awaken"
+      ]
+    },
+    {
+      "canonical": "double-diamond",
+      "label": "Double Diamond",
+      "home_chapter": "ch17",
+      "aliases": [
+        "Double Diamond",
+        "duplo diamante"
+      ]
+    }
+  ]
+}

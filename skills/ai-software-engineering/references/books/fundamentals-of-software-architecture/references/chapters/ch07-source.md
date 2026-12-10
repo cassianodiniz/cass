@@ -235,7 +235,7 @@ Figure 7-1. A decision tree that uses architectural characteristics scope to hel
 
 The architecture-quantum workflow separates monolithic from distributed concerns, chooses quanta and persistence, then chooses communication between quanta.
 
-[Original PDF p. 195 — asset-p0195-01](../figures/asset-p0195-01.png)
+[Original PDF p. 195 — asset-p0195-01 no Drive](https://drive.google.com/file/d/1W6K5bTvw-D8sN6-4sX852GqD5V1s5bgr/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0195-01.png`
 
 <!-- PDF_PAGE: 196 -->
 
@@ -255,7 +255,7 @@ As we discussed in Chapter 4, architects must analyze architectural characteris
 
 Business domain and characteristic analysis can lead to one monolithic set of characteristics or several distributed sets or constraints.
 
-[Original PDF p. 196 — asset-p0196-01](../figures/asset-p0196-01.png)
+[Original PDF p. 196 — asset-p0196-01 no Drive](https://drive.google.com/file/d/19ryTJNuyYXxbWipiBaXynOqwBrLvqZe4/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0196-01.png`
 
 <!-- PDF_PAGE: 197 -->
 
@@ -279,7 +279,7 @@ Different groups of boxes are chosen as architectural quanta in a distributed de
 
 Persistence decisions attach databases to the deployment allocation for monolithic and distributed structures.
 
-[Original PDF p. 197 — asset-p0197-01](../figures/asset-p0197-01.png) · [Original PDF p. 197 — asset-p0197-02](../figures/asset-p0197-02.png)
+[Original PDF p. 197 — asset-p0197-01 no Drive](https://drive.google.com/file/d/1SOAzbLVg8WzwnoQu9pzCE1Bv5wRevZpq/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0197-01.png` · [Original PDF p. 197 — asset-p0197-02 no Drive](https://drive.google.com/file/d/141JZ9bqzAPBmAGA73KLVHHw0ClyHfux0/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0197-02.png`
 
 <!-- PDF_PAGE: 198 -->
 
@@ -335,7 +335,7 @@ distinct clusters forming, as shown in Figure 7-6.
 
 The electronic device recycling example moves from public quote to device assessment, payment and recycling or resale.
 
-[Original PDF p. 199 — asset-p0199-01](../figures/asset-p0199-01.png)
+[Original PDF p. 199 — asset-p0199-01 no Drive](https://drive.google.com/file/d/1z4aJPD0A37eu3BOaS5hKdWCTah9OlSri/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0199-01.png`
 
 <!-- PDF_PAGE: 200 -->
 
@@ -349,7 +349,7 @@ The public-facing parts of the application need scalability , availability , and
 
 Customer-facing, assessment, and recycling/accounting concerns have different driving characteristics, including scalability, testability and data integrity.
 
-[Original PDF p. 200 — asset-p0200-01](../figures/asset-p0200-01.png)
+[Original PDF p. 200 — asset-p0200-01 no Drive](https://drive.google.com/file/d/1PM8SuykEWACnf9_91nikAlFTUk28W4xg/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0200-01.png`
 
 <!-- PDF_PAGE: 201 -->
 
@@ -381,7 +381,7 @@ many of the operational architectural characteristics of a system. Architects
 
 Quote and item status share a database, assessment has its own, and recycling-related services share a separate group and database.
 
-[Original PDF p. 201 — asset-p0201-01](../figures/asset-p0201-01.png)
+[Original PDF p. 201 — asset-p0201-01 no Drive](https://drive.google.com/file/d/1VEZNcxvy0vdWT7MWSbOEzv3P-109kvnP/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0201-01.png`
 
 <!-- PDF_PAGE: 202 -->
 

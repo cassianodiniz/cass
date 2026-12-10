@@ -50,7 +50,7 @@ total number of groups possible on the system. 16 The “*” does not stand for
 
                                   Page 1634 of 1641
 
-[Original PDF p. 1634 — check-p1634](../figures/check-p1634.png)
+[Original PDF p. 1634 — check-p1634 no Drive](https://drive.google.com/file/d/1PkXiOlXGFVI7DLiv5c1nmEuaKDejJ53-/view?usp=drivesdk) `Imagens/computer-security/check-p1634.png`
 
 <!-- PDF_PAGE: 1635 -->
 
@@ -101,7 +101,7 @@ instant messaging systems developed and has a number of open source server
 
                                  Page 1635 of 1641
 
-[Original PDF p. 1635 — check-p1635](../figures/check-p1635.png)
+[Original PDF p. 1635 — check-p1635 no Drive](https://drive.google.com/file/d/1AQmAgizsh7bkoGQYm3CU98-aHfYIbKCr/view?usp=drivesdk) `Imagens/computer-security/check-p1635.png`
 
 <!-- PDF_PAGE: 1636 -->
 
@@ -152,7 +152,7 @@ because it is the classic C style and to avoid issues of word alignment in its
 
                                  Page 1636 of 1641
 
-[Original PDF p. 1636 — check-p1636](../figures/check-p1636.png)
+[Original PDF p. 1636 — check-p1636 no Drive](https://drive.google.com/file/d/1_BBMbxMwSNgRxk1kijAXaQvXsK0os6DB/view?usp=drivesdk) `Imagens/computer-security/check-p1636.png`
 
 <!-- PDF_PAGE: 1637 -->
 
@@ -203,7 +203,7 @@ used here for brevity in the example. A well-designed script should display a
 
                                  Page 1637 of 1641
 
-[Original PDF p. 1637 — check-p1637](../figures/check-p1637.png)
+[Original PDF p. 1637 — check-p1637 no Drive](https://drive.google.com/file/d/15pIsth4W2MGDNVGcIiJ6vOt5TXT2q7kw/view?usp=drivesdk) `Imagens/computer-security/check-p1637.png`
 
 <!-- PDF_PAGE: 1638 -->
 
@@ -254,7 +254,7 @@ security experts make a distinction between an audit trail and an audit log as
 
                                 Page 1638 of 1641
 
-[Original PDF p. 1638 — check-p1638](../figures/check-p1638.png)
+[Original PDF p. 1638 — check-p1638 no Drive](https://drive.google.com/file/d/1NouRPVgW-jvRvJF5ACU-ocquF7ylr5CG/view?usp=drivesdk) `Imagens/computer-security/check-p1638.png`
 
 <!-- PDF_PAGE: 1639 -->
 
@@ -305,7 +305,7 @@ as a security function. This is a different function than medium access control
 
                                 Page 1639 of 1641
 
-[Original PDF p. 1639 — check-p1639](../figures/check-p1639.png)
+[Original PDF p. 1639 — check-p1639 no Drive](https://drive.google.com/file/d/1WItpoRBa5gPfL1I0YMyK4HBWe099ZtPz/view?usp=drivesdk) `Imagens/computer-security/check-p1639.png`
 
 <!-- PDF_PAGE: 1640 -->
 
@@ -350,7 +350,7 @@ the composition of f and g and is denoted as F=g∘f�=�∘�.
 
                                 Page 1640 of 1641
 
-[Original PDF p. 1640 — check-p1640](../figures/check-p1640.png)
+[Original PDF p. 1640 — check-p1640 no Drive](https://drive.google.com/file/d/1Dt3LCqwJSnJ5KI6y9jE0b6-y4Gva4c_V/view?usp=drivesdk) `Imagens/computer-security/check-p1640.png`
 
 <!-- PDF_PAGE: 1641 -->
 
@@ -358,4 +358,4 @@ the composition of f and g and is denoted as F=g∘f�=�∘�.
 
 Page 1641 of 1641
 
-[Original PDF p. 1641 — check-p1641](../figures/check-p1641.png)
+[Original PDF p. 1641 — check-p1641 no Drive](https://drive.google.com/file/d/1nhcGkP_jVhzmAYQSiVX17-n5rRGESl1U/view?usp=drivesdk) `Imagens/computer-security/check-p1641.png`

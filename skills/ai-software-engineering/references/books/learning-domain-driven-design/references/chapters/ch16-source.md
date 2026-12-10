@@ -30,7 +30,7 @@ Figure 16-1. A relational database schema describing the relationships between e
 
 Operational support cases, users, roles, case categories and messages are linked by primary and foreign keys.
 
-[Original PDF p. 454 — asset-p0454-01](../figures/asset-p0454-01.png)
+[Original PDF p. 454 — asset-p0454-01 no Drive](https://drive.google.com/file/d/1Q0m0H3EL-wCP4VFcI-4X9Y9fBme0n_vQ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0454-01.png`
 
 <!-- PDF_PAGE: 455 -->
 
@@ -73,7 +73,7 @@ the fact table Fact_CaseStatus in Figure 16-3. It contains the
 
 Fact_SolvedCases uses CaseId and foreign keys for agent, category, opened and closed dates and customer.
 
-[Original PDF p. 457 — asset-p0457-01](../figures/asset-p0457-01.png)
+[Original PDF p. 457 — asset-p0457-01 no Drive](https://drive.google.com/file/d/1No9umR11vhNEhmzXUtOp0oHR0SWh2osj/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0457-01.png`
 
 <!-- PDF_PAGE: 458 -->
 
@@ -117,7 +117,7 @@ wasteful in some cases and even technically impossible in others.
 
 Fact_CaseStatus contains six historical records for one case, with timestamps and status values 1, 2, 2, 3, 2 and 4.
 
-[Original PDF p. 458 — asset-p0458-01](../figures/asset-p0458-01.png)
+[Original PDF p. 458 — asset-p0458-01 no Drive](https://drive.google.com/file/d/1wFLpf-sAy7RSe64Xhx9FiJMmqFXPk_e_/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0458-01.png`
 
 <!-- PDF_PAGE: 459 -->
 
@@ -139,7 +139,7 @@ Figure 16-4. The SolvedCases fact surrounded by its dimensions
 
 The solved-case fact links to dimensions for agents, category, customers, escalation status and date.
 
-[Original PDF p. 459 — asset-p0459-01](../figures/asset-p0459-01.png)
+[Original PDF p. 459 — asset-p0459-01 no Drive](https://drive.google.com/file/d/1C6441mjGvEi3nzUAnCleivhTp-0Qzvlq/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0459-01.png`
 
 <!-- PDF_PAGE: 460 -->
 
@@ -167,7 +167,7 @@ Another predominant analytical model is the snowflake schema. The snowflake sche
 
 A star schema has a central fact table with many-to-one links to descriptive dimensions.
 
-[Original PDF p. 461 — asset-p0461-01](../figures/asset-p0461-01.png)
+[Original PDF p. 461 — asset-p0461-01 no Drive](https://drive.google.com/file/d/1R0HxG6Jo7myVYrK0dGg9dddqFGoUKTTk/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0461-01.png`
 
 <!-- PDF_PAGE: 462 -->
 
@@ -185,7 +185,7 @@ Figure 16-6. Multilevel dimensions in the snowflake schema
 
 A snowflake schema further normalizes its dimensions into related dimensions.
 
-[Original PDF p. 462 — asset-p0462-01](../figures/asset-p0462-01.png)
+[Original PDF p. 462 — asset-p0462-01 no Drive](https://drive.google.com/file/d/10NNYllon6ZYE-_rgfihIHOV5v7Yp_AB-/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0462-01.png`
 
 <!-- PDF_PAGE: 463 -->
 
@@ -213,7 +213,7 @@ Figure 16-7. A typical enterprise data warehouse architecture
 
 ETL stages data from operational systems and logs before serving a central warehouse for analysis and reporting.
 
-[Original PDF p. 464 — asset-p0464-01](../figures/asset-p0464-01.png)
+[Original PDF p. 464 — asset-p0464-01 no Drive](https://drive.google.com/file/d/1TyfsiA9xR-LLhkJCaOxb1QLA3GRVQW3t/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0464-01.png`
 
 <!-- PDF_PAGE: 465 -->
 
@@ -235,7 +235,7 @@ When the data is ingested into a data mart from the enterprise data warehouse, t
 
 Independent analytical data marts specialize in marketing and support desk, with some drawing from warehouse data.
 
-[Original PDF p. 466 — asset-p0466-01](../figures/asset-p0466-01.png)
+[Original PDF p. 466 — asset-p0466-01 no Drive](https://drive.google.com/file/d/1qnqQ8_9rTUn74dbJw-odvmmbV_hxLhY7/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0466-01.png`
 
 <!-- PDF_PAGE: 467 -->
 
@@ -255,7 +255,7 @@ The data lake architecture addresses some of the shortcomings of the data wareho
 
 A product team owns operational data while a separate data team owns the central analytical warehouse fed by ETL.
 
-[Original PDF p. 467 — asset-p0467-01](../figures/asset-p0467-01.png)
+[Original PDF p. 467 — asset-p0467-01 no Drive](https://drive.google.com/file/d/1n8oRMB5g5C30jO6X3mQHIqv0kJlFmEwi/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0467-01.png`
 
 <!-- PDF_PAGE: 468 -->
 
@@ -275,7 +275,7 @@ Since the operational systems' data is persisted in its original, raw form and i
 
 A data lake retains input from operational systems before transformation for the warehouse.
 
-[Original PDF p. 468 — asset-p0468-01](../figures/asset-p0468-01.png)
+[Original PDF p. 468 — asset-p0468-01 no Drive](https://drive.google.com/file/d/1eZY0x8LXud71MIczJKE904icPjyOCdnv/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0468-01.png`
 
 <!-- PDF_PAGE: 469 -->
 
@@ -295,7 +295,7 @@ Furthermore, since data lakes are schema-less-there is no schema imposed on the 
 
 Separate transformation versions can operate over data retained in a lake.
 
-[Original PDF p. 469 — asset-p0469-01](../figures/asset-p0469-01.png)
+[Original PDF p. 469 — asset-p0469-01 no Drive](https://drive.google.com/file/d/1teBtelosfOz8WHtLCJgyG5SmmDrthxqJ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0469-01.png`
 
 <!-- PDF_PAGE: 470 -->
 
@@ -337,7 +337,7 @@ Figure 16-12. Aligning the ownership boundaries of the analytical models with th
 
 Marketing, Support and Sales domains own their analytical models as well as their operational systems.
 
-[Original PDF p. 473 — asset-p0473-01](../figures/asset-p0473-01.png)
+[Original PDF p. 473 — asset-p0473-01 no Drive](https://drive.google.com/file/d/1S03ndAtJ2iVFCXBcBjrdydJksVuUeDwQ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0473-01.png`
 
 <!-- PDF_PAGE: 474 -->
 
@@ -370,7 +370,7 @@ Analytical data should be treated the same as any public API:
 
 A product team's operational and analytical models feed data-product interfaces and analytical outputs.
 
-[Original PDF p. 475 — asset-p0475-01](../figures/asset-p0475-01.png)
+[Original PDF p. 475 — asset-p0475-01 no Drive](https://drive.google.com/file/d/1gtDELQki0BeHfRM-4FEqRn1COXoSK-ol/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0475-01.png`
 
 <!-- PDF_PAGE: 476 -->
 
@@ -408,7 +408,7 @@ Figure 16-14. The governance group, which ensures that the distributed data anal
 
 Several domain product teams cooperate with domain data and platform roles to implement governance.
 
-[Original PDF p. 478 — asset-p0478-01](../figures/asset-p0478-01.png)
+[Original PDF p. 478 — asset-p0478-01 no Drive](https://drive.google.com/file/d/1rmd4DvkJfThQM1ZwpkyLCwOlJlYNBbTj/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0478-01.png`
 
 <!-- PDF_PAGE: 479 -->
 
@@ -438,7 +438,7 @@ Finally, since the data mesh architecture combines the different bounded context
 
 Operational changes feed two analytical projections whose versions and user-facing outputs can evolve independently.
 
-[Original PDF p. 481 — asset-p0481-01](../figures/asset-p0481-01.png)
+[Original PDF p. 481 — asset-p0481-01 no Drive](https://drive.google.com/file/d/1AeFlGkVYdHyXo0sOgpMpUm2Oa8Nj8rC6/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0481-01.png`
 
 <!-- PDF_PAGE: 482 -->
 

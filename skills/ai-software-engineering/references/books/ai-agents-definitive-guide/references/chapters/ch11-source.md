@@ -129,7 +129,7 @@ Later versions 2 , 3 , 4 extend this idea further by reducing nonmatrix operatio
 
 Conventional attention materializes the full QKᵀ matrix in HBM, applies softmax, then multiplies by V. The tiled design loads Q/K/V tiles into SRAM, computes attention with online softmax and accumulates the output before advancing.
 
-[Original figure 1 from PDF p. 428](../figures/page-0428-figure-1.png) · [Original figure 2 from PDF p. 428](../figures/page-0428-figure-2.png)
+[Original figure 1 from PDF p. 428 no Drive](https://drive.google.com/file/d/11Ig2VoVY8UYtmq4ZpE_1ksuYoD3KSmQk/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0428-figure-1.png` · [Original figure 2 from PDF p. 428 no Drive](https://drive.google.com/file/d/1w-W93f2yY8q5iE9YscV7DTiN8ZZpFByg/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0428-figure-2.png`
 
 <!-- PDF_PAGE: 429 -->
 
@@ -187,7 +187,7 @@ Because different steps in an agentic workflow have different cost curves, the m
 
 Relative tokens versus single shot: Single shot 1.00×; Supervisor multi-agent 3.14×; ReAct 3.30×. The comparison is the illustrative architecture estimate in Figure 11-3.
 
-[Original figure 1 from PDF p. 432](../figures/page-0432-figure-1.png)
+[Original figure 1 from PDF p. 432 no Drive](https://drive.google.com/file/d/1r4SuW8BExMeub3YASSvYtSg1N1nDtO7E/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0432-figure-1.png`
 
 <!-- PDF_PAGE: 433 -->
 
@@ -223,7 +223,7 @@ The self-hosted and hybrid curves rise in steps because capacity is provisioned 
 
 Log-scale cost-versus-volume graph: horizontal axis monthly requests (1K to 10M), vertical axis total monthly cost in USD. Curves compare full self-hosted, hybrid (sensitive self-hosted/frontier API), and full OpenRouter plus self-hosted ModernBERT. Read precise assumptions from the surrounding table and prose.
 
-[Original figure 1 from PDF p. 434](../figures/page-0434-figure-1.png)
+[Original figure 1 from PDF p. 434 no Drive](https://drive.google.com/file/d/1STLQkmNLPUu-7fL8OzJnWrNyBW8Woppq/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0434-figure-1.png`
 
 <!-- PDF_PAGE: 435 -->
 
@@ -245,7 +245,7 @@ Figure 11-5. High-level control flow for memoized planner decisions in a progres
 
 A cached decision maps state S to X for constant-time reuse. On a miss, the LLM reasons to infer X, then stores the mapping S → X.
 
-[Original figure 1 from PDF p. 435](../figures/page-0435-figure-1.png)
+[Original figure 1 from PDF p. 435 no Drive](https://drive.google.com/file/d/1c7TpyHhKqwFmH5TIoEv_UKVw_5TURB_L/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0435-figure-1.png`
 
 <!-- PDF_PAGE: 436 -->
 
@@ -656,7 +656,7 @@ The key point is that it's not just cost reduction, but also eliminating redunda
 
 Cumulative LLM calls versus cumulative planner steps. At step 15 the no-cache trajectory shows 15 calls and the tiered-cache trajectory shows 8. The caption reports 47% avoided.
 
-[Original figure 1 from PDF p. 453](../figures/page-0453-figure-1.png)
+[Original figure 1 from PDF p. 453 no Drive](https://drive.google.com/file/d/1JYv3IsXgfMkzp3EQvdTVRzRR9QYUu8sg/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0453-figure-1.png`
 
 <!-- PDF_PAGE: 454 -->
 

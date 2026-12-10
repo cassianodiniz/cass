@@ -32,7 +32,7 @@ Filters are self-contained pieces of functionality that are independent from oth
 
 The pipeline topology connects filters through directional pipes.
 
-[Original PDF p. 334 — asset-p0334-01](../figures/asset-p0334-01.png)
+[Original PDF p. 334 — asset-p0334-01 no Drive](https://drive.google.com/file/d/1WH3rxOfnI5DTwCfVo37es5PY1PkDgH8o/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0334-01.png`
 
 <!-- PDF_PAGE: 335 -->
 
@@ -157,7 +157,7 @@ each step is executed exactly once, and Express, where each step can
 
 An analysis pipeline collects raw data, applies a time-series selection and trend analysis, and produces a report.
 
-[Original PDF p. 339 — asset-p0339-01](../figures/asset-p0339-01.png)
+[Original PDF p. 339 — asset-p0339-01 no Drive](https://drive.google.com/file/d/1n7VFRDasYzeQ458tqJskv3-MHZKjMkQa/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0339-01.png`
 
 <!-- PDF_PAGE: 340 -->
 
@@ -233,7 +233,7 @@ to avoid collaboration between them. If bidirectional communication turns
 }
 ```
 
-[Original PDF p. 341 — clipped-p0341](../figures/clipped-p0341.png)
+[Original PDF p. 341 — clipped-p0341 no Drive](https://drive.google.com/file/d/1Sjl4UxU5OiSewHW-6ZMVCPc_HrYX1OOI/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0341.png`
 
 <!-- PDF_PAGE: 342 -->
 
@@ -267,7 +267,7 @@ govern pipeline architectures.
 
 > Original source layout: A scroll box continues from the preceding page area without adding readable code; the governance prose is preserved.
 
-[Original PDF p. 342 — clipped-p0342](../figures/clipped-p0342.png)
+[Original PDF p. 342 — clipped-p0342 no Drive](https://drive.google.com/file/d/1vlAB8Pv4P0JseMepcu6BsEPcaeOmdj-2/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0342.png`
 
 <!-- PDF_PAGE: 343 -->
 
@@ -332,7 +332,7 @@ class Filter : System.Attribute {
 }
 ```
 
-[Original PDF p. 344 — clipped-p0344](../figures/clipped-p0344.png)
+[Original PDF p. 344 — clipped-p0344 no Drive](https://drive.google.com/file/d/1xPwNpN7-V8BrKbN3GKJaC97HF5zBLMDp/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0344.png`
 
 <!-- PDF_PAGE: 345 -->
 
@@ -390,7 +390,7 @@ class FilterEntrypoint : System.Attribute {}
 @Filter(FilterType.TRANSFORMER)
 ```
 
-[Original PDF p. 345 — clipped-p0345](../figures/clipped-p0345.png)
+[Original PDF p. 345 — clipped-p0345 no Drive](https://drive.google.com/file/d/14X2c-Ql87bgHtfO6RrZJasI6Dx13KIqX/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0345.png`
 
 <!-- PDF_PAGE: 346 -->
 
@@ -514,7 +514,7 @@ have the complexities associated with distributed architecture styles—
 
 The pipeline rating chart gives four stars for simplicity, three for testability, evolvability and responsiveness, and one for scalability, elasticity and fault tolerance.
 
-[Original PDF p. 349 — asset-p0349-01](../figures/asset-p0349-01.png)
+[Original PDF p. 349 — asset-p0349-01 no Drive](https://drive.google.com/file/d/1H8qhRY2lWKstZHwR6ueZ9UBZeRLAdwq5/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0349-01.png`
 
 <!-- PDF_PAGE: 350 -->
 
@@ -601,7 +601,7 @@ The system depicted in Figure 12-4 uses the pipeline architecture style to proc
 
 Kafka-delivered information enters a producer filter, is routed through tester and calculating filters, and reaches a MongoDB consumer.
 
-[Original PDF p. 353 — asset-p0353-01](../figures/asset-p0353-01.png)
+[Original PDF p. 353 — asset-p0353-01 no Drive](https://drive.google.com/file/d/1WoxZurkeGYy3KbJVCLK2JdcXLIk--RpG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0353-01.png`
 
 <!-- PDF_PAGE: 354 -->
 

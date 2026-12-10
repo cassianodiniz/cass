@@ -1,0 +1,1595 @@
+{
+  "physical_pages": 318,
+  "native_fallbacks": [
+    {
+      "page": 2,
+      "native_words": 17,
+      "docling_words": 5,
+      "shared": 2
+    },
+    {
+      "page": 3,
+      "native_words": 49,
+      "docling_words": 231,
+      "shared": 49
+    },
+    {
+      "page": 4,
+      "native_words": 77,
+      "docling_words": 228,
+      "shared": 77
+    },
+    {
+      "page": 5,
+      "native_words": 105,
+      "docling_words": 228,
+      "shared": 105
+    },
+    {
+      "page": 7,
+      "native_words": 2,
+      "docling_words": 5,
+      "shared": 2
+    },
+    {
+      "page": 8,
+      "native_words": 170,
+      "docling_words": 269,
+      "shared": 170
+    },
+    {
+      "page": 9,
+      "native_words": 167,
+      "docling_words": 206,
+      "shared": 167
+    },
+    {
+      "page": 11,
+      "native_words": 263,
+      "docling_words": 458,
+      "shared": 263
+    },
+    {
+      "page": 12,
+      "native_words": 210,
+      "docling_words": 268,
+      "shared": 210
+    },
+    {
+      "page": 13,
+      "native_words": 79,
+      "docling_words": 82,
+      "shared": 79
+    },
+    {
+      "page": 15,
+      "native_words": 71,
+      "docling_words": 659,
+      "shared": 70
+    },
+    {
+      "page": 16,
+      "native_words": 313,
+      "docling_words": 613,
+      "shared": 313
+    },
+    {
+      "page": 17,
+      "native_words": 276,
+      "docling_words": 613,
+      "shared": 276
+    },
+    {
+      "page": 18,
+      "native_words": 133,
+      "docling_words": 459,
+      "shared": 133
+    },
+    {
+      "page": 19,
+      "native_words": 305,
+      "docling_words": 390,
+      "shared": 303
+    },
+    {
+      "page": 20,
+      "native_words": 301,
+      "docling_words": 668,
+      "shared": 299
+    },
+    {
+      "page": 21,
+      "native_words": 333,
+      "docling_words": 783,
+      "shared": 333
+    },
+    {
+      "page": 22,
+      "native_words": 321,
+      "docling_words": 783,
+      "shared": 321
+    },
+    {
+      "page": 23,
+      "native_words": 291,
+      "docling_words": 1385,
+      "shared": 291
+    },
+    {
+      "page": 24,
+      "native_words": 316,
+      "docling_words": 597,
+      "shared": 316
+    },
+    {
+      "page": 25,
+      "native_words": 282,
+      "docling_words": 906,
+      "shared": 280
+    },
+    {
+      "page": 26,
+      "native_words": 281,
+      "docling_words": 859,
+      "shared": 280
+    },
+    {
+      "page": 27,
+      "native_words": 297,
+      "docling_words": 548,
+      "shared": 296
+    },
+    {
+      "page": 28,
+      "native_words": 244,
+      "docling_words": 661,
+      "shared": 244
+    },
+    {
+      "page": 29,
+      "native_words": 260,
+      "docling_words": 418,
+      "shared": 260
+    },
+    {
+      "page": 30,
+      "native_words": 274,
+      "docling_words": 652,
+      "shared": 274
+    },
+    {
+      "page": 31,
+      "native_words": 280,
+      "docling_words": 589,
+      "shared": 280
+    },
+    {
+      "page": 32,
+      "native_words": 288,
+      "docling_words": 795,
+      "shared": 288
+    },
+    {
+      "page": 33,
+      "native_words": 294,
+      "docling_words": 537,
+      "shared": 293
+    },
+    {
+      "page": 34,
+      "native_words": 287,
+      "docling_words": 1032,
+      "shared": 285
+    },
+    {
+      "page": 35,
+      "native_words": 307,
+      "docling_words": 472,
+      "shared": 307
+    },
+    {
+      "page": 36,
+      "native_words": 279,
+      "docling_words": 874,
+      "shared": 279
+    },
+    {
+      "page": 37,
+      "native_words": 282,
+      "docling_words": 847,
+      "shared": 282
+    },
+    {
+      "page": 38,
+      "native_words": 318,
+      "docling_words": 457,
+      "shared": 318
+    },
+    {
+      "page": 39,
+      "native_words": 277,
+      "docling_words": 677,
+      "shared": 275
+    },
+    {
+      "page": 40,
+      "native_words": 330,
+      "docling_words": 511,
+      "shared": 330
+    },
+    {
+      "page": 41,
+      "native_words": 307,
+      "docling_words": 621,
+      "shared": 307
+    },
+    {
+      "page": 42,
+      "native_words": 313,
+      "docling_words": 609,
+      "shared": 313
+    },
+    {
+      "page": 43,
+      "native_words": 324,
+      "docling_words": 457,
+      "shared": 324
+    },
+    {
+      "page": 44,
+      "native_words": 308,
+      "docling_words": 715,
+      "shared": 308
+    },
+    {
+      "page": 45,
+      "native_words": 290,
+      "docling_words": 725,
+      "shared": 290
+    },
+    {
+      "page": 46,
+      "native_words": 276,
+      "docling_words": 455,
+      "shared": 276
+    },
+    {
+      "page": 47,
+      "native_words": 293,
+      "docling_words": 502,
+      "shared": 293
+    },
+    {
+      "page": 48,
+      "native_words": 279,
+      "docling_words": 1370,
+      "shared": 279
+    },
+    {
+      "page": 49,
+      "native_words": 317,
+      "docling_words": 1039,
+      "shared": 316
+    },
+    {
+      "page": 50,
+      "native_words": 325,
+      "docling_words": 1039,
+      "shared": 324
+    },
+    {
+      "page": 51,
+      "native_words": 328,
+      "docling_words": 1039,
+      "shared": 328
+    },
+    {
+      "page": 52,
+      "native_words": 313,
+      "docling_words": 489,
+      "shared": 313
+    },
+    {
+      "page": 53,
+      "native_words": 181,
+      "docling_words": 273,
+      "shared": 181
+    },
+    {
+      "page": 54,
+      "native_words": 317,
+      "docling_words": 370,
+      "shared": 317
+    },
+    {
+      "page": 55,
+      "native_words": 302,
+      "docling_words": 466,
+      "shared": 302
+    },
+    {
+      "page": 56,
+      "native_words": 154,
+      "docling_words": 402,
+      "shared": 154
+    },
+    {
+      "page": 57,
+      "native_words": 147,
+      "docling_words": 175,
+      "shared": 147
+    },
+    {
+      "page": 58,
+      "native_words": 270,
+      "docling_words": 692,
+      "shared": 270
+    },
+    {
+      "page": 59,
+      "native_words": 319,
+      "docling_words": 424,
+      "shared": 318
+    },
+    {
+      "page": 60,
+      "native_words": 134,
+      "docling_words": 531,
+      "shared": 134
+    },
+    {
+      "page": 61,
+      "native_words": 294,
+      "docling_words": 361,
+      "shared": 294
+    },
+    {
+      "page": 62,
+      "native_words": 303,
+      "docling_words": 589,
+      "shared": 303
+    },
+    {
+      "page": 63,
+      "native_words": 214,
+      "docling_words": 655,
+      "shared": 214
+    },
+    {
+      "page": 64,
+      "native_words": 316,
+      "docling_words": 567,
+      "shared": 316
+    },
+    {
+      "page": 65,
+      "native_words": 281,
+      "docling_words": 703,
+      "shared": 281
+    },
+    {
+      "page": 66,
+      "native_words": 315,
+      "docling_words": 460,
+      "shared": 315
+    },
+    {
+      "page": 67,
+      "native_words": 314,
+      "docling_words": 365,
+      "shared": 314
+    },
+    {
+      "page": 68,
+      "native_words": 298,
+      "docling_words": 479,
+      "shared": 298
+    },
+    {
+      "page": 69,
+      "native_words": 338,
+      "docling_words": 617,
+      "shared": 338
+    },
+    {
+      "page": 70,
+      "native_words": 310,
+      "docling_words": 646,
+      "shared": 310
+    },
+    {
+      "page": 71,
+      "native_words": 308,
+      "docling_words": 592,
+      "shared": 306
+    },
+    {
+      "page": 72,
+      "native_words": 258,
+      "docling_words": 755,
+      "shared": 258
+    },
+    {
+      "page": 73,
+      "native_words": 287,
+      "docling_words": 377,
+      "shared": 287
+    },
+    {
+      "page": 74,
+      "native_words": 380,
+      "docling_words": 513,
+      "shared": 380
+    },
+    {
+      "page": 75,
+      "native_words": 416,
+      "docling_words": 599,
+      "shared": 416
+    },
+    {
+      "page": 76,
+      "native_words": 370,
+      "docling_words": 576,
+      "shared": 370
+    },
+    {
+      "page": 81,
+      "native_words": 335,
+      "docling_words": 922,
+      "shared": 335
+    },
+    {
+      "page": 82,
+      "native_words": 314,
+      "docling_words": 922,
+      "shared": 314
+    },
+    {
+      "page": 83,
+      "native_words": 304,
+      "docling_words": 1183,
+      "shared": 304
+    },
+    {
+      "page": 84,
+      "native_words": 313,
+      "docling_words": 965,
+      "shared": 313
+    },
+    {
+      "page": 85,
+      "native_words": 293,
+      "docling_words": 695,
+      "shared": 293
+    },
+    {
+      "page": 86,
+      "native_words": 305,
+      "docling_words": 695,
+      "shared": 305
+    },
+    {
+      "page": 87,
+      "native_words": 325,
+      "docling_words": 997,
+      "shared": 325
+    },
+    {
+      "page": 88,
+      "native_words": 309,
+      "docling_words": 950,
+      "shared": 309
+    },
+    {
+      "page": 89,
+      "native_words": 332,
+      "docling_words": 950,
+      "shared": 332
+    },
+    {
+      "page": 90,
+      "native_words": 310,
+      "docling_words": 950,
+      "shared": 310
+    },
+    {
+      "page": 91,
+      "native_words": 305,
+      "docling_words": 1441,
+      "shared": 302
+    },
+    {
+      "page": 92,
+      "native_words": 336,
+      "docling_words": 1441,
+      "shared": 336
+    },
+    {
+      "page": 93,
+      "native_words": 314,
+      "docling_words": 1441,
+      "shared": 312
+    },
+    {
+      "page": 94,
+      "native_words": 339,
+      "docling_words": 1441,
+      "shared": 339
+    },
+    {
+      "page": 95,
+      "native_words": 298,
+      "docling_words": 1596,
+      "shared": 298
+    },
+    {
+      "page": 96,
+      "native_words": 290,
+      "docling_words": 1494,
+      "shared": 290
+    },
+    {
+      "page": 97,
+      "native_words": 330,
+      "docling_words": 1395,
+      "shared": 330
+    },
+    {
+      "page": 98,
+      "native_words": 343,
+      "docling_words": 1395,
+      "shared": 343
+    },
+    {
+      "page": 99,
+      "native_words": 317,
+      "docling_words": 1395,
+      "shared": 317
+    },
+    {
+      "page": 100,
+      "native_words": 279,
+      "docling_words": 1460,
+      "shared": 279
+    },
+    {
+      "page": 101,
+      "native_words": 289,
+      "docling_words": 538,
+      "shared": 289
+    },
+    {
+      "page": 102,
+      "native_words": 249,
+      "docling_words": 352,
+      "shared": 249
+    },
+    {
+      "page": 103,
+      "native_words": 220,
+      "docling_words": 798,
+      "shared": 220
+    },
+    {
+      "page": 104,
+      "native_words": 332,
+      "docling_words": 653,
+      "shared": 332
+    },
+    {
+      "page": 105,
+      "native_words": 264,
+      "docling_words": 671,
+      "shared": 264
+    },
+    {
+      "page": 109,
+      "native_words": 166,
+      "docling_words": 772,
+      "shared": 166
+    },
+    {
+      "page": 110,
+      "native_words": 299,
+      "docling_words": 767,
+      "shared": 299
+    },
+    {
+      "page": 111,
+      "native_words": 307,
+      "docling_words": 767,
+      "shared": 307
+    },
+    {
+      "page": 112,
+      "native_words": 316,
+      "docling_words": 555,
+      "shared": 316
+    },
+    {
+      "page": 113,
+      "native_words": 329,
+      "docling_words": 1224,
+      "shared": 329
+    },
+    {
+      "page": 114,
+      "native_words": 324,
+      "docling_words": 669,
+      "shared": 324
+    },
+    {
+      "page": 115,
+      "native_words": 283,
+      "docling_words": 697,
+      "shared": 283
+    },
+    {
+      "page": 117,
+      "native_words": 305,
+      "docling_words": 667,
+      "shared": 305
+    },
+    {
+      "page": 118,
+      "native_words": 314,
+      "docling_words": 490,
+      "shared": 314
+    },
+    {
+      "page": 119,
+      "native_words": 233,
+      "docling_words": 915,
+      "shared": 233
+    },
+    {
+      "page": 120,
+      "native_words": 289,
+      "docling_words": 468,
+      "shared": 289
+    },
+    {
+      "page": 122,
+      "native_words": 282,
+      "docling_words": 471,
+      "shared": 282
+    },
+    {
+      "page": 123,
+      "native_words": 319,
+      "docling_words": 732,
+      "shared": 319
+    },
+    {
+      "page": 124,
+      "native_words": 263,
+      "docling_words": 393,
+      "shared": 263
+    },
+    {
+      "page": 126,
+      "native_words": 358,
+      "docling_words": 421,
+      "shared": 358
+    },
+    {
+      "page": 127,
+      "native_words": 412,
+      "docling_words": 474,
+      "shared": 412
+    },
+    {
+      "page": 128,
+      "native_words": 380,
+      "docling_words": 507,
+      "shared": 380
+    },
+    {
+      "page": 129,
+      "native_words": 400,
+      "docling_words": 675,
+      "shared": 400
+    },
+    {
+      "page": 130,
+      "native_words": 388,
+      "docling_words": 474,
+      "shared": 388
+    },
+    {
+      "page": 133,
+      "native_words": 242,
+      "docling_words": 257,
+      "shared": 233
+    },
+    {
+      "page": 134,
+      "native_words": 72,
+      "docling_words": 91,
+      "shared": 72
+    },
+    {
+      "page": 135,
+      "native_words": 233,
+      "docling_words": 300,
+      "shared": 233
+    },
+    {
+      "page": 136,
+      "native_words": 302,
+      "docling_words": 1517,
+      "shared": 302
+    },
+    {
+      "page": 137,
+      "native_words": 291,
+      "docling_words": 1272,
+      "shared": 291
+    },
+    {
+      "page": 138,
+      "native_words": 327,
+      "docling_words": 1272,
+      "shared": 327
+    },
+    {
+      "page": 139,
+      "native_words": 300,
+      "docling_words": 1272,
+      "shared": 300
+    },
+    {
+      "page": 140,
+      "native_words": 299,
+      "docling_words": 1272,
+      "shared": 299
+    },
+    {
+      "page": 141,
+      "native_words": 330,
+      "docling_words": 409,
+      "shared": 330
+    },
+    {
+      "page": 142,
+      "native_words": 274,
+      "docling_words": 402,
+      "shared": 272
+    },
+    {
+      "page": 145,
+      "native_words": 302,
+      "docling_words": 797,
+      "shared": 302
+    },
+    {
+      "page": 146,
+      "native_words": 292,
+      "docling_words": 797,
+      "shared": 291
+    },
+    {
+      "page": 147,
+      "native_words": 288,
+      "docling_words": 881,
+      "shared": 288
+    },
+    {
+      "page": 149,
+      "native_words": 163,
+      "docling_words": 767,
+      "shared": 163
+    },
+    {
+      "page": 150,
+      "native_words": 294,
+      "docling_words": 716,
+      "shared": 294
+    },
+    {
+      "page": 151,
+      "native_words": 310,
+      "docling_words": 716,
+      "shared": 310
+    },
+    {
+      "page": 152,
+      "native_words": 318,
+      "docling_words": 553,
+      "shared": 318
+    },
+    {
+      "page": 153,
+      "native_words": 267,
+      "docling_words": 291,
+      "shared": 267
+    },
+    {
+      "page": 155,
+      "native_words": 216,
+      "docling_words": 1204,
+      "shared": 216
+    },
+    {
+      "page": 156,
+      "native_words": 324,
+      "docling_words": 1041,
+      "shared": 324
+    },
+    {
+      "page": 157,
+      "native_words": 327,
+      "docling_words": 1041,
+      "shared": 327
+    },
+    {
+      "page": 158,
+      "native_words": 338,
+      "docling_words": 1041,
+      "shared": 337
+    },
+    {
+      "page": 159,
+      "native_words": 337,
+      "docling_words": 355,
+      "shared": 337
+    },
+    {
+      "page": 160,
+      "native_words": 253,
+      "docling_words": 590,
+      "shared": 253
+    },
+    {
+      "page": 161,
+      "native_words": 288,
+      "docling_words": 598,
+      "shared": 288
+    },
+    {
+      "page": 162,
+      "native_words": 310,
+      "docling_words": 436,
+      "shared": 310
+    },
+    {
+      "page": 163,
+      "native_words": 325,
+      "docling_words": 956,
+      "shared": 325
+    },
+    {
+      "page": 164,
+      "native_words": 329,
+      "docling_words": 956,
+      "shared": 329
+    },
+    {
+      "page": 165,
+      "native_words": 302,
+      "docling_words": 956,
+      "shared": 302
+    },
+    {
+      "page": 166,
+      "native_words": 340,
+      "docling_words": 818,
+      "shared": 340
+    },
+    {
+      "page": 167,
+      "native_words": 323,
+      "docling_words": 818,
+      "shared": 323
+    },
+    {
+      "page": 168,
+      "native_words": 263,
+      "docling_words": 926,
+      "shared": 263
+    },
+    {
+      "page": 169,
+      "native_words": 278,
+      "docling_words": 1381,
+      "shared": 278
+    },
+    {
+      "page": 170,
+      "native_words": 304,
+      "docling_words": 1136,
+      "shared": 304
+    },
+    {
+      "page": 171,
+      "native_words": 315,
+      "docling_words": 1136,
+      "shared": 314
+    },
+    {
+      "page": 172,
+      "native_words": 318,
+      "docling_words": 1136,
+      "shared": 318
+    },
+    {
+      "page": 173,
+      "native_words": 287,
+      "docling_words": 1256,
+      "shared": 287
+    },
+    {
+      "page": 174,
+      "native_words": 283,
+      "docling_words": 2141,
+      "shared": 283
+    },
+    {
+      "page": 175,
+      "native_words": 319,
+      "docling_words": 2048,
+      "shared": 319
+    },
+    {
+      "page": 176,
+      "native_words": 318,
+      "docling_words": 2048,
+      "shared": 318
+    },
+    {
+      "page": 177,
+      "native_words": 318,
+      "docling_words": 2048,
+      "shared": 318
+    },
+    {
+      "page": 178,
+      "native_words": 275,
+      "docling_words": 2048,
+      "shared": 274
+    },
+    {
+      "page": 179,
+      "native_words": 322,
+      "docling_words": 2048,
+      "shared": 322
+    },
+    {
+      "page": 180,
+      "native_words": 304,
+      "docling_words": 2048,
+      "shared": 302
+    },
+    {
+      "page": 183,
+      "native_words": 322,
+      "docling_words": 2287,
+      "shared": 322
+    },
+    {
+      "page": 184,
+      "native_words": 330,
+      "docling_words": 2287,
+      "shared": 330
+    },
+    {
+      "page": 185,
+      "native_words": 340,
+      "docling_words": 2287,
+      "shared": 340
+    },
+    {
+      "page": 186,
+      "native_words": 331,
+      "docling_words": 2287,
+      "shared": 331
+    },
+    {
+      "page": 187,
+      "native_words": 325,
+      "docling_words": 2287,
+      "shared": 325
+    },
+    {
+      "page": 188,
+      "native_words": 336,
+      "docling_words": 2287,
+      "shared": 336
+    },
+    {
+      "page": 189,
+      "native_words": 306,
+      "docling_words": 2289,
+      "shared": 306
+    },
+    {
+      "page": 191,
+      "native_words": 322,
+      "docling_words": 1090,
+      "shared": 322
+    },
+    {
+      "page": 192,
+      "native_words": 319,
+      "docling_words": 783,
+      "shared": 319
+    },
+    {
+      "page": 193,
+      "native_words": 312,
+      "docling_words": 783,
+      "shared": 312
+    },
+    {
+      "page": 194,
+      "native_words": 281,
+      "docling_words": 927,
+      "shared": 281
+    },
+    {
+      "page": 195,
+      "native_words": 314,
+      "docling_words": 407,
+      "shared": 314
+    },
+    {
+      "page": 196,
+      "native_words": 320,
+      "docling_words": 330,
+      "shared": 320
+    },
+    {
+      "page": 197,
+      "native_words": 333,
+      "docling_words": 397,
+      "shared": 333
+    },
+    {
+      "page": 198,
+      "native_words": 263,
+      "docling_words": 344,
+      "shared": 263
+    },
+    {
+      "page": 201,
+      "native_words": 249,
+      "docling_words": 869,
+      "shared": 247
+    },
+    {
+      "page": 202,
+      "native_words": 314,
+      "docling_words": 665,
+      "shared": 314
+    },
+    {
+      "page": 203,
+      "native_words": 307,
+      "docling_words": 665,
+      "shared": 307
+    },
+    {
+      "page": 204,
+      "native_words": 267,
+      "docling_words": 1166,
+      "shared": 267
+    },
+    {
+      "page": 205,
+      "native_words": 283,
+      "docling_words": 956,
+      "shared": 283
+    },
+    {
+      "page": 206,
+      "native_words": 309,
+      "docling_words": 956,
+      "shared": 309
+    },
+    {
+      "page": 207,
+      "native_words": 307,
+      "docling_words": 956,
+      "shared": 307
+    },
+    {
+      "page": 208,
+      "native_words": 324,
+      "docling_words": 981,
+      "shared": 324
+    },
+    {
+      "page": 209,
+      "native_words": 323,
+      "docling_words": 667,
+      "shared": 323
+    },
+    {
+      "page": 210,
+      "native_words": 334,
+      "docling_words": 667,
+      "shared": 334
+    },
+    {
+      "page": 211,
+      "native_words": 329,
+      "docling_words": 513,
+      "shared": 329
+    },
+    {
+      "page": 212,
+      "native_words": 323,
+      "docling_words": 652,
+      "shared": 323
+    },
+    {
+      "page": 213,
+      "native_words": 258,
+      "docling_words": 500,
+      "shared": 258
+    },
+    {
+      "page": 214,
+      "native_words": 290,
+      "docling_words": 326,
+      "shared": 289
+    },
+    {
+      "page": 215,
+      "native_words": 257,
+      "docling_words": 298,
+      "shared": 257
+    },
+    {
+      "page": 216,
+      "native_words": 130,
+      "docling_words": 168,
+      "shared": 128
+    },
+    {
+      "page": 217,
+      "native_words": 128,
+      "docling_words": 306,
+      "shared": 128
+    },
+    {
+      "page": 218,
+      "native_words": 316,
+      "docling_words": 415,
+      "shared": 316
+    },
+    {
+      "page": 219,
+      "native_words": 344,
+      "docling_words": 663,
+      "shared": 344
+    },
+    {
+      "page": 220,
+      "native_words": 319,
+      "docling_words": 484,
+      "shared": 319
+    },
+    {
+      "page": 221,
+      "native_words": 293,
+      "docling_words": 672,
+      "shared": 293
+    },
+    {
+      "page": 222,
+      "native_words": 213,
+      "docling_words": 403,
+      "shared": 213
+    },
+    {
+      "page": 223,
+      "native_words": 193,
+      "docling_words": 1350,
+      "shared": 193
+    },
+    {
+      "page": 224,
+      "native_words": 341,
+      "docling_words": 941,
+      "shared": 341
+    },
+    {
+      "page": 225,
+      "native_words": 288,
+      "docling_words": 941,
+      "shared": 288
+    },
+    {
+      "page": 226,
+      "native_words": 292,
+      "docling_words": 941,
+      "shared": 292
+    },
+    {
+      "page": 227,
+      "native_words": 315,
+      "docling_words": 402,
+      "shared": 315
+    },
+    {
+      "page": 228,
+      "native_words": 293,
+      "docling_words": 608,
+      "shared": 293
+    },
+    {
+      "page": 229,
+      "native_words": 341,
+      "docling_words": 893,
+      "shared": 341
+    },
+    {
+      "page": 230,
+      "native_words": 293,
+      "docling_words": 893,
+      "shared": 293
+    },
+    {
+      "page": 231,
+      "native_words": 282,
+      "docling_words": 940,
+      "shared": 282
+    },
+    {
+      "page": 232,
+      "native_words": 93,
+      "docling_words": 115,
+      "shared": 93
+    },
+    {
+      "page": 233,
+      "native_words": 289,
+      "docling_words": 450,
+      "shared": 289
+    },
+    {
+      "page": 234,
+      "native_words": 299,
+      "docling_words": 1019,
+      "shared": 299
+    },
+    {
+      "page": 235,
+      "native_words": 299,
+      "docling_words": 848,
+      "shared": 299
+    },
+    {
+      "page": 236,
+      "native_words": 316,
+      "docling_words": 848,
+      "shared": 315
+    },
+    {
+      "page": 237,
+      "native_words": 300,
+      "docling_words": 1052,
+      "shared": 300
+    },
+    {
+      "page": 238,
+      "native_words": 298,
+      "docling_words": 901,
+      "shared": 298
+    },
+    {
+      "page": 239,
+      "native_words": 308,
+      "docling_words": 624,
+      "shared": 306
+    },
+    {
+      "page": 240,
+      "native_words": 296,
+      "docling_words": 624,
+      "shared": 296
+    },
+    {
+      "page": 241,
+      "native_words": 268,
+      "docling_words": 373,
+      "shared": 268
+    },
+    {
+      "page": 242,
+      "native_words": 291,
+      "docling_words": 315,
+      "shared": 291
+    },
+    {
+      "page": 247,
+      "native_words": 275,
+      "docling_words": 668,
+      "shared": 275
+    },
+    {
+      "page": 248,
+      "native_words": 326,
+      "docling_words": 451,
+      "shared": 326
+    },
+    {
+      "page": 249,
+      "native_words": 125,
+      "docling_words": 537,
+      "shared": 125
+    },
+    {
+      "page": 250,
+      "native_words": 393,
+      "docling_words": 440,
+      "shared": 393
+    },
+    {
+      "page": 251,
+      "native_words": 423,
+      "docling_words": 538,
+      "shared": 423
+    },
+    {
+      "page": 252,
+      "native_words": 432,
+      "docling_words": 571,
+      "shared": 430
+    },
+    {
+      "page": 253,
+      "native_words": 426,
+      "docling_words": 505,
+      "shared": 424
+    },
+    {
+      "page": 254,
+      "native_words": 410,
+      "docling_words": 761,
+      "shared": 410
+    },
+    {
+      "page": 255,
+      "native_words": 369,
+      "docling_words": 401,
+      "shared": 369
+    },
+    {
+      "page": 257,
+      "native_words": 412,
+      "docling_words": 546,
+      "shared": 412
+    },
+    {
+      "page": 258,
+      "native_words": 410,
+      "docling_words": 599,
+      "shared": 410
+    },
+    {
+      "page": 259,
+      "native_words": 400,
+      "docling_words": 786,
+      "shared": 400
+    },
+    {
+      "page": 260,
+      "native_words": 386,
+      "docling_words": 465,
+      "shared": 386
+    },
+    {
+      "page": 262,
+      "native_words": 217,
+      "docling_words": 252,
+      "shared": 217
+    },
+    {
+      "page": 264,
+      "native_words": 282,
+      "docling_words": 1424,
+      "shared": 282
+    },
+    {
+      "page": 265,
+      "native_words": 311,
+      "docling_words": 1236,
+      "shared": 311
+    },
+    {
+      "page": 266,
+      "native_words": 311,
+      "docling_words": 1236,
+      "shared": 311
+    },
+    {
+      "page": 267,
+      "native_words": 332,
+      "docling_words": 1236,
+      "shared": 330
+    },
+    {
+      "page": 268,
+      "native_words": 291,
+      "docling_words": 1900,
+      "shared": 291
+    },
+    {
+      "page": 269,
+      "native_words": 337,
+      "docling_words": 659,
+      "shared": 337
+    },
+    {
+      "page": 270,
+      "native_words": 302,
+      "docling_words": 1660,
+      "shared": 302
+    },
+    {
+      "page": 271,
+      "native_words": 295,
+      "docling_words": 996,
+      "shared": 295
+    },
+    {
+      "page": 272,
+      "native_words": 308,
+      "docling_words": 996,
+      "shared": 308
+    },
+    {
+      "page": 273,
+      "native_words": 322,
+      "docling_words": 996,
+      "shared": 320
+    },
+    {
+      "page": 274,
+      "native_words": 288,
+      "docling_words": 792,
+      "shared": 288
+    },
+    {
+      "page": 275,
+      "native_words": 334,
+      "docling_words": 781,
+      "shared": 334
+    },
+    {
+      "page": 276,
+      "native_words": 287,
+      "docling_words": 898,
+      "shared": 287
+    },
+    {
+      "page": 277,
+      "native_words": 297,
+      "docling_words": 444,
+      "shared": 297
+    },
+    {
+      "page": 278,
+      "native_words": 249,
+      "docling_words": 649,
+      "shared": 249
+    },
+    {
+      "page": 279,
+      "native_words": 299,
+      "docling_words": 391,
+      "shared": 299
+    },
+    {
+      "page": 283,
+      "native_words": 321,
+      "docling_words": 401,
+      "shared": 321
+    },
+    {
+      "page": 284,
+      "native_words": 292,
+      "docling_words": 625,
+      "shared": 292
+    },
+    {
+      "page": 285,
+      "native_words": 312,
+      "docling_words": 546,
+      "shared": 312
+    },
+    {
+      "page": 286,
+      "native_words": 260,
+      "docling_words": 315,
+      "shared": 260
+    },
+    {
+      "page": 287,
+      "native_words": 8,
+      "docling_words": 26,
+      "shared": 8
+    },
+    {
+      "page": 289,
+      "native_words": 308,
+      "docling_words": 673,
+      "shared": 307
+    },
+    {
+      "page": 290,
+      "native_words": 332,
+      "docling_words": 542,
+      "shared": 332
+    },
+    {
+      "page": 291,
+      "native_words": 292,
+      "docling_words": 833,
+      "shared": 292
+    },
+    {
+      "page": 292,
+      "native_words": 296,
+      "docling_words": 579,
+      "shared": 294
+    },
+    {
+      "page": 293,
+      "native_words": 277,
+      "docling_words": 413,
+      "shared": 277
+    },
+    {
+      "page": 294,
+      "native_words": 258,
+      "docling_words": 721,
+      "shared": 258
+    },
+    {
+      "page": 295,
+      "native_words": 302,
+      "docling_words": 389,
+      "shared": 302
+    },
+    {
+      "page": 296,
+      "native_words": 258,
+      "docling_words": 501,
+      "shared": 258
+    },
+    {
+      "page": 297,
+      "native_words": 251,
+      "docling_words": 337,
+      "shared": 251
+    },
+    {
+      "page": 298,
+      "native_words": 287,
+      "docling_words": 668,
+      "shared": 287
+    },
+    {
+      "page": 299,
+      "native_words": 315,
+      "docling_words": 421,
+      "shared": 315
+    },
+    {
+      "page": 300,
+      "native_words": 290,
+      "docling_words": 645,
+      "shared": 290
+    },
+    {
+      "page": 318,
+      "native_words": 2,
+      "docling_words": 5,
+      "shared": 2
+    }
+  ]
+}

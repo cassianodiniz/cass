@@ -16,7 +16,7 @@ Mark Richards &amp; Neal Ford
 
 Second-edition O'Reilly cover with subtitle A Modern Engineering Approach and authors Mark Richards and Neal Ford.
 
-[Original PDF p. 1 — asset-p0001-01](../figures/asset-p0001-01.png)
+[Original PDF p. 1 — asset-p0001-01 no Drive](https://drive.google.com/file/d/1FjNcO9JFj5If61LmsE9f1e9ZaL02Lj12/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0001-01.png`
 
 <!-- PDF_PAGE: 2 -->
 
@@ -95,7 +95,7 @@ O'REILLY®
 
 O'Reilly wordmark in the title matter.
 
-[Original PDF p. 5 — asset-p0005-01](../figures/asset-p0005-01.png)
+[Original PDF p. 5 — asset-p0005-01 no Drive](https://drive.google.com/file/d/1EEbgIcnCxLjQ8n1XPG1ST5OFOyNnvUSB/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0005-01.png`
 
 <!-- PDF_PAGE: 6 -->
 

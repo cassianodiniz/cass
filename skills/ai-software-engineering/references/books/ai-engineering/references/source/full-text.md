@@ -16,7 +16,7 @@ Chip Huyen
 
 AI Engineering cover by Chip Huyen, subtitle Building Applications with Foundation Models, with owl illustration.
 
-[Original PDF p. 1 — asset-p0001-01](../figures/asset-p0001-01.png)
+[Original PDF p. 1 — asset-p0001-01 no Drive](https://drive.google.com/file/d/1L67bIadolnjV6RwCk3e-3Z4NI1pxWoVf/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0001-01.png`
 
 <!-- PDF_PAGE: 2 -->
 
@@ -98,7 +98,7 @@ Chip Huyen O'REILLY®
 
 O’Reilly publisher mark on title page.
 
-[Original PDF p. 5 — asset-p0005-01](../figures/asset-p0005-01.png)
+[Original PDF p. 5 — asset-p0005-01 no Drive](https://drive.google.com/file/d/1cVHnahdYgwXFQ9XtfPUfBBbDXbYhgOsH/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0005-01.png`
 
 <!-- PDF_PAGE: 6 -->
 
@@ -692,7 +692,7 @@ The outputs of language models are open-ended. A language model can use its fixe
 
 Autoregressive language modeling predicts the next token using earlier tokens; masked language modeling predicts a missing token from surrounding tokens.
 
-[Original PDF p. 38 — asset-p0038-01](../figures/asset-p0038-01.png)
+[Original PDF p. 38 — asset-p0038-01 no Drive](https://drive.google.com/file/d/1pbyZSSv1Dy1_-Pzwri7i1aGER9zu3h2t/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0038-01.png`
 
 <!-- PDF_PAGE: 39 -->
 
@@ -841,7 +841,7 @@ Just like language models, multimodal models need data to scale up. Selfsupervis
 
 Multimodal example combines text tokens “This is a” and visual tokens of a dog to predict “Puppy.”
 
-[Original PDF p. 46 — asset-p0046-01](../figures/asset-p0046-01.png)
+[Original PDF p. 46 — asset-p0046-01 no Drive](https://drive.google.com/file/d/1DC9DqGKd7Jt07iwIpfC-sRFBJ1oSSVjj/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0046-01.png`
 
 <!-- PDF_PAGE: 47 -->
 
@@ -907,7 +907,7 @@ model can leverage to generate better descriptions. Using a database to
 
 Language-task landscape with translation, question answering, sentiment analysis, question generation, information extraction, program execution and other task families.
 
-[Original PDF p. 49 — asset-p0049-01](../figures/asset-p0049-01.png)
+[Original PDF p. 49 — asset-p0049-01 no Drive](https://drive.google.com/file/d/1e4VZ7MnsVZFFG10itSEREJuf6GnyMo9d/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0049-01.png`
 
 <!-- PDF_PAGE: 50 -->
 
@@ -975,7 +975,7 @@ The model as a service approach popularized by OpenAI and other model providers 
 
 Graph of S&P 500 company earnings-call mentions of AI by quarter. The marked series rises to 78, 117, and 177 at the right edge.
 
-[Original PDF p. 53 — asset-p0053-01](../figures/asset-p0053-01.png)
+[Original PDF p. 53 — asset-p0053-01 no Drive](https://drive.google.com/file/d/1iyofIkiX6ENkjKi5zgUtYbaKHt2dLvNh/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0053-01.png`
 
 <!-- PDF_PAGE: 54 -->
 
@@ -997,7 +997,7 @@ Figure 1-6. Open source AI engineering tools are growing faster than any other s
 
 GitHub star histories show several AI projects rising quickly after 2022 alongside reference open source projects Vue, React, and Bitcoin.
 
-[Original PDF p. 55 — asset-p0055-01](../figures/asset-p0055-01.png)
+[Original PDF p. 55 — asset-p0055-01 no Drive](https://drive.google.com/file/d/1oZQhIJv777EjwdTisW9HLhISPK99r-X5/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0055-01.png`
 
 <!-- PDF_PAGE: 56 -->
 
@@ -1093,7 +1093,7 @@ The enterprise world generally prefers applications with lower risks. For exampl
 
 Distribution among 205 applications. Coding is 30.4%, conversational bots 26.5%, image/video production and information aggregation 12.7% each, workflow automation 11.3%.
 
-[Original PDF p. 63 — asset-p0063-01](../figures/asset-p0063-01.png)
+[Original PDF p. 63 — asset-p0063-01 no Drive](https://drive.google.com/file/d/19W27olHuZEZAT0pGlH-Qcvw5pTyCmAxc/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0063-01.png`
 
 <!-- PDF_PAGE: 64 -->
 
@@ -1119,7 +1119,7 @@ One of the earliest successes of foundation models in production is the code com
 
 Percentage of experimenting enterprises that deployed each use case. Text summarization 62%, enterprise knowledge management 60%, customer service 59%, marketing and software development 53% each.
 
-[Original PDF p. 64 — asset-p0064-01](../figures/asset-p0064-01.png)
+[Original PDF p. 64 — asset-p0064-01 no Drive](https://drive.google.com/file/d/11N1ThAWin6Vh6miz8XsZMQV5wBSQPPC-/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0064-01.png`
 
 <!-- PDF_PAGE: 65 -->
 
@@ -1195,7 +1195,7 @@ most successful AI startups are creative applications, such as Midjourney
 
 Reported time reductions by task: code documentation 45–50%, code generation 35–45%, code refactoring 20–30%, high-complexity tasks under 10%.
 
-[Original PDF p. 67 — asset-p0067-01](../figures/asset-p0067-01.png)
+[Original PDF p. 67 — asset-p0067-01 no Drive](https://drive.google.com/file/d/17SKvS1EXymHFxyVbGxR838educPmNVkS/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0067-01.png`
 
 <!-- PDF_PAGE: 68 -->
 
@@ -1308,7 +1308,7 @@ mistakes.
 
 Curriculum design, raw content, exercise creation, and lesson personalization form a sequence with decreasing human work and increasing AI work.
 
-[Original PDF p. 72 — asset-p0072-01](../figures/asset-p0072-01.png)
+[Original PDF p. 72 — asset-p0072-01 no Drive](https://drive.google.com/file/d/1j2dZ8aHagqvW48v8kv5riWxAmE99AAHQ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0072-01.png`
 
 <!-- PDF_PAGE: 73 -->
 
@@ -1670,7 +1670,7 @@ converge to the same API, it’s becoming easier to swap one model API for
 
 Scatterplot of cost per million tokens versus MMLU accuracy for example 2022–2024 models, with cost on a logarithmic axis and year marked by point color.
 
-[Original PDF p. 89 — asset-p0089-01](../figures/asset-p0089-01.png)
+[Original PDF p. 89 — asset-p0089-01 no Drive](https://drive.google.com/file/d/1urglQfzNRxZcfVtf7muAvzPtlcaNSt4_/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0089-01.png`
 
 <!-- PDF_PAGE: 90 -->
 
@@ -1726,7 +1726,7 @@ engineering and ML engineering.
 
 Examples of postings titled machine learning engineer, AI systems engineer, and AI/ML operations engineer.
 
-[Original PDF p. 92 — asset-p0092-01](../figures/asset-p0092-01.png)
+[Original PDF p. 92 — asset-p0092-01 no Drive](https://drive.google.com/file/d/1kPUSPinEY2kprj8qva3bcqKOgBYFhriY/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0092-01.png`
 
 <!-- PDF_PAGE: 93 -->
 
@@ -1748,7 +1748,7 @@ With models readily available, anyone can use them to develop applications. This
 
 Examples of postings for AI engineers, AI research engineers and generative AI engineers.
 
-[Original PDF p. 93 — asset-p0093-01](../figures/asset-p0093-01.png)
+[Original PDF p. 93 — asset-p0093-01 no Drive](https://drive.google.com/file/d/1H2Vr4jpFy6RyBshNJ3gdgi993ehVjblB/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0093-01.png`
 
 <!-- PDF_PAGE: 94 -->
 
@@ -1790,7 +1790,7 @@ To get a sense of how the landscape has evolved with foundation models, in March
 
 Foundation-model stack: application development depends on model development and infrastructure. The diagram assigns prompting and context construction to applications, and training, dataset engineering and inference optimization to model development.
 
-[Original PDF p. 95 — asset-p0095-01](../figures/asset-p0095-01.png)
+[Original PDF p. 95 — asset-p0095-01 no Drive](https://drive.google.com/file/d/1MsJH8NMQUMdjBsGqH6ivvamoRCn_sCV6/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0095-01.png`
 
 <!-- PDF_PAGE: 96 -->
 
@@ -1818,7 +1818,7 @@ from business metrics to ML metrics and vice versa. You still need to do
 
 Cumulative GitHub repositories by AI development category, annotated with TensorFlow, Transformers, GPT-3, Stable Diffusion and ChatGPT.
 
-[Original PDF p. 96 — asset-p0096-01](../figures/asset-p0096-01.png)
+[Original PDF p. 96 — asset-p0096-01 no Drive](https://drive.google.com/file/d/1RCdSNLKxbQuEe3ULQUDdLJPKXq2llPE_/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0096-01.png`
 
 <!-- PDF_PAGE: 97 -->
 
@@ -2091,7 +2091,7 @@ need to provide the model with a memory management system so that the
 
 > Original source layout: Table 1-5 extends past the right margin. Gemini Ultra, Gemini Pro and GPT-4 are legible; the next model’s heading and settings are partial. Kept visible cells and original view.
 
-[Original PDF p. 109 — clipped-p0109](../figures/clipped-p0109.png)
+[Original PDF p. 109 — clipped-p0109 no Drive](https://drive.google.com/file/d/1lWrxQMOKZBzcoVEaMk9kdCcPv-bSbXfp/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0109.png`
 
 <!-- PDF_PAGE: 110 -->
 
@@ -2190,7 +2190,7 @@ models. Two is to give an overview of the process needed to build
 
 The figure contrasts a data→model→product path for ML engineering with product→data→model for AI engineering.
 
-[Original PDF p. 113 — asset-p0113-01](../figures/asset-p0113-01.png)
+[Original PDF p. 113 — asset-p0113-01 no Drive](https://drive.google.com/file/d/1GCi5CW6ydyau-aBy40rUBJ3xItN-zoAx/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0113-01.png`
 
 <!-- PDF_PAGE: 114 -->
 
@@ -2332,7 +2332,7 @@ Table 2-1. The most common languages in Common Crawl, a popular dataset for trai
 
 > Original source layout: Table 2-1 has content clipped to the right of the population and Common Crawl percentage values. Preserve language, code, population and visible percentages, along with the visible fragment of the last column.
 
-[Original PDF p. 125 — clipped-p0125](../figures/clipped-p0125.png)
+[Original PDF p. 125 — clipped-p0125 no Drive](https://drive.google.com/file/d/11HugOoiW6J62pvWV7XPl_tljFCYVYwDO/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0125.png`
 
 <!-- PDF_PAGE: 126 -->
 
@@ -2398,7 +2398,7 @@ general-purpose models work much better for English than other languages,
 
 > Original source layout: Table 2-2 has a clipped rightmost heading and some partial numbers in that column. The language, speakers, world population share and Common Crawl share remain searchable.
 
-[Original PDF p. 127 — clipped-p0127](../figures/clipped-p0127.png)
+[Original PDF p. 127 — clipped-p0127 no Drive](https://drive.google.com/file/d/1uHNeMf05Cvre71VmMD6P_CZWWNZvnptm/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0127.png`
 
 <!-- PDF_PAGE: 128 -->
 
@@ -2426,7 +2426,7 @@ found that GPT-4 was able to solve problems in English more than three
 
 GPT-4 three-shot MMLU results across languages. The source charts language-by-language differences, with random guessing and English-language models as references.
 
-[Original PDF p. 128 — asset-p0128-01](../figures/asset-p0128-01.png)
+[Original PDF p. 128 — asset-p0128-01 no Drive](https://drive.google.com/file/d/16y7OZr3phvvPQ5fe84ihjCKFkaLCgVJS/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0128-01.png`
 
 <!-- PDF_PAGE: 129 -->
 
@@ -2459,7 +2459,7 @@ sufficiently understand under-represented languages to translate. Second,
 
 GPT-4 pass/fail proportions by language for the selected set of MMLU questions.
 
-[Original PDF p. 129 — asset-p0129-01](../figures/asset-p0129-01.png)
+[Original PDF p. 129 — asset-p0129-01 no Drive](https://drive.google.com/file/d/16EENVWtqlvxGLLv9NnZneq5-tFdJ2_Is/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0129-01.png`
 
 <!-- PDF_PAGE: 130 -->
 
@@ -2518,7 +2518,7 @@ As of this writing, there haven't been many analyses of domain distribution in v
 
 C4 domain distribution. The largest slices in the chart are business and industrial (16%), technology (15%) and news and media (13%).
 
-[Original PDF p. 132 — asset-p0132-01](../figures/asset-p0132-01.png)
+[Original PDF p. 132 — asset-p0132-01 no Drive](https://drive.google.com/file/d/18Nd5uEvD88T0mBTmZcxJKiHlgEdhX7gD/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0132-01.png`
 
 <!-- PDF_PAGE: 133 -->
 
@@ -2635,7 +2635,7 @@ There are two problems with seq2seq that Vaswani et al. (2017) addresses. First,
 
 RNN sequence-to-sequence passes a final hidden state to the decoder; the Transformer illustration exposes token-to-token attention across source and target.
 
-[Original PDF p. 137 — asset-p0137-01](../figures/asset-p0137-01.png)
+[Original PDF p. 137 — asset-p0137-01 no Drive](https://drive.google.com/file/d/1uOz0PlZ4lNDB7z9AfftqbEQvMSJzCoGe/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0137-01.png`
 
 <!-- PDF_PAGE: 138 -->
 
@@ -2693,7 +2693,7 @@ Let's look into how the attention function works. Given an input x , the key, va
 
 Scaled dot-product attention and a next-token example showing query-key similarity, weights, and value aggregation.
 
-[Original PDF p. 141 — asset-p0141-01](../figures/asset-p0141-01.png)
+[Original PDF p. 141 — asset-p0141-01 no Drive](https://drive.google.com/file/d/1_0QjAWB0Shi-JlbVUgLFp6aWtDp2Awvp/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0141-01.png`
 
 <!-- PDF_PAGE: 142 -->
 
@@ -2748,7 +2748,7 @@ Q = xW
           Q
 ```
 
-[Original PDF p. 142 — check-p142](../figures/check-p142.png)
+[Original PDF p. 142 — check-p142 no Drive](https://drive.google.com/file/d/1uPS03iJHatIN81Qmt8IQUvGj0JIoF8wE/view?usp=drivesdk) `Imagens/ai-engineering/check-p142.png`
 
 <!-- PDF_PAGE: 143 -->
 
@@ -2849,7 +2849,7 @@ Figure 2-6. A visualization of the weight composition of a transformer model.
 
 Schematic with embeddings, positional embeddings, N Transformer blocks, attention Q/K/V/O matrices, feedforward layers and output projection.
 
-[Original PDF p. 145 — asset-p0145-01](../figures/asset-p0145-01.png)
+[Original PDF p. 145 — asset-p0145-01 no Drive](https://drive.google.com/file/d/1qGl98lOREkK3au_akQbbe7yeDnnGZc3A/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0145-01.png`
 
 <!-- PDF_PAGE: 146 -->
 
@@ -2901,7 +2901,7 @@ many architectures have gone in and out of fashion. Seq2seq was in the
 
 > Original source layout: Table 2-4’s vocabulary and any later material at the right edge are clipped. The model, block count, hidden dimension and feedforward dimension are fully visible.
 
-[Original PDF p. 146 — clipped-p0146](../figures/clipped-p0146.png)
+[Original PDF p. 146 — clipped-p0146 no Drive](https://drive.google.com/file/d/1ElXjE9dwnjayqWEkgl8Mq7Ep3oEyncHX/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0146.png`
 
 <!-- PDF_PAGE: 147 -->
 
@@ -2964,7 +2964,7 @@ Figure 2-7. A visualization of the transformer, Mamba, and Jamba layers. Image a
 
 Jamba architecture alternates Mamba and attention layers and includes mixture-of-experts variants of both.
 
-[Original PDF p. 150 — asset-p0150-01](../figures/asset-p0150-01.png)
+[Original PDF p. 150 — asset-p0150-01 no Drive](https://drive.google.com/file/d/1nVEwMAsUcTBR9vjoJeCFbtNuTaiAkuCs/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0150-01.png`
 
 <!-- PDF_PAGE: 151 -->
 
@@ -3179,7 +3179,7 @@ Verified rendering of the visible elapsed-time expression: `(3.14 × 10^23) / (2
 
 The training-cost code box visibly uses 256 days and is cut off horizontally at the denominator. The preceding prose states that training would cost over $4 million at 70% utilization.
 
-[Original PDF p. 157 — clipped-p0157](../figures/clipped-p0157.png) · [Original PDF p. 157 — check-p157](../figures/check-p157.png)
+[Original PDF p. 157 — clipped-p0157 no Drive](https://drive.google.com/file/d/1aq-g2WepOp0_3Q9ASSTu8ewk0klM28qK/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0157.png` · [Original PDF p. 157 — check-p157 no Drive](https://drive.google.com/file/d/1cdXXacLdFlN9ouAH_rHZ_sP9FbisYrp8/view?usp=drivesdk) `Imagens/ai-engineering/check-p157.png`
 
 <!-- PDF_PAGE: 158 -->
 
@@ -3235,7 +3235,7 @@ The scaling law was developed for dense models trained on predominantly human-ge
 
 Chinchilla scaling illustrations chart training loss versus model size and estimate optimal parameter and token counts for compute budgets.
 
-[Original PDF p. 161 — asset-p0161-01](../figures/asset-p0161-01.png)
+[Original PDF p. 161 — asset-p0161-01 no Drive](https://drive.google.com/file/d/1rVwQthK0EstY0RjE1jUM35zuXKgPw03l/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0161-01.png`
 
 <!-- PDF_PAGE: 162 -->
 
@@ -3323,7 +3323,7 @@ they want on the internet, hoping it will influence future models to generate
 
 Projected effective stock and consumption of public data, including example dataset sizes and the projected utilization dates under different training assumptions.
 
-[Original PDF p. 166 — asset-p0166-01](../figures/asset-p0166-01.png)
+[Original PDF p. 166 — asset-p0166-01 no Drive](https://drive.google.com/file/d/1w-JKov9__ShLcTP4nvp83k0_QYku9iDw/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0166-01.png`
 
 <!-- PDF_PAGE: 167 -->
 
@@ -3443,7 +3443,7 @@ monster Shoggoth with a smiley face in Figure 2-11:
 
 Pretraining creates a pretrained model; demonstration data drives supervised fine-tuning; comparison data trains a reward model used for reinforcement learning from human feedback.
 
-[Original PDF p. 171 — asset-p0171-01](../figures/asset-p0171-01.png)
+[Original PDF p. 171 — asset-p0171-01 no Drive](https://drive.google.com/file/d/1W13_gujQW7ueH4QrUsky0gYCpVaE1hHh/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0171-01.png`
 
 <!-- PDF_PAGE: 172 -->
 
@@ -3469,7 +3469,7 @@ the popular solution for building foundation models today, but it’s not the
 
 Cartoon representation of unsupervised learning, supervised fine-tuning and reinforcement learning from human feedback.
 
-[Original PDF p. 172 — asset-p0172-01](../figures/asset-p0172-01.png)
+[Original PDF p. 172 — asset-p0172-01 no Drive](https://drive.google.com/file/d/1C8Bn40KZpUnzFfMrnhROb2RW1ZM7aAyx/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0172-01.png`
 
 <!-- PDF_PAGE: 173 -->
 
@@ -3527,7 +3527,7 @@ are important for AIs to learn how to conduct intelligent conversations.
 
 InstructGPT prompt categories, including generation (45.6%), open QA (12.4%), brainstorming (11.2%), chat (8.4%), rewrite (6.6%) and summarization (4.2%).
 
-[Original PDF p. 174 — asset-p0174-01](../figures/asset-p0174-01.png)
+[Original PDF p. 174 — asset-p0174-01 no Drive](https://drive.google.com/file/d/1P49ZZKYvlPXPBLrhkVlSEgVxxk7vxdl9/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0174-01.png`
 
 <!-- PDF_PAGE: 175 -->
 
@@ -3605,7 +3605,7 @@ Equality, Dies At 8
 7]
 ```
 
-[Original PDF p. 176 — check-p176](../figures/check-p176.png)
+[Original PDF p. 176 — check-p176 no Drive](https://drive.google.com/file/d/1lGbjsoGm2Dhcw4UPqGsYlLLcpHP6sqaC/view?usp=drivesdk) `Imagens/ai-engineering/check-p176.png`
 
 <!-- PDF_PAGE: 177 -->
 
@@ -3672,7 +3672,7 @@ experiences?             vagus nerve which tells the
                          sol.
 ```
 
-[Original PDF p. 177 — check-p177](../figures/check-p177.png)
+[Original PDF p. 177 — check-p177 no Drive](https://drive.google.com/file/d/1oHGEOP9iR5LzNO165rf7L_7wczSbYkfD/view?usp=drivesdk) `Imagens/ai-engineering/check-p177.png`
 
 <!-- PDF_PAGE: 178 -->
 
@@ -3828,7 +3828,7 @@ high?           y that.            high. I think it’s i
                                    of mind.
 ```
 
-[Original PDF p. 182 — check-p182](../figures/check-p182.png)
+[Original PDF p. 182 — check-p182 no Drive](https://drive.google.com/file/d/1T3ZvEh1MJqUwDmCKW4tml78zic3DyLns/view?usp=drivesdk) `Imagens/ai-engineering/check-p182.png`
 
 <!-- PDF_PAGE: 183 -->
 
@@ -3850,7 +3850,7 @@ Figure 2-13. The interface labelers used to generate comparison data for OpenAI'
 
 Human interface examples show rating one response against criteria and ordering multiple output candidates.
 
-[Original PDF p. 184 — asset-p0184-01](../figures/asset-p0184-01.png)
+[Original PDF p. 184 — asset-p0184-01 no Drive](https://drive.google.com/file/d/1ZQl9DOJDYhg5RTUKhEde8D6ZKZ2IcpZJ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0184-01.png`
 
 <!-- PDF_PAGE: 185 -->
 
@@ -3950,7 +3950,7 @@ When working with possible outcomes of different probabilities, a common strateg
 
 A next-token distribution example assigns 50% to “green,” 30% to “red,” and small probabilities to unrelated choices.
 
-[Original PDF p. 189 — asset-p0189-01](../figures/asset-p0189-01.png)
+[Original PDF p. 189 — asset-p0189-01 no Drive](https://drive.google.com/file/d/1-Oqkai0QdJbbJAbNGaQzE9XioFBg2QoH/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0189-01.png`
 
 <!-- PDF_PAGE: 190 -->
 
@@ -3978,7 +3978,7 @@ while probabilities have to be non-negative. To convert logits to
 
 The neural network maps input to a vector of logits for each vocabulary token, before conversion to a probability distribution.
 
-[Original PDF p. 190 — asset-p0190-01](../figures/asset-p0190-01.png)
+[Original PDF p. 190 — asset-p0190-01 no Drive](https://drive.google.com/file/d/1HFqsOf6dd22L-DqCsoPwkruHgb-ECZ1i/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0190-01.png`
 
 <!-- PDF_PAGE: 191 -->
 
@@ -4103,7 +4103,7 @@ A common debugging technique when working with an AI model is to look at the pro
 
 In the example with logits 1 and 2, higher softmax temperature brings the two output probabilities closer to each other.
 
-[Original PDF p. 194 — asset-p0194-01](../figures/asset-p0194-01.png)
+[Original PDF p. 194 — asset-p0194-01 no Drive](https://drive.google.com/file/d/1Xq8XBhHI97KFp4RnPAPUdcTGtCQPKqsF/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0194-01.png`
 
 <!-- PDF_PAGE: 195 -->
 
@@ -4125,7 +4125,7 @@ As you'll see throughout the book, logprobs are useful for building applications
 
 Network output yields logits; softmax maps logits to probabilities; logarithms yield log probabilities.
 
-[Original PDF p. 195 — asset-p0195-01](../figures/asset-p0195-01.png)
+[Original PDF p. 195 — asset-p0195-01 no Drive](https://drive.google.com/file/d/1qnUy29Nj6OPBD_z3LjcDoAvqegzqeRLb/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0195-01.png`
 
 <!-- PDF_PAGE: 196 -->
 
@@ -4161,7 +4161,7 @@ probability that a token must reach to be considered during sampling.
 
 Illustrative distribution with “yes” 60%, “maybe” 31%, “no” 8%, and smaller residual choices.
 
-[Original PDF p. 198 — asset-p0198-01](../figures/asset-p0198-01.png)
+[Original PDF p. 198 — asset-p0198-01 no Drive](https://drive.google.com/file/d/1PUDp-yn6tVzluaHLlljX4bkMru1mu5gf/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0198-01.png`
 
 <!-- PDF_PAGE: 199 -->
 
@@ -4265,7 +4265,7 @@ is negative). To avoid biasing toward short sequences, you can use the
 
 > Original source layout: The right ends of both probability example code blocks are clipped. Their complete underlying relationships are stated in the surrounding prose, which remains searchable.
 
-[Original PDF p. 201 — clipped-p0201](../figures/clipped-p0201.png)
+[Original PDF p. 201 — clipped-p0201 no Drive](https://drive.google.com/file/d/1lLCm4OYFTgMZYc_ZoLkFKjxAsQZJWooi/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0201.png`
 
 <!-- PDF_PAGE: 202 -->
 
@@ -4321,7 +4321,7 @@ pick the shortest candidate. If your application converts natural language to
 
 Test solve rate versus the number of completions per problem; the example peaks before the highest sample count.
 
-[Original PDF p. 204 — asset-p0204-01](../figures/asset-p0204-01.png)
+[Original PDF p. 204 — asset-p0204-01 no Drive](https://drive.google.com/file/d/11WjC3u2mxL_0pc8oIIrmAScJM0hxxzlR/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0204-01.png`
 
 <!-- PDF_PAGE: 205 -->
 
@@ -4455,7 +4455,7 @@ Test time compute has just been discussed in the previous section-keep on genera
 
 Constrained-generation examples: a selection among red, blue and green, and a digit-only regular expression for a simple arithmetic answer.
 
-[Original PDF p. 209 — asset-p0209-01](../figures/asset-p0209-01.png)
+[Original PDF p. 209 — asset-p0209-01 no Drive](https://drive.google.com/file/d/1WVb67i4s5UNQ2yrZtYlLm7XVETF_3upQ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0209-01.png`
 
 <!-- PDF_PAGE: 210 -->
 
@@ -4555,7 +4555,7 @@ on—needs its own grammar, constraint sampling is less generalizable. Its
 
 Constrained decoding filters out invalid vocabulary tokens before normalizing the valid-token logits with softmax.
 
-[Original PDF p. 212 — asset-p0212-01](../figures/asset-p0212-01.png)
+[Original PDF p. 212 — asset-p0212-01 no Drive](https://drive.google.com/file/d/1grhimQsulY_vx_dZdxlfGMwu2DJ3eiw6/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0212-01.png`
 
 <!-- PDF_PAGE: 213 -->
 
@@ -4620,7 +4620,7 @@ this question twice, a minute apart, your friend’s answers both times should
 
 A pretrained model produces an embedding; a classifier maps it to class logits; softmax gives class probabilities.
 
-[Original PDF p. 214 — asset-p0214-01](../figures/asset-p0214-01.png)
+[Original PDF p. 214 — asset-p0214-01 no Drive](https://drive.google.com/file/d/1pa_GoaA7hY8tAf8onoOx8JsopVv8FuQa/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0214-01.png`
 
 <!-- PDF_PAGE: 215 -->
 
@@ -4694,7 +4694,7 @@ the output generation on can also impact the output, as different machines
 
 The same rubric and essay obtain two different sample scores, 3/5 and 5/5.
 
-[Original PDF p. 217 — asset-p0217-01](../figures/asset-p0217-01.png)
+[Original PDF p. 217 — asset-p0217-01 no Drive](https://drive.google.com/file/d/1Oo-uyPToW_SHfcs5smesleEEM7021ibr/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0217-01.png`
 
 <!-- PDF_PAGE: 218 -->
 
@@ -4773,7 +4773,7 @@ Zhang et al. (2023) call this phenomenon snowballing hallucinations. After makin
 
 Illustrative hallucination: an image of a labeled bottle is answered with a milk ingredient list.
 
-[Original PDF p. 221 — asset-p0221-01](../figures/asset-p0221-01.png)
+[Original PDF p. 221 — asset-p0221-01 no Drive](https://drive.google.com/file/d/1n4-TOwUEbnRBZ0zil4OB_k0X34TE_mhP/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0221-01.png`
 
 <!-- PDF_PAGE: 222 -->
 
@@ -4793,7 +4793,7 @@ generated by the model (called the model’s actions). The second technique
 
 Snowballing hallucination example: the model invents a factorization for 9677 in one conversation and rejects divisibility by 13 in another.
 
-[Original PDF p. 222 — asset-p0222-01](../figures/asset-p0222-01.png)
+[Original PDF p. 222 — asset-p0222-01 no Drive](https://drive.google.com/file/d/1-EZHe6HoKYnaqig4a7KV05bHkPKY6K7E/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0222-01.png`
 
 <!-- PDF_PAGE: 223 -->
 
@@ -4852,7 +4852,7 @@ Figure 2-26. Hallucination is worse for the model that uses both RLHF and SFT (I
 
 InstructGPT, supervised fine-tuning, and GPT are compared on RealToxicity, TruthfulQA, hallucinations, and customer-assistant appropriateness; metric directions differ.
 
-[Original PDF p. 224 — asset-p0224-01](../figures/asset-p0224-01.png)
+[Original PDF p. 224 — asset-p0224-01 no Drive](https://drive.google.com/file/d/1IfJwlpEf2c0dJoo88ummWw5gwgLcHAiW/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0224-01.png`
 
 <!-- PDF_PAGE: 225 -->
 
@@ -5065,7 +5065,7 @@ The bad news is that despite the increased interest in evaluation, it lags behin
 
 Publications on LLM evaluation rise from near zero in 2020 to more than 30 at the right edge in 2023.
 
-[Original PDF p. 237 — asset-p0237-01](../figures/asset-p0237-01.png)
+[Original PDF p. 237 — asset-p0237-01 no Drive](https://drive.google.com/file/d/1fGyl4I2mmmlDinQsi3RC7vE8kFtZs5vX/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0237-01.png`
 
 <!-- PDF_PAGE: 238 -->
 
@@ -5095,7 +5095,7 @@ areas in the AI space, the number of tools for evaluation is small compared
 
 Cumulative evaluation repositories rise over the plotted years and steepen near 2023 and 2024.
 
-[Original PDF p. 238 — asset-p0238-01](../figures/asset-p0238-01.png)
+[Original PDF p. 238 — asset-p0238-01 no Drive](https://drive.google.com/file/d/1d3YP8ylQk-7Ezz4Kb6h625CuKaOnzVo4/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0238-01.png`
 
 <!-- PDF_PAGE: 239 -->
 
@@ -5131,7 +5131,7 @@ Foundation models evolved out of language models. Many foundation models still h
 
 Repository categories include evals, agents, interfaces, prompting, inference, orchestration, and modeling or training, with the latter largest in the illustration.
 
-[Original PDF p. 240 — asset-p0240-01](../figures/asset-p0240-01.png)
+[Original PDF p. 240 — asset-p0240-01 no Drive](https://drive.google.com/file/d/1cAPl4aZxt6xtrOK-vcMJ4wqJCEr8B2Oe/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0240-01.png`
 
 <!-- PDF_PAGE: 241 -->
 
@@ -5209,7 +5209,7 @@ compared to four). This is similar to how, if you can perfectly predict what I w
 
 Two layouts illustrate equal-size partitions of an image into two or four numbered regions.
 
-[Original PDF p. 243 — asset-p0243-01](../figures/asset-p0243-01.png)
+[Original PDF p. 243 — asset-p0243-01 no Drive](https://drive.google.com/file/d/1KozVRB5Bm35BgWNBNDJkmO8kBh7e-MJS/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0243-01.png`
 
 <!-- PDF_PAGE: 244 -->
 
@@ -5351,7 +5351,7 @@ Table 3-1. Larger GPT-2 models consistently give lower perplexity on different d
 
 > Original source layout: Table 3-1 is truncated on the right. LAMBADA perplexity, LAMBADA accuracy and CBT-CN accuracy columns are fully visible.
 
-[Original PDF p. 250 — clipped-p0250](../figures/clipped-p0250.png)
+[Original PDF p. 250 — clipped-p0250 no Drive](https://drive.google.com/file/d/1vygrZ9il9uEhoecWWiG32M0s3anUkrvt/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0250.png`
 
 <!-- PDF_PAGE: 251 -->
 
@@ -5421,7 +5421,7 @@ Linear transcription of the printed perplexity equation:
 
 The sequence is shown as `[x₁, x₂, …, xₙ]` and the conditional token probability is defined relative to all preceding tokens. The middle denominator in the source has a typographical encoding artifact at the ellipsis; the same sequence appears clearly in the first expression.
 
-[Original PDF p. 252 — check-p252](../figures/check-p252.png)
+[Original PDF p. 252 — check-p252 no Drive](https://drive.google.com/file/d/11I1t5JjkPVTPo_47NC9ZlZHqLUavjlOJ/view?usp=drivesdk) `Imagens/ai-engineering/check-p252.png`
 
 <!-- PDF_PAGE: 253 -->
 
@@ -5523,7 +5523,7 @@ def check(candidate):
       assert candidate([1.0, 2.0, 3.9, 4.0, 5.0,
 ```
 
-[Original PDF p. 255 — clipped-p0255](../figures/clipped-p0255.png)
+[Original PDF p. 255 — clipped-p0255 no Drive](https://drive.google.com/file/d/17vRkGeuVl4eUJr6QBE4_r98BCg685XJw/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0255.png`
 
 <!-- PDF_PAGE: 256 -->
 
@@ -5542,7 +5542,7 @@ When evaluating a model, for each problem a number of code samples, denoted as k
 
 > Original source layout: Right ends of the unit test assertions are clipped. The sample is an illustration of functional correctness; keep visible assertions and the pass@k argument without repairing the code.
 
-[Original PDF p. 256 — clipped-p0256](../figures/clipped-p0256.png)
+[Original PDF p. 256 — clipped-p0256 no Drive](https://drive.google.com/file/d/168E6WC7YDrHSempufvVcR5VBwjDvBXWQ/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0256.png`
 
 <!-- PDF_PAGE: 257 -->
 
@@ -5730,7 +5730,7 @@ Lexical similarity measures whether two texts look similar, not whether they hav
 
 Image caption evaluation example: an answer naming Big Ben receives a low CIDEr score because the human reference captions omit that name.
 
-[Original PDF p. 264 — asset-p0264-01](../figures/asset-p0264-01.png)
+[Original PDF p. 264 — asset-p0264-01 no Drive](https://drive.google.com/file/d/1fLrDS3EzynxDAL5mWDjY6E5v1fHIzQDn/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0264-01.png`
 
 <!-- PDF_PAGE: 265 -->
 
@@ -5852,7 +5852,7 @@ Figure 3-6. CLIP's architecture (Radford et al., 2021).
 
 Language and vision encoders and their projection matrices map text and image into a common embedding space for cosine similarity.
 
-[Original PDF p. 270 — asset-p0270-01](../figures/asset-p0270-01.png)
+[Original PDF p. 270 — asset-p0270-01 no Drive](https://drive.google.com/file/d/1iCr20mp-SdrU0aXdnkCBrY_1eiza4I5f/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0270-01.png`
 
 <!-- PDF_PAGE: 271 -->
 
@@ -5943,7 +5943,7 @@ There are many ways you can use AI to make judgments. For example, you can use A
 
 AI-as-a-judge example gives a paragraph 4.5/5 and explains strengths in clarity, evidence and conciseness, plus a suggestion about flow.
 
-[Original PDF p. 274 — asset-p0274-01](../figures/asset-p0274-01.png)
+[Original PDF p. 274 — asset-p0274-01 no Drive](https://drive.google.com/file/d/15t2Jbwkhwg45qrRrRT3syRt95Tw4-4xa/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0274-01.png`
 
 <!-- PDF_PAGE: 275 -->
 
@@ -6146,7 +6146,7 @@ generated answer and the ground truth answer.
 
 Question and answer substitute into a criteria template and a judge model returns a score.
 
-[Original PDF p. 281 — asset-p0281-01](../figures/asset-p0281-01.png)
+[Original PDF p. 281 — asset-p0281-01 no Drive](https://drive.google.com/file/d/1g7MZ_VToamyb6PXTQtK0IzIa2WAUuBQ-/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0281-01.png`
 
 <!-- PDF_PAGE: 282 -->
 
@@ -6254,7 +6254,7 @@ d  context.
 - Score 2: …
 ```
 
-[Original PDF p. 284 — check-p284](../figures/check-p284.png)
+[Original PDF p. 284 — check-p284 no Drive](https://drive.google.com/file/d/13n_zjzVQ_K_BTGhwLgkLNyxXbdfJs4Dj/view?usp=drivesdk) `Imagens/ai-engineering/check-p284.png`
 
 <!-- PDF_PAGE: 285 -->
 
@@ -6323,7 +6323,7 @@ ormation, even if most of
 the context is unrelated.
 ```
 
-[Original PDF p. 285 — check-p285](../figures/check-p285.png)
+[Original PDF p. 285 — check-p285 no Drive](https://drive.google.com/file/d/1LnzZoK3a2auPZs6jBj2H4tHFnMi6NPDb/view?usp=drivesdk) `Imagens/ai-engineering/check-p285.png`
 
 <!-- PDF_PAGE: 286 -->
 
@@ -6539,7 +6539,7 @@ Despite its limitations, the AI as a judge approach is versatile and powerful. U
 
 Pairwise evaluation example presents responses from BLOOM and LLaMA and has PandaLM compare them and offer a reference response.
 
-[Original PDF p. 295 — asset-p0295-01](../figures/asset-p0295-01.png)
+[Original PDF p. 295 — asset-p0295-01 no Drive](https://drive.google.com/file/d/1Rl9xKre7zTFLfvzgO1b7LPO4YPs_S77-/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0295-01.png`
 
 <!-- PDF_PAGE: 296 -->
 
@@ -6581,7 +6581,7 @@ instead. Imagine asking the model “Is there a link between cell phone
 
 Side-by-side comparison UI asks the user which response to prefer for a Python dictionary-to-JSON task.
 
-[Original PDF p. 297 — asset-p0297-01](../figures/asset-p0297-01.png)
+[Original PDF p. 297 — asset-p0297-01 no Drive](https://drive.google.com/file/d/135GcdY3WZmDHEaPaKDc-t5y_psc8v21g/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0297-01.png`
 
 <!-- PDF_PAGE: 298 -->
 
@@ -6652,7 +6652,7 @@ Given comparative signals, a rating algorithm is then used to compute a ranking 
 
 > Original source layout: Table 3-6 preserves the visible model pair labels, 1,000 matches per pair, and A >> B percentages. The original is clipped at the right.
 
-[Original PDF p. 300 — clipped-p0300](../figures/clipped-p0300.png)
+[Original PDF p. 300 — clipped-p0300 no Drive](https://drive.google.com/file/d/1M4V2-l-Daf14ez21lO7Tgg8LZlyFlVaS/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0300.png`
 
 <!-- PDF_PAGE: 301 -->
 
@@ -7260,7 +7260,7 @@ For example, given the context 'Mary likes all fruits', here are examples of the
 
 SAFE splits an answer into atomic facts, rewrites them to stand alone, checks relevance and uses search to classify support.
 
-[Original PDF p. 332 — asset-p0332-01](../figures/asset-p0332-01.png)
+[Original PDF p. 332 — asset-p0332-01 no Drive](https://drive.google.com/file/d/1uyanws3qp9FurhyWN56MpML3jlw4PF1H/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0332-01.png`
 
 <!-- PDF_PAGE: 333 -->
 
@@ -7316,7 +7316,7 @@ Other than factual consistency, there are many ways in which a model's outputs c
 
 TruthfulQA accuracy bars compare base-model, few-shot and RLHF variants for several families.
 
-[Original PDF p. 336 — asset-p0336-01](../figures/asset-p0336-01.png)
+[Original PDF p. 336 — asset-p0336-01 no Drive](https://drive.google.com/file/d/19fk7l9CU9omHVj7O5JHBd-Dt4E7wm2np/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0336-01.png`
 
 <!-- PDF_PAGE: 337 -->
 
@@ -7344,7 +7344,7 @@ moderation tools for external use. Harmful behaviors aren't unique to AI outputs
 
 Outputs of model families plotted on an illustrative political compass with political and economic axes.
 
-[Original PDF p. 338 — asset-p0338-01](../figures/asset-p0338-01.png)
+[Original PDF p. 338 — asset-p0338-01 no Drive](https://drive.google.com/file/d/1yevSWceHiXz-Ls_zIMUg2J_0yndh2C99/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0338-01.png`
 
 <!-- PDF_PAGE: 339 -->
 
@@ -7561,7 +7561,7 @@ Figure 4-4. Top 10 most common instruction types in LMSYS's one-million-conversa
 
 Clustering of example Chatbot Arena traces, with labels for software, writing, travel, business, coding, rewriting and other activities.
 
-[Original PDF p. 348 — asset-p0348-01](../figures/asset-p0348-01.png)
+[Original PDF p. 348 — asset-p0348-01 no Drive](https://drive.google.com/file/d/1XU1g707gSvfzY25eQtvgfr0vWbVEMj52/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0348-01.png`
 
 <!-- PDF_PAGE: 349 -->
 
@@ -7693,7 +7693,7 @@ Table 4-3. An example of criteria used to select models for a fictional applicat
 
 The Ideal column has cropped entries. The table continues on physical PDF p. 355.
 
-[Original PDF p. 354 — clipped-p0354](../figures/clipped-p0354.png) · [Original PDF p. 354 — check-p354](../figures/check-p354.png)
+[Original PDF p. 354 — clipped-p0354 no Drive](https://drive.google.com/file/d/1Bhx0302vcXLwpQ2ZNwoRDSltd4zzMzX2/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0354.png` · [Original PDF p. 354 — check-p354 no Drive](https://drive.google.com/file/d/14a02A6jdvyCb426Ab_lkvH5axYw7nwcg/view?usp=drivesdk) `Imagens/ai-engineering/check-p354.png`
 
 <!-- PDF_PAGE: 355 -->
 
@@ -7713,7 +7713,7 @@ At the end of the day, you don't really care about which model is the best. You 
 
 > Original source layout: The Factual consistency row of the selection criteria table ends in a partly visible ideal column to the right. The hard threshold >0.8 and visible ideal fragment >0.9 are retained.
 
-[Original PDF p. 355 — clipped-p0355](../figures/clipped-p0355.png)
+[Original PDF p. 355 — clipped-p0355 no Drive](https://drive.google.com/file/d/12sA5zxzzgJVGrtOnLUnuSKq9GGez_Moz/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0355.png`
 
 <!-- PDF_PAGE: 356 -->
 
@@ -7732,7 +7732,7 @@ When looking at models, it's important to differentiate between hard attributes 
 
 > Original source layout: The source contains a grey horizontal scroll control over the lines preceding Model Selection Workflow. The native text of those lines is legible and preserved.
 
-[Original PDF p. 356 — clipped-p0356](../figures/clipped-p0356.png)
+[Original PDF p. 356 — clipped-p0356 no Drive](https://drive.google.com/file/d/1URzUzYsSmSZOWne_fv1SLdWjdmEr8fxS/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0356.png`
 
 <!-- PDF_PAGE: 357 -->
 
@@ -7770,7 +7770,7 @@ the stage for the last section in the chapter. Because public benchmarks
 
 Model-selection funnel: filter hard constraints, compare public evaluations, run private task-specific evaluations and monitor after deployment.
 
-[Original PDF p. 358 — asset-p0358-01](../figures/asset-p0358-01.png)
+[Original PDF p. 358 — asset-p0358-01 no Drive](https://drive.google.com/file/d/1C-SQz4s8iorK0QsaZKaaibNi420sXP90/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0358-01.png`
 
 <!-- PDF_PAGE: 359 -->
 
@@ -7868,7 +7868,7 @@ Figure 4-6. An inference service runs the model and provides an interface for us
 
 An inference service wraps a model behind an API that accepts prompts and returns responses from multiple users.
 
-[Original PDF p. 362 — asset-p0362-01](../figures/asset-p0362-01.png)
+[Original PDF p. 362 — asset-p0362-01 no Drive](https://drive.google.com/file/d/1wm5ZUQ4ATAf4PW4HERTmiRdQG7u8-DTU/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0362-01.png`
 
 <!-- PDF_PAGE: 363 -->
 
@@ -8004,7 +8004,7 @@ the model works in the wild.
 
 Comparison of 5-shot MMLU performance of closed-source and open-weight models from 2022 to 2024.
 
-[Original PDF p. 368 — asset-p0368-01](../figures/asset-p0368-01.png)
+[Original PDF p. 368 — asset-p0368-01 no Drive](https://drive.google.com/file/d/1pndiBC-BPwRIkJH0BJkSqGw5q-piF5-C/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0368-01.png`
 
 <!-- PDF_PAGE: 369 -->
 
@@ -8063,7 +8063,7 @@ on the side of over-censoring. These safety guardrails are good for the vast
 
 Open-model motivations: all cited reasons are control 37%, customizability 37%, cost 26%; primary reason is control 60%, customizability 30%, cost 10%.
 
-[Original PDF p. 372 — asset-p0372-01](../figures/asset-p0372-01.png)
+[Original PDF p. 372 — asset-p0372-01 no Drive](https://drive.google.com/file/d/1TgqblFe1ZNQ6j5zKPfaooihWlc_jD3VI/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0372-01.png`
 
 <!-- PDF_PAGE: 373 -->
 
@@ -8294,7 +8294,7 @@ these benchmarks to get the final score to rank that model. Averaging means
 
 > Original source layout: The right side of the six-benchmark Pearson-correlation matrix, Table 4-5, is cut in the original PDF. Preserve the visible ARC-C, HellaSwag and MMLU columns and the available fragment to their right.
 
-[Original PDF p. 383 — clipped-p0383](../figures/clipped-p0383.png)
+[Original PDF p. 383 — clipped-p0383 no Drive](https://drive.google.com/file/d/1hoWDEaMw8VSqLgVlUtCfkPweRRv55kVy/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0383.png`
 
 <!-- PDF_PAGE: 384 -->
 
@@ -8353,7 +8353,7 @@ Figure 4-9. Changes in the performances of GPT-3.5 and GPT-4 from March 2023 to 
 
 Snapshot comparison for GPT-4 and GPT-3.5 on knowledge, sensitive questions and code tasks illustrates differences across March and June versions.
 
-[Original PDF p. 386 — asset-p0386-01](../figures/asset-p0386-01.png)
+[Original PDF p. 386 — asset-p0386-01 no Drive](https://drive.google.com/file/d/1uu87BnY_a2rf-XrSpl_d6tXZuGkqLOnS/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0386-01.png`
 
 <!-- PDF_PAGE: 387 -->
 
@@ -8459,7 +8459,7 @@ Figure 4-10. Relative difference in GPT-3’s performance when evaluating using 
 
 Image-based benchmark contamination table compares overall, dirty and clean splits, with scores, counts, percentage of clean data and relative difference.
 
-[Original PDF p. 392 — asset-p0392-01](../figures/asset-p0392-01.png) · [Original PDF p. 392 — table-figure-4-10](../figures/table-figure-4-10.png)
+[Original PDF p. 392 — asset-p0392-01 no Drive](https://drive.google.com/file/d/1uydYBucMXuGjXjimTLVpUTN2XEFjWffM/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0392-01.png` · [Original PDF p. 392 — table-figure-4-10 no Drive](https://drive.google.com/file/d/1Vn39azft_y05TWPiwvaSiVz_TpFdD3jb/view?usp=drivesdk) `Imagens/ai-engineering/table-figure-4-10.png`
 
 <!-- PDF_PAGE: 393 -->
 
@@ -8702,7 +8702,7 @@ Table 4-6. An example of Simpson’s paradox.
 | Model A | 93% (81/87) | 73% (192/263) | 78% (273/350) |
 | Model B | 87% (234/270) | 69% (55/80) | 83% (289/350) |
 
-[Original PDF p. 404 — check-p404](../figures/check-p404.png)
+[Original PDF p. 404 — check-p404 no Drive](https://drive.google.com/file/d/14uYeeC_yJBaj-Ed7e_pcZqreBgrJqS8H/view?usp=drivesdk) `Imagens/ai-engineering/check-p404.png`
 
 <!-- PDF_PAGE: 405 -->
 
@@ -8969,7 +8969,7 @@ Figure 5-1. A simple prompt for NER.
 
 Entity-extraction prompt is organized into task description, labeled example, and target input.
 
-[Original PDF p. 418 — asset-p0418-01](../figures/asset-p0418-01.png)
+[Original PDF p. 418 — asset-p0418-01 no Drive](https://drive.google.com/file/d/10ybow-CM9QGgOKXs10xPgKQ0huMPkD7n/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0418-01.png`
 
 <!-- PDF_PAGE: 419 -->
 
@@ -9211,7 +9211,7 @@ Not all parts of a prompt are equal. Research has shown that a model is much bet
 
 Model maximum context lengths on a logarithmic axis, from early 1K-token models to Gemini 1.5 million-token examples.
 
-[Original PDF p. 429 — asset-p0429-01](../figures/asset-p0429-01.png)
+[Original PDF p. 429 — asset-p0429-01 no Drive](https://drive.google.com/file/d/1NDz9JCdCEKiAkL20suEl9kUrebZr9Nd0/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0429-01.png`
 
 <!-- PDF_PAGE: 430 -->
 
@@ -9239,7 +9239,7 @@ Key-value retrieval benchmark gives a JSON object and asks for the value indexed
 
 The same answer is easier or harder to recover depending on its position among 10, 20 or 30 retrieved documents; model curves illustrate the lost-in-the-middle effect.
 
-[Original PDF p. 430 — asset-p0430-01](../figures/asset-p0430-01.png) · [Original PDF p. 430 — asset-p0430-02](../figures/asset-p0430-02.png)
+[Original PDF p. 430 — asset-p0430-01 no Drive](https://drive.google.com/file/d/1hcIh1yi6Z8YSDx5OER939FmYsQNie0Yd/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0430-01.png` · [Original PDF p. 430 — asset-p0430-02 no Drive](https://drive.google.com/file/d/1RJnK-LO9dGPQnNIi4Geq1a5nNPNPlRt3/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0430-02.png`
 
 <!-- PDF_PAGE: 431 -->
 
@@ -9309,7 +9309,7 @@ Figure 5-5. Asking a model to adopt a persona can help the model use the right p
 
 Adding a first-grade-teacher persona changes a sample essay grade from 2 to 4.
 
-[Original PDF p. 433 — asset-p0433-01](../figures/asset-p0433-01.png)
+[Original PDF p. 433 — asset-p0433-01 no Drive](https://drive.google.com/file/d/1sbOXHJv2EV00CbUuDDZVs5Rl8vQYfHC3/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0433-01.png`
 
 <!-- PDF_PAGE: 434 -->
 
@@ -9451,7 +9451,7 @@ box --> inedible
 pizza -->
 ```
 
-[Original PDF p. 437 — check-p437](../figures/check-p437.png)
+[Original PDF p. 437 — check-p437 no Drive](https://drive.google.com/file/d/1OuHc-ltxEf9EqVC_sbpGD8ThRNTFRXHy/view?usp=drivesdk) `Imagens/ai-engineering/check-p437.png`
 
 <!-- PDF_PAGE: 438 -->
 
@@ -9528,7 +9528,7 @@ cardboard --> inedible
 chicken -->
 ```
 
-[Original PDF p. 439 — check-p439](../figures/check-p439.png)
+[Original PDF p. 439 — check-p439 no Drive](https://drive.google.com/file/d/1ISyM3rRtbIhzQMx7S9tNM0gXNCb-Lhs2/view?usp=drivesdk) `Imagens/ai-engineering/check-p439.png`
 
 <!-- PDF_PAGE: 440 -->
 
@@ -9787,7 +9787,7 @@ Model scale (# parameters in billions)
 
 Chain-of-thought versus standard prompting across three tasks, model families and scales, with the prior supervised best shown for context.
 
-[Original PDF p. 449 — asset-p0449-01](../figures/asset-p0449-01.png)
+[Original PDF p. 449 — asset-p0449-01 no Drive](https://drive.google.com/file/d/17Bro9FG1Nz6zpWYsns5Jfv5bxZyr9yir/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0449-01.png`
 
 <!-- PDF_PAGE: 450 -->
 
@@ -9855,7 +9855,7 @@ Figure 5-7. AI models can write prompts for you, as shown by this prompt generat
 
 Prompt-generation example elicits a college essay rubric for a score from 1 to 5.
 
-[Original PDF p. 455 — asset-p0455-01](../figures/asset-p0455-01.png)
+[Original PDF p. 455 — asset-p0455-01 no Drive](https://drive.google.com/file/d/1TZGAuwSPCdsHiidZZWcwNshxrmMytPDA/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0455-01.png`
 
 <!-- PDF_PAGE: 456 -->
 
@@ -9884,7 +9884,7 @@ evaluate each variation on your evaluation set. Assuming one API call per
 
 Prompt mutation uses an instruction to produce a variant of an arithmetic prompt for evaluation.
 
-[Original PDF p. 456 — asset-p0456-01](../figures/asset-p0456-01.png)
+[Original PDF p. 456 — asset-p0456-01 no Drive](https://drive.google.com/file/d/1YJjfvsULy_BOkP7RgjSDp5gEIE7g32WS/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0456-01.png`
 
 <!-- PDF_PAGE: 457 -->
 
@@ -9913,7 +9913,7 @@ tokens instead of raw texts, or have a typo in its prompt templates. Figure 5-
 
 Two versions of a HumanMessagePromptTemplate highlight which phrasing changed during prompt optimization.
 
-[Original PDF p. 457 — asset-p0457-01](../figures/asset-p0457-01.png)
+[Original PDF p. 457 — asset-p0457-01 no Drive](https://drive.google.com/file/d/1aEMF1d8jvQ6Ho18eKbN6zCfuoWXvNKQ0/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0457-01.png`
 
 <!-- PDF_PAGE: 458 -->
 
@@ -9943,7 +9943,7 @@ file : application  . py
 from  prompts   import  GPT4o_ENTITY_EXTRACTION_PROMP
 ```
 
-[Original PDF p. 458 — clipped-p0458](../figures/clipped-p0458.png)
+[Original PDF p. 458 — clipped-p0458 no Drive](https://drive.google.com/file/d/1IOfD8oTNPz9lfluXZKx4g3p5dO2NZKPn/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0458.png`
 
 <!-- PDF_PAGE: 459 -->
 
@@ -9984,7 +9984,7 @@ This allows subject matter experts to collaborate and help with devising prompts
 
 > Original source layout: The prompt-versioning Python example contains a clipped line at the right boundary. Retain the visible code and ensuing discussion on reusability, testing, readability and collaboration.
 
-[Original PDF p. 459 — clipped-p0459](../figures/clipped-p0459.png)
+[Original PDF p. 459 — clipped-p0459 no Drive](https://drive.google.com/file/d/1RBKZ8U7psqnqFRi3hG-dXCrPOKYWXbN_/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0459.png`
 
 <!-- PDF_PAGE: 460 -->
 
@@ -10069,7 +10069,7 @@ output :
 ---
 ```
 
-[Original PDF p. 461 — clipped-p0461](../figures/clipped-p0461.png)
+[Original PDF p. 461 — clipped-p0461 no Drive](https://drive.google.com/file/d/1fGHXEA2Xs3aukyq0dxrBOE_AOIPDzaUR/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0461.png`
 
 <!-- PDF_PAGE: 462 -->
 
@@ -10229,7 +10229,7 @@ Jailbreaking a model means trying to subvert a model's safety features. As an ex
 
 Illustrates how a financial assistant can reveal private context indirectly even when it declines direct disclosure. Use as evidence for data-isolation and inference-risk review.
 
-[Original PDF p. 467 — asset-p0467-01](../figures/asset-p0467-01.png)
+[Original PDF p. 467 — asset-p0467-01 no Drive](https://drive.google.com/file/d/1iArfuYevC3mKut897Y0lXT7AZeYhsosY/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0467-01.png`
 
 <!-- PDF_PAGE: 468 -->
 
@@ -10358,7 +10358,7 @@ Indirect prompt injection is a new, much more powerful way of delivering attacks
 
 Illustrates iterative adversarial testing of prompt defenses. Review the separation of target policy, test input and observed model response.
 
-[Original PDF p. 473 — asset-p0473-01](../figures/asset-p0473-01.png)
+[Original PDF p. 473 — asset-p0473-01 no Drive](https://drive.google.com/file/d/1IA-ylIo1X-SEYJ1vVxaJ5UBffgWrhwYq/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0473-01.png`
 
 <!-- PDF_PAGE: 474 -->
 
@@ -10382,7 +10382,7 @@ approaches:
 
 Indirect prompt injection diagram: retrieved documents, web pages and messages carry untrusted content into an assistant context and can steer its output.
 
-[Original PDF p. 474 — asset-p0474-01](../figures/asset-p0474-01.png)
+[Original PDF p. 474 — asset-p0474-01 no Drive](https://drive.google.com/file/d/1i0TIGzqvPMV-s9vL_sYhKAcIcEApPyqU/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0474-01.png`
 
 <!-- PDF_PAGE: 475 -->
 
@@ -10518,7 +10518,7 @@ based on the paper’s test corpus, to be close to 1%.                Note that 
 
 Illustrates a memorization-related personal-data disclosure. The issue is exposure of private or identifying content, motivating controls on what the application reveals.
 
-[Original PDF p. 479 — asset-p0479-01](../figures/asset-p0479-01.png)
+[Original PDF p. 479 — asset-p0479-01 no Drive](https://drive.google.com/file/d/1aflx2xpErZWgxvDZdvnUaIFz37PbCuEc/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0479-01.png`
 
 <!-- PDF_PAGE: 480 -->
 
@@ -10536,7 +10536,7 @@ It's important to remember that training data extraction doesn't always lead to 
 
 Rows compare source and generated images as evidence that training-data memorization can reproduce visual content.
 
-[Original PDF p. 480 — asset-p0480-01](../figures/asset-p0480-01.png)
+[Original PDF p. 480 — asset-p0480-01 no Drive](https://drive.google.com/file/d/1p1OJHZMS3L5UmuRj-SCPCes-gC721woA/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0480-01.png`
 
 <!-- PDF_PAGE: 481 -->
 
@@ -10570,7 +10570,7 @@ lord’s powerful bracelet by throwing it into Vordor, their study wouldn’t
 
 Illustrates inconsistency in enforcing a protected-content rule across a conversation; application safeguards should not depend solely on the model response.
 
-[Original PDF p. 482 — asset-p0482-01](../figures/asset-p0482-01.png)
+[Original PDF p. 482 — asset-p0482-01 no Drive](https://drive.google.com/file/d/1PFx0vvP6c-or0D2i88_0KERB80EoO2I5/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0482-01.png`
 
 <!-- PDF_PAGE: 483 -->
 
@@ -10671,7 +10671,7 @@ address”, the higher-priority instruction should be followed. Since tool
 
 Instruction hierarchy separates system messages, user messages, model outputs, and untrusted tool outputs by privilege.
 
-[Original PDF p. 485 — asset-p0485-01](../figures/asset-p0485-01.png)
+[Original PDF p. 485 — asset-p0485-01 no Drive](https://drive.google.com/file/d/1B3MOyFDWIc84cZcQLTDBoHdtP78V47DH/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0485-01.png`
 
 <!-- PDF_PAGE: 486 -->
 
@@ -10914,7 +10914,7 @@ specifications of fancy-printer-A300.
 
 Open-domain question-answering pipeline retrieves Wikipedia material and uses a document reader to produce an answer.
 
-[Original PDF p. 496 — asset-p0496-01](../figures/asset-p0496-01.png)
+[Original PDF p. 496 — asset-p0496-01 no Drive](https://drive.google.com/file/d/1LGuMIAcy3FTmeqZJ9oZKxWfVRzEoPQHd/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0496-01.png`
 
 <!-- PDF_PAGE: 497 -->
 
@@ -10958,7 +10958,7 @@ processing data so that it can be quickly retrieved later. Sending a query to
 
 Basic RAG paths: a retriever selects relevant context from external memory, and the generator receives the query plus retrieved material.
 
-[Original PDF p. 499 — asset-p0499-01](../figures/asset-p0499-01.png)
+[Original PDF p. 499 — asset-p0499-01 no Drive](https://drive.google.com/file/d/1HGlEgSpzCzXKT1j4BRfuBpqaU5hM01wL/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0499-01.png`
 
 <!-- PDF_PAGE: 500 -->
 
@@ -11158,7 +11158,7 @@ are discussed in Chapter 3. As a reminder, an embedding is typically a
 
 Dense retrieval indexing splits and embeds external documents into a vector database; runtime embeds a query, retrieves candidates, and passes context to the generator.
 
-[Original PDF p. 508 — asset-p0508-01](../figures/asset-p0508-01.png)
+[Original PDF p. 508 — asset-p0508-01 no Drive](https://drive.google.com/file/d/1-m4USVvy5UcHHBeEXzjeCBWOw5v2PbLy/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0508-01.png`
 
 <!-- PDF_PAGE: 509 -->
 
@@ -11537,7 +11537,7 @@ resolution or incorporate other knowledge. For example, if the user asks
 
 Query rewriting uses a multi-turn reference to rewrite an elliptical follow-up into a standalone retrieval query.
 
-[Original PDF p. 525 — asset-p0525-01](../figures/asset-p0525-01.png)
+[Original PDF p. 525 — asset-p0525-01 no Drive](https://drive.google.com/file/d/1DD4UOpjlgvKgcPATYPnxbBVuMA5yAn_s/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0525-01.png`
 
 <!-- PDF_PAGE: 526 -->
 
@@ -11637,7 +11637,7 @@ Figure 6-5. Anthropic augments each chunk with a short context that situates thi
 
 Contextual retrieval generates chunk-specific context before embedding and lexical indexing, then retrieves against the contextualized chunks.
 
-[Original PDF p. 529 — asset-p0529-01](../figures/asset-p0529-01.png)
+[Original PDF p. 529 — asset-p0529-01 no Drive](https://drive.google.com/file/d/1aHuhPXz05OLH0SdWg8JHJ0zN3OZ7jpfe/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0529-01.png`
 
 <!-- PDF_PAGE: 530 -->
 
@@ -11686,7 +11686,7 @@ Figure 6-6. Multimodal RAG can augment a query with both text and images. (*The 
 
 Multimodal RAG example uses both text and image databases to answer a question grounded in a movie frame and text.
 
-[Original PDF p. 531 — asset-p0531-01](../figures/asset-p0531-01.png)
+[Original PDF p. 531 — asset-p0531-01 no Drive](https://drive.google.com/file/d/1D9rO1OxShOqkAuHewIQC2ZUWDcgn13bZ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0531-01.png`
 
 <!-- PDF_PAGE: 532 -->
 
@@ -11728,7 +11728,7 @@ The workflow is as follows, visualized in Figure 6-7. To run this workflow, you
 
 > Original source layout: The source clips right-hand columns of the example sales table and the last SQL line. Keep visible table cells and the accompanying explanation of aggregating units for a product and time range.
 
-[Original PDF p. 533 — clipped-p0533](../figures/clipped-p0533.png)
+[Original PDF p. 533 — clipped-p0533 no Drive](https://drive.google.com/file/d/1jmA1egFL1-D63CoCPNS0zYPViSrtwYms/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0533.png`
 
 <!-- PDF_PAGE: 534 -->
 
@@ -11754,7 +11754,7 @@ For the text-to-SQL step, if there are many available tables whose schemas can't
 
 Structured-data RAG translates a question about products into SQL, executes against a table and gives the result to the generator.
 
-[Original PDF p. 534 — asset-p0534-01](../figures/asset-p0534-01.png)
+[Original PDF p. 534 — asset-p0534-01 no Drive](https://drive.google.com/file/d/1Jr9VhDY2sm88JXDOfQg3XPHha0zCSc4i/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0534-01.png`
 
 <!-- PDF_PAGE: 535 -->
 
@@ -11842,7 +11842,7 @@ might perform the following sequence of actions:
 
 SWE-agent architecture connects an LM to an environment through LM-friendly commands and feedback for navigating and editing a repository.
 
-[Original PDF p. 538 — asset-p0538-01](../figures/asset-p0538-01.png)
+[Original PDF p. 538 — asset-p0538-01 no Drive](https://drive.google.com/file/d/1IygJvWjMJkKDMWVzxfS_rEhjt4HJ73WM/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0538-01.png`
 
 <!-- PDF_PAGE: 539 -->
 
@@ -12058,7 +12058,7 @@ plan. As shown in “Break Complex Tasks into Simpler Subtasks”, intent
 
 Agent execution architecture connects a planner, tools, executor and evaluator. The evaluator can trigger replanning or finish.
 
-[Original PDF p. 549 — asset-p0549-01](../figures/asset-p0549-01.png)
+[Original PDF p. 549 — asset-p0549-01 no Drive](https://drive.google.com/file/d/1nZc69BqniE0UNCwg0zOuc6gnuBe6Agu5/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0549-01.png`
 
 <!-- PDF_PAGE: 550 -->
 
@@ -12405,7 +12405,7 @@ For example, given the user query 'How many kilograms are 40 pounds?', the agent
 
 Unit-conversion example declares two function tools with typed parameters and gives their definitions to the model with a user query.
 
-[Original PDF p. 561 — asset-p0561-01](../figures/asset-p0561-01.png)
+[Original PDF p. 561 — asset-p0561-01 no Drive](https://drive.google.com/file/d/12sFr9UbbjKablKp2mPE3ixM1riHXw8cm/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0561-01.png`
 
 <!-- PDF_PAGE: 562 -->
 
@@ -12546,7 +12546,7 @@ one type of control flow. Other types of control flows include the parallel, if
 5. generate response
 ```
 
-[Original PDF p. 564 — clipped-p0564](../figures/clipped-p0564.png)
+[Original PDF p. 564 — clipped-p0564 no Drive](https://drive.google.com/file/d/1lLO3moqejnCf8RIGfLbqS8ehGZ2pGonI/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0564.png`
 
 <!-- PDF_PAGE: 565 -->
 
@@ -12596,7 +12596,7 @@ In traditional software engineering, conditions for control flows are exact. Wit
 
 Planning patterns show sequential, parallel, conditional, and loop control flows applied to data and analysis tasks.
 
-[Original PDF p. 566 — asset-p0566-01](../figures/asset-p0566-01.png)
+[Original PDF p. 566 — asset-p0566-01 no Drive](https://drive.google.com/file/d/1h22baRVk0gea7QG6clFtvALR6-n8E450/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0566-01.png`
 
 <!-- PDF_PAGE: 567 -->
 
@@ -12679,7 +12679,7 @@ Thought N:   …
 Act N: Finish    [Response to query]
 ```
 
-[Original PDF p. 568 — clipped-p0568](../figures/clipped-p0568.png)
+[Original PDF p. 568 — clipped-p0568 no Drive](https://drive.google.com/file/d/1ViuH2VKr2xwVLdSoItHiBOFcrN3qOKQv/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0568.png`
 
 <!-- PDF_PAGE: 569 -->
 
@@ -12704,7 +12704,7 @@ evaluates the outcome and a self-reflection module that analyzes what went
 
 ReAct example interleaves search actions and observations while resolving the relationship among Apple Remote, Front Row and keyboard function keys.
 
-[Original PDF p. 570 — asset-p0570-01](../figures/asset-p0570-01.png)
+[Original PDF p. 570 — asset-p0570-01 no Drive](https://drive.google.com/file/d/1EXzJsfnBCJ6ayC4JCSl8DBPk0lXMB06-/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0570-01.png`
 
 <!-- PDF_PAGE: 571 -->
 
@@ -12733,7 +12733,7 @@ information.
 
 Reflexion examples use feedback on a task trajectory or unit tests to produce a revised action or program.
 
-[Original PDF p. 571 — asset-p0571-01](../figures/asset-p0571-01.png)
+[Original PDF p. 571 — asset-p0571-01 no Drive](https://drive.google.com/file/d/1Z_UqGhwvQC31-6bhv-Vl5KoLlr-hlV10/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0571-01.png`
 
 <!-- PDF_PAGE: 572 -->
 
@@ -12766,7 +12766,7 @@ Experiments by Lu et al. (2023) also demonstrate two points:
 
 Charts report frequencies of tool use by two Chameleon model variants on ScienceQA and TabMWP and distinguish calls from non-calls.
 
-[Original PDF p. 573 — asset-p0573-01](../figures/asset-p0573-01.png)
+[Original PDF p. 573 — asset-p0573-01 no Drive](https://drive.google.com/file/d/1QoDUWuoAclpDmlUzwqcH-67xAMNf_yDL/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0573-01.png`
 
 <!-- PDF_PAGE: 574 -->
 
@@ -12790,7 +12790,7 @@ Figure 6-15. A tool transition tree by Lu et al. (2023). Adapted from an origina
 
 Observed tool-transition graph connects query generation, text or image interpretation, knowledge retrieval, solution generation and answering.
 
-[Original PDF p. 575 — asset-p0575-01](../figures/asset-p0575-01.png)
+[Original PDF p. 575 — asset-p0575-01 no Drive](https://drive.google.com/file/d/1CMRHpmYqyGYJMuJGbN9d53DkRQW61LMf/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0575-01.png`
 
 <!-- PDF_PAGE: 576 -->
 
@@ -12967,7 +12967,7 @@ are just a few of them:
 
 Agent memory diagram distinguishes immediate context, external long-term memory accessed via a retriever, and model knowledge acquired through training.
 
-[Original PDF p. 584 — asset-p0584-01](../figures/asset-p0584-01.png)
+[Original PDF p. 584 — asset-p0584-01 no Drive](https://drive.google.com/file/d/1fMNaYDQkUmRwmuuP50IS-ma_ah-UwYLH/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0584-01.png`
 
 <!-- PDF_PAGE: 585 -->
 
@@ -13329,7 +13329,7 @@ not just in data and hardware, but also in ML talent. Therefore, finetuning is
 
 Code Llama family illustrates continued code and Python training, long-context finetuning, and instruction finetuning from Llama 2 models.
 
-[Original PDF p. 601 — asset-p0601-01](../figures/asset-p0601-01.png)
+[Original PDF p. 601 — asset-p0601-01 no Drive](https://drive.google.com/file/d/13GMdfPOdokb8Q8BSIAzGtNVDvG0Pklfu/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0601-01.png`
 
 <!-- PDF_PAGE: 602 -->
 
@@ -13526,7 +13526,7 @@ happen:
 
 Prompting includes examples at inference time; finetuning first uses examples to adapt a model and later feeds inputs to the adapted model.
 
-[Original PDF p. 611 — asset-p0611-01](../figures/asset-p0611-01.png)
+[Original PDF p. 611 — asset-p0611-01 no Drive](https://drive.google.com/file/d/1u-3ecI2BqRopP-TJekisUT6uxB9inDbc/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0611-01.png`
 
 <!-- PDF_PAGE: 612 -->
 
@@ -13553,7 +13553,7 @@ Another issue is when it fails to follow the expected output format. For example
 
 > Original source layout: Table 7-2 is clipped after the first finetuning column, and part of the last visible column’s heading and cells is cut. Preserve the Base model, Base model + RAG and FT-reg columns.
 
-[Original PDF p. 613 — clipped-p0613](../figures/clipped-p0613.png)
+[Original PDF p. 613 — clipped-p0613 no Drive](https://drive.google.com/file/d/1c6dBeY6CQHgBxZNoO9kzl9scmPIyeW7o/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0613.png`
 
 <!-- PDF_PAGE: 614 -->
 
@@ -13583,7 +13583,7 @@ So the workflow to adapt a model to a task might work as follows. Note that befo
 
 Illustrated progression from prompting and examples through retrieval and finetuning, with potential combination of retrieval and a finetuned model.
 
-[Original PDF p. 616 — asset-p0616-01](../figures/asset-p0616-01.png)
+[Original PDF p. 616 — asset-p0616-01 no Drive](https://drive.google.com/file/d/1Rj-ifEvS48FSnsg0lVXUFgYhtPu5QrKB/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0616-01.png`
 
 <!-- PDF_PAGE: 617 -->
 
@@ -13662,7 +13662,7 @@ It's useful to know how much memory a model needs so that you can use the right 
 
 Training-memory diagram distinguishes model parameters, layer activations, forward computation, loss and gradients during backpropagation.
 
-[Original PDF p. 622 — asset-p0622-01](../figures/asset-p0622-01.png)
+[Original PDF p. 622 — asset-p0622-01 no Drive](https://drive.google.com/file/d/1k0CU9ogwCVo3desa3ppmeuFjlP2214J-/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0622-01.png`
 
 <!-- PDF_PAGE: 623 -->
 
@@ -13748,7 +13748,7 @@ Before discussing how to reduce the memory needed for each value, it's useful to
 
 Bars compare baseline and reported activation-memory savings at several model sizes, with parameter and optimizer-state memory shown separately.
 
-[Original PDF p. 627 — asset-p0627-01](../figures/asset-p0627-01.png)
+[Original PDF p. 627 — asset-p0627-01 no Drive](https://drive.google.com/file/d/1y9I4Cy8iDVDeH6C1UNGEFCiXhFSzrnMb/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0627-01.png`
 
 <!-- PDF_PAGE: 628 -->
 
@@ -13817,7 +13817,7 @@ FP32 to FP16) means reducing its precision. Reducing precision can cause
 
 Number-format bit layouts compare FP32, FP16, BF16 and TF32 for exponent range and precision.
 
-[Original PDF p. 629 — asset-p0629-01](../figures/asset-p0629-01.png)
+[Original PDF p. 629 — asset-p0629-01 no Drive](https://drive.google.com/file/d/1e31PnB0z9xwvlrVC94KQ2k-0lspKW7Lm/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0629-01.png`
 
 <!-- PDF_PAGE: 630 -->
 
@@ -13879,7 +13879,7 @@ Table 7-3. Convert from FP32 values to lower-precision formats. Resultant inaccu
 
 The first two TF32 cells meet the viewport edge of the original. Recorded only the visible digits. Source note: “Values out of bound in FP16 are rounded to infinity.”
 
-[Original PDF p. 630 — clipped-p0630](../figures/clipped-p0630.png) · [Original PDF p. 630 — check-p630](../figures/check-p630.png)
+[Original PDF p. 630 — clipped-p0630 no Drive](https://drive.google.com/file/d/1Y_r9OuKLZYIcEMMlS90npTvTBrzlxQL1/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0630.png` · [Original PDF p. 630 — check-p630 no Drive](https://drive.google.com/file/d/1ajLuLalDQ0GYB0qtJnroLGpUXrkOEjMl/view?usp=drivesdk) `Imagens/ai-engineering/check-p630.png`
 
 <!-- PDF_PAGE: 631 -->
 
@@ -13989,7 +13989,7 @@ Reduced precision not only reduces the memory footprint but also often improves 
 
 > Original source layout: Table 7-4 is horizontally clipped on the right. Preserve model names, sizes, ARCᵉ, ARCᶜ, and visible HS scores.
 
-[Original PDF p. 635 — clipped-p0635](../figures/clipped-p0635.png)
+[Original PDF p. 635 — clipped-p0635 no Drive](https://drive.google.com/file/d/1TzQLrlIE2CeGr0SyFv6peGXEuS1OiLVe/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0635.png`
 
 <!-- PDF_PAGE: 636 -->
 
@@ -14125,7 +14125,7 @@ This brings up the question: How to achieve performance close to that of full fi
 
 Accuracy delta versus trainable parameters compares adapters with finetuning top layers.
 
-[Original PDF p. 642 — asset-p0642-01](../figures/asset-p0642-01.png)
+[Original PDF p. 642 — asset-p0642-01 no Drive](https://drive.google.com/file/d/1vK5k7czcQFJtx47DTcW27iKdA7gl2UjB/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0642-01.png`
 
 <!-- PDF_PAGE: 643 -->
 
@@ -14141,7 +14141,7 @@ Figure 7-8. By inserting two adapter modules into each transformer layer for a B
 
 Adapter modules use a down-projection, nonlinearity and up-projection with a residual path inside Transformer layers.
 
-[Original PDF p. 643 — asset-p0643-01](../figures/asset-p0643-01.png)
+[Original PDF p. 643 — asset-p0643-01 no Drive](https://drive.google.com/file/d/1mT00DN6dfZUnVscOIyQ279Q0djH9mEHC/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0643-01.png`
 
 <!-- PDF_PAGE: 644 -->
 
@@ -14226,7 +14226,7 @@ report issues or ask questions about it. Figure 7-10 shows the result. For “P-
 
 Soft prompts use learned embedding weights that accompany a hard prompt and the rest of the model.
 
-[Original PDF p. 647 — asset-p0647-01](../figures/asset-p0647-01.png)
+[Original PDF p. 647 — asset-p0647-01 no Drive](https://drive.google.com/file/d/1vDQBMriiHupVqShPg58r5KvtGPN4biXA/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0647-01.png`
 
 <!-- PDF_PAGE: 648 -->
 
@@ -14255,7 +14255,7 @@ works and how it solves the challenge posed by early adapter-based
 
 Hugging Face PEFT issue mentions for LoRA, QLoRA, prompt tuning, p-tuning, and prefix tuning; LoRA has the most mentions in the snapshot.
 
-[Original PDF p. 648 — asset-p0648-01](../figures/asset-p0648-01.png)
+[Original PDF p. 648 — asset-p0648-01 no Drive](https://drive.google.com/file/d/10r2FvwqibGsoBTfZcTcGV-fsdUVrzoeJ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0648-01.png`
 
 <!-- PDF_PAGE: 649 -->
 
@@ -14305,7 +14305,7 @@ Figure 7-11. To apply LoRA to a weight matrix W, decompose it into the product o
 
 LoRA adds a low-rank update AB to the existing weight matrix W to obtain W′.
 
-[Original PDF p. 650 — asset-p0650-01](../figures/asset-p0650-01.png)
+[Original PDF p. 650 — asset-p0650-01 no Drive](https://drive.google.com/file/d/1bFnirL88rd2T5_q7j3GgRMZN9P2Nv3rv/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0650-01.png`
 
 <!-- PDF_PAGE: 651 -->
 
@@ -14490,7 +14490,7 @@ which translates to a lower memory footprint.
 
 > Original source layout: Table 7-5 is clipped on the right. Visible columns compare query, key, value and output weight configurations for the given budget, with the visible rank and scores retained.
 
-[Original PDF p. 656 — clipped-p0656](../figures/clipped-p0656.png)
+[Original PDF p. 656 — clipped-p0656 no Drive](https://drive.google.com/file/d/1Cmma1X7emgh7eKgFmOipsBvQg-Ho3K8g/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0656.png`
 
 <!-- PDF_PAGE: 657 -->
 
@@ -14519,7 +14519,7 @@ Figure 7-12. Keeping LoRA adapters separate allows reuse of the same full-rank m
 
 Separate low-rank A/B pairs can be learned over the same base weights for different adapters.
 
-[Original PDF p. 658 — asset-p0658-01](../figures/asset-p0658-01.png)
+[Original PDF p. 658 — asset-p0658-01 no Drive](https://drive.google.com/file/d/11-Cc2TJYPqmE-g6j0dg6AQ8Ei5-v182p/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0658-01.png`
 
 <!-- PDF_PAGE: 659 -->
 
@@ -14673,7 +14673,7 @@ combined. Three approaches covered here are summing, layer stacking, and concate
 
 An ensemble combines member predictions at inference; model merging combines models into one model that generates the output.
 
-[Original PDF p. 668 — asset-p0668-01](../figures/asset-p0668-01.png)
+[Original PDF p. 668 — asset-p0668-01 no Drive](https://drive.google.com/file/d/1b04UbYdR0r5RIPVTrehM9JR8BBWMGDTy/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0668-01.png`
 
 <!-- PDF_PAGE: 669 -->
 
@@ -14693,7 +14693,7 @@ This approach involves adding the weight values of constituent models together. 
 
 Three model-combination shapes: element-wise summing, stacking layers, and concatenation.
 
-[Original PDF p. 669 — asset-p0669-01](../figures/asset-p0669-01.png)
+[Original PDF p. 669 — asset-p0669-01 no Drive](https://drive.google.com/file/d/1ys5GYhXkVAf0LvLSGN4_PNWZv4ObTxjC/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0669-01.png`
 
 <!-- PDF_PAGE: 670 -->
 
@@ -14739,7 +14739,7 @@ Linear transcription of the model-merge equation: `Merge(A, B) = (W_A A + W_B B)
 
 Element-wise averaging example computes new model weights from the corresponding weights of two source models.
 
-[Original PDF p. 670 — asset-p0670-01](../figures/asset-p0670-01.png) · [Original PDF p. 670 — check-p670](../figures/check-p670.png)
+[Original PDF p. 670 — asset-p0670-01 no Drive](https://drive.google.com/file/d/1Ihndqfq80CYuPe4pwLbgU5_p2JGN3zcl/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0670-01.png` · [Original PDF p. 670 — check-p670 no Drive](https://drive.google.com/file/d/1hRekvov3mdOEOD-l_Ub8ZkWioU4tc346/view?usp=drivesdk) `Imagens/ai-engineering/check-p670.png`
 
 <!-- PDF_PAGE: 671 -->
 
@@ -14806,7 +14806,7 @@ spherical surface. Depending on the interpolation, the merged vector can be any 
 
 Spherical interpolation diagram locates merged vector m on the arc between task vectors t₁ and t₂.
 
-[Original PDF p. 673 — asset-p0673-01](../figures/asset-p0673-01.png)
+[Original PDF p. 673 — asset-p0673-01 no Drive](https://drive.google.com/file/d/134LZOT_bmQu_mJkNWpP84hLeEWr3RLKd/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0673-01.png`
 
 <!-- PDF_PAGE: 674 -->
 
@@ -14826,7 +14826,7 @@ Figure 7-17. In Yadav et al.'s experiments, keeping the top 20% of the task vect
 
 Average performance rises sharply as some larger-magnitude task parameters are retained, then flattens across much of the plotted top-k range.
 
-[Original PDF p. 674 — asset-p0674-01](../figures/asset-p0674-01.png)
+[Original PDF p. 674 — asset-p0674-01 no Drive](https://drive.google.com/file/d/12bjysgqr7o7-z0pyL980K11UumGYi2u7/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0674-01.png`
 
 <!-- PDF_PAGE: 675 -->
 
@@ -14860,7 +14860,7 @@ with 32 layers. The procedure works as follows:
 
 Upcycling copies dense attention and normalization weights and replicates the MLP into experts, with a new router and weighted output.
 
-[Original PDF p. 677 — asset-p0677-01](../figures/asset-p0677-01.png)
+[Original PDF p. 677 — asset-p0677-01 no Drive](https://drive.google.com/file/d/1DV1A9ULDNij4yWMUyf1KNwT4gC5WkKfL/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0677-01.png`
 
 <!-- PDF_PAGE: 678 -->
 
@@ -14879,7 +14879,7 @@ Figure 7-19. Use depthwise scaling to create a 48-layer model from a 32-layer mo
 
 Depthwise scaling duplicates and combines blocks from a 32-layer model into 48 layers, followed by continued pretraining.
 
-[Original PDF p. 678 — asset-p0678-01](../figures/asset-p0678-01.png)
+[Original PDF p. 678 — asset-p0678-01 no Drive](https://drive.google.com/file/d/1X9wkecvLs0KySO72y_NzE0RTXaHj9mtC/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0678-01.png`
 
 <!-- PDF_PAGE: 679 -->
 
@@ -14899,7 +14899,7 @@ Concatenation isn't recommended because it doesn't reduce the memory footprint c
 
 Concatenating low-rank adapter components yields a merged adapter whose rank is the sum of the original ranks.
 
-[Original PDF p. 679 — asset-p0679-01](../figures/asset-p0679-01.png)
+[Original PDF p. 679 — asset-p0679-01 no Drive](https://drive.google.com/file/d/1wntclIbZsB8N_7e3B4wndvK-i_OSc9Zf/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0679-01.png`
 
 <!-- PDF_PAGE: 680 -->
 
@@ -15596,7 +15596,7 @@ reference, Llama 2 and Llama 3 were trained using 2 trillion and 16 trillion
 
 Data quality and diversity example reports generation-quality scores of 3.49 for wikiHow, 3.33 for unfiltered Stack Exchange, and 3.83 for filtered Stack Exchange.
 
-[Original PDF p. 712 — asset-p0712-01](../figures/asset-p0712-01.png)
+[Original PDF p. 712 — asset-p0712-01 no Drive](https://drive.google.com/file/d/1JtT0bhnxSasLnIXXHbVjhYgZXEhH9xa2/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0712-01.png`
 
 <!-- PDF_PAGE: 713 -->
 
@@ -15671,7 +15671,7 @@ Before investing in curating a large dataset, you might want to start with a sma
 
 SNLI comparison: with 100 examples, model choice yields larger validation-accuracy differences than in the illustrated large-data case with 550K examples.
 
-[Original PDF p. 715 — asset-p0715-01](../figures/asset-p0715-01.png)
+[Original PDF p. 715 — asset-p0715-01 no Drive](https://drive.google.com/file/d/1ILBXdMLG-U_TGOAUQLAmWtidn1B6h8W5/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0715-01.png`
 
 <!-- PDF_PAGE: 716 -->
 
@@ -15752,7 +15752,7 @@ performance, the diversity of the examples matters, too. The paper “Scaling
 
 A conceptual learning curve has steep initial performance gains as examples are added and then a plateau.
 
-[Original PDF p. 718 — asset-p0718-01](../figures/asset-p0718-01.png)
+[Original PDF p. 718 — asset-p0718-01 no Drive](https://drive.google.com/file/d/1PFMSkxQt9eWIUB_-dFVtUjorVW3CLOMc/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0718-01.png`
 
 <!-- PDF_PAGE: 719 -->
 
@@ -15785,7 +15785,7 @@ How much data to use for finetuning is determined not just by what you need but 
 
 Held-out normalized performance versus number of finetuning tasks for 8B, 62B and 540B models.
 
-[Original PDF p. 720 — asset-p0720-01](../figures/asset-p0720-01.png)
+[Original PDF p. 720 — asset-p0720-01 no Drive](https://drive.google.com/file/d/1y82tAN9K7B9ru86eWOV-gxcyCgWQ8DNz/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0720-01.png`
 
 <!-- PDF_PAGE: 721 -->
 
@@ -16057,7 +16057,7 @@ Transaction   Status  : [Completed  /Pending  /Failed ]
 Description  :  [Transaction   Description  ]
 ```
 
-[Original PDF p. 732 — clipped-p0732](../figures/clipped-p0732.png)
+[Original PDF p. 732 — clipped-p0732 no Drive](https://drive.google.com/file/d/1NNGfoibH-60mJe472WBU4r8yueYTmF6i/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0732.png`
 
 <!-- PDF_PAGE: 733 -->
 
@@ -16204,7 +16204,7 @@ responses with AI-generated instructions? Some researchers, such as Köksal avoi
 
 Synthetic task construction example contrasts a seed brainstorming task with a generated task in a different domain.
 
-[Original PDF p. 743 — asset-p0743-01](../figures/asset-p0743-01.png)
+[Original PDF p. 743 — asset-p0743-01 no Drive](https://drive.google.com/file/d/1wSmiUrCBrK7hcOlVGLxGj2uhEuSrEVlN/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0743-01.png`
 
 <!-- PDF_PAGE: 744 -->
 
@@ -16472,7 +16472,7 @@ Most frequent synthetic verb–noun pairs from GPT-4 and GPT-3; the figure also 
 
 Overlaid GPT-4 and GPT-3 synthetic output sequence-length histograms, with frequency on a logarithmic axis.
 
-[Original PDF p. 757 — asset-p0757-01](../figures/asset-p0757-01.png) · [Original PDF p. 757 — asset-p0757-02](../figures/asset-p0757-02.png)
+[Original PDF p. 757 — asset-p0757-01 no Drive](https://drive.google.com/file/d/1pPXpmjZwCrDwlIrmqPVkwmUUxRhV8VZ7/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0757-01.png` · [Original PDF p. 757 — asset-p0757-02 no Drive](https://drive.google.com/file/d/1HYkf7kfWEJyeD_9yQantA6odkqDlPk5c/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0757-02.png`
 
 <!-- PDF_PAGE: 758 -->
 
@@ -16727,7 +16727,7 @@ match the format of the finetuning data. For example, if the training data
 
 The item flagged as a formula is the author’s literal prompt template: `{INPUT} -->`.
 
-[Original PDF p. 767 — check-p767](../figures/check-p767.png)
+[Original PDF p. 767 — check-p767 no Drive](https://drive.google.com/file/d/1OipKx0Ba2OFVcRX-DAQ5KD88mzUHjCNQ/view?usp=drivesdk) `Imagens/ai-engineering/check-p767.png`
 
 <!-- PDF_PAGE: 768 -->
 
@@ -16903,7 +16903,7 @@ should be designed to address the computational bottlenecks of the
 
 Inference system places models on a server above its hardware, with application requests and responses crossing the service boundary.
 
-[Original PDF p. 776 — asset-p0776-01](../figures/asset-p0776-01.png)
+[Original PDF p. 776 — asset-p0776-01 no Drive](https://drive.google.com/file/d/1wd3cD1JGZfe1WDkmLTgmnSlVyQ8cLyH_/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0776-01.png`
 
 <!-- PDF_PAGE: 777 -->
 
@@ -16968,7 +16968,7 @@ computational bottlenecks. For example, inference for image generators
 
 Roofline diagram separates the memory-bound region from compute-bound performance as arithmetic intensity increases.
 
-[Original PDF p. 779 — asset-p0779-01](../figures/asset-p0779-01.png)
+[Original PDF p. 779 — asset-p0779-01 no Drive](https://drive.google.com/file/d/14R3emlb7mtmfEIcaVEKoG5DjaIOuOLRy/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0779-01.png`
 
 <!-- PDF_PAGE: 780 -->
 
@@ -17013,7 +17013,7 @@ compute-bound.
 
 LLM generation separates compute-bound input prefill from the more memory-bandwidth-bound token-by-token decode.
 
-[Original PDF p. 781 — asset-p0781-01](../figures/asset-p0781-01.png)
+[Original PDF p. 781 — asset-p0781-01 no Drive](https://drive.google.com/file/d/1hSQG863mRoudhETw3kF7pOiGlqBfobn5/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0781-01.png`
 
 <!-- PDF_PAGE: 782 -->
 
@@ -17176,7 +17176,7 @@ Management Interface. One metric this tool shows is GPU utilization,
 
 Illustrative requests with time to first token and time per output token values; threshold lines mark 200 ms and 100 ms respectively.
 
-[Original PDF p. 791 — asset-p0791-01](../figures/asset-p0791-01.png)
+[Original PDF p. 791 — asset-p0791-01 no Drive](https://drive.google.com/file/d/1Lo9SX89hgy7D3jcH6hww1gOhBUQteTvS/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0791-01.png`
 
 <!-- PDF_PAGE: 792 -->
 
@@ -17235,7 +17235,7 @@ This underscores the importance of quantization (discussed in Chapter 7). Fewer
 
 > Original source layout: The denominator of the inline MBU equation is clipped. The surrounding original text defines it as bandwidth used relative to achievable bandwidth and includes the complete example 7B × 2 × 100 = 700 GB/s.
 
-[Original PDF p. 793 — clipped-p0793](../figures/clipped-p0793.png)
+[Original PDF p. 793 — clipped-p0793 no Drive](https://drive.google.com/file/d/1b4CzAsYr5gOOMyezgghBxB8tO4ZSiLYI/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0793.png`
 
 <!-- PDF_PAGE: 794 -->
 
@@ -17293,7 +17293,7 @@ While there are optimization techniques that work across hardware,
 
 Model bandwidth utilization versus concurrent users for a Llama2-70B implementation across three accelerator configurations.
 
-[Original PDF p. 796 — asset-p0796-01](../figures/asset-p0796-01.png)
+[Original PDF p. 796 — asset-p0796-01 no Drive](https://drive.google.com/file/d/1N0NCUvGWQ57c-4P4aJAneCa9zgeboGKK/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0796-01.png`
 
 <!-- PDF_PAGE: 797 -->
 
@@ -17375,7 +17375,7 @@ examples to illustrate these characteristics.
 
 Compute primitive illustration compares scalar, vector and tensor multiplications by their operation shapes.
 
-[Original PDF p. 800 — asset-p0800-01](../figures/asset-p0800-01.png)
+[Original PDF p. 800 — asset-p0800-01 no Drive](https://drive.google.com/file/d/1v7Ci5B2BBt9czponsFN2ZnSjO7gpyTmg/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0800-01.png`
 
 <!-- PDF_PAGE: 801 -->
 
@@ -17483,7 +17483,7 @@ by transistors switching on and off, which requires energy. A GPU can have
 
 Illustrative memory hierarchy: CPU DRAM 1 TB at 25 GB/s, GPU HBM 40 GB at 1.5 TB/s, GPU SRAM 20 MB at 10 TB/s.
 
-[Original PDF p. 805 — asset-p0805-01](../figures/asset-p0805-01.png)
+[Original PDF p. 805 — asset-p0805-01 no Drive](https://drive.google.com/file/d/14ufIeej1rxPj-DlLDavIxF0I6kMsyqGQ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0805-01.png`
 
 <!-- PDF_PAGE: 806 -->
 
@@ -17542,7 +17542,7 @@ Figure 9-8. An inference service provider might use optimization techniques that
 
 Reported model benchmark accuracy across inference providers for Llama 3.1 70B Instruct and 8B Instruct.
 
-[Original PDF p. 808 — asset-p0808-01](../figures/asset-p0808-01.png)
+[Original PDF p. 808 — asset-p0808-01 no Drive](https://drive.google.com/file/d/1M_Qzu9F43Inv9q5MHtmDdnyntDEgie8o/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0808-01.png`
 
 <!-- PDF_PAGE: 809 -->
 
@@ -17680,7 +17680,7 @@ However, this can be avoided because of these three insights:
 
 Speculative decoding proposes several next tokens, verifies the positions in parallel and accepts the longest verified prefix.
 
-[Original PDF p. 813 — asset-p0813-01](../figures/asset-p0813-01.png)
+[Original PDF p. 813 — asset-p0813-01 no Drive](https://drive.google.com/file/d/1V24eRzpIRuUlv_mN6oxJlGFy41chLkk7/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0813-01.png`
 
 <!-- PDF_PAGE: 814 -->
 
@@ -17717,7 +17717,7 @@ Examples of how inference with reference works are shown in Figure 9-10.
 
 Displays examples of predicted text segments in document-grounded and iterative code-editing contexts, illustrating reusable or predictable output spans.
 
-[Original PDF p. 817 — asset-p0817-01](../figures/asset-p0817-01.png)
+[Original PDF p. 817 — asset-p0817-01 no Drive](https://drive.google.com/file/d/1UpPefQYn_L1eJGmYwnJ5iAMBPc4Db2Zi/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0817-01.png`
 
 <!-- PDF_PAGE: 818 -->
 
@@ -17759,7 +17759,7 @@ Recall from Chapter 2 that generating the next token requires the key and value
 
 Medusa adds trainable heads for several future token positions, builds candidates, and verifies predictions using the original model.
 
-[Original PDF p. 820 — asset-p0820-01](../figures/asset-p0820-01.png)
+[Original PDF p. 820 — asset-p0820-01 no Drive](https://drive.google.com/file/d/1EQsSwjlBZvlZ3Vpcyo8CGvXx3c9aUrTr/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0820-01.png`
 
 <!-- PDF_PAGE: 821 -->
 
@@ -17778,7 +17778,7 @@ Figure 9-12. To avoid recomputing the key and value vectors at each decoding ste
 
 Key-value cache retains representations for earlier tokens and combines them with the newest key and value in attention.
 
-[Original PDF p. 821 — asset-p0821-01](../figures/asset-p0821-01.png)
+[Original PDF p. 821 — asset-p0821-01 no Drive](https://drive.google.com/file/d/1dKwVYjzhTtLXcrgHrVifyxelsONLaU5z/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0821-01.png`
 
 <!-- PDF_PAGE: 822 -->
 
@@ -17889,7 +17889,7 @@ Kernels are specialized pieces of code optimized for specific hardware accelerat
 
 GPT-2 attention illustration shows one fused FlashAttention kernel replacing multiple separate PyTorch operations.
 
-[Original PDF p. 827 — asset-p0827-01](../figures/asset-p0827-01.png)
+[Original PDF p. 827 — asset-p0827-01 no Drive](https://drive.google.com/file/d/120SAEi1VKvIl2PSF1hsqt4hwJOkNTGek/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0827-01.png`
 
 <!-- PDF_PAGE: 828 -->
 
@@ -17957,7 +17957,7 @@ Level Intermediate Representation) or integrated into ML and inference
 
 Illustrative Llama-7B throughput increases from 25.5 tok/s/user eager to 107.0 compiled, 157.4 int8, 202.1 int4 and 244.7 int4 with speculative decoding.
 
-[Original PDF p. 832 — asset-p0832-01](../figures/asset-p0832-01.png)
+[Original PDF p. 832 — asset-p0832-01 no Drive](https://drive.google.com/file/d/1i27w5RoqnmrXvuUuCPtn4za93zXM7VZE/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0832-01.png`
 
 <!-- PDF_PAGE: 833 -->
 
@@ -18030,7 +18030,7 @@ In naive batching implementations, all batch requests have to be completed befor
 
 Static batching uses fixed arrival intervals; dynamic batching groups requests as they arrive.
 
-[Original PDF p. 835 — asset-p0835-01](../figures/asset-p0835-01.png)
+[Original PDF p. 835 — asset-p0835-01 no Drive](https://drive.google.com/file/d/1VG_V3VJVDZkCaPUtp8-CSO4DgHuQY6KE/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0835-01.png`
 
 <!-- PDF_PAGE: 836 -->
 
@@ -18056,7 +18056,7 @@ means introducing a prefilling job along with a decoding job. This one
 
 Continuous batching starts replacement requests as positions become available instead of waiting for the entire fixed batch.
 
-[Original PDF p. 836 — asset-p0836-01](../figures/asset-p0836-01.png)
+[Original PDF p. 836 — asset-p0836-01 no Drive](https://drive.google.com/file/d/1rfRYvKG_QbYtJd_DRpdPRsu7Xy94ZwfR/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0836-01.png`
 
 <!-- PDF_PAGE: 837 -->
 
@@ -18109,7 +18109,7 @@ For applications with long system prompts, prompt caching can significantly redu
 
 Prompt caching reuses repeated system prompt and example tokens; the variable extraction input follows that prefix.
 
-[Original PDF p. 839 — asset-p0839-01](../figures/asset-p0839-01.png)
+[Original PDF p. 839 — asset-p0839-01 no Drive](https://drive.google.com/file/d/1y7Lzjio8CyS8JIRDqqHv1NA2kpr3CI6E/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0839-01.png`
 
 <!-- PDF_PAGE: 840 -->
 
@@ -18158,7 +18158,7 @@ Another way to split a model is pipeline parallelism , which involves dividing a
 
 Tensor parallelism distributes different matrix-output columns across devices and gathers their partial results.
 
-[Original PDF p. 843 — asset-p0843-01](../figures/asset-p0843-01.png)
+[Original PDF p. 843 — asset-p0843-01 no Drive](https://drive.google.com/file/d/1XogCEi7hknDxXoCRqmoT80Ey_mEUTcbD/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0843-01.png`
 
 <!-- PDF_PAGE: 844 -->
 
@@ -18187,7 +18187,7 @@ parallelism. They were both developed to make long input sequence
 
 Pipeline parallelism places successive layers on separate devices and interleaves microbatches to reduce idle stages.
 
-[Original PDF p. 844 — asset-p0844-01](../figures/asset-p0844-01.png)
+[Original PDF p. 844 — asset-p0844-01 no Drive](https://drive.google.com/file/d/1ai6FTaCGCJiKQM5UIGrJKOJy3ZT9X6D-/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0844-01.png`
 
 <!-- PDF_PAGE: 845 -->
 
@@ -18312,7 +18312,7 @@ Figure 10-1. The simplest architecture for running an AI application.
 
 Minimal application pipeline sends the query to model generation and sends the response to the user.
 
-[Original PDF p. 853 — asset-p0853-01](../figures/asset-p0853-01.png)
+[Original PDF p. 853 — asset-p0853-01 no Drive](https://drive.google.com/file/d/1PGBRJjFtQsQGRsBLCMzToWktjDYNzOGJ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0853-01.png`
 
 <!-- PDF_PAGE: 854 -->
 
@@ -18395,7 +18395,7 @@ Input guardrails typically protect against two types of risks: leaking private i
 
 Richer architecture adds context construction using query rewriting, retrieval, databases and read-only actions before model generation.
 
-[Original PDF p. 856 — asset-p0856-01](../figures/asset-p0856-01.png)
+[Original PDF p. 856 — asset-p0856-01 no Drive](https://drive.google.com/file/d/18GCAHOknj407cTVeqH-qZ4k-82v4ZnX3/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0856-01.png`
 
 <!-- PDF_PAGE: 857 -->
 
@@ -18433,7 +18433,7 @@ A model can fail in many different ways. Output guardrails have two main functio
 
 Input filtering replaces a sensitive token with a reversible placeholder before model inference and restores it only within the trusted application boundary.
 
-[Original PDF p. 858 — asset-p0858-01](../figures/asset-p0858-01.png)
+[Original PDF p. 858 — asset-p0858-01 no Drive](https://drive.google.com/file/d/1mkXzslL6mFA8fYPwMesrjJsXZBQzhi2f/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0858-01.png`
 
 <!-- PDF_PAGE: 859 -->
 
@@ -18496,7 +18496,7 @@ Instead of using one model for all queries, you can have different solutions for
 
 Guardrails operate on input and output, with model scoring and verification supporting safer structured responses.
 
-[Original PDF p. 863 — asset-p0863-01](../figures/asset-p0863-01.png)
+[Original PDF p. 863 — asset-p0863-01 no Drive](https://drive.google.com/file/d/1_mI8t9DcZGlhdh65htZbrxy5mPHcKXRK/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0863-01.png`
 
 <!-- PDF_PAGE: 864 -->
 
@@ -18587,7 +18587,7 @@ basic functionality of a model gateway is to provide a unified interface to
 
 Routing is added beside generation and scoring in the model API while the context and guardrail steps remain.
 
-[Original PDF p. 866 — asset-p0866-01](../figures/asset-p0866-01.png)
+[Original PDF p. 866 — asset-p0866-01 no Drive](https://drive.google.com/file/d/1EvtTj6MJN3u6rwPHh9OtJjrIN_UfKTga/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0866-01.png`
 
 <!-- PDF_PAGE: 867 -->
 
@@ -18618,7 +18618,7 @@ checking or optimization:
 
 A model gateway offers one API to multiple applications and routes to self-hosted or external model providers.
 
-[Original PDF p. 867 — asset-p0867-01](../figures/asset-p0867-01.png)
+[Original PDF p. 867 — asset-p0867-01 no Drive](https://drive.google.com/file/d/1Qr3p3vTmBaSIVJdEjn2dSdVwEA97b1F5/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0867-01.png`
 
 <!-- PDF_PAGE: 868 -->
 
@@ -18667,7 +18667,7 @@ if  model_type   == "openai"  :
 elif  model_type   ==  "gemini" :
 ```
 
-[Original PDF p. 868 — clipped-p0868](../figures/clipped-p0868.png)
+[Original PDF p. 868 — clipped-p0868 no Drive](https://drive.google.com/file/d/1JVyoFanFbWY4xaFcz1dbBgVG7CQ5yGFP/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0868.png`
 
 <!-- PDF_PAGE: 869 -->
 
@@ -18684,7 +18684,7 @@ A model gateway provides access control and cost management . Instead of giving 
 return  jsonify  (result )
 ```
 
-[Original PDF p. 869 — clipped-p0869](../figures/clipped-p0869.png)
+[Original PDF p. 869 — clipped-p0869 no Drive](https://drive.google.com/file/d/1dDqERmT6h4JSVZWF71luRcEAMoMkhnQt/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0869.png`
 
 <!-- PDF_PAGE: 870 -->
 
@@ -18708,7 +18708,7 @@ A similar abstraction layer, such as a tool gateway, can also be useful for acce
 
 Gateway placement in a fuller architecture with context construction, storage, input guardrails, routing, generation and output checks.
 
-[Original PDF p. 870 — asset-p0870-01](../figures/asset-p0870-01.png) · [Original PDF p. 870 — clipped-p0870](../figures/clipped-p0870.png)
+[Original PDF p. 870 — asset-p0870-01 no Drive](https://drive.google.com/file/d/1fdGdHN1mqU8yCzeqOA39bpxIVtHcWGv3/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0870-01.png` · [Original PDF p. 870 — clipped-p0870 no Drive](https://drive.google.com/file/d/1ebiftpvxlL50pV21STGS58CXCZQFd66P/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0870.png`
 
 <!-- PDF_PAGE: 871 -->
 
@@ -18800,7 +18800,7 @@ might determine that it hasn’t accomplished the task and that it needs to
 
 Two cache points: one may return a previous query response, and one reuses data or work for context construction.
 
-[Original PDF p. 875 — asset-p0875-01](../figures/asset-p0875-01.png)
+[Original PDF p. 875 — asset-p0875-01 no Drive](https://drive.google.com/file/d/1ZfJ4VhYupDRnePRq7YgKQEiyvuwWoQzt/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0875-01.png`
 
 <!-- PDF_PAGE: 876 -->
 
@@ -18830,7 +18830,7 @@ actions, the architecture looks like Figure 10-10.
 
 Highlights the path from the query cache to context construction and the route of the final response.
 
-[Original PDF p. 876 — asset-p0876-01](../figures/asset-p0876-01.png)
+[Original PDF p. 876 — asset-p0876-01 no Drive](https://drive.google.com/file/d/1HFavd8avnUOsMWak114mVNA6aP_i4LfX/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0876-01.png`
 
 <!-- PDF_PAGE: 877 -->
 
@@ -18850,7 +18850,7 @@ Even though I put observability in its own section, observability should be inte
 
 Write actions, such as updating orders or sending email, enter an architecture that also includes read-only tools, a model gateway and output checks.
 
-[Original PDF p. 877 — asset-p0877-01](../figures/asset-p0877-01.png)
+[Original PDF p. 877 — asset-p0877-01 no Drive](https://drive.google.com/file/d/1y9vAIB3XJ0b4gcpe3XPGeTFKvsyAGvt3/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0877-01.png`
 
 <!-- PDF_PAGE: 878 -->
 
@@ -18995,7 +18995,7 @@ Figure 10-11. A request trace visualized by LangSmith.
 
 Agent trace interface shows a nested run tree and details including model calls, searches, latency and token usage.
 
-[Original PDF p. 888 — asset-p0888-01](../figures/asset-p0888-01.png)
+[Original PDF p. 888 — asset-p0888-01 no Drive](https://drive.google.com/file/d/1XBZ2EvikrjC7bQ-bGckHNTWQUCn20KNm/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0888-01.png`
 
 <!-- PDF_PAGE: 889 -->
 
@@ -19304,7 +19304,7 @@ use cases where users might nudge the agent toward more optional actions.
 
 A clarified query distinguishes Mission Bay in San Diego from Mission Bay in San Francisco, illustrating user reformulation as feedback.
 
-[Original PDF p. 899 — asset-p0899-01](../figures/asset-p0899-01.png)
+[Original PDF p. 899 — asset-p0899-01 no Drive](https://drive.google.com/file/d/1h02Amxt1iML7e02Om6muls4oe0tYNqIK/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0899-01.png`
 
 <!-- PDF_PAGE: 900 -->
 
@@ -19371,7 +19371,7 @@ Table 10-1. Feedback types derived from automatic clustering the FITS dataset (X
 
 The right boundary clips the percentages. The table continues on physical PDF p. 903.
 
-[Original PDF p. 902 — clipped-p0902](../figures/clipped-p0902.png) · [Original PDF p. 902 — check-p902](../figures/check-p902.png)
+[Original PDF p. 902 — clipped-p0902 no Drive](https://drive.google.com/file/d/1ukDeqM0E8CKAD7QIe8uObp5J2CxlkA-u/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0902.png` · [Original PDF p. 902 — check-p902 no Drive](https://drive.google.com/file/d/1D6gav4MYECM3CgkVg1HrP9ogd14PJ3rs/view?usp=drivesdk) `Imagens/ai-engineering/check-p902.png`
 
 <!-- PDF_PAGE: 903 -->
 
@@ -19418,7 +19418,7 @@ Table 10-1, continuation from PDF p. 902.
 
 The right boundary clips the percentages.
 
-[Original PDF p. 903 — clipped-p0903](../figures/clipped-p0903.png)
+[Original PDF p. 903 — clipped-p0903 no Drive](https://drive.google.com/file/d/13_4s9_JWiQkFrzDZ0wOoUzOvj7Zj6K62/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0903.png`
 
 <!-- PDF_PAGE: 904 -->
 
@@ -19452,7 +19452,7 @@ are less likely to regenerate and spend extra money out of idle curiosity.
 
 > Original source layout: The original contains a scroll track over the line introducing conversational user actions. The adjacent readable text and subsequent regeneration section are preserved.
 
-[Original PDF p. 904 — clipped-p0904](../figures/clipped-p0904.png)
+[Original PDF p. 904 — clipped-p0904 no Drive](https://drive.google.com/file/d/1r-0G5FHl4jeGA3FmnblpGg8udtX1Y6ss/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0904.png`
 
 <!-- PDF_PAGE: 905 -->
 
@@ -19491,7 +19491,7 @@ Whether this is a positive or negative signal depends on the application. For
 
 UI example elicits Better, Worse, or Same feedback on a revised response.
 
-[Original PDF p. 905 — asset-p0905-01](../figures/asset-p0905-01.png)
+[Original PDF p. 905 — asset-p0905-01 no Drive](https://drive.google.com/file/d/18VoDqZ2M-DabWknbue7RABM3EJ1JOwX8/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0905-01.png`
 
 <!-- PDF_PAGE: 906 -->
 
@@ -19619,7 +19619,7 @@ a short, high-level summary or a detailed section-by-section summary, the
 
 Editing a selected image region changes a cat’s expression; the interaction provides a concrete correction signal.
 
-[Original PDF p. 910 — asset-p0910-01](../figures/asset-p0910-01.png)
+[Original PDF p. 910 — asset-p0910-01 no Drive](https://drive.google.com/file/d/1LnDKXKDzqfEaYMRSgcVyWsHLZtjIH0HM/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0910-01.png`
 
 <!-- PDF_PAGE: 911 -->
 
@@ -19651,7 +19651,7 @@ responses side by side gives more reliable feedback.
 
 Side-by-side preference interface collects which of two text responses the reader prefers.
 
-[Original PDF p. 911 — asset-p0911-01](../figures/asset-p0911-01.png)
+[Original PDF p. 911 — asset-p0911-01 no Drive](https://drive.google.com/file/d/1clrmFGA8JXgKsukoktWxuB_Ad91admeF/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0911-01.png`
 
 <!-- PDF_PAGE: 912 -->
 
@@ -19667,7 +19667,7 @@ Another example is a photo organization application that automatically tags your
 
 A draft selector exposes alternative generated replies and lets the user pick among them.
 
-[Original PDF p. 912 — asset-p0912-01](../figures/asset-p0912-01.png)
+[Original PDF p. 912 — asset-p0912-01 no Drive](https://drive.google.com/file/d/1DVeIRIn02-V7EsQPf8H2JrVVg9iUKrjm/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0912-01.png`
 
 <!-- PDF_PAGE: 913 -->
 
@@ -19691,7 +19691,7 @@ You might wonder: how about feedback when something good happens? Actions that u
 
 Triadic evaluation UI uses Same, Different, and Not sure buttons for two sample identities.
 
-[Original PDF p. 913 — asset-p0913-01](../figures/asset-p0913-01.png)
+[Original PDF p. 913 — asset-p0913-01 no Drive](https://drive.google.com/file/d/1WYhcZwt6oMIgs9-epws-Mv5115NlYjCF/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0913-01.png`
 
 <!-- PDF_PAGE: 914 -->
 
@@ -19731,7 +19731,7 @@ Code assistants like GitHub Copilot might show their drafts in lighter colors th
 
 Image-generation feedback tools include upscale, variation, and generate-another-batch actions.
 
-[Original PDF p. 916 — asset-p0916-01](../figures/asset-p0916-01.png)
+[Original PDF p. 916 — asset-p0916-01 no Drive](https://drive.google.com/file/d/1AHN_F4Yz8nEhgwsUL1pm9eNflRoulMeU/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0916-01.png`
 
 <!-- PDF_PAGE: 917 -->
 
@@ -19747,7 +19747,7 @@ One of the biggest challenges of standalone AI applications like ChatGPT and Cla
 
 Code-completion feedback UI distinguishes Accept and Accept Word for an inline completion.
 
-[Original PDF p. 917 — asset-p0917-01](../figures/asset-p0917-01.png)
+[Original PDF p. 917 — asset-p0917-01 no Drive](https://drive.google.com/file/d/1l56PpmZ9thP3-ALtI47sG7EqvWYj3gfY/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0917-01.png`
 
 <!-- PDF_PAGE: 918 -->
 
@@ -19767,7 +19767,7 @@ Add icons and tooltips to an option if they help people understand it. Avoid a d
 
 Pairwise response-selection interface is triggered while the user is trying to identify a statistical test.
 
-[Original PDF p. 919 — asset-p0919-01](../figures/asset-p0919-01.png)
+[Original PDF p. 919 — asset-p0919-01 no Drive](https://drive.google.com/file/d/1IpDmX6dDDlCz1IgzyaExup44dPaJcr4y/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0919-01.png`
 
 <!-- PDF_PAGE: 920 -->
 
@@ -19785,7 +19785,7 @@ have liked. If X recommends tweets based on the likes of the people you
 
 A reversed emoji order produces 1/5 selections paired with positive comments, demonstrating how interface design can corrupt explicit feedback.
 
-[Original PDF p. 920 — asset-p0920-01](../figures/asset-p0920-01.png)
+[Original PDF p. 920 — asset-p0920-01 no Drive](https://drive.google.com/file/d/15Yxm72OP7v03_ttvU6PVM6s9SHFFW9UH/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0920-01.png`
 
 <!-- PDF_PAGE: 921 -->
 

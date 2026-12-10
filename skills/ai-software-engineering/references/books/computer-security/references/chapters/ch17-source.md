@@ -24,7 +24,7 @@ This chapter covers a number of topics that, for want of a better term, we categ
 
 Page 904 of 1641
 
-[Original PDF p. 904 — check-p0904](../figures/check-p0904.png)
+[Original PDF p. 904 — check-p0904 no Drive](https://drive.google.com/file/d/1aqNe65MUr_CAL1REtjbcBerY_xV8zH_9/view?usp=drivesdk) `Imagens/computer-security/check-p0904.png`
 
 <!-- PDF_PAGE: 905 -->
 
@@ -44,7 +44,7 @@ overview of the topic.
 
                               Page 905 of 1641
 
-[Original PDF p. 905 — check-p0905](../figures/check-p0905.png)
+[Original PDF p. 905 — check-p0905 no Drive](https://drive.google.com/file/d/1hIUtJOct4d9bTkyJprGSxt8AGhF-0ovy/view?usp=drivesdk) `Imagens/computer-security/check-p0905.png`
 
 <!-- PDF_PAGE: 906 -->
 
@@ -88,7 +88,7 @@ NIST SP 800-50 summarizes the four layers as follows:
 
 Security awareness, training, and education address different responsibilities and proficiency levels.
 
-[Original PDF p. 907 — asset-p0907-01](../figures/asset-p0907-01.png) · [Original PDF p. 907 — check-p0907](../figures/check-p0907.png)
+[Original PDF p. 907 — asset-p0907-01 no Drive](https://drive.google.com/file/d/1ifpoRD-BSR5rztXGc5yyqtzcXQAEetSa/view?usp=drivesdk) `Imagens/computer-security/asset-p0907-01.png` · [Original PDF p. 907 — check-p0907 no Drive](https://drive.google.com/file/d/1ESQoBeHr0WHM-bZY2eJfqL8il04zLHvC/view?usp=drivesdk) `Imagens/computer-security/check-p0907.png`
 
 <!-- PDF_PAGE: 908 -->
 
@@ -113,7 +113,7 @@ Table 17.1 Comparative Framework
 | Test measure     | True/false Multiple choice (identify learning) | Problem solving (apply learning)                                          | Essay (interpret learning)                                        |
 | Impact timeframe | Short term                                     | Intermediate                                                              | Long term                                                         |
 
-[Original PDF p. 908 — check-p0908](../figures/check-p0908.png)
+[Original PDF p. 908 — check-p0908 no Drive](https://drive.google.com/file/d/1FRovMJbEi8IdtTaBj-vWEQQv8cjs2Iqh/view?usp=drivesdk) `Imagens/computer-security/check-p0908.png`
 
 <!-- PDF_PAGE: 909 -->
 
@@ -121,7 +121,7 @@ Table 17.1 Comparative Framework
 
 Page 909 of 1641
 
-[Original PDF p. 909 — check-p0909](../figures/check-p0909.png)
+[Original PDF p. 909 — check-p0909 no Drive](https://drive.google.com/file/d/15hdJJ_7bcQfEZ3GjLxEaOIRjxiWlHOcU/view?usp=drivesdk) `Imagens/computer-security/check-p0909.png`
 
 <!-- PDF_PAGE: 910 -->
 
@@ -265,7 +265,7 @@ issues. Executives need to develop an understanding of security risks and costs.
 Executives need training on the development of risk management goals, means
                                  Page 914 of 1641
 
-[Original PDF p. 914 — check-p0914](../figures/check-p0914.png)
+[Original PDF p. 914 — check-p0914 no Drive](https://drive.google.com/file/d/1b6N6M90rcuPyF29I2uHNUbsIDqq8apvn/view?usp=drivesdk) `Imagens/computer-security/check-p0914.png`
 
 <!-- PDF_PAGE: 915 -->
 
@@ -279,7 +279,7 @@ awareness.
 
                                 Page 915 of 1641
 
-[Original PDF p. 915 — check-p0915](../figures/check-p0915.png)
+[Original PDF p. 915 — check-p0915 no Drive](https://drive.google.com/file/d/1boNaMfVfW4Xa2zvHmEjxVwnJVbi4opAw/view?usp=drivesdk) `Imagens/computer-security/check-p0915.png`
 
 <!-- PDF_PAGE: 916 -->
 
@@ -365,7 +365,7 @@ Figure 17.2 Security-Related Tasks by Job Description
 
 The role matrix groups example responsibilities for security professionals, executives, operations, administrators, and all staff.
 
-[Original PDF p. 920 — asset-p0920-01](../figures/asset-p0920-01.png) · [Original PDF p. 920 — check-p0920](../figures/check-p0920.png)
+[Original PDF p. 920 — asset-p0920-01 no Drive](https://drive.google.com/file/d/1Dw2YsY2D4H0dts6W5v538zw8LtjkcRXo/view?usp=drivesdk) `Imagens/computer-security/asset-p0920-01.png` · [Original PDF p. 920 — check-p0920 no Drive](https://drive.google.com/file/d/1WCgn-lA0R_Dn8D6Q0LmLHSpyHmerRBQ2/view?usp=drivesdk) `Imagens/computer-security/check-p0920.png`
 
 <!-- PDF_PAGE: 921 -->
 
@@ -504,7 +504,7 @@ the organization’s operations. A good incident response policy should indicate
 
                                  Page 925 of 1641
 
-[Original PDF p. 925 — check-p0925](../figures/check-p0925.png)
+[Original PDF p. 925 — check-p0925 no Drive](https://drive.google.com/file/d/1T3T31VnJQmy8eiq3ffEV0pg1ZWr6kVs6/view?usp=drivesdk) `Imagens/computer-security/check-p0925.png`
 
 <!-- PDF_PAGE: 926 -->
 
@@ -554,7 +554,7 @@ Table 17.2 Security Incident Terminolog
 
                                       Page 926 of 1641
 
-[Original PDF p. 926 — check-p0926](../figures/check-p0926.png)
+[Original PDF p. 926 — check-p0926 no Drive](https://drive.google.com/file/d/10fT-cx-gS2INjLEYkkzXCaE8pwlDh7XT/view?usp=drivesdk) `Imagens/computer-security/check-p0926.png`
 
 <!-- PDF_PAGE: 927 -->
 
@@ -634,7 +634,7 @@ security goals and objectives and specific needs identified in the risk assessme
 process. Deploying these tools usually involves significant resources, both
                                  Page 928 of 1641
 
-[Original PDF p. 928 — check-p0928](../figures/check-p0928.png)
+[Original PDF p. 928 — check-p0928 no Drive](https://drive.google.com/file/d/1Yu7I4GHo3b5y8MQ1SxJEcncRaldnT6Uv/view?usp=drivesdk) `Imagens/computer-security/check-p0928.png`
 
 <!-- PDF_PAGE: 929 -->
 
@@ -652,7 +652,7 @@ if necessary.
 
                                 Page 929 of 1641
 
-[Original PDF p. 929 — check-p0929](../figures/check-p0929.png)
+[Original PDF p. 929 — check-p0929 no Drive](https://drive.google.com/file/d/18rygqiOMCvUmLgY5QD4iVTSB_DT1Mvco/view?usp=drivesdk) `Imagens/computer-security/check-p0929.png`
 
 <!-- PDF_PAGE: 930 -->
 
@@ -714,7 +714,7 @@ breaches should be reported to third parties, such as the police or relevant CER
 
                                  Page 931 of 1641
 
-[Original PDF p. 931 — check-p0931](../figures/check-p0931.png)
+[Original PDF p. 931 — check-p0931 no Drive](https://drive.google.com/file/d/1syEaOnGxsIIEhO_Yk7FDr_hcPoc_h5Ep/view?usp=drivesdk) `Imagens/computer-security/check-p0931.png`
 
 <!-- PDF_PAGE: 932 -->
 
@@ -761,7 +761,7 @@ Figure 17.3 Incident Handling Life Cycle
 
                                   Page 932 of 1641
 
-[Original PDF p. 932 — check-p0932](../figures/check-p0932.png)
+[Original PDF p. 932 — check-p0932 no Drive](https://drive.google.com/file/d/1MbIy-LC3ZbYX1EA5g_qR7PIwxrJKZCMx/view?usp=drivesdk) `Imagens/computer-security/check-p0932.png`
 
 <!-- PDF_PAGE: 933 -->
 
@@ -771,7 +771,7 @@ Figure 17.3 Incident Handling Life Cycle
 
 Incident response intakes reports, triages them, coordinates analysis and assistance, and resolves confirmed incidents.
 
-[Original PDF p. 933 — asset-p0933-01](../figures/asset-p0933-01.png) · [Original PDF p. 933 — check-p0933](../figures/check-p0933.png)
+[Original PDF p. 933 — asset-p0933-01 no Drive](https://drive.google.com/file/d/1QsS74VVhxRLmzLwKGO1mn1rweLUwnsXZ/view?usp=drivesdk) `Imagens/computer-security/asset-p0933-01.png` · [Original PDF p. 933 — check-p0933 no Drive](https://drive.google.com/file/d/1NRoLlYWPlE-toWBtxtbpx0F5ZhDNNHR5/view?usp=drivesdk) `Imagens/computer-security/check-p0933.png`
 
 <!-- PDF_PAGE: 934 -->
 
@@ -802,7 +802,7 @@ Table 17.3 Examples of Possible Information Flow to and from the Incident-Handli
 | Intrusion Detection Services  | New incident report                                                                          | New attack profile to check for                                         |
 | Security Audit or Assessments | Notification of penetration test start and finish schedules                                  | Common attack scenarios                                                 |
 
-[Original PDF p. 935 — check-p0935](../figures/check-p0935.png)
+[Original PDF p. 935 — check-p0935 no Drive](https://drive.google.com/file/d/1eoIGm81hj4m_QmYcYNda5OXDPIHcrzBt/view?usp=drivesdk) `Imagens/computer-security/check-p0935.png`
 
 <!-- PDF_PAGE: 936 -->
 
@@ -836,7 +836,7 @@ Problems
 
                            Page 937 of 1641
 
-[Original PDF p. 937 — check-p0937](../figures/check-p0937.png)
+[Original PDF p. 937 — check-p0937 no Drive](https://drive.google.com/file/d/1Gudi9lAQ57wxegj46ageJfWA6feFaoPG/view?usp=drivesdk) `Imagens/computer-security/check-p0937.png`
 
 <!-- PDF_PAGE: 938 -->
 
@@ -893,7 +893,7 @@ Problems
 
                                 Page 939 of 1641
 
-[Original PDF p. 939 — check-p0939](../figures/check-p0939.png)
+[Original PDF p. 939 — check-p0939 no Drive](https://drive.google.com/file/d/1tnizuTbRvZJpplrsen06vaTnmjim3Elt/view?usp=drivesdk) `Imagens/computer-security/check-p0939.png`
 
 <!-- PDF_PAGE: 940 -->
 
@@ -933,7 +933,7 @@ law enforcement authorities?
 
                                Page 940 of 1641
 
-[Original PDF p. 940 — check-p0940](../figures/check-p0940.png)
+[Original PDF p. 940 — check-p0940 no Drive](https://drive.google.com/file/d/1QWqXgv5qqvbSwRe7DrjDiyAulIehh2uP/view?usp=drivesdk) `Imagens/computer-security/check-p0940.png`
 
 <!-- PDF_PAGE: 941 -->
 

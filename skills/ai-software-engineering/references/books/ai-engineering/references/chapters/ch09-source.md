@@ -55,7 +55,7 @@ should be designed to address the computational bottlenecks of the
 
 Inference system places models on a server above its hardware, with application requests and responses crossing the service boundary.
 
-[Original PDF p. 776 — asset-p0776-01](../figures/asset-p0776-01.png)
+[Original PDF p. 776 — asset-p0776-01 no Drive](https://drive.google.com/file/d/1wd3cD1JGZfe1WDkmLTgmnSlVyQ8cLyH_/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0776-01.png`
 
 <!-- PDF_PAGE: 777 -->
 
@@ -120,7 +120,7 @@ computational bottlenecks. For example, inference for image generators
 
 Roofline diagram separates the memory-bound region from compute-bound performance as arithmetic intensity increases.
 
-[Original PDF p. 779 — asset-p0779-01](../figures/asset-p0779-01.png)
+[Original PDF p. 779 — asset-p0779-01 no Drive](https://drive.google.com/file/d/14R3emlb7mtmfEIcaVEKoG5DjaIOuOLRy/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0779-01.png`
 
 <!-- PDF_PAGE: 780 -->
 
@@ -165,7 +165,7 @@ compute-bound.
 
 LLM generation separates compute-bound input prefill from the more memory-bandwidth-bound token-by-token decode.
 
-[Original PDF p. 781 — asset-p0781-01](../figures/asset-p0781-01.png)
+[Original PDF p. 781 — asset-p0781-01 no Drive](https://drive.google.com/file/d/1hSQG863mRoudhETw3kF7pOiGlqBfobn5/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0781-01.png`
 
 <!-- PDF_PAGE: 782 -->
 
@@ -328,7 +328,7 @@ Management Interface. One metric this tool shows is GPU utilization,
 
 Illustrative requests with time to first token and time per output token values; threshold lines mark 200 ms and 100 ms respectively.
 
-[Original PDF p. 791 — asset-p0791-01](../figures/asset-p0791-01.png)
+[Original PDF p. 791 — asset-p0791-01 no Drive](https://drive.google.com/file/d/1Lo9SX89hgy7D3jcH6hww1gOhBUQteTvS/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0791-01.png`
 
 <!-- PDF_PAGE: 792 -->
 
@@ -387,7 +387,7 @@ This underscores the importance of quantization (discussed in Chapter 7). Fewer
 
 > Original source layout: The denominator of the inline MBU equation is clipped. The surrounding original text defines it as bandwidth used relative to achievable bandwidth and includes the complete example 7B × 2 × 100 = 700 GB/s.
 
-[Original PDF p. 793 — clipped-p0793](../figures/clipped-p0793.png)
+[Original PDF p. 793 — clipped-p0793 no Drive](https://drive.google.com/file/d/1b4CzAsYr5gOOMyezgghBxB8tO4ZSiLYI/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0793.png`
 
 <!-- PDF_PAGE: 794 -->
 
@@ -445,7 +445,7 @@ While there are optimization techniques that work across hardware,
 
 Model bandwidth utilization versus concurrent users for a Llama2-70B implementation across three accelerator configurations.
 
-[Original PDF p. 796 — asset-p0796-01](../figures/asset-p0796-01.png)
+[Original PDF p. 796 — asset-p0796-01 no Drive](https://drive.google.com/file/d/1N0NCUvGWQ57c-4P4aJAneCa9zgeboGKK/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0796-01.png`
 
 <!-- PDF_PAGE: 797 -->
 
@@ -527,7 +527,7 @@ examples to illustrate these characteristics.
 
 Compute primitive illustration compares scalar, vector and tensor multiplications by their operation shapes.
 
-[Original PDF p. 800 — asset-p0800-01](../figures/asset-p0800-01.png)
+[Original PDF p. 800 — asset-p0800-01 no Drive](https://drive.google.com/file/d/1v7Ci5B2BBt9czponsFN2ZnSjO7gpyTmg/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0800-01.png`
 
 <!-- PDF_PAGE: 801 -->
 
@@ -635,7 +635,7 @@ by transistors switching on and off, which requires energy. A GPU can have
 
 Illustrative memory hierarchy: CPU DRAM 1 TB at 25 GB/s, GPU HBM 40 GB at 1.5 TB/s, GPU SRAM 20 MB at 10 TB/s.
 
-[Original PDF p. 805 — asset-p0805-01](../figures/asset-p0805-01.png)
+[Original PDF p. 805 — asset-p0805-01 no Drive](https://drive.google.com/file/d/14ufIeej1rxPj-DlLDavIxF0I6kMsyqGQ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0805-01.png`
 
 <!-- PDF_PAGE: 806 -->
 
@@ -694,7 +694,7 @@ Figure 9-8. An inference service provider might use optimization techniques that
 
 Reported model benchmark accuracy across inference providers for Llama 3.1 70B Instruct and 8B Instruct.
 
-[Original PDF p. 808 — asset-p0808-01](../figures/asset-p0808-01.png)
+[Original PDF p. 808 — asset-p0808-01 no Drive](https://drive.google.com/file/d/1M_Qzu9F43Inv9q5MHtmDdnyntDEgie8o/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0808-01.png`
 
 <!-- PDF_PAGE: 809 -->
 
@@ -832,7 +832,7 @@ However, this can be avoided because of these three insights:
 
 Speculative decoding proposes several next tokens, verifies the positions in parallel and accepts the longest verified prefix.
 
-[Original PDF p. 813 — asset-p0813-01](../figures/asset-p0813-01.png)
+[Original PDF p. 813 — asset-p0813-01 no Drive](https://drive.google.com/file/d/1V24eRzpIRuUlv_mN6oxJlGFy41chLkk7/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0813-01.png`
 
 <!-- PDF_PAGE: 814 -->
 
@@ -869,7 +869,7 @@ Examples of how inference with reference works are shown in Figure 9-10.
 
 Displays examples of predicted text segments in document-grounded and iterative code-editing contexts, illustrating reusable or predictable output spans.
 
-[Original PDF p. 817 — asset-p0817-01](../figures/asset-p0817-01.png)
+[Original PDF p. 817 — asset-p0817-01 no Drive](https://drive.google.com/file/d/1UpPefQYn_L1eJGmYwnJ5iAMBPc4Db2Zi/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0817-01.png`
 
 <!-- PDF_PAGE: 818 -->
 
@@ -911,7 +911,7 @@ Recall from Chapter 2 that generating the next token requires the key and value
 
 Medusa adds trainable heads for several future token positions, builds candidates, and verifies predictions using the original model.
 
-[Original PDF p. 820 — asset-p0820-01](../figures/asset-p0820-01.png)
+[Original PDF p. 820 — asset-p0820-01 no Drive](https://drive.google.com/file/d/1EQsSwjlBZvlZ3Vpcyo8CGvXx3c9aUrTr/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0820-01.png`
 
 <!-- PDF_PAGE: 821 -->
 
@@ -930,7 +930,7 @@ Figure 9-12. To avoid recomputing the key and value vectors at each decoding ste
 
 Key-value cache retains representations for earlier tokens and combines them with the newest key and value in attention.
 
-[Original PDF p. 821 — asset-p0821-01](../figures/asset-p0821-01.png)
+[Original PDF p. 821 — asset-p0821-01 no Drive](https://drive.google.com/file/d/1dKwVYjzhTtLXcrgHrVifyxelsONLaU5z/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0821-01.png`
 
 <!-- PDF_PAGE: 822 -->
 
@@ -1041,7 +1041,7 @@ Kernels are specialized pieces of code optimized for specific hardware accelerat
 
 GPT-2 attention illustration shows one fused FlashAttention kernel replacing multiple separate PyTorch operations.
 
-[Original PDF p. 827 — asset-p0827-01](../figures/asset-p0827-01.png)
+[Original PDF p. 827 — asset-p0827-01 no Drive](https://drive.google.com/file/d/120SAEi1VKvIl2PSF1hsqt4hwJOkNTGek/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0827-01.png`
 
 <!-- PDF_PAGE: 828 -->
 
@@ -1109,7 +1109,7 @@ Level Intermediate Representation) or integrated into ML and inference
 
 Illustrative Llama-7B throughput increases from 25.5 tok/s/user eager to 107.0 compiled, 157.4 int8, 202.1 int4 and 244.7 int4 with speculative decoding.
 
-[Original PDF p. 832 — asset-p0832-01](../figures/asset-p0832-01.png)
+[Original PDF p. 832 — asset-p0832-01 no Drive](https://drive.google.com/file/d/1i27w5RoqnmrXvuUuCPtn4za93zXM7VZE/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0832-01.png`
 
 <!-- PDF_PAGE: 833 -->
 
@@ -1182,7 +1182,7 @@ In naive batching implementations, all batch requests have to be completed befor
 
 Static batching uses fixed arrival intervals; dynamic batching groups requests as they arrive.
 
-[Original PDF p. 835 — asset-p0835-01](../figures/asset-p0835-01.png)
+[Original PDF p. 835 — asset-p0835-01 no Drive](https://drive.google.com/file/d/1VG_V3VJVDZkCaPUtp8-CSO4DgHuQY6KE/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0835-01.png`
 
 <!-- PDF_PAGE: 836 -->
 
@@ -1208,7 +1208,7 @@ means introducing a prefilling job along with a decoding job. This one
 
 Continuous batching starts replacement requests as positions become available instead of waiting for the entire fixed batch.
 
-[Original PDF p. 836 — asset-p0836-01](../figures/asset-p0836-01.png)
+[Original PDF p. 836 — asset-p0836-01 no Drive](https://drive.google.com/file/d/1rfRYvKG_QbYtJd_DRpdPRsu7Xy94ZwfR/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0836-01.png`
 
 <!-- PDF_PAGE: 837 -->
 
@@ -1261,7 +1261,7 @@ For applications with long system prompts, prompt caching can significantly redu
 
 Prompt caching reuses repeated system prompt and example tokens; the variable extraction input follows that prefix.
 
-[Original PDF p. 839 — asset-p0839-01](../figures/asset-p0839-01.png)
+[Original PDF p. 839 — asset-p0839-01 no Drive](https://drive.google.com/file/d/1y7Lzjio8CyS8JIRDqqHv1NA2kpr3CI6E/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0839-01.png`
 
 <!-- PDF_PAGE: 840 -->
 
@@ -1310,7 +1310,7 @@ Another way to split a model is pipeline parallelism , which involves dividing a
 
 Tensor parallelism distributes different matrix-output columns across devices and gathers their partial results.
 
-[Original PDF p. 843 — asset-p0843-01](../figures/asset-p0843-01.png)
+[Original PDF p. 843 — asset-p0843-01 no Drive](https://drive.google.com/file/d/1XogCEi7hknDxXoCRqmoT80Ey_mEUTcbD/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0843-01.png`
 
 <!-- PDF_PAGE: 844 -->
 
@@ -1339,7 +1339,7 @@ parallelism. They were both developed to make long input sequence
 
 Pipeline parallelism places successive layers on separate devices and interleaves microbatches to reduce idle stages.
 
-[Original PDF p. 844 — asset-p0844-01](../figures/asset-p0844-01.png)
+[Original PDF p. 844 — asset-p0844-01 no Drive](https://drive.google.com/file/d/1ai6FTaCGCJiKQM5UIGrJKOJy3ZT9X6D-/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0844-01.png`
 
 <!-- PDF_PAGE: 845 -->
 

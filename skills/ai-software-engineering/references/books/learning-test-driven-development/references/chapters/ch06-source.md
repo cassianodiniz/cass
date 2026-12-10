@@ -136,7 +136,7 @@ CommonJS uses a module.exports statement in each source file (i.e., module) cont
 
 JavaScript test_money.js depends on Money and Portfolio in stocks and on assert from library code; Portfolio uses Money.
 
-[Original PDF p. 107 — asset-30-p0107](../figures/asset-30-p0107.png)
+[Original PDF p. 107 — asset-30-p0107 no Drive](https://drive.google.com/file/d/14ALONEDA2qQ9LNYjUVOOg_ljgteYx1P_/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-30-p0107.png`
 
 <!-- PDF_PAGE: 108 -->
 
@@ -164,7 +164,7 @@ Node.js, whose runtime is designed for building server-side apps outside the con
 
 Asynchronous module definition: independent modules can be loaded in parallel instead of waiting for a fixed serial loading order.
 
-[Original PDF p. 108 — asset-31-p0108](../figures/asset-31-p0108.png)
+[Original PDF p. 108 — asset-31-p0108 no Drive](https://drive.google.com/file/d/1Q82cDsYxNOgs_5g5b2jHoIqMbhNvmp4L/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-31-p0108.png`
 
 <!-- PDF_PAGE: 109 -->
 

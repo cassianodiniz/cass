@@ -16,7 +16,7 @@ Al Applications Shreya Shankar &amp; Hamel Husain
 
 O’Reilly cover. Title: Evals for AI Engineers. Subtitle: Systematically Measuring and Improving AI Applications. Shreya Shankar and Hamel Husain.
 
-[Original PDF p. 1 — figure-p0001-01](../figures/figure-p0001-01.png)
+[Original PDF p. 1 — figure-p0001-01 no Drive](https://drive.google.com/file/d/1-pXE6uZpERaCf1pUTbpAF3XaCz6oMBT-/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0001-01.png`
 
 <!-- PDF_PAGE: 2 -->
 
@@ -66,7 +66,7 @@ O'REILLY®
 
 O’Reilly publisher’s mark.
 
-[Original PDF p. 4 — figure-p0004-01](../figures/figure-p0004-01.png)
+[Original PDF p. 4 — figure-p0004-01 no Drive](https://drive.google.com/file/d/1t4kLgNVVTSDfvjBAQfCPK_h88lutfR3g/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0004-01.png`
 
 <!-- PDF_PAGE: 5 -->
 
@@ -140,7 +140,7 @@ This book is written for engineers and technical product managers building softw
 
 The preface QR code accompanies the references for the book; the original square is preserved as a crop.
 
-[Original PDF p. 9 — figure-p0009-01](../figures/figure-p0009-01.png)
+[Original PDF p. 9 — figure-p0009-01 no Drive](https://drive.google.com/file/d/113Ryb265v3rebJhSBsChBsuB3zbSdOZ_/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0009-01.png`
 
 <!-- PDF_PAGE: 10 -->
 
@@ -532,7 +532,7 @@ Figure 1-1. Three Gulfs model of challenges in LLM agent development, adapted fr
 
 Three Gulfs: specification between developer and agent, generalization between agent and data, comprehension between data and developer. Prompt details, generalizing across inputs, and finding outliers at scale illustrate each gulf.
 
-[Original PDF p. 28 — figure-p0028-01](../figures/figure-p0028-01.png)
+[Original PDF p. 28 — figure-p0028-01 no Drive](https://drive.google.com/file/d/1MS3LB7pR42VVQ6_DgeJpFRaMruhsHoxM/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0028-01.png`
 
 <!-- PDF_PAGE: 29 -->
 
@@ -738,7 +738,7 @@ The cycle begins with Analyze. At this stage you look at real inputs and outputs
 
 Analyze reads traces and finds failure modes; Measure builds evaluators and quantifies failure rates; Improve changes prompts, architecture, or models. The stages repeat.
 
-[Original PDF p. 35 — figure-p0035-01](../figures/figure-p0035-01.png)
+[Original PDF p. 35 — figure-p0035-01 no Drive](https://drive.google.com/file/d/1JBhw3h0Nlf2f7hqOJ_HD7bV_jm_0ItFk/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0035-01.png`
 
 <!-- PDF_PAGE: 36 -->
 
@@ -1996,7 +1996,7 @@ To make the discussion concrete, we use a running example: a real estate CRM ass
 
 Test cases including edge cases support an initial prompt, testing, refinement, held-out evaluation, and shipping.
 
-[Original PDF p. 69 — figure-p0069-01](../figures/figure-p0069-01.png)
+[Original PDF p. 69 — figure-p0069-01 no Drive](https://drive.google.com/file/d/1w96YInry6taAznYD6X1aMEy1Ch75Rq0H/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0069-01.png`
 
 <!-- PDF_PAGE: 70 -->
 
@@ -2032,7 +2032,7 @@ steps operationalize the early part of error analysis, moving from raw data to a
 
 Real or synthetic trace dataset → read and open code → axial code into a taxonomy → recode with refined failure modes. Repeat until the taxonomy stabilizes; output annotated pass/fail examples.
 
-[Original PDF p. 72 — figure-p0072-01](../figures/figure-p0072-01.png)
+[Original PDF p. 72 — figure-p0072-01 no Drive](https://drive.google.com/file/d/1RVENEpzausVN8B4VykFY6FnWx3SXzNan/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0072-01.png`
 
 <!-- PDF_PAGE: 73 -->
 
@@ -2401,7 +2401,7 @@ Table 3-1. Realistic open codes from reading traces
 | User asked to "set up showings for these two homes this weekend." Calendar API returned the agent as unavailable Saturday afternoon. Assistant proposed showings for both Saturday 2 p.m. and Sunday 11 a.m.               | assistant proposed a saturday slot that the calendar already showed as blocked; treated the calendar result as advisory instead of a hard constraint             |
 | User asked to "send a property list to my investor client in San Mateo." Assistant searched for high- return-on-investment (ROI) properties, but drafted a casual, emoji-heavy email pitching them as great starter homes. | tone and framing don't match an investor persona; email reads like it was written for a first-time buyer even though the search itself was investor- appropriate |
 
-[Original PDF p. 82 — page-p0082](../figures/page-p0082.png)
+[Original PDF p. 82 — page-p0082 no Drive](https://drive.google.com/file/d/1sbrGYfUE2jr739bE1oqa-OfY4yqZY4zH/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0082.png`
 
 <!-- PDF_PAGE: 83 -->
 
@@ -2415,7 +2415,7 @@ Table 3-1. Realistic open codes from reading traces
 | User asked, "what's a good offer price for 142 Oak St?" Assistant answered "$585k" with no comps lookup or market analysis tool call in the trace.                 | assistant produced a price recommendation without ever pulling comps; answer is confidently stated but not grounded in any retrieved data |
 | During a multi-step request, the listings search tool returned an error payload.                                                                                   | tool error ignored without being surfaced or retried;                                                                                     |
 
-[Original PDF p. 83 — page-p0083](../figures/page-p0083.png)
+[Original PDF p. 83 — page-p0083 no Drive](https://drive.google.com/file/d/1yk39eJ9RUXbpATnFNaRvrR6tJ6chHQMB/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0083.png`
 
 <!-- PDF_PAGE: 84 -->
 
@@ -2431,7 +2431,7 @@ Notice that these notes are not categories yet. They are raw observations, writt
 
 During open coding, do not try to group or formalize errors. Focus on collecting a rich set of raw observations. You can also assign each trace a holistic binary judgment, acceptable or unacceptable, as a fourth column. Making a clear yes-or-no decision forces sharper thinking than vague scores, and even when the judgment feels borderline, picking a side helps clarify what you consider a failure.
 
-[Original PDF p. 84 — page-p0084](../figures/page-p0084.png)
+[Original PDF p. 84 — page-p0084 no Drive](https://drive.google.com/file/d/1q0z4XvY0Q1bfv0MayHw0P_Gv3cMs9MiN/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0084.png`
 
 <!-- PDF_PAGE: 85 -->
 
@@ -2622,7 +2622,7 @@ Table 3-2. Labeling traces with structured failure modes.
 
 > Source layout: Table 3-2 is clipped horizontally in the supplied PDF. Retained four complete columns and the five visible values below the clipped “Wro” heading.
 
-[Original PDF p. 90 — page-p0090](../figures/page-p0090.png)
+[Original PDF p. 90 — page-p0090 no Drive](https://drive.google.com/file/d/1lFR6D8Hfl-AxvOQOIs5fq-1SxZFdaWcg/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0090.png`
 
 <!-- PDF_PAGE: 91 -->
 
@@ -2866,7 +2866,7 @@ The workflow (Figure 4-1) requires effort, but it pays off.
 
 Collaborative evaluation workflow: prepare the annotation team, rubrics, shared set, and independent labels; measure agreement; resolve disagreements, revise and iterate; finalize rubrics and gold-standard labels.
 
-[Original PDF p. 104 — figure-p0104-01](../figures/figure-p0104-01.png)
+[Original PDF p. 104 — figure-p0104-01 no Drive](https://drive.google.com/file/d/1VdCGIF0utupQrEdqKwX3uM4Wi4pBAcfW/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0104-01.png`
 
 <!-- PDF_PAGE: 105 -->
 
@@ -2892,7 +2892,7 @@ Percent agreement is easy to compute and easy to interpret. But it has a serious
 
 Consider a scenario where 95% of your traces are Pass and only 5% are Fail. If both annotators simply labeled everything as Pass, they would agree on 95% of traces, even though neither is actually reading the traces carefully. The high agreement would be an artifact of the skewed label distribution, not evidence that the rubric is clear.
 
-[Original PDF p. 105 — page-p0105](../figures/page-p0105.png)
+[Original PDF p. 105 — page-p0105 no Drive](https://drive.google.com/file/d/1ItaMEBjq2NJJ3JLpVjL8w7sHyvacfnFS/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0105.png`
 
 <!-- PDF_PAGE: 106 -->
 
@@ -2914,7 +2914,7 @@ To compute Pe , you calculate how often each annotator uses each label, then com
 
 A Kappa of 1 means perfect agreement. The annotators agreed on everything, and none of that agreement is attributable to chance. A Kappa of 0 means the annotators agreed exactly as often as chance would predict, so their agreement is meaningless. A negative Kappa means they agreed less often than chance, which suggests systematic disagreement (perhaps they are using opposite interpretations of the rubric).
 
-[Original PDF p. 106 — page-p0106](../figures/page-p0106.png)
+[Original PDF p. 106 — page-p0106 no Drive](https://drive.google.com/file/d/1s-vhLy9I2OUB4ATRk_0aODPPCllxKkwe/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0106.png`
 
 <!-- PDF_PAGE: 107 -->
 
@@ -2973,7 +2973,7 @@ Step 3: Compute Kappa
 
 `Pₑ = (0.85 × 0.80) + (0.15 × 0.20) = 0.68 + 0.03 = 0.71`
 
-[Original PDF p. 107 — page-p0107](../figures/page-p0107.png)
+[Original PDF p. 107 — page-p0107 no Drive](https://drive.google.com/file/d/1x90CEv7WqICihF3fiTbwUdDxiIW8HnAd/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0107.png`
 
 <!-- PDF_PAGE: 108 -->
 
@@ -3005,7 +3005,7 @@ In practice, aim for κ ≥ 0.6 before treating your labels as reliable. Below t
 
 How strict you need to be depends on what you're using the labels for. For rubric iteration (that is, deciding whether your failure categories need splitting or merging), κ around 0.5 is workable. For validating an LLM judge against human labels, aim for at least 0.6. For labels that feed into model training or regulatory reporting, aim for 0.7 or higher. Note that κ ≥ 0.6 is very challenging for subjective tasks; in many real-world annotation projects, κ around 0.4 already represents meaningful progress.
 
-[Original PDF p. 108 — page-p0108](../figures/page-p0108.png)
+[Original PDF p. 108 — page-p0108 no Drive](https://drive.google.com/file/d/1vBwHUcNNyCTfOZaQrdiL6K9UjuQu4uBZ/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0108.png`
 
 <!-- PDF_PAGE: 109 -->
 
@@ -3154,7 +3154,7 @@ print (f"Cohen's Kappa:     {cohens_kappa  (annotations_a   ,
 annotations_b   ):.3f }")
 ```
 
-[Original PDF p. 111 — page-p0111](../figures/page-p0111.png)
+[Original PDF p. 111 — page-p0111 no Drive](https://drive.google.com/file/d/1Q2lvBEoCLp-9FiNNbSFeZweFZnFYqZ8k/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0111.png`
 
 <!-- PDF_PAGE: 112 -->
 
@@ -3200,7 +3200,7 @@ prioritizing which acceptable responses to improve further),
 
 `κ_w = (P_o(w) − P_e(w)) / (1 − P_e(w))`
 
-[Original PDF p. 112 — page-p0112](../figures/page-p0112.png)
+[Original PDF p. 112 — page-p0112 no Drive](https://drive.google.com/file/d/1c1aDuter_-Cac-2lCWOj0tA0s-_fAZS2/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0112.png`
 
 <!-- PDF_PAGE: 113 -->
 
@@ -3937,7 +3937,7 @@ Figure 5-1. Workflow for building an LLM-as-judge evaluator
 
 Judge development loop: write the template, split labeled data into train/dev/test sets, iteratively refine, and estimate the corrected success rate.
 
-[Original PDF p. 136 — figure-p0136-01](../figures/figure-p0136-01.png)
+[Original PDF p. 136 — figure-p0136-01 no Drive](https://drive.google.com/file/d/1l3VtYqOZhjHRomegzAIjxljXxJaDIQ0F/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0136-01.png`
 
 <!-- PDF_PAGE: 137 -->
 
@@ -4181,7 +4181,7 @@ Based on dev set errors:
 
 ## 6. Repeat.
 
-[Original PDF p. 142 — page-p0142](../figures/page-p0142.png)
+[Original PDF p. 142 — page-p0142 no Drive](https://drive.google.com/file/d/1LVQiCTS8xicDwY0RYf7iwFe_dnWLrMB_/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0142.png`
 
 <!-- PDF_PAGE: 143 -->
 
@@ -4271,7 +4271,7 @@ success rate of an evaluation metric over new, unlabeled traces.16
 
 Four-stage estimator: measure judge TPR and TNR, observe k/m, correct for judge bias, then bootstrap a 95% confidence interval.
 
-[Original PDF p. 144 — figure-p0144-01](../figures/figure-p0144-01.png)
+[Original PDF p. 144 — figure-p0144-01 no Drive](https://drive.google.com/file/d/1IFzsNJXpTShh9vAlmjSszAm7fzYVY_5P/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0144-01.png`
 
 <!-- PDF_PAGE: 145 -->
 
@@ -4299,7 +4299,7 @@ even with a good judge, numerical noise can push ˆ θ slightly below 0 or above
 
 Table 5-4 summarizes how different TPR/TNR combinations affect the corrected estimate.
 
-[Original PDF p. 145 — page-p0145](../figures/page-p0145.png)
+[Original PDF p. 145 — page-p0145 no Drive](https://drive.google.com/file/d/116d3MhFqNC7gc8_cxrsC3qlzkcMg-1zI/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0145.png`
 
 <!-- PDF_PAGE: 146 -->
 
@@ -4386,7 +4386,7 @@ Procedure
 
 `For b = 1 to B:`
 
-[Original PDF p. 148 — page-p0148](../figures/page-p0148.png)
+[Original PDF p. 148 — page-p0148 no Drive](https://drive.google.com/file/d/13f0RseQmegHzZhuxjPiOhBRrugJ3nm3k/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0148.png`
 
 <!-- PDF_PAGE: 149 -->
 
@@ -4467,7 +4467,7 @@ def  estimate_success_rate    (
       B: number of bootstrap iterations.
 ```
 
-[Original PDF p. 149 — page-p0149](../figures/page-p0149.png)
+[Original PDF p. 149 — page-p0149 no Drive](https://drive.google.com/file/d/1tY1ZvzTox3m4bubH_kY_li_Hh1kXFxEG/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0149.png`
 
 <!-- PDF_PAGE: 150 -->
 
@@ -4572,7 +4572,7 @@ Figure 5-3. How the judge's true positive rate biases the raw pass rate, and how
 
 With TNR fixed at 100%, raw observed success rises with TPR; corrected estimate stays near the true 80%, with greater uncertainty at low TPR.
 
-[Original PDF p. 152 — figure-p0152-01](../figures/figure-p0152-01.png)
+[Original PDF p. 152 — figure-p0152-01 no Drive](https://drive.google.com/file/d/1wxzt26qoWdT7u_zdfOkSvngBbVoYWqiU/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0152-01.png`
 
 <!-- PDF_PAGE: 153 -->
 
@@ -4596,7 +4596,7 @@ Figure 5-4. How the judge's true negative rate biases the raw pass rate: the raw
 
 With TPR fixed at 100%, low TNR makes the raw success rate look too high; the corrected estimate remains around 80%.
 
-[Original PDF p. 154 — figure-p0154-01](../figures/figure-p0154-01.png)
+[Original PDF p. 154 — figure-p0154-01 no Drive](https://drive.google.com/file/d/10YVgKGrFs1ddH-HuQwLY7_FT1FD3D3_3/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0154-01.png`
 
 <!-- PDF_PAGE: 155 -->
 
@@ -4713,7 +4713,7 @@ triu_indices    = np. triu_indices_from   (sim_matrix  ,  k=1)
 avg_similarity    = sim_matrix  [ triu_indices  ].mean ()
 ```
 
-[Original PDF p. 157 — page-p0157](../figures/page-p0157.png)
+[Original PDF p. 157 — page-p0157 no Drive](https://drive.google.com/file/d/1XxopomjYqv9_34_1OXNosxIgVzNXRxeZ/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0157.png`
 
 <!-- PDF_PAGE: 158 -->
 
@@ -4947,7 +4947,7 @@ the user, we might mark the entire session as a failure, even
 
 Drill-down: check goal achievement at session level, locate the failing response at turn level, diagnose use of cross-turn context at the coherence level.
 
-[Original PDF p. 164 — figure-p0164-01](../figures/figure-p0164-01.png)
+[Original PDF p. 164 — figure-p0164-01 no Drive](https://drive.google.com/file/d/1ZP-1zNFM-oNcBlKK3PIJEB9DbHlgf-nq/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0164-01.png`
 
 <!-- PDF_PAGE: 165 -->
 
@@ -5439,7 +5439,7 @@ Stage 1: first-pass retrieval
 
 Retrieval stages: initial retrieval measured with Recall@k; reranking with Precision@k, MRR, or NDCG@k; then LLM generation.
 
-[Original PDF p. 181 — figure-p0181-01](../figures/figure-p0181-01.png)
+[Original PDF p. 181 — figure-p0181-01 no Drive](https://drive.google.com/file/d/1H1nSVX8EminuNKufkSSC9f6OuGpLYsNp/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0181-01.png`
 
 <!-- PDF_PAGE: 182 -->
 
@@ -5532,7 +5532,7 @@ fact alone. Return your output in the following JSON format:
 
 A source document is split into chunks; a synthetic question and answer are generated from each selected chunk and grounded in its content.
 
-[Original PDF p. 183 — figure-p0183-01](../figures/figure-p0183-01.png)
+[Original PDF p. 183 — figure-p0183-01 no Drive](https://drive.google.com/file/d/1d2tl-acrioh35XW_px2rJS_dSdXT9obG/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0183-01.png`
 
 <!-- PDF_PAGE: 184 -->
 
@@ -5750,7 +5750,7 @@ is far more important than excluding noise.
 
 `Recall@k = (Number of relevant documents in top k results) / (Total number of relevant documents for the query)`
 
-[Original PDF p. 187 — page-p0187](../figures/page-p0187.png)
+[Original PDF p. 187 — page-p0187 no Drive](https://drive.google.com/file/d/1kTf4VkBq9OLuaqHVINrLdXc3jxeZLFcJ/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0187.png`
 
 <!-- PDF_PAGE: 188 -->
 
@@ -5766,7 +5766,7 @@ A simpler alternative is hit rate@k (also called Success@k in some contexts): th
 
 MRR is especially useful when only one key fact is required to answer a query. Even though the LLM may process multiple retrieved chunks, ranking the correct one first can reduce noise and simplify reasoning. The reason is that LLMs do not attend to their context uniformly. N. F . Liu et al. (2024) ran a multi-document question-answering experiment where the answer was hidden among 20 retrieved documents, and measured accuracy as a function of the answer's position. They found a U-shaped curve: accuracy was highest when the answer was in position 1 or position 20, and dropped by more than 30 percentage points when the answer was in position 10 (the middle). They called this the lost in the middle effect. The implication for RAG is that where a relevant document lands in the retrieval order matters as much as whether it is retrieved at all, which is why MRR (rewarding the top position) is still useful even when we have multiple relevant chunks. For multi-hop questions, meaning questions whose answer requires combining facts from two or more retrieved chunks (e.g.,
 
-[Original PDF p. 188 — page-p0188](../figures/page-p0188.png)
+[Original PDF p. 188 — page-p0188 no Drive](https://drive.google.com/file/d/1S3AIi4RNn2fnri-L2ooNO5WOOarjMCih/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0188.png`
 
 <!-- PDF_PAGE: 189 -->
 
@@ -5802,7 +5802,7 @@ Figure 7-3. The DCG position discount
 
 Position discount contribution per unit of relevance falls from 1.00 at rank 1 to 0.63 at rank 2, 0.50 at rank 3, and 0.30 at rank 9.
 
-[Original PDF p. 190 — figure-p0190-01](../figures/figure-p0190-01.png) · [Original PDF p. 190 — page-p0190](../figures/page-p0190.png)
+[Original PDF p. 190 — figure-p0190-01 no Drive](https://drive.google.com/file/d/1bmyd2zM24GNyNWeKBGeEW3OrAlAbF6Bv/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0190-01.png` · [Original PDF p. 190 — page-p0190 no Drive](https://drive.google.com/file/d/1VWdANZoz69usmmKCQ1_kGS3j-TvbFgMF/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0190.png`
 
 <!-- PDF_PAGE: 191 -->
 
@@ -5826,7 +5826,7 @@ If the total size of retrieved documents exceeds the LLM's context limit, only t
 
 One caveat to keep in mind is that NDCG@k can produce counterintuitive scores. A system that retrieves only marginally relevant documents but ranks them in perfect order may score highly, while a system that retrieves a highly relevant document but ranks it lower may score worse. Always interpret NDCG@k alongside recall to get the full picture.
 
-[Original PDF p. 191 — page-p0191](../figures/page-p0191.png)
+[Original PDF p. 191 — page-p0191 no Drive](https://drive.google.com/file/d/1XocbN9xI7KSfln4tz1I92IES-qXlzmTC/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0191.png`
 
 <!-- PDF_PAGE: 192 -->
 
@@ -5854,7 +5854,7 @@ A practical approach is a grid search: we pick a few candidate values for chunk 
 
 768-token example with 256-token chunks and 128-token stride: tokens 1–256, 129–384, 257–512, and so on.
 
-[Original PDF p. 193 — figure-p0193-01](../figures/figure-p0193-01.png)
+[Original PDF p. 193 — figure-p0193-01 no Drive](https://drive.google.com/file/d/1RZ4bf2cM4jHUPD-VyjyKorwNWAWz-AXE/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0193-01.png`
 
 <!-- PDF_PAGE: 194 -->
 
@@ -6094,7 +6094,7 @@ Figure 8-1. The tool calling cycle, where an LLM selects a tool, generates argum
 
 Agent tool loop: the LLM chooses a tool, generates arguments, processes the execution result, and repeats until it can respond.
 
-[Original PDF p. 202 — figure-p0202-01](../figures/figure-p0202-01.png)
+[Original PDF p. 202 — figure-p0202-01 no Drive](https://drive.google.com/file/d/1LMytFkoCJs9rb8mtkeQOEfq9jpmcd6Px/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0202-01.png`
 
 <!-- PDF_PAGE: 203 -->
 
@@ -6210,7 +6210,7 @@ task.
 
 Four-stage tool-call analysis: tool selection, argument generation, tool execution, and output handling; upstream errors cascade.
 
-[Original PDF p. 205 — figure-p0205-01](../figures/figure-p0205-01.png)
+[Original PDF p. 205 — figure-p0205-01 no Drive](https://drive.google.com/file/d/16rYN5iEnID7ICUUpIH_VleyZ_SH1IUKk/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0205-01.png`
 
 <!-- PDF_PAGE: 206 -->
 
@@ -6518,7 +6518,7 @@ has the highest column total (12), followed by GenArgs (8)
 
 Transition failure heatmap. Rows and columns: ParseReq, GenArgs, ExecTool, HandleOut. Nonzero cells are ParseReq→GenArgs 3, GenArgs→ExecTool 12, ExecTool→HandleOut 7, HandleOut→GenArgs 5.
 
-[Original PDF p. 214 — figure-p0214-01](../figures/figure-p0214-01.png)
+[Original PDF p. 214 — figure-p0214-01 no Drive](https://drive.google.com/file/d/1NlawLwgoHsg69mBQFNs9DCR2Jzx1-XzC/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0214-01.png`
 
 <!-- PDF_PAGE: 215 -->
 
@@ -6857,7 +6857,7 @@ for the next cycle.
 
 Code change runs golden dataset tests and LLM judge evals; both feed a deploy gate. Production monitors feed new failures back to the process.
 
-[Original PDF p. 228 — figure-p0228-01](../figures/figure-p0228-01.png)
+[Original PDF p. 228 — figure-p0228-01 no Drive](https://drive.google.com/file/d/1CxfMotDwqDVtObhWhT6GfX0HqohAWvSx/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0228-01.png`
 
 <!-- PDF_PAGE: 229 -->
 
@@ -7349,7 +7349,7 @@ The team pulls the flagged traces and does error analysis
 
 Deploy with observability, monitor online, detect failure, analyze errors and update evals, improve and run CI, then verify before redeploying.
 
-[Original PDF p. 244 — figure-p0244-01](../figures/figure-p0244-01.png)
+[Original PDF p. 244 — figure-p0244-01 no Drive](https://drive.google.com/file/d/14g7D8-SD0kvCpJvTX2pui4xPGWDvh3nK/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0244-01.png`
 
 <!-- PDF_PAGE: 245 -->
 
@@ -7625,7 +7625,7 @@ human reviewers experience criteria drift. Over time,
 
 Per-criteria review UI: response and prompt beside independent grading of Pokémon title, release year, and sentence count.
 
-[Original PDF p. 255 — figure-p0255-01](../figures/figure-p0255-01.png)
+[Original PDF p. 255 — figure-p0255-01 no Drive](https://drive.google.com/file/d/1ZJYo8UhZmo2zhYYYna2sUJcVrmeZOBnZ/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0255-01.png`
 
 <!-- PDF_PAGE: 256 -->
 
@@ -7879,7 +7879,7 @@ A clear step up is building a lightweight custom UI using Streamlit, Gradio, or 
 
 Real estate assistant email displayed alongside Good Email / Bad Email choices and detailed feedback.
 
-[Original PDF p. 264 — figure-p0264-01](../figures/figure-p0264-01.png)
+[Original PDF p. 264 — figure-p0264-01 no Drive](https://drive.google.com/file/d/18XpwSJ7VDd2Ck4-nxhuN_uJiusN3ZgSo/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0264-01.png`
 
 <!-- PDF_PAGE: 265 -->
 
@@ -7903,7 +7903,7 @@ Figures 10-3 and 10-4 show how an advanced interface handles groups of related t
 
 Group analysis view with aggregated email approval and review time plus condition-specific email clusters.
 
-[Original PDF p. 266 — figure-p0266-01](../figures/figure-p0266-01.png)
+[Original PDF p. 266 — figure-p0266-01 no Drive](https://drive.google.com/file/d/1YfioNJWRamAWkEP7O3oybfDWDo9m4zFC/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0266-01.png`
 
 <!-- PDF_PAGE: 267 -->
 
@@ -7931,7 +7931,7 @@ input query, persona context, and the full output alongside
 
 Batch labeling applies a selected failure-mode tag to all emails in a cluster, including tone mismatch, missing budget, hallucinated feature, factual error, and other choices.
 
-[Original PDF p. 267 — figure-p0267-01](../figures/figure-p0267-01.png)
+[Original PDF p. 267 — figure-p0267-01 no Drive](https://drive.google.com/file/d/1bLYsKU-vLLUrALF3YTJKFSPo5s5vJyE2/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0267-01.png`
 
 <!-- PDF_PAGE: 268 -->
 
@@ -7962,7 +7962,7 @@ apologetic") across the dataset.
 
 Context-rich grading screen with client and property details, the email, and a failure-mode selector or custom tag.
 
-[Original PDF p. 269 — figure-p0269-01](../figures/figure-p0269-01.png)
+[Original PDF p. 269 — figure-p0269-01 no Drive](https://drive.google.com/file/d/1jBcExTBycS0GL3XehB-G40jh8KI3poU4/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0269-01.png`
 
 <!-- PDF_PAGE: 270 -->
 
@@ -7992,7 +7992,7 @@ Each screen shows the original document, the generated output, and the prompt th
 
 Clinical review interface example labels output column, expanded row detail, split view, note box, and saved notes.
 
-[Original PDF p. 272 — figure-p0272-01](../figures/figure-p0272-01.png)
+[Original PDF p. 272 — figure-p0272-01 no Drive](https://drive.google.com/file/d/1swLdjsYAxA6Lcz6sPGSRI5vGrqyxIZLl/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0272-01.png`
 
 <!-- PDF_PAGE: 273 -->
 
@@ -8020,7 +8020,7 @@ Clinical review interface example labels output column, expanded row detail, spl
 
 Prompt improvement interface labels the Improve prompt button, setup, diff, direct edit, feedback controls, run, and output.
 
-[Original PDF p. 274 — figure-p0274-01](../figures/figure-p0274-01.png)
+[Original PDF p. 274 — figure-p0274-01 no Drive](https://drive.google.com/file/d/16jTMfcEdQmvCGjsTgGQ59yM75gAEuBzW/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0274-01.png`
 
 <!-- PDF_PAGE: 275 -->
 
@@ -8685,7 +8685,7 @@ To take advantage of caching:
 
 Shared constant prefix across requests permits a prompt cache hit; changing the beginning of each request makes the complete prefix differ.
 
-[Original PDF p. 298 — figure-p0298-01](../figures/figure-p0298-01.png)
+[Original PDF p. 298 — figure-p0298-01 no Drive](https://drive.google.com/file/d/1vke0_2C5R54ejsgPJ4FFfqUv1oX-RFYk/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0298-01.png`
 
 <!-- PDF_PAGE: 299 -->
 
@@ -8779,7 +8779,7 @@ The oracle does not need to be perfect. It is simply our best current system. Th
 
 Model cascade routes confident answers from a cheaper proxy to the response and routes low-confidence cases to a more expensive oracle.
 
-[Original PDF p. 301 — figure-p0301-01](../figures/figure-p0301-01.png)
+[Original PDF p. 301 — figure-p0301-01 no Drive](https://drive.google.com/file/d/1Z4zrsWQQNYd6RI_wK_uHrYiCq78tD4QQ/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0301-01.png`
 
 <!-- PDF_PAGE: 302 -->
 
@@ -8856,7 +8856,7 @@ where the model is about 90% confident in true.
 
 Log probability confidence example: True −0.10 and False −2.30; exponentiation gives 0.905 and 0.100; normalization rounds to 90% True and 10% False.
 
-[Original PDF p. 304 — figure-p0304-01](../figures/figure-p0304-01.png)
+[Original PDF p. 304 — figure-p0304-01 no Drive](https://drive.google.com/file/d/1ikeSYf5E9WWrzNHWpkp3fO3zo7RsyhMx/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0304-01.png`
 
 <!-- PDF_PAGE: 305 -->
 
@@ -9069,7 +9069,7 @@ Table 12-1. Decision framework for choosing an improvement strategy
 
 > Source layout: The rightmost “Best for” column of Table 12-1 is clipped horizontally in the supplied PDF. The visible text is retained as fragments; the first three columns are complete.
 
-[Original PDF p. 313 — page-p0313](../figures/page-p0313.png)
+[Original PDF p. 313 — page-p0313 no Drive](https://drive.google.com/file/d/1ku47uvelkViC1URJOvb7sZxdeRuKZG8W/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0313.png`
 
 <!-- PDF_PAGE: 314 -->
 
@@ -9119,7 +9119,7 @@ appeared. But the practice of systematically understanding
 
 > Source layout: Table 12-1 continues here. The “Best for” column is still clipped at the right margin in the supplied PDF.
 
-[Original PDF p. 314 — page-p0314](../figures/page-p0314.png)
+[Original PDF p. 314 — page-p0314 no Drive](https://drive.google.com/file/d/1MayR34X7d4G9OSi_uXOuXGgjPwzssw53/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0314.png`
 
 <!-- PDF_PAGE: 315 -->
 
@@ -10083,7 +10083,7 @@ Together
 Gulf of Specification, The Gulf of Specification (Between
 the Developer and the LLM Agent), Putting It Together
 
-[Original PDF p. 356 — page-p0356](../figures/page-p0356.png)
+[Original PDF p. 356 — page-p0356 no Drive](https://drive.google.com/file/d/1glt5dTVK5qp_9FEi1YeBh5xo_0KTfyf-/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0356.png`
 
 <!-- PDF_PAGE: 357 -->
 

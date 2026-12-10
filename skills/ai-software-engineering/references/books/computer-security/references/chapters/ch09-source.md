@@ -53,7 +53,7 @@ the Internet.
 
                                 Page 482 of 1641
 
-[Original PDF p. 482 — check-p0482](../figures/check-p0482.png)
+[Original PDF p. 482 — check-p0482 no Drive](https://drive.google.com/file/d/1NZ__zGlW__eIIMnyMs0N_dunrPDM8elk/view?usp=drivesdk) `Imagens/computer-security/check-p0482.png`
 
 <!-- PDF_PAGE: 483 -->
 
@@ -85,7 +85,7 @@ doctrine of “defense in depth,” which is just as applicable to IT security.
 
                                  Page 484 of 1641
 
-[Original PDF p. 484 — check-p0484](../figures/check-p0484.png)
+[Original PDF p. 484 — check-p0484 no Drive](https://drive.google.com/file/d/1-eK_jzJgaCNOTgDzdJ54mdJtoJVRyJ59/view?usp=drivesdk) `Imagens/computer-security/check-p0484.png`
 
 <!-- PDF_PAGE: 485 -->
 
@@ -166,7 +166,7 @@ The packet filter is typically set up as a list of rules based on matches to fie
 
 Firewall diagram comparing packet filtering, stateful inspection, application-proxy, and circuit-level proxy placement.
 
-[Original PDF p. 489 — asset-p0489-01](../figures/asset-p0489-01.png) · [Original PDF p. 489 — check-p0489](../figures/check-p0489.png)
+[Original PDF p. 489 — asset-p0489-01 no Drive](https://drive.google.com/file/d/1RNAUS4pWp4k5H7QWwrhr-JtPjI-YgDXV/view?usp=drivesdk) `Imagens/computer-security/asset-p0489-01.png` · [Original PDF p. 489 — check-p0489 no Drive](https://drive.google.com/file/d/1cTiBycAJ_K9DlvgziLOXwVJv_WHmjVCx/view?usp=drivesdk) `Imagens/computer-security/check-p0489.png`
 
 <!-- PDF_PAGE: 490 -->
 
@@ -279,7 +279,7 @@ Table 9.2
 
 A stateful packet inspection firewall reviews the same packet information as a packet filtering firewall but also records information about TCP connections (see Figure 9.1c). Some stateful firewalls also keep track of TCP sequence numbers to prevent attacks that depend on the sequence number, such as session hijacking. Some even  inspect  limited  amounts  of  application  data  for  some  well-known protocols such as FTP, HTTP, IM, and SIPS commands, in order to identify and track related connections.
 
-[Original PDF p. 495 — check-p0495](../figures/check-p0495.png)
+[Original PDF p. 495 — check-p0495 no Drive](https://drive.google.com/file/d/14J7BtPUvCAnQT4G9LncT1kNyRWr_KcIy/view?usp=drivesdk) `Imagens/computer-security/check-p0495.png`
 
 <!-- PDF_PAGE: 496 -->
 
@@ -376,7 +376,7 @@ host-based firewalls.
 
                                 Page 502 of 1641
 
-[Original PDF p. 502 — check-p0502](../figures/check-p0502.png)
+[Original PDF p. 502 — check-p0502 no Drive](https://drive.google.com/file/d/1xWDKvbhM5togs2Ox_Ny8H1Q7smq_CGvQ/view?usp=drivesdk) `Imagens/computer-security/check-p0502.png`
 
 <!-- PDF_PAGE: 503 -->
 
@@ -394,7 +394,7 @@ environment. We will discuss these alternatives further in Section 12.8.
 
                                 Page 503 of 1641
 
-[Original PDF p. 503 — check-p0503](../figures/check-p0503.png)
+[Original PDF p. 503 — check-p0503 no Drive](https://drive.google.com/file/d/1uK2YozVGguq6uqpqWfbJDKK0ytvMYs-R/view?usp=drivesdk) `Imagens/computer-security/check-p0503.png`
 
 <!-- PDF_PAGE: 504 -->
 
@@ -463,7 +463,7 @@ Figure 9.2 Example Firewall Configuration
 
 The topology separates external and internal firewalls, service hosts in the DMZ, and the protected LAN.
 
-[Original PDF p. 508 — asset-p0508-01](../figures/asset-p0508-01.png) · [Original PDF p. 508 — check-p0508](../figures/check-p0508.png)
+[Original PDF p. 508 — asset-p0508-01 no Drive](https://drive.google.com/file/d/1KJ1srku5Y2lbnTRvzourpX_UNnjpfgGB/view?usp=drivesdk) `Imagens/computer-security/asset-p0508-01.png` · [Original PDF p. 508 — check-p0508 no Drive](https://drive.google.com/file/d/1dNUDMwvt9gXFteFfrYtZKno2ffXq2NAC/view?usp=drivesdk) `Imagens/computer-security/check-p0508.png`
 
 <!-- PDF_PAGE: 509 -->
 
@@ -524,7 +524,7 @@ A VPN Security Scenario
 
                                  Page 510 of 1641
 
-[Original PDF p. 510 — check-p0510](../figures/check-p0510.png)
+[Original PDF p. 510 — check-p0510 no Drive](https://drive.google.com/file/d/15xtU1QoJHQy3StQRTMJSRR0xajeJARE6/view?usp=drivesdk) `Imagens/computer-security/check-p0510.png`
 
 <!-- PDF_PAGE: 511 -->
 
@@ -538,7 +538,7 @@ A VPN Security Scenario A logical means of implementing an IPSec is in a firewal
 
 The topology uses IPsec policy at firewalls and clients to distinguish protected traffic across networks.
 
-[Original PDF p. 511 — asset-p0511-01](../figures/asset-p0511-01.png) · [Original PDF p. 511 — check-p0511](../figures/check-p0511.png)
+[Original PDF p. 511 — asset-p0511-01 no Drive](https://drive.google.com/file/d/1Mm16iX9YzDvITpV2Cf14xOwyFN1XeXs0/view?usp=drivesdk) `Imagens/computer-security/asset-p0511-01.png` · [Original PDF p. 511 — check-p0511 no Drive](https://drive.google.com/file/d/1ZfKxGCG0XVQz8OUIJP5PmmOtgmCH689t/view?usp=drivesdk) `Imagens/computer-security/check-p0511.png`
 
 <!-- PDF_PAGE: 512 -->
 
@@ -564,7 +564,7 @@ Figure 9.4 Example Distributed Firewall Configuration
 
                                   Page 512 of 1641
 
-[Original PDF p. 512 — check-p0512](../figures/check-p0512.png)
+[Original PDF p. 512 — check-p0512 no Drive](https://drive.google.com/file/d/1l5FehPQYNqUFngQ4vrQBN4YM5_RoeNhg/view?usp=drivesdk) `Imagens/computer-security/check-p0512.png`
 
 <!-- PDF_PAGE: 513 -->
 
@@ -574,7 +574,7 @@ Figure 9.4 Example Distributed Firewall Configuration
 
 The defense-in-depth diagram shows an external DMZ, internal DMZ, a protected network, and host-resident firewalls.
 
-[Original PDF p. 513 — asset-p0513-01](../figures/asset-p0513-01.png) · [Original PDF p. 513 — check-p0513](../figures/check-p0513.png)
+[Original PDF p. 513 — asset-p0513-01 no Drive](https://drive.google.com/file/d/1agcCtMLKiAb7vaXn-X0yJFKrKeSNhgni/view?usp=drivesdk) `Imagens/computer-security/asset-p0513-01.png` · [Original PDF p. 513 — check-p0513 no Drive](https://drive.google.com/file/d/1PpzPTEkkHWy6QoIp81NCrsw9Pf9E8q1F/view?usp=drivesdk) `Imagens/computer-security/check-p0513.png`
 
 <!-- PDF_PAGE: 514 -->
 
@@ -702,7 +702,7 @@ Figure 9.5
 
 The defensive pipeline correlates sensors and uses isolated analysis to test hypotheses and validate a possible fix.
 
-[Original PDF p. 521 — asset-p0521-01](../figures/asset-p0521-01.png) · [Original PDF p. 521 — check-p0521](../figures/check-p0521.png)
+[Original PDF p. 521 — asset-p0521-01 no Drive](https://drive.google.com/file/d/17GIkEuy7jZbm40YqrW780vfS4FooYoV5/view?usp=drivesdk) `Imagens/computer-security/asset-p0521-01.png` · [Original PDF p. 521 — check-p0521 no Drive](https://drive.google.com/file/d/1TUNzhyagED8gJ3fsz7VjEVRyJWDJKlwi/view?usp=drivesdk) `Imagens/computer-security/check-p0521.png`
 
 <!-- PDF_PAGE: 522 -->
 
@@ -759,7 +759,7 @@ Page 525 of 1641
 
 Unified threat management layers routing, VPN, firewall, antimalware, IDS, IPS, filtering, and traffic shaping.
 
-[Original PDF p. 525 — asset-p0525-01](../figures/asset-p0525-01.png) · [Original PDF p. 525 — check-p0525](../figures/check-p0525.png)
+[Original PDF p. 525 — asset-p0525-01 no Drive](https://drive.google.com/file/d/1aMJ-sE8o7IokEpcbd72CM9fEZ-XcFdal/view?usp=drivesdk) `Imagens/computer-security/asset-p0525-01.png` · [Original PDF p. 525 — check-p0525 no Drive](https://drive.google.com/file/d/1RRUdxMRLhbVy1nq1K-V9tNiFpQzlrLAG/view?usp=drivesdk) `Imagens/computer-security/check-p0525.png`
 
 <!-- PDF_PAGE: 526 -->
 
@@ -773,7 +773,7 @@ that the UTM device marketed by Secure Computing is designed to counter.
 
                                      Page 526 of 1641
 
-[Original PDF p. 526 — check-p0526](../figures/check-p0526.png)
+[Original PDF p. 526 — check-p0526 no Drive](https://drive.google.com/file/d/16WYWTvPnUi5g6XI5EPYuThrG9IVK1nj5/view?usp=drivesdk) `Imagens/computer-security/check-p0526.png`
 
 <!-- PDF_PAGE: 527 -->
 
@@ -786,7 +786,7 @@ Table 9.3 Sidewinder G2 Security Appliance Attack Protections Summary-TransportL
 | TCP                                                                                                                                                 | TCP                                                                                                                                                 | TCP                                                                                                                                                                                                                                                                      | TCP                                                                                                                                                                                                                                             |
 | • Invalid port numbers • Invalid sequence numbers • SYN floods • XMAS tree attacks • Invalid CRC values • Zero length • Random data as TCP • Header | • TCP hijack attempts • TCP spoofing attacks • Small PMTU attacks • SYN attack • Script Kiddie attacks • Packet crafting: different TCP options set | • Enforce correct TCP flags • Enforce TCP header length • Ensures a proper three-way handshake • Closes TCP session correctly • 2 sessions: one on the inside and one of the outside • Enforce correct TCP flag usage • Manages TCP session timeouts • Blocks SYN attack | • Reassembly of packets ensuring correctness • Properly handles TCP timeouts and retransmits timers • All TCP proxies are protected • Traffic Control through access lists • Drop TCP packets on ports not open • Proxies block packet crafting |
 
-[Original PDF p. 527 — check-p0527](../figures/check-p0527.png)
+[Original PDF p. 527 — check-p0527 no Drive](https://drive.google.com/file/d/1cAkBvzwHvzDrVT6NoAYifuiBTEFNLgxB/view?usp=drivesdk) `Imagens/computer-security/check-p0527.png`
 
 <!-- PDF_PAGE: 528 -->
 
@@ -805,7 +805,7 @@ Table 9.4 Sidewinder G2 Security Appliance Attack Protections SummaryApplication
 | ISC BIND 9 before 9.2.1 allows remote attackers to cause a denial of service (shutdown) via a malformed DNS packet that triggers an error condition that is not properly handled when the rdataset parameter to the dns_message_findtype() function in message.c is not NULL. | • Sidewinder G2 prevents malicious use of improperly formed DNS messages to affect firewall operations. • Prevents DNS query attacks • Prevents DNS answer attacks |
 | DNS information prevention and other DNS abuses.                                                                                                                                                                                                                              | • Prevent zone transfers and queries • True split DNS protect by Type Enforcement technology to allow public and private DNS zones.                                |
 
-[Original PDF p. 528 — check-p0528](../figures/check-p0528.png)
+[Original PDF p. 528 — check-p0528 no Drive](https://drive.google.com/file/d/1L_A2Nf9id8vwiak3dRkdarlF4mR90L84/view?usp=drivesdk) `Imagens/computer-security/check-p0528.png`
 
 <!-- PDF_PAGE: 529 -->
 
@@ -837,7 +837,7 @@ SQL Net man in the middle attacks                            •    Smart proxy 
 
                                           Page 529 of 1641
 
-[Original PDF p. 529 — check-p0529](../figures/check-p0529.png)
+[Original PDF p. 529 — check-p0529 no Drive](https://drive.google.com/file/d/1QJc6qo3HssUbtXWFHeDvwxfKoQCi-bbY/view?usp=drivesdk) `Imagens/computer-security/check-p0529.png`
 
 <!-- PDF_PAGE: 530 -->
 
@@ -878,7 +878,7 @@ information for marketing purposes                   capability built in with Si
 
                                   Page 532 of 1641
 
-[Original PDF p. 532 — check-p0532](../figures/check-p0532.png)
+[Original PDF p. 532 — check-p0532 no Drive](https://drive.google.com/file/d/1f8xbeGNltQW5Y_UdBrApHsj36apM-UEM/view?usp=drivesdk) `Imagens/computer-security/check-p0532.png`
 
 <!-- PDF_PAGE: 533 -->
 
@@ -935,7 +935,7 @@ Table 9.5
 |----|------------------|---------------|----------------|-------------|----------|
 |  1 | Any              | Any           | 192.168.1.0    | >1023 >1023 | Allow    |
 
-[Original PDF p. 535 — check-p0535](../figures/check-p0535.png)
+[Original PDF p. 535 — check-p0535 no Drive](https://drive.google.com/file/d/1BVxN10goStl2Cd8uhtdFLFCXXAIbhrKW/view?usp=drivesdk) `Imagens/computer-security/check-p0535.png`
 
 <!-- PDF_PAGE: 536 -->
 

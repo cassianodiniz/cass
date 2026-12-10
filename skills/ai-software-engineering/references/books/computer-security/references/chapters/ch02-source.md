@@ -12,7 +12,7 @@
 
 Chapter 2 title graphic, Cryptographic Tools.
 
-[Original PDF p. 81 — asset-p0081-01](../figures/asset-p0081-01.png) · [Original PDF p. 81 — check-p0081](../figures/check-p0081.png)
+[Original PDF p. 81 — asset-p0081-01 no Drive](https://drive.google.com/file/d/1Dx2qWe9TvvRb-iQUsYOdQA0_N3CDNaC0/view?usp=drivesdk) `Imagens/computer-security/asset-p0081-01.png` · [Original PDF p. 81 — check-p0081 no Drive](https://drive.google.com/file/d/1aUPTXAA2gVHPv3glsjd-T_qhtPOzfi29/view?usp=drivesdk) `Imagens/computer-security/check-p0081.png`
 
 <!-- PDF_PAGE: 82 -->
 
@@ -53,7 +53,7 @@ There are two requirements for secure use of symmetric encryption:
 
 Symmetric encryption uses the same secret key for the encryption and decryption sides.
 
-[Original PDF p. 83 — asset-p0083-01](../figures/asset-p0083-01.png) · [Original PDF p. 83 — check-p0083](../figures/check-p0083.png)
+[Original PDF p. 83 — asset-p0083-01 no Drive](https://drive.google.com/file/d/1fz2fb-t1aGpSEUWO5h_RXi69hXPQemMj/view?usp=drivesdk) `Imagens/computer-security/asset-p0083-01.png` · [Original PDF p. 83 — check-p0083 no Drive](https://drive.google.com/file/d/1Ji0n11p7QuinuweCgUAkhPfCZypvro1G/view?usp=drivesdk) `Imagens/computer-security/check-p0083.png`
 
 <!-- PDF_PAGE: 84 -->
 
@@ -127,7 +127,7 @@ DES = Data Encryption Standard. AES = Advanced Encryption Standard.
 
 Table 2.1 compares DES, Triple DES, and AES block sizes and key lengths.
 
-[Original PDF p. 85 — asset-p0085-01](../figures/asset-p0085-01.png) · [Original PDF p. 85 — check-p0085](../figures/check-p0085.png)
+[Original PDF p. 85 — asset-p0085-01 no Drive](https://drive.google.com/file/d/19LQJLk_RMDUuWqFPQ52PwgxuYGjETh0D/view?usp=drivesdk) `Imagens/computer-security/asset-p0085-01.png` · [Original PDF p. 85 — check-p0085 no Drive](https://drive.google.com/file/d/147s6qfoRbr_Kn8di_fagv4pHr4syPl0L/view?usp=drivesdk) `Imagens/computer-security/check-p0085.png`
 
 <!-- PDF_PAGE: 86 -->
 
@@ -192,7 +192,7 @@ original DES was designed for mid-1970s hardware implementation and does not pro
 
 Table 2.2 compares key-space sizes and estimated exhaustive-search cost by assumed decryption rate.
 
-[Original PDF p. 86 — asset-p0086-01](../figures/asset-p0086-01.png) · [Original PDF p. 86 — check-p0086](../figures/check-p0086.png)
+[Original PDF p. 86 — asset-p0086-01 no Drive](https://drive.google.com/file/d/1D47b_3DNBFVKMms8d8RNQKtUKqvxDkVN/view?usp=drivesdk) `Imagens/computer-security/asset-p0086-01.png` · [Original PDF p. 86 — check-p0086 no Drive](https://drive.google.com/file/d/1-3c159-oWdgwERcKi7Vd5Ku27G-3MGB0/view?usp=drivesdk) `Imagens/computer-security/check-p0086.png`
 
 <!-- PDF_PAGE: 87 -->
 
@@ -239,7 +239,7 @@ Figure 2.2 Types of Symmetric Encryption
 
                                        Page 87 of 1641
 
-[Original PDF p. 87 — check-p0087](../figures/check-p0087.png)
+[Original PDF p. 87 — check-p0087 no Drive](https://drive.google.com/file/d/1-QUvtBUwRNXTTGG9SLRDJBHj9XXx_SBS/view?usp=drivesdk) `Imagens/computer-security/check-p0087.png`
 
 <!-- PDF_PAGE: 88 -->
 
@@ -257,7 +257,7 @@ Independent plaintext blocks become ciphertext blocks in the illustrated ECB blo
 
 Stream encryption combines data with a pseudorandom keystream obtained from the shared key.
 
-[Original PDF p. 88 — asset-p0088-01](../figures/asset-p0088-01.png) · [Original PDF p. 88 — asset-p0088-02](../figures/asset-p0088-02.png) · [Original PDF p. 88 — check-p0088](../figures/check-p0088.png)
+[Original PDF p. 88 — asset-p0088-01 no Drive](https://drive.google.com/file/d/1n_1w65fskaWYYm3wNTiQ-p6RoQx27aDd/view?usp=drivesdk) `Imagens/computer-security/asset-p0088-01.png` · [Original PDF p. 88 — asset-p0088-02 no Drive](https://drive.google.com/file/d/1RkZWT9JVyhwPHJC9qQWrLgr7PFXEnr3y/view?usp=drivesdk) `Imagens/computer-security/asset-p0088-02.png` · [Original PDF p. 88 — check-p0088 no Drive](https://drive.google.com/file/d/1_wf-6aM291ZeKfJ5UTQhKGmVlq1Ea2oa/view?usp=drivesdk) `Imagens/computer-security/check-p0088.png`
 
 <!-- PDF_PAGE: 89 -->
 
@@ -294,7 +294,7 @@ described in Chapter 1.
 Authentication Using Symmetric Encryption
                                         Page 90 of 1641
 
-[Original PDF p. 90 — check-p0090](../figures/check-p0090.png)
+[Original PDF p. 90 — check-p0090 no Drive](https://drive.google.com/file/d/1btpj3F91WQIXH0zIHyDgDDuQspgj3GYV/view?usp=drivesdk) `Imagens/computer-security/check-p0090.png`
 
 <!-- PDF_PAGE: 91 -->
 
@@ -323,7 +323,7 @@ Message Authentication without Message Encryption
 
                                         Page 91 of 1641
 
-[Original PDF p. 91 — check-p0091](../figures/check-p0091.png)
+[Original PDF p. 91 — check-p0091 no Drive](https://drive.google.com/file/d/1xsgj5cu2APOkE9t8l9FaCNx2zx8KlN-8/view?usp=drivesdk) `Imagens/computer-security/check-p0091.png`
 
 <!-- PDF_PAGE: 92 -->
 
@@ -363,7 +363,7 @@ A number of algorithms could be used to generate the code. Previously DES was us
 
 A message authentication code (MAC) is generated and compared using the shared secret key.
 
-[Original PDF p. 93 — asset-p0093-01](../figures/asset-p0093-01.png) · [Original PDF p. 93 — check-p0093](../figures/check-p0093.png)
+[Original PDF p. 93 — asset-p0093-01 no Drive](https://drive.google.com/file/d/1YP6j6UfT6XwWDq_pypTDehxs_QzIm29L/view?usp=drivesdk) `Imagens/computer-security/asset-p0093-01.png` · [Original PDF p. 93 — check-p0093 no Drive](https://drive.google.com/file/d/1ZcE05wyYnFL6ZD_BXHCx9PzmcBIYmVTq/view?usp=drivesdk) `Imagens/computer-security/check-p0093.png`
 
 <!-- PDF_PAGE: 94 -->
 
@@ -400,7 +400,7 @@ explained in Section 2.3. The public-key approach has two advantages: It provide
 
 A hash function maps a variable-length input to a fixed-length output, using padding and a length field in the figure.
 
-[Original PDF p. 94 — asset-p0094-01](../figures/asset-p0094-01.png) · [Original PDF p. 94 — check-p0094](../figures/check-p0094.png)
+[Original PDF p. 94 — asset-p0094-01 no Drive](https://drive.google.com/file/d/14KsTX5Nz5MYzGOQPphAJ_vSgWASWgAAK/view?usp=drivesdk) `Imagens/computer-security/asset-p0094-01.png` · [Original PDF p. 94 — check-p0094 no Drive](https://drive.google.com/file/d/1_ehqbZXDGEDcGMcSZx2405OlOY8J1vQ3/view?usp=drivesdk) `Imagens/computer-security/check-p0094.png`
 
 <!-- PDF_PAGE: 95 -->
 
@@ -422,7 +422,7 @@ Symmetric encryption protects the message digest used to check authentication in
 
 Public-key operation on the message digest is verified with the sender's public key in subfigure (b).
 
-[Original PDF p. 95 — asset-p0095-01](../figures/asset-p0095-01.png) · [Original PDF p. 95 — asset-p0095-02](../figures/asset-p0095-02.png) · [Original PDF p. 95 — check-p0095](../figures/check-p0095.png)
+[Original PDF p. 95 — asset-p0095-01 no Drive](https://drive.google.com/file/d/167DHbYuoe2DQ9_UqUHHa3hUPn0ad8GqA/view?usp=drivesdk) `Imagens/computer-security/asset-p0095-01.png` · [Original PDF p. 95 — asset-p0095-02 no Drive](https://drive.google.com/file/d/1lUW2U6fYdZNfFXw68i0yenx2YxshEcfO/view?usp=drivesdk) `Imagens/computer-security/asset-p0095-02.png` · [Original PDF p. 95 — check-p0095 no Drive](https://drive.google.com/file/d/1KZh_e3A5niKW8MZ6UxOWm8-FvoOVrGxy/view?usp=drivesdk) `Imagens/computer-security/check-p0095.png`
 
 <!-- PDF_PAGE: 96 -->
 
@@ -443,7 +443,7 @@ Note that the secret key is used as both a prefix and a suffix to the message. I
 
 A shared secret contributes to the hash in subfigure (c).
 
-[Original PDF p. 96 — asset-p0096-01](../figures/asset-p0096-01.png) · [Original PDF p. 96 — check-p0096](../figures/check-p0096.png)
+[Original PDF p. 96 — asset-p0096-01 no Drive](https://drive.google.com/file/d/1GCeKlnN57HJftMn_fKA6UaLO7bI5EdZK/view?usp=drivesdk) `Imagens/computer-security/asset-p0096-01.png` · [Original PDF p. 96 — check-p0096 no Drive](https://drive.google.com/file/d/1W-Zx_PL1BMmvsvtZh3UqTg3N1gt_Ejkk/view?usp=drivesdk) `Imagens/computer-security/check-p0096.png`
 
 <!-- PDF_PAGE: 97 -->
 
@@ -504,7 +504,7 @@ small amount that is sent to her by Bob. Suppose also that Bob can find two mess
 
                                          Page 98 of 1641
 
-[Original PDF p. 98 — check-p0098](../figures/check-p0098.png)
+[Original PDF p. 98 — check-p0098 no Drive](https://drive.google.com/file/d/1a26bkPFbUZYvragIEOMYTnIDE-U_Bhuv/view?usp=drivesdk) `Imagens/computer-security/check-p0098.png`
 
 <!-- PDF_PAGE: 99 -->
 
@@ -561,7 +561,7 @@ is generally referred to as SHA-1. SHA-1 produces a hash value of 160 bits. In 2
 
                                         Page 99 of 1641
 
-[Original PDF p. 99 — check-p0099](../figures/check-p0099.png)
+[Original PDF p. 99 — check-p0099 no Drive](https://drive.google.com/file/d/1yA3MEewNsCWJbaVwSE6TXKWaqVoI6BsP/view?usp=drivesdk) `Imagens/computer-security/check-p0099.png`
 
 <!-- PDF_PAGE: 100 -->
 
@@ -629,7 +629,7 @@ The sender encrypts to a recipient’s public key and the recipient decrypts usi
 
 A public-key illustration distinguishes sender private-key operations from use of the corresponding public key.
 
-[Original PDF p. 104 — asset-p0104-01](../figures/asset-p0104-01.png) · [Original PDF p. 104 — asset-p0104-02](../figures/asset-p0104-02.png) · [Original PDF p. 104 — check-p0104](../figures/check-p0104.png)
+[Original PDF p. 104 — asset-p0104-01 no Drive](https://drive.google.com/file/d/1SW43H_407hdjy2uZv_YxomuigDRbWdTu/view?usp=drivesdk) `Imagens/computer-security/asset-p0104-01.png` · [Original PDF p. 104 — asset-p0104-02 no Drive](https://drive.google.com/file/d/1b04r6HUkXXih773v4Y8uP8x7hbxxZ5ZL/view?usp=drivesdk) `Imagens/computer-security/asset-p0104-02.png` · [Original PDF p. 104 — check-p0104 no Drive](https://drive.google.com/file/d/1lH5mhux3qshc-oJmBdFgNBo8uJv7m41S/view?usp=drivesdk) `Imagens/computer-security/check-p0104.png`
 
 <!-- PDF_PAGE: 105 -->
 
@@ -675,7 +675,7 @@ Applications for Public-Key Cryptosystems
 
                                        Page 105 of 1641
 
-[Original PDF p. 105 — check-p0105](../figures/check-p0105.png)
+[Original PDF p. 105 — check-p0105 no Drive](https://drive.google.com/file/d/19cuaCcu_HPJT1LYEaWIdPYdASz9TpoGu/view?usp=drivesdk) `Imagens/computer-security/check-p0105.png`
 
 <!-- PDF_PAGE: 106 -->
 
@@ -719,7 +719,7 @@ Requirements for Public-Key Cryptography
 
 Table 2.3 compares digital signatures, symmetric key distribution, and secret-key encryption for four public-key families.
 
-[Original PDF p. 106 — asset-p0106-01](../figures/asset-p0106-01.png) · [Original PDF p. 106 — check-p0106](../figures/check-p0106.png)
+[Original PDF p. 106 — asset-p0106-01 no Drive](https://drive.google.com/file/d/1Bd2Gvr3ZTuLbYhVchwe-x4meaQ7vY4Pg/view?usp=drivesdk) `Imagens/computer-security/asset-p0106-01.png` · [Original PDF p. 106 — check-p0106 no Drive](https://drive.google.com/file/d/1BvppmsrGMLNiso9bwl3kSx6vF_67yuBm/view?usp=drivesdk) `Imagens/computer-security/check-p0106.png`
 
 <!-- PDF_PAGE: 107 -->
 
@@ -775,7 +775,7 @@ The sixth, optional property considered in the illustration is written as:
 
 $$M=D[\mathrm{PU}_b,E(\mathrm{PR}_b,M)]=D[\mathrm{PR}_b,E(\mathrm{PU}_b,M)].$$
 
-[Original PDF p. 107 — check-p0107](../figures/check-p0107.png)
+[Original PDF p. 107 — check-p0107 no Drive](https://drive.google.com/file/d/1AWpZN_MwFkDFIB1VCcdtyaMirRn7gnDY/view?usp=drivesdk) `Imagens/computer-security/check-p0107.png`
 
 <!-- PDF_PAGE: 108 -->
 
@@ -829,7 +829,7 @@ The vast majority of the products and standards that use public-key cryptography
 encryption and digital signatures use RSA. The bit length for secure RSA use has increased
                                       Page 108 of 1641
 
-[Original PDF p. 108 — check-p0108](../figures/check-p0108.png)
+[Original PDF p. 108 — check-p0108 no Drive](https://drive.google.com/file/d/1frtc97bd8DTMlc8DhQfvzrJD4QmjAZme/view?usp=drivesdk) `Imagens/computer-security/check-p0108.png`
 
 <!-- PDF_PAGE: 109 -->
 
@@ -853,7 +853,7 @@ Thus, the confidence level in ECC is not yet as high as that in RSA.
 
                                       Page 109 of 1641
 
-[Original PDF p. 109 — check-p0109](../figures/check-p0109.png)
+[Original PDF p. 109 — check-p0109 no Drive](https://drive.google.com/file/d/1H9bSBiod8p_skLUEV8GSz0YgdbHhnv-o/view?usp=drivesdk) `Imagens/computer-security/check-p0109.png`
 
 <!-- PDF_PAGE: 110 -->
 
@@ -881,7 +881,7 @@ management and distribution.
 Digital Signature
                                        Page 110 of 1641
 
-[Original PDF p. 110 — check-p0110](../figures/check-p0110.png)
+[Original PDF p. 110 — check-p0110 no Drive](https://drive.google.com/file/d/1_nA1z9shpW_UGOyDyE6DrOiofBWbenIw/view?usp=drivesdk) `Imagens/computer-security/check-p0110.png`
 
 <!-- PDF_PAGE: 111 -->
 
@@ -913,7 +913,7 @@ The digital signature does not provide confidentiality. That is, the message bei
 
 The sender signs a message digest and the recipient verifies the signature against the message.
 
-[Original PDF p. 112 — asset-p0112-01](../figures/asset-p0112-01.png) · [Original PDF p. 112 — check-p0112](../figures/check-p0112.png)
+[Original PDF p. 112 — asset-p0112-01 no Drive](https://drive.google.com/file/d/1nv0He3gf07ClRHgzWaUMLIZ3XfzAzhLr/view?usp=drivesdk) `Imagens/computer-security/asset-p0112-01.png` · [Original PDF p. 112 — check-p0112 no Drive](https://drive.google.com/file/d/1QT4mFxfspVw4ELTcI9Cilx-lmHSd_1Pe/view?usp=drivesdk) `Imagens/computer-security/check-p0112.png`
 
 <!-- PDF_PAGE: 113 -->
 
@@ -935,7 +935,7 @@ The key steps can be summarized as follows:
 
 The certification authority signs identity and public-key information and the relying party verifies it.
 
-[Original PDF p. 113 — asset-p0113-01](../figures/asset-p0113-01.png) · [Original PDF p. 113 — check-p0113](../figures/check-p0113.png)
+[Original PDF p. 113 — asset-p0113-01 no Drive](https://drive.google.com/file/d/1dR2EZj6RPum-1ZoL-KBzZL5PFWBfr81t/view?usp=drivesdk) `Imagens/computer-security/asset-p0113-01.png` · [Original PDF p. 113 — check-p0113 no Drive](https://drive.google.com/file/d/140nicxs7h_BezJxP2RiErmrMofTs1gHM/view?usp=drivesdk) `Imagens/computer-security/check-p0113.png`
 
 <!-- PDF_PAGE: 114 -->
 
@@ -982,7 +982,7 @@ securely is that they share a secret key. Suppose Bob wants to create a messagin
 
                                        Page 114 of 1641
 
-[Original PDF p. 114 — check-p0114](../figures/check-p0114.png)
+[Original PDF p. 114 — check-p0114 no Drive](https://drive.google.com/file/d/1c3ck-l7VfWD3Aq2KA2jzcoKgRaaTbsWY/view?usp=drivesdk) `Imagens/computer-security/check-p0114.png`
 
 <!-- PDF_PAGE: 115 -->
 
@@ -1015,7 +1015,7 @@ digital envelope, which can be used to protect a message without needing to firs
 sender and receiver to have the same secret key. A digital envelope is the equivalent of a
                                       Page 115 of 1641
 
-[Original PDF p. 115 — check-p0115](../figures/check-p0115.png)
+[Original PDF p. 115 — check-p0115 no Drive](https://drive.google.com/file/d/1UBraCZV8tFffkDNBsMdS3K8cazA5hYz_/view?usp=drivesdk) `Imagens/computer-security/check-p0115.png`
 
 <!-- PDF_PAGE: 116 -->
 
@@ -1054,7 +1054,7 @@ A digital envelope carries a symmetrically encrypted message and an encrypted se
 
 The recipient opens the digital envelope with the private key and decrypts the message with the session key.
 
-[Original PDF p. 116 — asset-p0116-01](../figures/asset-p0116-01.png) · [Original PDF p. 116 — asset-p0116-02](../figures/asset-p0116-02.png) · [Original PDF p. 116 — check-p0116](../figures/check-p0116.png)
+[Original PDF p. 116 — asset-p0116-01 no Drive](https://drive.google.com/file/d/1Ll_MWcU-ZTORg2bJqZObuk8HTpr-Woc-/view?usp=drivesdk) `Imagens/computer-security/asset-p0116-01.png` · [Original PDF p. 116 — asset-p0116-02 no Drive](https://drive.google.com/file/d/11DWPV0XmpgHLQdnIXFLnvsRDoWv0lr0H/view?usp=drivesdk) `Imagens/computer-security/asset-p0116-02.png` · [Original PDF p. 116 — check-p0116 no Drive](https://drive.google.com/file/d/1Gk8i8NRqEJ9XCsfukLdOjcxX7Une5Gt3/view?usp=drivesdk) `Imagens/computer-security/check-p0116.png`
 
 <!-- PDF_PAGE: 117 -->
 
@@ -1068,7 +1068,7 @@ continues, with further algorithms likely to be selected.
 
                                       Page 117 of 1641
 
-[Original PDF p. 117 — check-p0117](../figures/check-p0117.png)
+[Original PDF p. 117 — check-p0117 no Drive](https://drive.google.com/file/d/17QZf4YVLyr1CQLRe9EL9fDdlPPzyq2Hj/view?usp=drivesdk) `Imagens/computer-security/check-p0117.png`
 
 <!-- PDF_PAGE: 118 -->
 
@@ -1085,7 +1085,7 @@ Appendix D.
 The Use of Random Numbers
                                       Page 118 of 1641
 
-[Original PDF p. 118 — check-p0118](../figures/check-p0118.png)
+[Original PDF p. 118 — check-p0118 no Drive](https://drive.google.com/file/d/1fg5qyG9t75B5nBwJ3Y9BaMr-yrnk2lJG/view?usp=drivesdk) `Imagens/computer-security/check-p0118.png`
 
 <!-- PDF_PAGE: 119 -->
 
@@ -1165,7 +1165,7 @@ mechanisms can be made vulnerable. But beyond technical approaches, these approa
 
                                       Page 121 of 1641
 
-[Original PDF p. 121 — check-p0121](../figures/check-p0121.png)
+[Original PDF p. 121 — check-p0121 no Drive](https://drive.google.com/file/d/1Xug6OnL3R9BNSRZ6uENSFx9zlPyrF4T6/view?usp=drivesdk) `Imagens/computer-security/check-p0121.png`
 
 <!-- PDF_PAGE: 122 -->
 
@@ -1223,7 +1223,7 @@ in [COLL06]:
 
                                         Page 122 of 1641
 
-[Original PDF p. 122 — check-p0122](../figures/check-p0122.png)
+[Original PDF p. 122 — check-p0122 no Drive](https://drive.google.com/file/d/12_OEox8envVVRP0U_TYvSqUfi7hpOPvO/view?usp=drivesdk) `Imagens/computer-security/check-p0122.png`
 
 <!-- PDF_PAGE: 123 -->
 
@@ -1251,7 +1251,7 @@ Key Terms
 
                                       Page 123 of 1641
 
-[Original PDF p. 123 — check-p0123](../figures/check-p0123.png)
+[Original PDF p. 123 — check-p0123 no Drive](https://drive.google.com/file/d/1s9MEHt8LjW6MWrizjqagsnClb7Ze0i-r/view?usp=drivesdk) `Imagens/computer-security/check-p0123.png`
 
 <!-- PDF_PAGE: 124 -->
 
@@ -1337,7 +1337,7 @@ Problems
 
 The printed exercise defines the illustrative encryption expression as \(C=(P\oplus K_0)\boxplus K_1\). It uses 64-bit blocks and a 128-bit key split into two 64-bit halves. \(\boxplus\) is addition modulo \(2^{64}\).
 
-[Original PDF p. 126 — check-p0126](../figures/check-p0126.png)
+[Original PDF p. 126 — check-p0126 no Drive](https://drive.google.com/file/d/1hFBBuCFuCpVo-c4eycIedMfnNgjdIILA/view?usp=drivesdk) `Imagens/computer-security/check-p0126.png`
 
 <!-- PDF_PAGE: 127 -->
 
@@ -1408,7 +1408,7 @@ $$
 
 The function in the original exercise is \(F(M,K_j,K_k,\delta_i)=((M\ll4)\boxplus K_j)\oplus((M\gg5)\boxplus K_k)\oplus(M+\delta_i)\).
 
-[Original PDF p. 127 — check-p0127](../figures/check-p0127.png)
+[Original PDF p. 127 — check-p0127 no Drive](https://drive.google.com/file/d/1BIO58EBxX4I1Dosq_Yq9PNch_G-XIS_V/view?usp=drivesdk) `Imagens/computer-security/check-p0127.png`
 
 <!-- PDF_PAGE: 128 -->
 
@@ -1463,7 +1463,7 @@ c. (Sender authentication with cheating third party) Oscar claims that he sent
 
                                    Page 128 of 1641
 
-[Original PDF p. 128 — check-p0128](../figures/check-p0128.png)
+[Original PDF p. 128 — check-p0128 no Drive](https://drive.google.com/file/d/1ZY7mmRIbMaaQGxle9FThjjCRu9IUx7KR/view?usp=drivesdk) `Imagens/computer-security/check-p0128.png`
 
 <!-- PDF_PAGE: 129 -->
 
@@ -1517,7 +1517,7 @@ I     J    K     L
 
                                      Page 129 of 1641
 
-[Original PDF p. 129 — check-p0129](../figures/check-p0129.png)
+[Original PDF p. 129 — check-p0129 no Drive](https://drive.google.com/file/d/1oCENdSNH7U_ms4AijMDVbWFZ5YITCeK5/view?usp=drivesdk) `Imagens/computer-security/check-p0129.png`
 
 <!-- PDF_PAGE: 130 -->
 
@@ -1550,4 +1550,4 @@ Convention: The i th element of M1 corresponds to The i th row of M2 corresponds
 
 The textbook exercise presents M1, M2, and M3 as small matrices.
 
-[Original PDF p. 130 — asset-p0130-01](../figures/asset-p0130-01.png) · [Original PDF p. 130 — check-p0130](../figures/check-p0130.png)
+[Original PDF p. 130 — asset-p0130-01 no Drive](https://drive.google.com/file/d/1lGf6e61iRZ_mzYASJvagmdSmPXPdfdFu/view?usp=drivesdk) `Imagens/computer-security/asset-p0130-01.png` · [Original PDF p. 130 — check-p0130 no Drive](https://drive.google.com/file/d/1DhEDvUA46KJT12_BJgcoNl_O38pe-99S/view?usp=drivesdk) `Imagens/computer-security/check-p0130.png`

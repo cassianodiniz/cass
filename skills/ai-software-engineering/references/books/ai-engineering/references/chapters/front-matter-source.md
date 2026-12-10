@@ -16,7 +16,7 @@ Chip Huyen
 
 AI Engineering cover by Chip Huyen, subtitle Building Applications with Foundation Models, with owl illustration.
 
-[Original PDF p. 1 — asset-p0001-01](../figures/asset-p0001-01.png)
+[Original PDF p. 1 — asset-p0001-01 no Drive](https://drive.google.com/file/d/1L67bIadolnjV6RwCk3e-3Z4NI1pxWoVf/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0001-01.png`
 
 <!-- PDF_PAGE: 2 -->
 
@@ -98,7 +98,7 @@ Chip Huyen O'REILLY®
 
 O’Reilly publisher mark on title page.
 
-[Original PDF p. 5 — asset-p0005-01](../figures/asset-p0005-01.png)
+[Original PDF p. 5 — asset-p0005-01 no Drive](https://drive.google.com/file/d/1cVHnahdYgwXFQ9XtfPUfBBbDXbYhgOsH/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0005-01.png`
 
 <!-- PDF_PAGE: 6 -->
 

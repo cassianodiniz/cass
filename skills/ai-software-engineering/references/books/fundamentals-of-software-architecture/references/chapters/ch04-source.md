@@ -44,7 +44,7 @@ Figure 4-1. A software solution consists of both domain requirements and archite
 
 Architectural characteristics are represented alongside requirements, data, legality, security and performance.
 
-[Original PDF p. 110 — asset-p0110-01](../figures/asset-p0110-01.png)
+[Original PDF p. 110 — asset-p0110-01 no Drive](https://drive.google.com/file/d/1XT0hUA9RHIKb12HCRH7kMsB01sue9YcV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0110-01.png`
 
 <!-- PDF_PAGE: 111 -->
 
@@ -122,7 +122,7 @@ Structural design in software architecture consists of two activities by an arch
 
 Architecture characteristics influence structural design, have implications outside domain behavior, and matter to application success.
 
-[Original PDF p. 113 — asset-p0113-01](../figures/asset-p0113-01.png)
+[Original PDF p. 113 — asset-p0113-01 no Drive](https://drive.google.com/file/d/1ofYr7ZKatP2BP-Ux-CbzR5xr6Zv4E8Q2/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0113-01.png`
 
 <!-- PDF_PAGE: 114 -->
 
@@ -255,7 +255,7 @@ Table 4-1. Common operational architectural characteristics
 | Reliability/safety | Whether the system needs to be fail-safe, or if it is mission critical in a way that affects lives. If it fails, will it cost the company large sums of money? This is often a spectrum rather than a binary. |
 | Robustness | The system’s ability to handle error and boundary conditions while running, for example, if the internet [continues on PDF p. 119]. |
 
-[Original PDF p. 118 — check-p118](../figures/check-p118.png)
+[Original PDF p. 118 — check-p118 no Drive](https://drive.google.com/file/d/1wXhfamvYm1xJ6fueoRN4k-xN3cA034Hx/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p118.png`
 
 <!-- PDF_PAGE: 119 -->
 
@@ -290,7 +290,7 @@ Table 4-2 lists a few structural architectural characteristics.
 |  | connection or power fails. [Continued from the Robustness row on PDF p. 118.] |
 | Scalability | The system’s ability to perform and operate as the number of users or requests increases. |
 
-[Original PDF p. 119 — check-p119](../figures/check-p119.png)
+[Original PDF p. 119 — check-p119 no Drive](https://drive.google.com/file/d/1KudnXOD7XQneWOVtOnN1SqiATgF27pSW/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p119.png`
 
 <!-- PDF_PAGE: 120 -->
 
@@ -341,7 +341,7 @@ Table 4-2. Structural architectural characteristics
 | Portability | The system’s ability to run on more than one platform (such as Oracle and SAP DB). |
 | Upgradeability | How easy and quick it is to upgrade to a newer version on servers and clients. |
 
-[Original PDF p. 120 — check-p120](../figures/check-p120.png)
+[Original PDF p. 120 — check-p120 no Drive](https://drive.google.com/file/d/1ap-BxKbTtAf13oJMGVw9A9pUWg2KmvMm/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p120.png`
 
 <!-- PDF_PAGE: 121 -->
 
@@ -387,7 +387,7 @@ Table 4-3. Cloud provider architectural characteristics
 | Zone-based availability | The cloud provider’s ability to separate resources by computing zones to make for more resilient systems. |
 | Region-based privacy and security | The cloud provider’s legal ability to store data from various countries and regions. Many countries have laws governing where their citizens’ data may reside (and often restricting it from storage outside their region). |
 
-[Original PDF p. 121 — check-p121](../figures/check-p121.png)
+[Original PDF p. 121 — check-p121 no Drive](https://drive.google.com/file/d/1HYhOJLfIk63c3AWpTRc_GAklcVYFzAg1/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p121.png`
 
 <!-- PDF_PAGE: 122 -->
 
@@ -443,7 +443,7 @@ Table 4-4. Cross-cutting architectural characteristics
 | Authorization | Security requirements to ensure users can access only certain functions within the application (by use case, subsystem, web page, business rule, field level, etc.). |
 | Legal | The legislative constraints in which the system operates, such as data protection laws like GDPR or financial-records laws like Sarbanes-Oxley in the US, or any regulations regarding the way the application is to be built or deployed. This includes what reservation rights the company requires. |
 
-[Original PDF p. 123 — check-p123](../figures/check-p123.png)
+[Original PDF p. 123 — check-p123 no Drive](https://drive.google.com/file/d/11TYmRugR48d9Y7J1eG8k-wxt4oGlei_h/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p123.png`
 
 <!-- PDF_PAGE: 124 -->
 
@@ -488,7 +488,7 @@ and that will be true for some systems. However, they differ because
 | Supportability | The level of technical support the application needs; to what extent logging and other facilities are required to debug errors in the system. |
 | Usability/achievability | The level of training required for users to achieve their goals with the application/solution. |
 
-[Original PDF p. 124 — check-p124](../figures/check-p124.png)
+[Original PDF p. 124 — check-p124 no Drive](https://drive.google.com/file/d/13v289ZLnQPFg8rOr40j5WfUDTsD4KSNT/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p124.png`
 
 <!-- PDF_PAGE: 125 -->
 

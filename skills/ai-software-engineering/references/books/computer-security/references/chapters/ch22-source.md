@@ -65,7 +65,7 @@ enhancement to the MIME Internet e-mail format standard.
 
                               Page 1149 of 1641
 
-[Original PDF p. 1149 — check-p1149](../figures/check-p1149.png)
+[Original PDF p. 1149 — check-p1149 no Drive](https://drive.google.com/file/d/1b0E06Tq5WwW_LefnsZd2cHtjj07NBnQs/view?usp=drivesdk) `Imagens/computer-security/check-p1149.png`
 
 <!-- PDF_PAGE: 1150 -->
 
@@ -113,7 +113,7 @@ Table 22.1 S/MIME Content Types
 | Application | pkcs7-mime | signedData         | A signed S/MIME entity                                                                   |
 |             | pkcs7-mime | envelopedData      | An encrypted S/MIME entity                                                               |
 
-[Original PDF p. 1152 — check-p1152](../figures/check-p1152.png)
+[Original PDF p. 1152 — check-p1152 no Drive](https://drive.google.com/file/d/134-_6bUnG0TACxIDDFeAoEm6EmXmTSUC/view?usp=drivesdk) `Imagens/computer-security/check-p1152.png`
 
 <!-- PDF_PAGE: 1153 -->
 
@@ -138,7 +138,7 @@ Part (a): Sender signs, and then encrypts message . The sign function, such as R
 
 The S/MIME example signs and wraps a message and then verifies it after decryption.
 
-[Original PDF p. 1153 — asset-p1153-01](../figures/asset-p1153-01.png) · [Original PDF p. 1153 — check-p1153](../figures/check-p1153.png)
+[Original PDF p. 1153 — asset-p1153-01 no Drive](https://drive.google.com/file/d/1ZoG8wh5H-a5EMMkIa5ZJVVV429MVSvGJ/view?usp=drivesdk) `Imagens/computer-security/asset-p1153-01.png` · [Original PDF p. 1153 — check-p1153 no Drive](https://drive.google.com/file/d/16OD4trgvfMyhc1rOw96QkFnc1z6icG4G/view?usp=drivesdk) `Imagens/computer-security/check-p1153.png`
 
 <!-- PDF_PAGE: 1154 -->
 
@@ -185,7 +185,7 @@ the signature alone or the signature plus the message are mapped into printable
 
                                 Page 1154 of 1641
 
-[Original PDF p. 1154 — check-p1154](../figures/check-p1154.png)
+[Original PDF p. 1154 — check-p1154 no Drive](https://drive.google.com/file/d/1Go9Pk-o2v0daBsrWFuWJ_LfOG_1uRdAq/view?usp=drivesdk) `Imagens/computer-security/check-p1154.png`
 
 <!-- PDF_PAGE: 1155 -->
 
@@ -229,7 +229,7 @@ X.509v3 that we discuss in Chapter 23.
 
                                 Page 1155 of 1641
 
-[Original PDF p. 1155 — check-p1155](../figures/check-p1155.png)
+[Original PDF p. 1155 — check-p1155 no Drive](https://drive.google.com/file/d/1iSx75CDiRSsOPIINXDy0QtUGXpwXsnH3/view?usp=drivesdk) `Imagens/computer-security/check-p1155.png`
 
 <!-- PDF_PAGE: 1156 -->
 
@@ -280,7 +280,7 @@ Two other concepts need to be defined. An administrative management domain (ADMD
 
 The mail architecture distinguishes user, submission, transfer, delivery, and store functions.
 
-[Original PDF p. 1159 — asset-p1159-01](../figures/asset-p1159-01.png) · [Original PDF p. 1159 — check-p1159](../figures/check-p1159.png)
+[Original PDF p. 1159 — asset-p1159-01 no Drive](https://drive.google.com/file/d/1kmA3IC8X7v1EWuhCLYY2_ac0MM8pXMW7/view?usp=drivesdk) `Imagens/computer-security/asset-p1159-01.png` · [Original PDF p. 1159 — check-p1159 no Drive](https://drive.google.com/file/d/1x7uFZg-pYP4esBvq_SppTNqv7vT6Ewk3/view?usp=drivesdk) `Imagens/computer-security/check-p1159.png`
 
 <!-- PDF_PAGE: 1160 -->
 
@@ -294,7 +294,7 @@ mapping between the name of a host on the Internet and its numerical address.
 
                               Page 1160 of 1641
 
-[Original PDF p. 1160 — check-p1160](../figures/check-p1160.png)
+[Original PDF p. 1160 — check-p1160 no Drive](https://drive.google.com/file/d/1X0qiwHCYtEvkEM4t0zewWr46L14ud5FQ/view?usp=drivesdk) `Imagens/computer-security/check-p1160.png`
 
 <!-- PDF_PAGE: 1161 -->
 
@@ -334,7 +334,7 @@ headers, is signed by the e-mail provider using the provider’s private key. Th
 
                                Page 1161 of 1641
 
-[Original PDF p. 1161 — check-p1161](../figures/check-p1161.png)
+[Original PDF p. 1161 — check-p1161 no Drive](https://drive.google.com/file/d/1_Ea4jWubR_JLJ_CmisFxN-KUQ5wwV9BN/view?usp=drivesdk) `Imagens/computer-security/check-p1161.png`
 
 <!-- PDF_PAGE: 1162 -->
 
@@ -366,7 +366,7 @@ A), and a receiving message user agent. Initially, the message user agent, or M
 
 DKIM signing occurs at the originating network and verification uses the sender’s published DNS public key.
 
-[Original PDF p. 1162 — asset-p1162-01](../figures/asset-p1162-01.png) · [Original PDF p. 1162 — check-p1162](../figures/check-p1162.png)
+[Original PDF p. 1162 — asset-p1162-01 no Drive](https://drive.google.com/file/d/1S_3--2PkLzC4w242P1EimBkZ4SnNdebx/view?usp=drivesdk) `Imagens/computer-security/asset-p1162-01.png` · [Original PDF p. 1162 — check-p1162 no Drive](https://drive.google.com/file/d/15UC9MAv1tgO0DI5OevmoN6dUP1kbnPX-/view?usp=drivesdk) `Imagens/computer-security/check-p1162.png`
 
 <!-- PDF_PAGE: 1163 -->
 
@@ -408,7 +408,7 @@ Two important TLS concepts are the TLS session and the TLS connection, which are
 
 The TLS stack diagram positions handshake, record, and application protocols over TCP/IP.
 
-[Original PDF p. 1165 — asset-p1165-01](../figures/asset-p1165-01.png) · [Original PDF p. 1165 — check-p1165](../figures/check-p1165.png)
+[Original PDF p. 1165 — asset-p1165-01 no Drive](https://drive.google.com/file/d/1LzusChfBYYq-ZNH9LDlEnHmYeNcMbJ6l/view?usp=drivesdk) `Imagens/computer-security/asset-p1165-01.png` · [Original PDF p. 1165 — check-p1165 no Drive](https://drive.google.com/file/d/1SMFFK9IjhZJCZ55yj1GEPQShHFmUZaG3/view?usp=drivesdk) `Imagens/computer-security/check-p1165.png`
 
 <!-- PDF_PAGE: 1166 -->
 
@@ -444,7 +444,7 @@ The operation involves the following six components mentioned in the diagram fro
 
 The original TLS record diagram shows the transformation and header sequence for the configuration described in the chapter.
 
-[Original PDF p. 1167 — asset-p1167-01](../figures/asset-p1167-01.png) · [Original PDF p. 1167 — check-p1167](../figures/check-p1167.png)
+[Original PDF p. 1167 — asset-p1167-01 no Drive](https://drive.google.com/file/d/1tXETlUedSnEsQ7-dl7mrxt5stANQDGY0/view?usp=drivesdk) `Imagens/computer-security/asset-p1167-01.png` · [Original PDF p. 1167 — check-p1167 no Drive](https://drive.google.com/file/d/1j9VMYWSKDRfKgp3yue-jJVqG1iyGoflM/view?usp=drivesdk) `Imagens/computer-security/check-p1167.png`
 
 <!-- PDF_PAGE: 1168 -->
 
@@ -501,7 +501,7 @@ client, which sends a client_hello message with the following parameters:
 
 The source shows the message phases of the illustrated TLS handshake version.
 
-[Original PDF p. 1170 — asset-p1170-01](../figures/asset-p1170-01.png) · [Original PDF p. 1170 — check-p1170](../figures/check-p1170.png)
+[Original PDF p. 1170 — asset-p1170-01 no Drive](https://drive.google.com/file/d/1fhSybd4DKZwW5ulCD6yU601svjOdEum1/view?usp=drivesdk) `Imagens/computer-security/asset-p1170-01.png` · [Original PDF p. 1170 — check-p1170 no Drive](https://drive.google.com/file/d/1pruiV6kh_x42u7fC-rZpwWQRoPSLpUnQ/view?usp=drivesdk) `Imagens/computer-security/check-p1170.png`
 
 <!-- PDF_PAGE: 1171 -->
 
@@ -543,7 +543,7 @@ server_hello parameters are acceptable. If all is satisfactory, the client sends
 
                                  Page 1171 of 1641
 
-[Original PDF p. 1171 — check-p1171](../figures/check-p1171.png)
+[Original PDF p. 1171 — check-p1171 no Drive](https://drive.google.com/file/d/1E1Jh4w3lhmuoKuOXQ0jxmxJMo22ze4YB/view?usp=drivesdk) `Imagens/computer-security/check-p1171.png`
 
 <!-- PDF_PAGE: 1172 -->
 
@@ -587,7 +587,7 @@ only willing to send heartbeat_request messages.
 
                                 Page 1172 of 1641
 
-[Original PDF p. 1172 — check-p1172](../figures/check-p1172.png)
+[Original PDF p. 1172 — check-p1172 no Drive](https://drive.google.com/file/d/1XkAUbthVzfECbKMcIdrdUhrzF3pJcyRs/view?usp=drivesdk) `Imagens/computer-security/check-p1172.png`
 
 <!-- PDF_PAGE: 1173 -->
 
@@ -837,7 +837,7 @@ Figure 22.8 IPsec ESP Format
 
 The IPsec ESP header and trailer diagram marks fields and distinguishes confidentiality from authentication coverage.
 
-[Original PDF p. 1190 — asset-p1190-01](../figures/asset-p1190-01.png) · [Original PDF p. 1190 — check-p1190](../figures/check-p1190.png)
+[Original PDF p. 1190 — asset-p1190-01 no Drive](https://drive.google.com/file/d/1ZOS7aODuzpf9SA4rvx4RDuUFwuNejHve/view?usp=drivesdk) `Imagens/computer-security/asset-p1190-01.png` · [Original PDF p. 1190 — check-p1190 no Drive](https://drive.google.com/file/d/1rBFerbyBG4GwRAZIdkMqFq_-8G6SHwpT/view?usp=drivesdk) `Imagens/computer-security/check-p1190.png`
 
 <!-- PDF_PAGE: 1191 -->
 
@@ -879,7 +879,7 @@ unprotected packets generated by such hosts are tunneled through external
 
                                 Page 1191 of 1641
 
-[Original PDF p. 1191 — check-p1191](../figures/check-p1191.png)
+[Original PDF p. 1191 — check-p1191 no Drive](https://drive.google.com/file/d/1P9QJz-f7KnINodH3vDLQQm_FDqyvOx3j/view?usp=drivesdk) `Imagens/computer-security/check-p1191.png`
 
 <!-- PDF_PAGE: 1192 -->
 
@@ -909,7 +909,7 @@ IP packet, including the inner IP header.
 
                                  Page 1192 of 1641
 
-[Original PDF p. 1192 — check-p1192](../figures/check-p1192.png)
+[Original PDF p. 1192 — check-p1192 no Drive](https://drive.google.com/file/d/14O79_GN6mHxPk35TrlpCBNcqjT9HPM4F/view?usp=drivesdk) `Imagens/computer-security/check-p1192.png`
 
 <!-- PDF_PAGE: 1193 -->
 
@@ -937,7 +937,7 @@ tunnel mode
 
                           Page 1193 of 1641
 
-[Original PDF p. 1193 — check-p1193](../figures/check-p1193.png)
+[Original PDF p. 1193 — check-p1193 no Drive](https://drive.google.com/file/d/1B2Gy_W8iqYjRSkKbB-tCqAORYUB2UUzl/view?usp=drivesdk) `Imagens/computer-security/check-p1193.png`
 
 <!-- PDF_PAGE: 1194 -->
 
@@ -1012,7 +1012,7 @@ not yet been received.
 
 The replay-defense example checks a received sequence number against a sliding window.
 
-[Original PDF p. 1196 — asset-p1196-01](../figures/asset-p1196-01.png) · [Original PDF p. 1196 — check-p1196](../figures/check-p1196.png)
+[Original PDF p. 1196 — asset-p1196-01 no Drive](https://drive.google.com/file/d/1LkwEl7XwRjhWR16LiMG_HOuf6TI2LUGl/view?usp=drivesdk) `Imagens/computer-security/asset-p1196-01.png` · [Original PDF p. 1196 — check-p1196 no Drive](https://drive.google.com/file/d/1fzq9ck6LT9v1coxRlOJs6NjAXjxN6DwI/view?usp=drivesdk) `Imagens/computer-security/check-p1196.png`
 
 <!-- PDF_PAGE: 1197 -->
 
@@ -1048,4 +1048,4 @@ as follows:
 
                           Page 1197 of 1641
 
-[Original PDF p. 1197 — check-p1197](../figures/check-p1197.png)
+[Original PDF p. 1197 — check-p1197 no Drive](https://drive.google.com/file/d/1cpPks5np593sTVvVhsHRO10UF3U53VPb/view?usp=drivesdk) `Imagens/computer-security/check-p1197.png`

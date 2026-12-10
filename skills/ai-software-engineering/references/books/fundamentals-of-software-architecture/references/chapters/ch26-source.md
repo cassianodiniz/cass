@@ -94,7 +94,7 @@ goals.
 
 Inventory Management owns an updatable cache and replicates read-only inventory values to Order Placement's cache.
 
-[Original PDF p. 842 — asset-p0842-01](../figures/asset-p0842-01.png)
+[Original PDF p. 842 — asset-p0842-01 no Drive](https://drive.google.com/file/d/1ziT7E0ww-3VB6M64SbYI9Wmu_9c6ycbG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0842-01.png`
 
 <!-- PDF_PAGE: 843 -->
 
@@ -118,7 +118,7 @@ To ensure that the structure of the source code matches the logical architecture
 
 An initial support topology has tangled connections among subscribers, tickets, workflow, completion and shared ticket state.
 
-[Original PDF p. 844 — asset-p0844-01](../figures/asset-p0844-01.png)
+[Original PDF p. 844 — asset-p0844-01 no Drive](https://drive.google.com/file/d/1-RCJeEsvrpZz5lNFMBUeYGIj2XGWv9Jq/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0844-01.png`
 
 <!-- PDF_PAGE: 845 -->
 
@@ -128,7 +128,7 @@ An initial support topology has tangled connections among subscribers, tickets, 
 
 A revised support topology groups capabilities into ticketing, customer and customer survey cohesive areas.
 
-[Original PDF p. 845 — asset-p0845-01](../figures/asset-p0845-01.png)
+[Original PDF p. 845 — asset-p0845-01 no Drive](https://drive.google.com/file/d/13uyigSMiJwX5sENuivj03m1JcDHSb0F8/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0845-01.png`
 
 <!-- PDF_PAGE: 846 -->
 
@@ -297,7 +297,7 @@ Figure 26-4. Common types of database topologies
 
 Service-based data strategies compare a shared database, group-owned databases and one database per service.
 
-[Original PDF p. 853 — asset-p0853-01](../figures/asset-p0853-01.png)
+[Original PDF p. 853 — asset-p0853-01 no Drive](https://drive.google.com/file/d/1BKjOd3twNZNWpaLm4MLRCvbIfi76TIKl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0853-01.png`
 
 <!-- PDF_PAGE: 854 -->
 

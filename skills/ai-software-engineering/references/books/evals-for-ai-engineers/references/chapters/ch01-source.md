@@ -242,7 +242,7 @@ Figure 1-1. Three Gulfs model of challenges in LLM agent development, adapted fr
 
 Three Gulfs: specification between developer and agent, generalization between agent and data, comprehension between data and developer. Prompt details, generalizing across inputs, and finding outliers at scale illustrate each gulf.
 
-[Original PDF p. 28 — figure-p0028-01](../figures/figure-p0028-01.png)
+[Original PDF p. 28 — figure-p0028-01 no Drive](https://drive.google.com/file/d/1MS3LB7pR42VVQ6_DgeJpFRaMruhsHoxM/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0028-01.png`
 
 <!-- PDF_PAGE: 29 -->
 
@@ -448,7 +448,7 @@ The cycle begins with Analyze. At this stage you look at real inputs and outputs
 
 Analyze reads traces and finds failure modes; Measure builds evaluators and quantifies failure rates; Improve changes prompts, architecture, or models. The stages repeat.
 
-[Original PDF p. 35 — figure-p0035-01](../figures/figure-p0035-01.png)
+[Original PDF p. 35 — figure-p0035-01 no Drive](https://drive.google.com/file/d/1JBhw3h0Nlf2f7hqOJ_HD7bV_jm_0ItFk/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0035-01.png`
 
 <!-- PDF_PAGE: 36 -->
 

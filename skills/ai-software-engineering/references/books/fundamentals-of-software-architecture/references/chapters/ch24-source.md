@@ -56,7 +56,7 @@ the architecture rarely accomplishes its goals.
 
 A one-way architecture handoff shows architectural characteristics, style and components passed to a developer who produces design, UI and source code.
 
-[Original PDF p. 770 — asset-p0770-01](../figures/asset-p0770-01.png)
+[Original PDF p. 770 — asset-p0770-01 no Drive](https://drive.google.com/file/d/1660l7p8GlLT1a_A1Cnx3DU2d01E2NMew/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0770-01.png`
 
 <!-- PDF_PAGE: 771 -->
 
@@ -74,7 +74,7 @@ Unlike with the static, rigid old-school waterfall approaches, today's software 
 
 The collaborative model keeps leadership and mentoring bidirectional between architect and developer as decisions and implementation evolve.
 
-[Original PDF p. 771 — asset-p0771-01](../figures/asset-p0771-01.png)
+[Original PDF p. 771 — asset-p0771-01 no Drive](https://drive.google.com/file/d/14IOANNMPA6y-a5r2h7ZpiIrit6s2X_7p/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0771-01.png`
 
 <!-- PDF_PAGE: 772 -->
 
@@ -100,7 +100,7 @@ Too many constraints make the room too small for the development team, preventin
 
 Tight boundaries frustrate, loose boundaries confuse, and appropriate boundaries support effective teams.
 
-[Original PDF p. 773 — asset-p0773-01](../figures/asset-p0773-01.png)
+[Original PDF p. 773 — asset-p0773-01 no Drive](https://drive.google.com/file/d/1JQfLLr_cFgYZU2tkfEg3n3Fd654Kh09M/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0773-01.png`
 
 <!-- PDF_PAGE: 774 -->
 
@@ -273,7 +273,7 @@ This scale is not exact, of course, but it does help in determining the amount o
 
 The involvement scale spans more and less control using familiarity, size, experience, complexity and duration.
 
-[Original PDF p. 782 — asset-p0782-01](../figures/asset-p0782-01.png)
+[Original PDF p. 782 — asset-p0782-01 no Drive](https://drive.google.com/file/d/1ujvGVhBJa6Y08b0qU7JH4ltUHpPkk2se/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0782-01.png`
 
 <!-- PDF_PAGE: 783 -->
 
@@ -316,7 +316,7 @@ Table 24-1. Scenario 1 example for amount of involvement
 | Project duration | 2 months | -20 | Armchair architect |
 | Accumulated score |  | -60 | Armchair architect |
 
-[Original PDF p. 783 — check-p783](../figures/check-p783.png)
+[Original PDF p. 783 — check-p783 no Drive](https://drive.google.com/file/d/1hClhoaKgsSbMqwoGVvpG4ctCUIi1J3UG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p783.png`
 
 <!-- PDF_PAGE: 784 -->
 
@@ -338,7 +338,7 @@ to-day activities, but not so much as to disrupt the team.
 
 Scenario 1 puts a small experienced team with a two-month simple project toward less involvement.
 
-[Original PDF p. 784 — asset-p0784-01](../figures/asset-p0784-01.png)
+[Original PDF p. 784 — asset-p0784-01 no Drive](https://drive.google.com/file/d/1f2yYqLzjztLxTDhJ38mdk1As4M-LLEQQ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0784-01.png`
 
 <!-- PDF_PAGE: 785 -->
 
@@ -381,7 +381,7 @@ Table 24-2. Scenario 2 example for amount of involvement
 | Project duration | 6 months | -20 | Armchair architect |
 | Accumulated score |  | +20 | Control freak |
 
-[Original PDF p. 785 — check-p785](../figures/check-p785.png)
+[Original PDF p. 785 — check-p785 no Drive](https://drive.google.com/file/d/1SVEIp0XJ2lYFHGJkRLIktaUcMOfiiU7K/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p785.png`
 
 <!-- PDF_PAGE: 786 -->
 
@@ -411,7 +411,7 @@ team.
 
 Scenario 2 moves a mostly junior 12-person team on a complex six-month project toward greater involvement.
 
-[Original PDF p. 786 — asset-p0786-01](../figures/asset-p0786-01.png)
+[Original PDF p. 786 — asset-p0786-01 no Drive](https://drive.google.com/file/d/1ugh9IyEEGoxfQbgK3bhoPaBpikIfV2oY/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0786-01.png`
 
 <!-- PDF_PAGE: 787 -->
 
@@ -441,7 +441,7 @@ manager that a new addition could have a negative impact on the team.
 
 Actual productivity reflects group potential reduced by process loss.
 
-[Original PDF p. 788 — asset-p0788-01](../figures/asset-p0788-01.png)
+[Original PDF p. 788 — asset-p0788-01 no Drive](https://drive.google.com/file/d/1KfLgXn1fv1F2gu4ge3YqZ66nE8AX1iAb/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0788-01.png`
 
 <!-- PDF_PAGE: 789 -->
 
@@ -504,7 +504,7 @@ good way to ensure an effective development team.
 
 The roadside breakdown photo illustrates finding problems too late to prevent disruption.
 
-[Original PDF p. 791 — asset-p0791-01](../figures/asset-p0791-01.png)
+[Original PDF p. 791 — asset-p0791-01 no Drive](https://drive.google.com/file/d/11NkNCdVLH-oGKfOMgkLYHDtc0XbkCuiW/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0791-01.png`
 
 <!-- PDF_PAGE: 792 -->
 
@@ -556,7 +556,7 @@ steps. Developers generally will not follow overly long checklists. If any of
 
 New database table checklist covers identifying fields, requesting permission, submitting the request and verifying the completed table.
 
-[Original PDF p. 793 — asset-p0793-01](../figures/asset-p0793-01.png)
+[Original PDF p. 793 — asset-p0793-01 no Drive](https://drive.google.com/file/d/1-jKgka2I6V-B-i5-ro9Ks-zv96eQqriN/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0793-01.png`
 
 <!-- PDF_PAGE: 794 -->
 
@@ -661,7 +661,7 @@ The architect should always review the checklist to see if any items can be auto
 
 Service completion checklist includes formatting, validation, audit logs, exceptions, constants, failure signaling and a service entry-point annotation.
 
-[Original PDF p. 797 — asset-p0797-01](../figures/asset-p0797-01.png)
+[Original PDF p. 797 — asset-p0797-01 no Drive](https://drive.google.com/file/d/1RAbPc1eLHRzEehA-omAzO1Bb7ctqWZ4m/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0797-01.png`
 
 <!-- PDF_PAGE: 798 -->
 
@@ -814,7 +814,7 @@ like for controlling the layered stack.
 
 Technology decisions distribute authority among special-purpose tools, general-purpose tools and frameworks.
 
-[Original PDF p. 803 — asset-p0803-01](../figures/asset-p0803-01.png)
+[Original PDF p. 803 — asset-p0803-01 no Drive](https://drive.google.com/file/d/1OWCUCrojNQNIZtlMhTn4D47ypP_Zx100/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0803-01.png`
 
 <!-- PDF_PAGE: 804 -->
 

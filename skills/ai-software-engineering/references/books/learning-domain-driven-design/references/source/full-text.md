@@ -18,7 +18,7 @@ Vlad Khononov Foreword by Julie Lerman
 
 Original O'Reilly cover with title, subtitle, Vlad Khononov, foreword by Julie Lerman, and an illustrated primate.
 
-[Original PDF p. 1 — asset-p0001-01](../figures/asset-p0001-01.png)
+[Original PDF p. 1 — asset-p0001-01 no Drive](https://drive.google.com/file/d/1u2lkWXW3U2KPGTZDNOB8OPnpV4ZoZBtD/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0001-01.png`
 
 <!-- PDF_PAGE: 2 -->
 
@@ -528,7 +528,7 @@ away and the whole structure may fall down. That said, we can leverage the inher
 
 Subdomain classification places business logic complexity on the vertical axis and business differentiation on the horizontal axis.
 
-[Original PDF p. 38 — asset-p0038-01](../figures/asset-p0038-01.png)
+[Original PDF p. 38 — asset-p0038-01 no Drive](https://drive.google.com/file/d/1GDNb-VZ-uzwBxkX_eSdrwolSPRFtUgDM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0038-01.png`
 
 <!-- PDF_PAGE: 39 -->
 
@@ -584,7 +584,7 @@ Supporting       No             Low             Low                In-house/outs
 | Generic | No | High | Low | Buy/adopt | Solved |
 | Supporting | No | Low | Low | In-house/outsource | Obvious |
 
-[Original PDF p. 39 — check-p39](../figures/check-p39.png)
+[Original PDF p. 39 — check-p39 no Drive](https://drive.google.com/file/d/1qNtzh9E2H_Gc1giWZwLCwcRi4EHRNC4b/view?usp=drivesdk) `Imagens/learning-domain-driven-design/check-p39.png`
 
 <!-- PDF_PAGE: 40 -->
 
@@ -664,7 +664,7 @@ Figure 1-3. The use cases are tightly bound by the data they are working
 
 Customer service decomposes into core case routing, generic help desk and telephony, and supporting shift management.
 
-[Original PDF p. 42 — asset-p0042-01](../figures/asset-p0042-01.png)
+[Original PDF p. 42 — asset-p0042-01 no Drive](https://drive.google.com/file/d/1gOfGyNTAyWpvH8tXi2N3Eb5NDLiiKrg8/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0042-01.png`
 
 <!-- PDF_PAGE: 43 -->
 
@@ -697,7 +697,7 @@ of the same type as the original subdomain.
 
 Credit-card gateway shows the merchant's operations with both the merchant bank and customer bank.
 
-[Original PDF p. 43 — asset-p0043-01](../figures/asset-p0043-01.png)
+[Original PDF p. 43 — asset-p0043-01 no Drive](https://drive.google.com/file/d/1gF90McopwmZfMVHN-XFIN2_7NTkr3Xbu/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0043-01.png`
 
 <!-- PDF_PAGE: 44 -->
 
@@ -723,7 +723,7 @@ working on.
 
 A generic help desk decomposes into generic ticket lifecycle, search, knowledge base and alert functions.
 
-[Original PDF p. 44 — asset-p0044-01](../figures/asset-p0044-01.png)
+[Original PDF p. 44 — asset-p0044-01 no Drive](https://drive.google.com/file/d/1bnhhFUDweg3Me_IC4hj0cc0XEiWcb64e/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0044-01.png`
 
 <!-- PDF_PAGE: 45 -->
 
@@ -993,7 +993,7 @@ Figure 2-1. Knowledge sharing flow in a software project
 
 Domain knowledge moves through an analyst, requirements and developers before clients receive working code.
 
-[Original PDF p. 59 — asset-p0059-01](../figures/asset-p0059-01.png)
+[Original PDF p. 59 — asset-p0059-01 no Drive](https://drive.google.com/file/d/1tNZDfz0w9zOBxCccJIZOFLmIDZDA8ZoR/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0059-01.png`
 
 <!-- PDF_PAGE: 60 -->
 
@@ -1009,7 +1009,7 @@ Such a software development process resembles the children's game Telephone:  th
 
 Discovery turns domain knowledge into a mental model; design and implementation turn it into a solution model and code.
 
-[Original PDF p. 60 — asset-p0060-01](../figures/asset-p0060-01.png)
+[Original PDF p. 60 — asset-p0060-01 no Drive](https://drive.google.com/file/d/149ASxbrFYOcaOfYsDGINzRzalvxahKxv/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0060-01.png`
 
 <!-- PDF_PAGE: 61 -->
 
@@ -1126,7 +1126,7 @@ None of these maps represents all the details of our planet. Instead, each map c
 
 Different maps summarize different geographical information for different purposes.
 
-[Original PDF p. 68 — asset-p0068-01](../figures/asset-p0068-01.png)
+[Original PDF p. 68 — asset-p0068-01 no Drive](https://drive.google.com/file/d/1nZl4ZAPfB7yH0y07bhgbp5SmQYhm0gh-/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0068-01.png`
 
 <!-- PDF_PAGE: 69 -->
 
@@ -1333,7 +1333,7 @@ How do we formulate a ubiquitous language in the case of this telemarketing comp
 
 The telemarketing example progresses from advertisement to lead, call and sale.
 
-[Original PDF p. 80 — asset-p0080-01](../figures/asset-p0080-01.png)
+[Original PDF p. 80 — asset-p0080-01 no Drive](https://drive.google.com/file/d/1XDwEESG88f70UVifIlzJshVBr9PNEYGP/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0080-01.png`
 
 <!-- PDF_PAGE: 81 -->
 
@@ -1359,7 +1359,7 @@ Let's turn to the domain-driven design pattern for tackling such scenarios: the 
 
 One all-purpose model has many tangled relationships and illustrates excessive complexity.
 
-[Original PDF p. 82 — asset-p0082-01](../figures/asset-p0082-01.png)
+[Original PDF p. 82 — asset-p0082-01 no Drive](https://drive.google.com/file/d/1kbIVxEK3jpHwFXvynhwfr0memW3Z14qv/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0082-01.png`
 
 <!-- PDF_PAGE: 83 -->
 
@@ -1387,7 +1387,7 @@ In a sense, terminology conflicts and implicit contexts are an inherent part of 
 
 The word lead represents an event to marketing and a complex entity to sales.
 
-[Original PDF p. 84 — asset-p0084-01](../figures/asset-p0084-01.png)
+[Original PDF p. 84 — asset-p0084-01 no Drive](https://drive.google.com/file/d/1Pnm_9Ka02LiP3g2RnoWe70Zg33yc5nJd/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0084-01.png`
 
 <!-- PDF_PAGE: 85 -->
 
@@ -1441,7 +1441,7 @@ shouldn’t necessarily be big or small. Models need to be useful. The wider
 
 Separate boundaries group different mixes of subdomains, including CRM, billing, authorization and campaigns.
 
-[Original PDF p. 87 — asset-p0087-01](../figures/asset-p0087-01.png)
+[Original PDF p. 87 — asset-p0087-01 no Drive](https://drive.google.com/file/d/1d7NX0pQlgbzyixVc4jfJayc0yoCP39qI/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0087-01.png`
 
 <!-- PDF_PAGE: 88 -->
 
@@ -1527,7 +1527,7 @@ When conflicting models arise, we can follow the domain experts' mental models a
 
 Coarse-grained monolithic bounded context contains several functional subdomains in one model.
 
-[Original PDF p. 92 — asset-p0092-01](../figures/asset-p0092-01.png)
+[Original PDF p. 92 — asset-p0092-01 no Drive](https://drive.google.com/file/d/12rIGpI6hrXP6TBqAFYW8J_y5CvgyAjx1/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0092-01.png`
 
 <!-- PDF_PAGE: 93 -->
 
@@ -1553,7 +1553,7 @@ Marketing and Sales can be distinct bounded contexts.
 
 Finer boundaries place individual concerns, such as CRM and authorization, in separate contexts.
 
-[Original PDF p. 93 — asset-p0093-01](../figures/asset-p0093-01.png) · [Original PDF p. 93 — asset-p0093-02](../figures/asset-p0093-02.png)
+[Original PDF p. 93 — asset-p0093-01 no Drive](https://drive.google.com/file/d/1lyLVXaM0A-ZoV45bDfxn86xc2gM5yKCM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0093-01.png` · [Original PDF p. 93 — asset-p0093-02 no Drive](https://drive.google.com/file/d/1QPZ0b4opF62WJaX2mSKNR0RC7-u5PLy0/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0093-02.png`
 
 <!-- PDF_PAGE: 94 -->
 
@@ -1603,7 +1603,7 @@ Figure 3-8. Team 1 working on the Marketing and Optimization bounded contexts, w
 
 One team owns the Marketing and Optimization contexts; a second owns Sales.
 
-[Original PDF p. 98 — asset-p0098-01](../figures/asset-p0098-01.png)
+[Original PDF p. 98 — asset-p0098-01 no Drive](https://drive.google.com/file/d/1c-H4ZU9mYYAT2IheQOPNjK6t5FkTbWsh/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0098-01.png`
 
 <!-- PDF_PAGE: 99 -->
 
@@ -1659,7 +1659,7 @@ Although that's true, it's not relevant. As we've discussed, a model is not supp
 
 Cardboard on an open floor has no contextual cue for what it represents.
 
-[Original PDF p. 103 — asset-p0103-01](../figures/asset-p0103-01.png)
+[Original PDF p. 103 — asset-p0103-01 no Drive](https://drive.google.com/file/d/104nbDyv-Lr_PWQqy01nJZxCZSwQicLvj/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0103-01.png`
 
 <!-- PDF_PAGE: 104 -->
 
@@ -1677,7 +1677,7 @@ Despite the cardboard not looking anything like the fridge, it proved extremely 
 
 The same cardboard placed by the gate acts as a contextual model of a doormat.
 
-[Original PDF p. 104 — asset-p0104-01](../figures/asset-p0104-01.png)
+[Original PDF p. 104 — asset-p0104-01 no Drive](https://drive.google.com/file/d/1Rj8XZnkVorabh0-cir3pxMEKCmjeisgs/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0104-01.png`
 
 <!-- PDF_PAGE: 105 -->
 
@@ -1783,7 +1783,7 @@ The coordination of integration here is two-way. No one team dictates the langua
 
 The partnership line indicates coordinated changes by the teams of both contexts.
 
-[Original PDF p. 112 — asset-p0112-01](../figures/asset-p0112-01.png)
+[Original PDF p. 112 — asset-p0112-01 no Drive](https://drive.google.com/file/d/1xePzHBNNaSjo5Q4QF3KTyRDcw0wnmdI_/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0112-01.png`
 
 <!-- PDF_PAGE: 113 -->
 
@@ -1816,7 +1816,7 @@ contexts. A change made to the shared model has an immediate effect on all
 
 The overlap shows one shared authorization model within both bounded contexts.
 
-[Original PDF p. 113 — asset-p0113-01](../figures/asset-p0113-01.png)
+[Original PDF p. 113 — asset-p0113-01 no Drive](https://drive.google.com/file/d/10cYriLJZG2v-K30D5hDWXDWs1CRjDwqo/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0113-01.png`
 
 <!-- PDF_PAGE: 114 -->
 
@@ -1882,7 +1882,7 @@ The second group of collaboration patterns we'll examine is the customersupplier
 
 Customer–supplier context mapping distinguishes upstream supplier U from downstream customer D.
 
-[Original PDF p. 116 — asset-p0116-01](../figures/asset-p0116-01.png)
+[Original PDF p. 116 — asset-p0116-01 no Drive](https://drive.google.com/file/d/1VN-erL2vMfThCVDByeAMus7aLj6Grk8Y/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0116-01.png`
 
 <!-- PDF_PAGE: 117 -->
 
@@ -1904,7 +1904,7 @@ The downstream team's decision to give up some of its autonomy can be justified 
 
 The conformist downstream context adopts the upstream model.
 
-[Original PDF p. 117 — asset-p0117-01](../figures/asset-p0117-01.png)
+[Original PDF p. 117 — asset-p0117-01 no Drive](https://drive.google.com/file/d/1h8n_MasXGkybUXIRO4SYpfbqKTkbDZ5L/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0117-01.png`
 
 <!-- PDF_PAGE: 118 -->
 
@@ -1934,7 +1934,7 @@ If a bounded context conforms to a mess, it risks becoming a mess itself. That i
 
 The downstream anticorruption layer translates the upstream model to protect its own language.
 
-[Original PDF p. 118 — asset-p0118-01](../figures/asset-p0118-01.png)
+[Original PDF p. 118 — asset-p0118-01 no Drive](https://drive.google.com/file/d/1nPjfYbSVF-FEQnkZf8LqE6MOuPjOqazF/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0118-01.png`
 
 <!-- PDF_PAGE: 119 -->
 
@@ -1962,7 +1962,7 @@ and public models at different rates, as shown in Figure 4-6. Figure 4-6. Integ
 
 The upstream open-host service exposes a published model at its boundary.
 
-[Original PDF p. 120 — asset-p0120-01](../figures/asset-p0120-01.png)
+[Original PDF p. 120 — asset-p0120-01 no Drive](https://drive.google.com/file/d/1ZKDnMvnjEmsDGgMSf_auRWJsBL6KSqVK/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0120-01.png`
 
 <!-- PDF_PAGE: 121 -->
 
@@ -1980,7 +1980,7 @@ Figure 4-7. Open-host service exposing multiple versions of the published langua
 
 An open-host service can provide two versions of its published language to different downstream contexts.
 
-[Original PDF p. 121 — asset-p0121-01](../figures/asset-p0121-01.png)
+[Original PDF p. 121 — asset-p0121-01 no Drive](https://drive.google.com/file/d/1NiqPF62i2aOeN_FcXfqzQ5i_NbMGHEmq/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0121-01.png`
 
 <!-- PDF_PAGE: 122 -->
 
@@ -2050,7 +2050,7 @@ A context map depicts the communication patterns among teams-for example, which 
 
 Context map marks CRM partnerships, conformist dependencies, translation boundaries and an open-host interface.
 
-[Original PDF p. 126 — asset-p0126-01](../figures/asset-p0126-01.png)
+[Original PDF p. 126 — asset-p0126-01 no Drive](https://drive.google.com/file/d/1tQhQcB0aeos0rbRuHxicoZ7wztK4kVmX/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0126-01.png`
 
 <!-- PDF_PAGE: 127 -->
 
@@ -2094,7 +2094,7 @@ Moreover, even if bounded contexts are limited to a single subdomain, there stil
 
 A context map can show distinct integration patterns for different subdomains within the same contexts.
 
-[Original PDF p. 129 — asset-p0129-01](../figures/asset-p0129-01.png)
+[Original PDF p. 129 — asset-p0129-01 no Drive](https://drive.google.com/file/d/1FXFFkbub_jHaVLcHkzkdbZIXJud5Pb-X/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0129-01.png`
 
 <!-- PDF_PAGE: 130 -->
 
@@ -2226,7 +2226,7 @@ Figure 5-1. Transaction script interface
 
 The backlog transaction script exposes AddItem, SetPriority, ListItems and Assign operations using a database.
 
-[Original PDF p. 137 — asset-p0137-01](../figures/asset-p0137-01.png)
+[Original PDF p. 137 — asset-p0137-01 no Drive](https://drive.google.com/file/d/1A4RixFNtAfgdWJQivDaZFDj-3xUxsMn5/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0137-01.png`
 
 <!-- PDF_PAGE: 138 -->
 
@@ -2416,7 +2416,7 @@ public class LogVisit
 
 LogVisit runs a transaction script, updates the database and returns a result to the client.
 
-[Original PDF p. 142 — asset-p0142-01](../figures/asset-p0142-01.png)
+[Original PDF p. 142 — asset-p0142-01 no Drive](https://drive.google.com/file/d/13-JBm2hYhCu_-hkij5VrVGKLGaB-aZ63/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0142-01.png`
 
 <!-- PDF_PAGE: 143 -->
 
@@ -2559,7 +2559,7 @@ later it’s going to turn into an unmaintainable, big ball of mud. It should be
 
 ETL processing extracts from a source, transforms the records and loads a destination.
 
-[Original PDF p. 145 — asset-p0145-01](../figures/asset-p0145-01.png)
+[Original PDF p. 145 — asset-p0145-01 no Drive](https://drive.google.com/file/d/1n4bB3tQ36zcPgrq1WNDTSrf2m0XttqZu/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0145-01.png`
 
 <!-- PDF_PAGE: 146 -->
 
@@ -2598,7 +2598,7 @@ Operating on such data structures via a simple transaction script would result i
 
 Advertising active-record model represents the data relations among advertiser, campaign, placement, website, zone and creative.
 
-[Original PDF p. 147 — asset-p0147-01](../figures/asset-p0147-01.png)
+[Original PDF p. 147 — asset-p0147-01 no Drive](https://drive.google.com/file/d/1HqaPbm_9ikYFoBWpYaTFJlFAf_PACxjD/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0147-01.png`
 
 <!-- PDF_PAGE: 148 -->
 
@@ -2916,7 +2916,7 @@ static void Main(string[] args)
 
 The colors table redundantly assigns two distinct identifiers to the same RGB value, (0, 0, 255).
 
-[Original PDF p. 161 — asset-p0161-01](../figures/asset-p0161-01.png)
+[Original PDF p. 161 — asset-p0161-01 no Drive](https://drive.google.com/file/d/1SyGD-1aWFSd_9QSmcAvkoNoIbnhxmnBw/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0161-01.png`
 
 <!-- PDF_PAGE: 162 -->
 
@@ -3292,7 +3292,7 @@ independently, but only in the context of the aggregate pattern.
 
 Two people named Dianna Daniels need different IDs despite sharing the same name.
 
-[Original PDF p. 168 — asset-p0168-01](../figures/asset-p0168-01.png)
+[Original PDF p. 168 — asset-p0168-01 no Drive](https://drive.google.com/file/d/1bPgxQe4fykiD39mFxVRR7CYp0wbLLZUh/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0168-01.png`
 
 <!-- PDF_PAGE: 169 -->
 
@@ -3519,7 +3519,7 @@ entities belonging to the aggregate’s boundary—“If an agent didn’t open 
 
 One ticket can hold many messages; one message can hold many attachments.
 
-[Original PDF p. 173 — asset-p0173-01](../figures/asset-p0173-01.png)
+[Original PDF p. 173 — asset-p0173-01 no Drive](https://drive.google.com/file/d/1OCUvltKOmY2_KfZG8BZnBTtrBA61e_UG/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0173-01.png`
 
 <!-- PDF_PAGE: 174 -->
 
@@ -3629,7 +3629,7 @@ public class Ticket
 
 The ticket aggregate contains messages and attachments within a strong-consistency boundary, and refers to external customer, product and agent data.
 
-[Original PDF p. 175 — asset-p0175-01](../figures/asset-p0175-01.png)
+[Original PDF p. 175 — asset-p0175-01 no Drive](https://drive.google.com/file/d/15rrQ_FfFghGIY5hgFFgxY7pypwurluQ6/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0175-01.png`
 
 <!-- PDF_PAGE: 176 -->
 
@@ -3681,7 +3681,7 @@ public class Ticket
 
 The application layer accesses the Ticket aggregate root, which directs access to its messages and attachments.
 
-[Original PDF p. 177 — asset-p0177-01](../figures/asset-p0177-01.png)
+[Original PDF p. 177 — asset-p0177-01 no Drive](https://drive.google.com/file/d/1cUCd9d2rpOJSzS1XYOs-cOmUPbzkaRIw/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0177-01.png`
 
 <!-- PDF_PAGE: 178 -->
 
@@ -3776,7 +3776,7 @@ terminology that is used for the aggregate’s name, its data members, its
 
 An aggregate emits domain events to subscribers.
 
-[Original PDF p. 179 — asset-p0179-01](../figures/asset-p0179-01.png)
+[Original PDF p. 179 — asset-p0179-01 no Drive](https://drive.google.com/file/d/1rmwjSPvMmBiW0qlf76nGGoGFuVALsN2I/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0179-01.png`
 
 <!-- PDF_PAGE: 180 -->
 
@@ -4123,7 +4123,7 @@ lead-id         first-name      last-name       status             phone-number 
 | 19 | Sadie | Edwards | FOLLOWUP_SET | 555-8163 | 2020-10-22T12:40:03.98Z | 2020-10-22T12:40:03.98Z |
 | 20 | William | Smith | PENDING_PAYMENT | 555-9273 | | 2020-11-13T08:14:07.17Z |
 
-[Original PDF p. 191 — check-p191](../figures/check-p191.png)
+[Original PDF p. 191 — check-p191 no Drive](https://drive.google.com/file/d/1N0H6JjrQp6zyACEhCIAs_s2fHn0sIWuM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/check-p191.png`
 
 <!-- PDF_PAGE: 192 -->
 
@@ -4544,7 +4544,7 @@ The database that stores the system's events is the only strongly consistent sto
 
 The event store rehydrates an aggregate by replaying events, then persists newly committed events.
 
-[Original PDF p. 199 — asset-p0199-01](../figures/asset-p0199-01.png)
+[Original PDF p. 199 — asset-p0199-01 no Drive](https://drive.google.com/file/d/1yZFzsW7dMicAClbEHv-JldtMeaDWeH6H/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0199-01.png`
 
 <!-- PDF_PAGE: 200 -->
 
@@ -4800,7 +4800,7 @@ The event-sourced model is easy to scale. Since all aggregate-related operations
 
 A snapshot at aggregate 2 event 7 is loaded and later events 8, 9 and 10 are replayed.
 
-[Original PDF p. 211 — asset-p0211-01](../figures/asset-p0211-01.png)
+[Original PDF p. 211 — asset-p0211-01 no Drive](https://drive.google.com/file/d/15bRQAPgIMV4Q590mvuX-3Q3tRyCQ4Z7d/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0211-01.png`
 
 <!-- PDF_PAGE: 212 -->
 
@@ -4816,7 +4816,7 @@ Figure 7-3. Sharding the event store
 
 The application distributes aggregate event streams across four event-store shards.
 
-[Original PDF p. 212 — asset-p0212-01](../figures/asset-p0212-01.png)
+[Original PDF p. 212 — asset-p0212-01 no Drive](https://drive.google.com/file/d/1yFq9FheaqkPDyCyA6cl4UXCIPNsO6KXS/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0212-01.png`
 
 <!-- PDF_PAGE: 213 -->
 
@@ -4924,7 +4924,7 @@ In its classic form, the layered architecture consists of three layers: the pres
 
 Presentation depends on business logic, which depends on data access in the three-layer diagram.
 
-[Original PDF p. 222 — asset-p0222-01](../figures/asset-p0222-01.png)
+[Original PDF p. 222 — asset-p0222-01 no Drive](https://drive.google.com/file/d/1xhGbo6B9TnW-93ZubrNnZnv93uMXjp-i/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0222-01.png`
 
 <!-- PDF_PAGE: 223 -->
 
@@ -4952,7 +4952,7 @@ Figure 8-2. Presentation layer
 
 Web UI, CLI and REST API are examples of presentation interfaces.
 
-[Original PDF p. 223 — asset-p0223-01](../figures/asset-p0223-01.png)
+[Original PDF p. 223 — asset-p0223-01 no Drive](https://drive.google.com/file/d/1PtEOl8TAJETzwiJfRzZUMtLe1Xc0FVOF/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0223-01.png`
 
 <!-- PDF_PAGE: 224 -->
 
@@ -4972,7 +4972,7 @@ Figure 8-3. Business logic layer
 
 Entities, rules and processes make up the business logic layer.
 
-[Original PDF p. 224 — asset-p0224-01](../figures/asset-p0224-01.png)
+[Original PDF p. 224 — asset-p0224-01 no Drive](https://drive.google.com/file/d/19ML_YrfADoeDqMWnbsg8tqk8UnvHjmsz/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0224-01.png`
 
 <!-- PDF_PAGE: 225 -->
 
@@ -4992,7 +4992,7 @@ Figure 8-4. Data access layer
 
 The data access layer encapsulates database, message bus and object storage.
 
-[Original PDF p. 225 — asset-p0225-01](../figures/asset-p0225-01.png)
+[Original PDF p. 225 — asset-p0225-01 no Drive](https://drive.google.com/file/d/1eFKs4VsVXNS0Wu1gX-3BqzWRplw4pKHO/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0225-01.png`
 
 <!-- PDF_PAGE: 226 -->
 
@@ -5012,7 +5012,7 @@ Figure 8-5. Layered architecture
 
 The layered stack maps presentation interfaces to business logic and data access components.
 
-[Original PDF p. 226 — asset-p0226-01](../figures/asset-p0226-01.png)
+[Original PDF p. 226 — asset-p0226-01 no Drive](https://drive.google.com/file/d/1adVckiY9lSXa8eISLjXSdtLGgvgcF05W/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0226-01.png`
 
 <!-- PDF_PAGE: 227 -->
 
@@ -5110,7 +5110,7 @@ interface CampaignManagementService
 
 A service layer exposes actions between presentation and business logic.
 
-[Original PDF p. 229 — asset-p0229-01](../figures/asset-p0229-01.png)
+[Original PDF p. 229 — asset-p0229-01 no Drive](https://drive.google.com/file/d/1dgp5Xo4unurhyHU4Ay34XzwCc7cXasig/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0229-01.png`
 
 <!-- PDF_PAGE: 230 -->
 
@@ -5265,7 +5265,7 @@ The system depicts the integration between physical services involved in a web-b
 
 The browser, reverse proxy, application server and database server illustrate deployment tiers.
 
-[Original PDF p. 234 — asset-p0234-01](../figures/asset-p0234-01.png)
+[Original PDF p. 234 — asset-p0234-01 no Drive](https://drive.google.com/file/d/1eGAs196eFl3YxdGu28loU_lkHsEZ89US/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0234-01.png`
 
 <!-- PDF_PAGE: 235 -->
 
@@ -5295,7 +5295,7 @@ Figure 8-8. Presentation and data access layers combined into an infrastructure 
 
 The infrastructure layer includes database, UI framework, external provider and message bus.
 
-[Original PDF p. 236 — asset-p0236-01](../figures/asset-p0236-01.png)
+[Original PDF p. 236 — asset-p0236-01 no Drive](https://drive.google.com/file/d/1Dd_Nvi6_BwP-NHOWtlqSyR4YS3HRosfa/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0236-01.png`
 
 <!-- PDF_PAGE: 237 -->
 
@@ -5315,7 +5315,7 @@ Instead of being sandwiched between the technological concerns, now the business
 
 Dependency inversion points from infrastructure toward business logic.
 
-[Original PDF p. 237 — asset-p0237-01](../figures/asset-p0237-01.png)
+[Original PDF p. 237 — asset-p0237-01 no Drive](https://drive.google.com/file/d/1IfUssJvN0C8-rP2YqMp9AbQZbUm6YdWZ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0237-01.png`
 
 <!-- PDF_PAGE: 238 -->
 
@@ -5335,7 +5335,7 @@ Why is this pattern called ports &amp; adapters? To answer this question, let's 
 
 Infrastructure depends on the application layer, and the application layer depends on business logic.
 
-[Original PDF p. 238 — asset-p0238-01](../figures/asset-p0238-01.png)
+[Original PDF p. 238 — asset-p0238-01 no Drive](https://drive.google.com/file/d/1yqXVCb-VKQjnEioyb-3Aml7jsqLqalYV/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0238-01.png`
 
 <!-- PDF_PAGE: 239 -->
 
@@ -5370,7 +5370,7 @@ namespace App.BusinessLogicLayer
 
 Adapters connect outside infrastructure to business logic through ports.
 
-[Original PDF p. 239 — asset-p0239-01](../figures/asset-p0239-01.png)
+[Original PDF p. 239 — asset-p0239-01 no Drive](https://drive.google.com/file/d/1fByoAIjvhABtRQy4Gr-T3NQfuPcfIsCZ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0239-01.png`
 
 <!-- PDF_PAGE: 240 -->
 
@@ -5479,7 +5479,7 @@ Synchronous projections fetch changes to the OLTP data through the catchup subsc
 
 In CQRS, commands use the command execution model while queries use read models built by a projection engine.
 
-[Original PDF p. 246 — asset-p0246-01](../figures/asset-p0246-01.png)
+[Original PDF p. 246 — asset-p0246-01 no Drive](https://drive.google.com/file/d/1jVQlgq3DE-AttDVCphglgKelP5S_QDvf/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0246-01.png`
 
 <!-- PDF_PAGE: 247 -->
 
@@ -5519,7 +5519,7 @@ The projection engine pulls committed changes after its last checkpoint.
 
 The projection sequence reads the checkpoint, retrieves changes, updates projections and advances the checkpoint.
 
-[Original PDF p. 247 — asset-p0247-01](../figures/asset-p0247-01.png) · [Original PDF p. 247 — asset-p0247-02](../figures/asset-p0247-02.png)
+[Original PDF p. 247 — asset-p0247-01 no Drive](https://drive.google.com/file/d/1uda9A_yyuNrt-gTIu_ys-aUNPsk_rheR/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0247-01.png` · [Original PDF p. 247 — asset-p0247-02 no Drive](https://drive.google.com/file/d/17YwcxG1yBc2IQ32tU_0_toe_o9T5_Va7/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0247-02.png`
 
 <!-- PDF_PAGE: 248 -->
 
@@ -5561,7 +5561,7 @@ read models, as shown in Figure 8-16.
 
 Checkpoint values accompany individual rows and indicate the order in which records changed.
 
-[Original PDF p. 248 — asset-p0248-01](../figures/asset-p0248-01.png)
+[Original PDF p. 248 — asset-p0248-01 no Drive](https://drive.google.com/file/d/1VEIzg19TyJHyDltxB-A4IMjD6tbZdGpi/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0248-01.png`
 
 <!-- PDF_PAGE: 249 -->
 
@@ -5573,7 +5573,7 @@ Checkpoint values accompany individual rows and indicate the order in which reco
 
 Several read models are independently generated by consumers subscribing to published changesets.
 
-[Original PDF p. 249 — asset-p0249-01](../figures/asset-p0249-01.png)
+[Original PDF p. 249 — asset-p0249-01 no Drive](https://drive.google.com/file/d/1IIuJncTh9DasF-dU32lWijjaLz3Hdw4z/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0249-01.png`
 
 <!-- PDF_PAGE: 250 -->
 
@@ -5625,7 +5625,7 @@ into physical boundaries of finer-grained bounded contexts.
 
 Marketing and Sales boundaries each contain several subdomain components.
 
-[Original PDF p. 253 — asset-p0253-01](../figures/asset-p0253-01.png)
+[Original PDF p. 253 — asset-p0253-01 no Drive](https://drive.google.com/file/d/1CEQEht7-jm2yvxRDZeAabmqbtWp1wR-A/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0253-01.png`
 
 <!-- PDF_PAGE: 254 -->
 
@@ -5639,7 +5639,7 @@ Figure 8-18. Architectural slices
 
 Different subdomains within Marketing use CQRS, layered, or ports-and-adapters architecture according to their needs.
 
-[Original PDF p. 254 — asset-p0254-01](../figures/asset-p0254-01.png)
+[Original PDF p. 254 — asset-p0254-01 no Drive](https://drive.google.com/file/d/1cT7OSquZd-50BZolKGqEIB-rA-Z226kW/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0254-01.png`
 
 <!-- PDF_PAGE: 255 -->
 
@@ -5785,7 +5785,7 @@ A proxy translates the source model of the request into the target model.
 
 The synchronous proxy transforms both the outgoing request and the incoming response.
 
-[Original PDF p. 261 — asset-p0261-01](../figures/asset-p0261-01.png) · [Original PDF p. 261 — asset-p0261-02](../figures/asset-p0261-02.png)
+[Original PDF p. 261 — asset-p0261-01 no Drive](https://drive.google.com/file/d/1uhWvRONm87FguQ80nX0XmbOJSZIBHJWs/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0261-01.png` · [Original PDF p. 261 — asset-p0261-02 no Drive](https://drive.google.com/file/d/1OWZcnBTLrLnnbwCs6x8JUTDaEQUmbI63/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0261-02.png`
 
 <!-- PDF_PAGE: 262 -->
 
@@ -5809,7 +5809,7 @@ An API gateway publishes three interface versions for different downstream clien
 
 An API gateway can function as an anticorruption layer for downstream callers.
 
-[Original PDF p. 262 — asset-p0262-01](../figures/asset-p0262-01.png) · [Original PDF p. 262 — asset-p0262-02](../figures/asset-p0262-02.png)
+[Original PDF p. 262 — asset-p0262-01 no Drive](https://drive.google.com/file/d/1xCH-Zl_ieRPWzV4BrkoxPV7sUyG_z81j/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0262-01.png` · [Original PDF p. 262 — asset-p0262-02 no Drive](https://drive.google.com/file/d/1ZmtXHBmwX0bvd5uVFceHTFtcaOH5owS3/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0262-02.png`
 
 <!-- PDF_PAGE: 263 -->
 
@@ -5829,7 +5829,7 @@ In addition to translating the messages' model, the intercepting component can a
 
 The asynchronous message translator consumes a message in one model and emits another.
 
-[Original PDF p. 263 — asset-p0263-01](../figures/asset-p0263-01.png)
+[Original PDF p. 263 — asset-p0263-01 no Drive](https://drive.google.com/file/d/1O0GMT5_WIHGO0M1MnKJK4TOTFxiQNW9M/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0263-01.png`
 
 <!-- PDF_PAGE: 264 -->
 
@@ -5843,7 +5843,7 @@ The asynchronous message translator consumes a message in one model and emits an
 
 An upstream open-host service translates internal domain events into a published language.
 
-[Original PDF p. 264 — asset-p0264-01](../figures/asset-p0264-01.png)
+[Original PDF p. 264 — asset-p0264-01 no Drive](https://drive.google.com/file/d/1VR9oj4JlULgYE2x8vlt908KcwX9fMcNT/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0264-01.png`
 
 <!-- PDF_PAGE: 265 -->
 
@@ -5867,7 +5867,7 @@ Another common use case for aggregation of source data is combining multiple fin
 
 Three individual requests are combined into one batch.
 
-[Original PDF p. 265 — asset-p0265-01](../figures/asset-p0265-01.png)
+[Original PDF p. 265 — asset-p0265-01 no Drive](https://drive.google.com/file/d/1Pt63T7P0A_eYh0Y8FjGrPLBlIXgkyJ1g/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0265-01.png`
 
 <!-- PDF_PAGE: 266 -->
 
@@ -5895,7 +5895,7 @@ An asynchronous aggregator groups input requests before publishing a batch.
 
 A synchronous proxy stores incoming requests and combines them into an upstream batched request.
 
-[Original PDF p. 266 — asset-p0266-01](../figures/asset-p0266-01.png) · [Original PDF p. 266 — asset-p0266-02](../figures/asset-p0266-02.png)
+[Original PDF p. 266 — asset-p0266-01 no Drive](https://drive.google.com/file/d/1Jon4OVpk814IXmkYLFSiNNfh3vKr_xfO/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0266-01.png` · [Original PDF p. 266 — asset-p0266-02 no Drive](https://drive.google.com/file/d/1GGP_QhIJuhX16qR8eDnl6z45vlG20Hy1/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0266-02.png`
 
 <!-- PDF_PAGE: 267 -->
 
@@ -5913,7 +5913,7 @@ Figure 9-10. Simplifying the integration model using the anticorruption layer pa
 
 A stateful anticorruption layer uses storage to consolidate models from several upstream contexts.
 
-[Original PDF p. 267 — asset-p0267-01](../figures/asset-p0267-01.png)
+[Original PDF p. 267 — asset-p0267-01 no Drive](https://drive.google.com/file/d/1IoZrHnH2HvLtwK5TPWMmrwcrM8gQ0J_w/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0267-01.png`
 
 <!-- PDF_PAGE: 268 -->
 
@@ -6071,7 +6071,7 @@ When using a relational database, it's convenient to leverage the database's abi
 
 Domain events and state commit together; the message relay later publishes unpublished events.
 
-[Original PDF p. 271 — asset-p0271-01](../figures/asset-p0271-01.png)
+[Original PDF p. 271 — asset-p0271-01 no Drive](https://drive.google.com/file/d/1CeonznDJYbyHhnlxWiKuqO9fkebsTEyV/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0271-01.png`
 
 <!-- PDF_PAGE: 272 -->
 
@@ -6117,7 +6117,7 @@ Pull: polling publisher
 
 Aggregate state and an outbox table share the transaction, with a separate relay reading and publishing the outbox.
 
-[Original PDF p. 272 — asset-p0272-01](../figures/asset-p0272-01.png)
+[Original PDF p. 272 — asset-p0272-01 no Drive](https://drive.google.com/file/d/1yThlcP4mdvsLeYr429QIAXe4qx6pRSpp/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0272-01.png`
 
 <!-- PDF_PAGE: 273 -->
 
@@ -6179,7 +6179,7 @@ public void Process(CampaignActivated @event)
 
 The campaign publishing saga reacts to CampaignActivated, requests AdPublishing, and correlates success or rejection events with the aggregate.
 
-[Original PDF p. 275 — asset-p0275-01](../figures/asset-p0275-01.png)
+[Original PDF p. 275 — asset-p0275-01 no Drive](https://drive.google.com/file/d/1TtpXuHNPEzHi9OlXieE3_roY9jsVEmkS/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0275-01.png`
 
 <!-- PDF_PAGE: 276 -->
 
@@ -6321,7 +6321,7 @@ As a simple rule of thumb, if a saga contains if-else statements to choose the c
 
 The application instantiates a process manager that manages its own state and coordinates target components.
 
-[Original PDF p. 279 — asset-p0279-01](../figures/asset-p0279-01.png)
+[Original PDF p. 279 — asset-p0279-01 no Drive](https://drive.google.com/file/d/1TvwjbZB8w2hc6f0oJkyOyNwcKwFsOUXx/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0279-01.png`
 
 <!-- PDF_PAGE: 280 -->
 
@@ -6341,7 +6341,7 @@ From an implementation perspective, process managers are often implemented as ag
 
 A trip-booking process manager persists state while coordinating routing, flights, hotels and approval tracking.
 
-[Original PDF p. 280 — asset-p0280-01](../figures/asset-p0280-01.png)
+[Original PDF p. 280 — asset-p0280-01 no Drive](https://drive.google.com/file/d/1DNScl58hdvjvOoBdhqDvmtuF7RZNUT3E/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0280-01.png`
 
 <!-- PDF_PAGE: 281 -->
 
@@ -6598,7 +6598,7 @@ Changes that invalidate the bounded contexts' boundaries typically occur when th
 
 A new requirement overlaps two candidate contexts and provides evidence for testing their boundaries.
 
-[Original PDF p. 291 — asset-p0291-01](../figures/asset-p0291-01.png)
+[Original PDF p. 291 — asset-p0291-01 no Drive](https://drive.google.com/file/d/1KXamn_C3PhwHjlEhNYvxTy3bLcZa82Y_/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0291-01.png`
 
 <!-- PDF_PAGE: 292 -->
 
@@ -6612,7 +6612,7 @@ Figure 10-2. Wide bounded context boundaries
 
 A coarse starting context may group generic, core and supporting subdomains with dependency lines.
 
-[Original PDF p. 292 — asset-p0292-01](../figures/asset-p0292-01.png)
+[Original PDF p. 292 — asset-p0292-01 no Drive](https://drive.google.com/file/d/1wfs_pJVASInT4fGtRe3NdiTPnq6cTGbt/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0292-01.png`
 
 <!-- PDF_PAGE: 293 -->
 
@@ -6643,7 +6643,7 @@ We can use another heuristic to define the difference between complex and simple
 
 The logic decision tree distinguishes supporting or generic work from core work, then checks data complexity, money, analytics and auditing.
 
-[Original PDF p. 294 — asset-p0294-01](../figures/asset-p0294-01.png)
+[Original PDF p. 294 — asset-p0294-01 no Drive](https://drive.google.com/file/d/1_32Ovj1CkuAN4oLs1G4PRSUsmQAsZgde/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0294-01.png`
 
 <!-- PDF_PAGE: 295 -->
 
@@ -6678,7 +6678,7 @@ based on these heuristics.
 
 The architecture decision tree routes multiple persistent models to CQRS, otherwise considering transaction script, active record and domain model.
 
-[Original PDF p. 297 — asset-p0297-01](../figures/asset-p0297-01.png)
+[Original PDF p. 297 — asset-p0297-01 no Drive](https://drive.google.com/file/d/1DDtgs_KRH9dEs3wmuPNXLdBY1eDuMjTo/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0297-01.png`
 
 <!-- PDF_PAGE: 298 -->
 
@@ -6700,7 +6700,7 @@ The difference between the testing strategies in the figure is their emphasis on
 
 Testing pyramid, diamond and reversed pyramid allocate different emphasis to unit, integration and end-to-end tests.
 
-[Original PDF p. 298 — asset-p0298-01](../figures/asset-p0298-01.png)
+[Original PDF p. 298 — asset-p0298-01 no Drive](https://drive.google.com/file/d/1OP7TMuiN39vCrIgAPJ3u-xsi0GEwNGg2/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0298-01.png`
 
 <!-- PDF_PAGE: 299 -->
 
@@ -6740,7 +6740,7 @@ Figure 10-6. Testing strategy decision tree
 
 The testing heuristic associates transaction script with reversed pyramid, active record with diamond, and domain models with pyramid.
 
-[Original PDF p. 301 — asset-p0301-01](../figures/asset-p0301-01.png)
+[Original PDF p. 301 — asset-p0301-01 no Drive](https://drive.google.com/file/d/1riqpRj8WR4LeB_wmJw38Fmzo493cm04q/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0301-01.png`
 
 <!-- PDF_PAGE: 302 -->
 
@@ -6763,7 +6763,7 @@ tree gives you a solid starting point for making the essential design
 
 The combined decision path links subdomain type and business logic complexity to logic pattern, architecture and testing strategy.
 
-[Original PDF p. 302 — asset-p0302-01](../figures/asset-p0302-01.png)
+[Original PDF p. 302 — asset-p0302-01 no Drive](https://drive.google.com/file/d/1_S0Nlkz-7_0tDo8qBD5LFfrbPPt-Itpc/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0302-01.png`
 
 <!-- PDF_PAGE: 303 -->
 
@@ -6926,7 +6926,7 @@ Finally, for the same reason as a core subdomain, a generic subdomain can turn i
 
 Subdomain classification can change through opportunity, commoditization, simplification and reduction of integration costs.
 
-[Original PDF p. 315 — asset-p0315-01](../figures/asset-p0315-01.png)
+[Original PDF p. 315 — asset-p0315-01 no Drive](https://drive.google.com/file/d/14YTp5ME_TBQA5cm7eEy8m1no8pa4jMiP/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0315-01.png`
 
 <!-- PDF_PAGE: 316 -->
 
@@ -7181,7 +7181,7 @@ The eighth column ends at a clipping boundary in the English PDF. The last headi
 }
 ```
 
-[Original PDF p. 323 — table-p0323](../figures/table-p0323.png)
+[Original PDF p. 323 — table-p0323 no Drive](https://drive.google.com/file/d/1s1XPmQAL080y9GnccX3JFti-aHkYHnf7/view?usp=drivesdk) `Imagens/learning-domain-driven-design/table-p0323.png`
 
 <!-- PDF_PAGE: 324 -->
 
@@ -7229,7 +7229,7 @@ Moreover, the organization's development centers are often located in different 
 
 Organizational change partitions responsibility for Billing and Clearing away from the old team.
 
-[Original PDF p. 325 — asset-p0325-01](../figures/asset-p0325-01.png)
+[Original PDF p. 325 — asset-p0325-01 no Drive](https://drive.google.com/file/d/1IaUPyTdwSaM0AzZnruSYxilUbNRfI716/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0325-01.png`
 
 <!-- PDF_PAGE: 326 -->
 
@@ -7342,7 +7342,7 @@ our effort where it matters most from a business strategy perspective.
 
 Intent analysis grows beside case routing, then separates into its own generic subdomain as boundaries are optimized.
 
-[Original PDF p. 333 — asset-p0333-01](../figures/asset-p0333-01.png)
+[Original PDF p. 333 — asset-p0333-01 no Drive](https://drive.google.com/file/d/1NKcXDr8VBlN_EkpvWafapYwY8sgizNTJ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0333-01.png`
 
 <!-- PDF_PAGE: 334 -->
 
@@ -7502,7 +7502,7 @@ Figure 12-1. Modeling space for EventStorming
 
 EventStorming starts with a large shared modeling surface and room for participants.
 
-[Original PDF p. 344 — asset-p0344-01](../figures/asset-p0344-01.png)
+[Original PDF p. 344 — asset-p0344-01 no Drive](https://drive.google.com/file/d/1tMe2lFi4bVdz_qan1nXHUPbnFWlHuAiA/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0344-01.png`
 
 <!-- PDF_PAGE: 345 -->
 
@@ -7538,7 +7538,7 @@ The group should continue generating domain events until the rate of adding new 
 
 Participants place an unordered set of domain events written in past tense.
 
-[Original PDF p. 346 — asset-p0346-01](../figures/asset-p0346-01.png)
+[Original PDF p. 346 — asset-p0346-01 no Drive](https://drive.google.com/file/d/1NksnJRW1Te5GnRzMTCpd7jUQl4DuUPLm/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0346-01.png`
 
 <!-- PDF_PAGE: 347 -->
 
@@ -7562,7 +7562,7 @@ This step is also the time to fix incorrect events, remove duplicates, and of co
 
 Varying outcomes split one timeline into alternative flows.
 
-[Original PDF p. 347 — asset-p0347-01](../figures/asset-p0347-01.png)
+[Original PDF p. 347 — asset-p0347-01 no Drive](https://drive.google.com/file/d/1nT5VAhSJXBg__t3xsltbz-hfzHwfPFO8/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0347-01.png`
 
 <!-- PDF_PAGE: 348 -->
 
@@ -7584,7 +7584,7 @@ Of course, this step is not the only opportunity to track pain points. As a faci
 
 A pain-point note records how flight prices are compared and leaves the timeline intact.
 
-[Original PDF p. 348 — asset-p0348-01](../figures/asset-p0348-01.png)
+[Original PDF p. 348 — asset-p0348-01 no Drive](https://drive.google.com/file/d/1T2dE1sOY-NqiC2p1eI17jLdeOiDwG_Je/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0348-01.png`
 
 <!-- PDF_PAGE: 349 -->
 
@@ -7612,7 +7612,7 @@ Pivotal events are an indicator of potential bounded context boundaries.
 
 Pivotal events mark boundaries between narrative sections of the timeline.
 
-[Original PDF p. 350 — asset-p0350-01](../figures/asset-p0350-01.png)
+[Original PDF p. 350 — asset-p0350-01 no Drive](https://drive.google.com/file/d/1SSq1-0DfVj9GEKrNh_3FCrVZQvyBz9iU/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0350-01.png`
 
 <!-- PDF_PAGE: 351 -->
 
@@ -7640,7 +7640,7 @@ Figure 12-6. The 'Submit Order' command, executed by the customer (actor) and fo
 
 A customer actor submits an order command leading to events on the timeline.
 
-[Original PDF p. 352 — asset-p0352-01](../figures/asset-p0352-01.png)
+[Original PDF p. 352 — asset-p0352-01 no Drive](https://drive.google.com/file/d/111gzcAHfzTu-AS6_6mKXr94SVAj3dd8d/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0352-01.png`
 
 <!-- PDF_PAGE: 353 -->
 
@@ -7660,7 +7660,7 @@ Figure 12-7. An automation policy that triggers the 'Ship Order' command when th
 
 The shipment-approved event triggers a policy that executes the ship-order command.
 
-[Original PDF p. 353 — asset-p0353-01](../figures/asset-p0353-01.png)
+[Original PDF p. 353 — asset-p0353-01 no Drive](https://drive.google.com/file/d/1Z_DS9xmCGIkzcR02ncAELYQNyyknaNDT/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0353-01.png`
 
 <!-- PDF_PAGE: 354 -->
 
@@ -7688,7 +7688,7 @@ Figure 12-8. The view of the 'Shopping cart' (read model) needed for the custome
 
 Shopping cart is the read model a customer uses to decide on the Submit order command.
 
-[Original PDF p. 355 — asset-p0355-01](../figures/asset-p0355-01.png)
+[Original PDF p. 355 — asset-p0355-01 no Drive](https://drive.google.com/file/d/1_ElFhrzxt9sQJnGHAbLKssR99zHO88D4/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0355-01.png`
 
 <!-- PDF_PAGE: 356 -->
 
@@ -7712,7 +7712,7 @@ By the end of this step, all commands should either be executed by actors, trigg
 
 An external CRM can initiate a command or receive a notification through a policy.
 
-[Original PDF p. 356 — asset-p0356-01](../figures/asset-p0356-01.png)
+[Original PDF p. 356 — asset-p0356-01 no Drive](https://drive.google.com/file/d/1UCa9ZfLGUke6ejLjm0o_olo1Ux-IWJ4k/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0356-01.png`
 
 <!-- PDF_PAGE: 357 -->
 
@@ -7736,7 +7736,7 @@ Figure 12-10. Commands and domain events organized in an aggregate
 
 Commands and resulting events gather around the aggregate that enforces its rules.
 
-[Original PDF p. 357 — asset-p0357-01](../figures/asset-p0357-01.png)
+[Original PDF p. 357 — asset-p0357-01 no Drive](https://drive.google.com/file/d/1ATPgr8fU0rR5ay7e3T5RJ-bmgC-5qbAM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0357-01.png`
 
 <!-- PDF_PAGE: 358 -->
 
@@ -7756,7 +7756,7 @@ Figure 12-11. A possible decomposition of the resultant system into bounded cont
 
 Relationships among events, policies and commands reveal groups of language, behavior and models.
 
-[Original PDF p. 358 — asset-p0358-01](../figures/asset-p0358-01.png)
+[Original PDF p. 358 — asset-p0358-01 no Drive](https://drive.google.com/file/d/1YiXNNpkQxlztmT5aei49uIvCrKPJ55XA/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0358-01.png`
 
 <!-- PDF_PAGE: 359 -->
 
@@ -7810,7 +7810,7 @@ Figure 12-12. Legend depicting the various elements of the EventStorming process
 
 EventStorming notation legend includes event, command, actor, policy, read model, aggregate, external system, pain point and pivotal event.
 
-[Original PDF p. 362 — asset-p0362-01](../figures/asset-p0362-01.png)
+[Original PDF p. 362 — asset-p0362-01 no Drive](https://drive.google.com/file/d/11UUvdeY5O7Q5dmO8z2l35XGYOjIpefDx/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0362-01.png`
 
 <!-- PDF_PAGE: 363 -->
 
@@ -8049,7 +8049,7 @@ Adjusting the system's modules is a relatively safe form of refactoring. You are
 
 Marketing reorganizes packages from technical layers into logical subdomains.
 
-[Original PDF p. 375 — asset-p0375-01](../figures/asset-p0375-01.png)
+[Original PDF p. 375 — asset-p0375-01 no Drive](https://drive.google.com/file/d/1BeJkLpKkWvOw2IJhpgqBqDZncacl0sG_/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0375-01.png`
 
 <!-- PDF_PAGE: 376 -->
 
@@ -8082,7 +8082,7 @@ When the minimum required bounded contexts are in place, examine the relationshi
 
 Optimization is extracted from the broad Marketing context into its own context.
 
-[Original PDF p. 377 — asset-p0377-01](../figures/asset-p0377-01.png)
+[Original PDF p. 377 — asset-p0377-01 no Drive](https://drive.google.com/file/d/1dal4175hsFrDbEajm_uqXngd4gPJNyvM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0377-01.png`
 
 <!-- PDF_PAGE: 378 -->
 
@@ -8146,7 +8146,7 @@ Figure 13-3. A strangler fig growing on top of its host tree (source: https://un
 
 The strangler fig photograph depicts growth surrounding another tree.
 
-[Original PDF p. 382 — asset-p0382-01](../figures/asset-p0382-01.png)
+[Original PDF p. 382 — asset-p0382-01 no Drive](https://drive.google.com/file/d/1dO6j7HbPO4DDYhWmvh6AVXe7McW8R5V2/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0382-01.png`
 
 <!-- PDF_PAGE: 383 -->
 
@@ -8184,7 +8184,7 @@ complex integration between the contexts, which in many cases can entail
 
 The strangler migration façade routes some clients to legacy and some to modern functionality until migration finishes.
 
-[Original PDF p. 383 — asset-p0383-01](../figures/asset-p0383-01.png)
+[Original PDF p. 383 — asset-p0383-01 no Drive](https://drive.google.com/file/d/1QmZlOfnE5aRULoNOKbowbERYs_-goQ8V/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0383-01.png`
 
 <!-- PDF_PAGE: 384 -->
 
@@ -8220,7 +8220,7 @@ from state-based to event-sourced aggregates will be orders of magnitude
 
 Modern and legacy functionality initially share a database during migration; modern functionality eventually takes it over.
 
-[Original PDF p. 384 — asset-p0384-01](../figures/asset-p0384-01.png)
+[Original PDF p. 384 — asset-p0384-01 no Drive](https://drive.google.com/file/d/1-6cLkuKItGOy15C4ruQBzhiE-k0gvND_/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0384-01.png`
 
 <!-- PDF_PAGE: 385 -->
 
@@ -8432,7 +8432,7 @@ Randy Shoup likens a service's interface to a front door. All data going into or
 
 Two services can communicate synchronously or asynchronously only through their public interfaces.
 
-[Original PDF p. 397 — asset-p0397-01](../figures/asset-p0397-01.png)
+[Original PDF p. 397 — asset-p0397-01 no Drive](https://drive.google.com/file/d/1bboAYu6xXbVu2FCYzCyuqRBb5UH3jIvM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0397-01.png`
 
 <!-- PDF_PAGE: 398 -->
 
@@ -8450,7 +8450,7 @@ Figure 14-2. A service's public interface This takes us to the definition of mic
 
 Campaign publishing interface groups Publish, Pause, Reschedule, GetStatistics and Deactivate operations.
 
-[Original PDF p. 398 — asset-p0398-01](../figures/asset-p0398-01.png)
+[Original PDF p. 398 — asset-p0398-01 no Drive](https://drive.google.com/file/d/19QFpVEiEpRbcsv1RNlgvmfILJyGrGfEM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0398-01.png`
 
 <!-- PDF_PAGE: 399 -->
 
@@ -8480,7 +8480,7 @@ Since these are well-behaved microservices, each encapsulates its database. No o
 
 Decomposing each individual backlog operation into its own service creates multiple local databases.
 
-[Original PDF p. 400 — asset-p0400-01](../figures/asset-p0400-01.png)
+[Original PDF p. 400 — asset-p0400-01 no Drive](https://drive.google.com/file/d/1kyNtpKGodzqhOBnqffJPQQ9pbChDM8ch/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0400-01.png`
 
 <!-- PDF_PAGE: 401 -->
 
@@ -8496,7 +8496,7 @@ Paraphrasing Randy Shoup's metaphor, by decomposing the system to such fine-grai
 
 The per-operation services depend on many interservice events to synchronize their separate states.
 
-[Original PDF p. 401 — asset-p0401-01](../figures/asset-p0401-01.png)
+[Original PDF p. 401 — asset-p0401-01 no Drive](https://drive.google.com/file/d/1P25qE8d8qIR62gKjoennM-wUdrNqlXDx/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0401-01.png`
 
 <!-- PDF_PAGE: 402 -->
 
@@ -8578,7 +8578,7 @@ itself to balancing global and local complexities.
 
 Finer service granularity reduces local complexity but increases global coordination complexity in the illustrated trade-off.
 
-[Original PDF p. 405 — asset-p0405-01](../figures/asset-p0405-01.png)
+[Original PDF p. 405 — asset-p0405-01 no Drive](https://drive.google.com/file/d/1850vGlVRy_iWM4cGcokbslbSjLQ0U3AN/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0405-01.png`
 
 <!-- PDF_PAGE: 406 -->
 
@@ -8611,7 +8611,7 @@ This is the extreme case of a shallow module: the public interface (the method's
 
 Deep modules hide more implementation complexity behind a smaller interface than shallow modules.
 
-[Original PDF p. 407 — asset-p0407-01](../figures/asset-p0407-01.png)
+[Original PDF p. 407 — asset-p0407-01 no Drive](https://drive.google.com/file/d/1duXQW0araIdruluUFLtN5UHDSROfyxrK/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0407-01.png`
 
 <!-- PDF_PAGE: 408 -->
 
@@ -8637,7 +8637,7 @@ Now that we've learned what microservices are, let's take a look at how domain-d
 
 The conceptual cost-of-change curve places microservices between a big ball of mud and a distributed big ball of mud.
 
-[Original PDF p. 409 — asset-p0409-01](../figures/asset-p0409-01.png)
+[Original PDF p. 409 — asset-p0409-01 no Drive](https://drive.google.com/file/d/1GBazlYWnObruMuBwqdqQJOA-jXwbmOHT/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0409-01.png`
 
 <!-- PDF_PAGE: 410 -->
 
@@ -8682,7 +8682,7 @@ valid in its boundary, as shown in Figure 14-8.
 
 Promotions and Sales use overlapping words such as Lead and Campaign with context-specific meaning.
 
-[Original PDF p. 411 — asset-p0411-01](../figures/asset-p0411-01.png)
+[Original PDF p. 411 — asset-p0411-01 no Drive](https://drive.google.com/file/d/1OmJDspawzbi52AsEc5WqRpFNlfXlZ54a/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0411-01.png`
 
 <!-- PDF_PAGE: 412 -->
 
@@ -8710,7 +8710,7 @@ in this example are necessarily microservices? No. Especially considering
 
 Three alternative context decompositions distribute sales, marketing and support functions in different ways.
 
-[Original PDF p. 412 — asset-p0412-01](../figures/asset-p0412-01.png)
+[Original PDF p. 412 — asset-p0412-01 no Drive](https://drive.google.com/file/d/1n_CHtDEUMT0EDtFl2uLsgDZSvcSe2_2q/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0412-01.png`
 
 <!-- PDF_PAGE: 413 -->
 
@@ -8742,7 +8742,7 @@ distributed big ball of mud, respectively.
 
 Bounded contexts and microservices are shown at different points on a spectrum of granularity.
 
-[Original PDF p. 413 — asset-p0413-01](../figures/asset-p0413-01.png)
+[Original PDF p. 413 — asset-p0413-01 no Drive](https://drive.google.com/file/d/1tVZI672qHa1lYFt-qZJSqSE6d-zIh6S_/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0413-01.png`
 
 <!-- PDF_PAGE: 414 -->
 
@@ -8798,7 +8798,7 @@ subdomain’s description—the function—encapsulates the more complex
 
 Service boundaries should keep simple interfaces while hiding the complexity of campaign optimization, publishing, CRM and commissions.
 
-[Original PDF p. 416 — asset-p0416-01](../figures/asset-p0416-01.png)
+[Original PDF p. 416 — asset-p0416-01 no Drive](https://drive.google.com/file/d/1M-_jpaA7VSqKxTlv_ADed8HeMXKWUtnD/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0416-01.png`
 
 <!-- PDF_PAGE: 417 -->
 
@@ -8853,7 +8853,7 @@ Figure 14-12. Integrating services through a published language
 
 An upstream open-host service exposes an interface to several downstream contexts.
 
-[Original PDF p. 420 — asset-p0420-01](../figures/asset-p0420-01.png)
+[Original PDF p. 420 — asset-p0420-01 no Drive](https://drive.google.com/file/d/1niIl-2kFPY0QleNuL_z5djkSsbunk6-e/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0420-01.png`
 
 <!-- PDF_PAGE: 421 -->
 
@@ -8873,7 +8873,7 @@ Figure 14-13. Anticorruption layer as a stand-alone service
 
 The downstream contexts can share an anticorruption layer to translate an upstream context.
 
-[Original PDF p. 421 — asset-p0421-01](../figures/asset-p0421-01.png)
+[Original PDF p. 421 — asset-p0421-01 no Drive](https://drive.google.com/file/d/1UqRxAlSgM_PCD_zfOrJ_cDg0mK7pXspN/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0421-01.png`
 
 <!-- PDF_PAGE: 422 -->
 
@@ -8931,7 +8931,7 @@ It's important to highlight the difference between event-driven architecture and
 
 Two services exchange asynchronous event messages in both directions.
 
-[Original PDF p. 426 — asset-p0426-01](../figures/asset-p0426-01.png)
+[Original PDF p. 426 — asset-p0426-01 no Drive](https://drive.google.com/file/d/1dUO2Wvy2JItHEjRgr1g0Q2-caZp2mW9v/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0426-01.png`
 
 <!-- PDF_PAGE: 427 -->
 
@@ -9038,7 +9038,7 @@ In a sense, integration through event notification messages is similar to the Wi
 
 A paycheck-generated event notifies a consumer which then requests details through the producer API.
 
-[Original PDF p. 432 — asset-p0432-01](../figures/asset-p0432-01.png)
+[Original PDF p. 432 — asset-p0432-01 no Drive](https://drive.google.com/file/d/1kHABkZgLizMg6DUY1zEhpV_UPwBbAXvr/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0432-01.png`
 
 <!-- PDF_PAGE: 433 -->
 
@@ -9064,7 +9064,7 @@ Furthermore, in the case of concurrent consumers, where only one subscriber shou
 
 The emergency alert includes a full warning and expiry time rather than requiring a follow-up request to understand the warning.
 
-[Original PDF p. 433 — asset-p0433-01](../figures/asset-p0433-01.png)
+[Original PDF p. 433 — asset-p0433-01 no Drive](https://drive.google.com/file/d/1H3MTJCkb-ik75g99gbtARuvgmnVkSHyY/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0433-01.png`
 
 <!-- PDF_PAGE: 434 -->
 
@@ -9128,7 +9128,7 @@ The third type of event message is the domain event that we described in Chapter
 
 Mobile and web backends for frontends assemble information from CRM, commissions, sales desks and product catalog.
 
-[Original PDF p. 435 — asset-p0435-01](../figures/asset-p0435-01.png)
+[Original PDF p. 435 — asset-p0435-01 no Drive](https://drive.google.com/file/d/1lpvY0WcmCcNTz_jd68Ae0YQlNbEVWnwt/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0435-01.png`
 
 <!-- PDF_PAGE: 436 -->
 
@@ -9232,7 +9232,7 @@ Interestingly, both the Marketing and AdsOptimization bounded contexts had to pr
 
 CRM domain events couple consumers to implementation structure; Reporting also has temporal dependencies and fetches state from AdsOptimization.
 
-[Original PDF p. 441 — asset-p0441-01](../figures/asset-p0441-01.png)
+[Original PDF p. 441 — asset-p0441-01 no Drive](https://drive.google.com/file/d/10Af6XwQsij8hrdpR0SxZzsSj8PNWFzNh/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0441-01.png`
 
 <!-- PDF_PAGE: 442 -->
 
@@ -9294,7 +9294,7 @@ Figure 15-6. Refactored system Fiaure 15-6. Refactored system
 
 An open-host service publishes a projected event-carried state transfer for downstream use, separating its contract from internal events.
 
-[Original PDF p. 447 — asset-p0447-01](../figures/asset-p0447-01.png)
+[Original PDF p. 447 — asset-p0447-01 no Drive](https://drive.google.com/file/d/1R7uvpxPFpWbpDtTv5zaAkvDAFDpdV9op/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0447-01.png`
 
 <!-- PDF_PAGE: 448 -->
 
@@ -9434,7 +9434,7 @@ Figure 16-1. A relational database schema describing the relationships between e
 
 Operational support cases, users, roles, case categories and messages are linked by primary and foreign keys.
 
-[Original PDF p. 454 — asset-p0454-01](../figures/asset-p0454-01.png)
+[Original PDF p. 454 — asset-p0454-01 no Drive](https://drive.google.com/file/d/1Q0m0H3EL-wCP4VFcI-4X9Y9fBme0n_vQ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0454-01.png`
 
 <!-- PDF_PAGE: 455 -->
 
@@ -9477,7 +9477,7 @@ the fact table Fact_CaseStatus in Figure 16-3. It contains the
 
 Fact_SolvedCases uses CaseId and foreign keys for agent, category, opened and closed dates and customer.
 
-[Original PDF p. 457 — asset-p0457-01](../figures/asset-p0457-01.png)
+[Original PDF p. 457 — asset-p0457-01 no Drive](https://drive.google.com/file/d/1No9umR11vhNEhmzXUtOp0oHR0SWh2osj/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0457-01.png`
 
 <!-- PDF_PAGE: 458 -->
 
@@ -9521,7 +9521,7 @@ wasteful in some cases and even technically impossible in others.
 
 Fact_CaseStatus contains six historical records for one case, with timestamps and status values 1, 2, 2, 3, 2 and 4.
 
-[Original PDF p. 458 — asset-p0458-01](../figures/asset-p0458-01.png)
+[Original PDF p. 458 — asset-p0458-01 no Drive](https://drive.google.com/file/d/1wFLpf-sAy7RSe64Xhx9FiJMmqFXPk_e_/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0458-01.png`
 
 <!-- PDF_PAGE: 459 -->
 
@@ -9543,7 +9543,7 @@ Figure 16-4. The SolvedCases fact surrounded by its dimensions
 
 The solved-case fact links to dimensions for agents, category, customers, escalation status and date.
 
-[Original PDF p. 459 — asset-p0459-01](../figures/asset-p0459-01.png)
+[Original PDF p. 459 — asset-p0459-01 no Drive](https://drive.google.com/file/d/1C6441mjGvEi3nzUAnCleivhTp-0Qzvlq/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0459-01.png`
 
 <!-- PDF_PAGE: 460 -->
 
@@ -9571,7 +9571,7 @@ Another predominant analytical model is the snowflake schema. The snowflake sche
 
 A star schema has a central fact table with many-to-one links to descriptive dimensions.
 
-[Original PDF p. 461 — asset-p0461-01](../figures/asset-p0461-01.png)
+[Original PDF p. 461 — asset-p0461-01 no Drive](https://drive.google.com/file/d/1R0HxG6Jo7myVYrK0dGg9dddqFGoUKTTk/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0461-01.png`
 
 <!-- PDF_PAGE: 462 -->
 
@@ -9589,7 +9589,7 @@ Figure 16-6. Multilevel dimensions in the snowflake schema
 
 A snowflake schema further normalizes its dimensions into related dimensions.
 
-[Original PDF p. 462 — asset-p0462-01](../figures/asset-p0462-01.png)
+[Original PDF p. 462 — asset-p0462-01 no Drive](https://drive.google.com/file/d/10NNYllon6ZYE-_rgfihIHOV5v7Yp_AB-/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0462-01.png`
 
 <!-- PDF_PAGE: 463 -->
 
@@ -9617,7 +9617,7 @@ Figure 16-7. A typical enterprise data warehouse architecture
 
 ETL stages data from operational systems and logs before serving a central warehouse for analysis and reporting.
 
-[Original PDF p. 464 — asset-p0464-01](../figures/asset-p0464-01.png)
+[Original PDF p. 464 — asset-p0464-01 no Drive](https://drive.google.com/file/d/1TyfsiA9xR-LLhkJCaOxb1QLA3GRVQW3t/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0464-01.png`
 
 <!-- PDF_PAGE: 465 -->
 
@@ -9639,7 +9639,7 @@ When the data is ingested into a data mart from the enterprise data warehouse, t
 
 Independent analytical data marts specialize in marketing and support desk, with some drawing from warehouse data.
 
-[Original PDF p. 466 — asset-p0466-01](../figures/asset-p0466-01.png)
+[Original PDF p. 466 — asset-p0466-01 no Drive](https://drive.google.com/file/d/1qnqQ8_9rTUn74dbJw-odvmmbV_hxLhY7/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0466-01.png`
 
 <!-- PDF_PAGE: 467 -->
 
@@ -9659,7 +9659,7 @@ The data lake architecture addresses some of the shortcomings of the data wareho
 
 A product team owns operational data while a separate data team owns the central analytical warehouse fed by ETL.
 
-[Original PDF p. 467 — asset-p0467-01](../figures/asset-p0467-01.png)
+[Original PDF p. 467 — asset-p0467-01 no Drive](https://drive.google.com/file/d/1n8oRMB5g5C30jO6X3mQHIqv0kJlFmEwi/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0467-01.png`
 
 <!-- PDF_PAGE: 468 -->
 
@@ -9679,7 +9679,7 @@ Since the operational systems' data is persisted in its original, raw form and i
 
 A data lake retains input from operational systems before transformation for the warehouse.
 
-[Original PDF p. 468 — asset-p0468-01](../figures/asset-p0468-01.png)
+[Original PDF p. 468 — asset-p0468-01 no Drive](https://drive.google.com/file/d/1eZY0x8LXud71MIczJKE904icPjyOCdnv/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0468-01.png`
 
 <!-- PDF_PAGE: 469 -->
 
@@ -9699,7 +9699,7 @@ Furthermore, since data lakes are schema-less-there is no schema imposed on the 
 
 Separate transformation versions can operate over data retained in a lake.
 
-[Original PDF p. 469 — asset-p0469-01](../figures/asset-p0469-01.png)
+[Original PDF p. 469 — asset-p0469-01 no Drive](https://drive.google.com/file/d/1teBtelosfOz8WHtLCJgyG5SmmDrthxqJ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0469-01.png`
 
 <!-- PDF_PAGE: 470 -->
 
@@ -9741,7 +9741,7 @@ Figure 16-12. Aligning the ownership boundaries of the analytical models with th
 
 Marketing, Support and Sales domains own their analytical models as well as their operational systems.
 
-[Original PDF p. 473 — asset-p0473-01](../figures/asset-p0473-01.png)
+[Original PDF p. 473 — asset-p0473-01 no Drive](https://drive.google.com/file/d/1S03ndAtJ2iVFCXBcBjrdydJksVuUeDwQ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0473-01.png`
 
 <!-- PDF_PAGE: 474 -->
 
@@ -9774,7 +9774,7 @@ Analytical data should be treated the same as any public API:
 
 A product team's operational and analytical models feed data-product interfaces and analytical outputs.
 
-[Original PDF p. 475 — asset-p0475-01](../figures/asset-p0475-01.png)
+[Original PDF p. 475 — asset-p0475-01 no Drive](https://drive.google.com/file/d/1gtDELQki0BeHfRM-4FEqRn1COXoSK-ol/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0475-01.png`
 
 <!-- PDF_PAGE: 476 -->
 
@@ -9812,7 +9812,7 @@ Figure 16-14. The governance group, which ensures that the distributed data anal
 
 Several domain product teams cooperate with domain data and platform roles to implement governance.
 
-[Original PDF p. 478 — asset-p0478-01](../figures/asset-p0478-01.png)
+[Original PDF p. 478 — asset-p0478-01 no Drive](https://drive.google.com/file/d/1rmd4DvkJfThQM1ZwpkyLCwOlJlYNBbTj/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0478-01.png`
 
 <!-- PDF_PAGE: 479 -->
 
@@ -9842,7 +9842,7 @@ Finally, since the data mesh architecture combines the different bounded context
 
 Operational changes feed two analytical projections whose versions and user-facing outputs can evolve independently.
 
-[Original PDF p. 481 — asset-p0481-01](../figures/asset-p0481-01.png)
+[Original PDF p. 481 — asset-p0481-01 no Drive](https://drive.google.com/file/d/1AeFlGkVYdHyXo0sOgpMpUm2Oa8Nj8rC6/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0481-01.png`
 
 <!-- PDF_PAGE: 482 -->
 
@@ -9936,7 +9936,7 @@ Supporting       No             Low              Low             In-house/outsou
 | Generic | No | High | Low | Buy/adopt | Solved |
 | Supporting | No | Low | Low | In-house/outsource | Obvious |
 
-[Original PDF p. 486 — check-p486](../figures/check-p486.png)
+[Original PDF p. 486 — check-p486 no Drive](https://drive.google.com/file/d/1muN4hR0-KNhmfGodg4aotQsAaywhRxXT/view?usp=drivesdk) `Imagens/learning-domain-driven-design/check-p486.png`
 
 <!-- PDF_PAGE: 487 -->
 
@@ -9960,7 +9960,7 @@ Figure E-1. Decision tree summarizing heuristics for tactical decision-making
 
 The closing decision tree summarizes business logic, architecture and testing guidance by subdomain and model complexity.
 
-[Original PDF p. 488 — asset-p0488-01](../figures/asset-p0488-01.png)
+[Original PDF p. 488 — asset-p0488-01 no Drive](https://drive.google.com/file/d/1MsXd_d-AaH0r-rh9FmR5PXIimVMbHRBR/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0488-01.png`
 
 <!-- PDF_PAGE: 489 -->
 
@@ -10115,7 +10115,7 @@ possible. As a result, right after the company was founded, the first version
 
 The case study maps product, marketing strategy, creative material, campaigns and sales to profits and optimization.
 
-[Original PDF p. 499 — asset-p0499-01](../figures/asset-p0499-01.png)
+[Original PDF p. 499 — asset-p0499-01 no Drive](https://drive.google.com/file/d/1agCr7FfJ31xsnB35-jkmkj8EeamCkJ0v/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0499-01.png`
 
 <!-- PDF_PAGE: 500 -->
 
@@ -10174,7 +10174,7 @@ Figure A-2. Our early understanding of domain-driven design
 
 The case originally mapped its ubiquitous language to an anemic domain model.
 
-[Original PDF p. 502 — asset-p0502-01](../figures/asset-p0502-01.png)
+[Original PDF p. 502 — asset-p0502-01 no Drive](https://drive.google.com/file/d/1dCvnvAQqBLSJVbl2aUwGgZ096IJBXwjJ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0502-01.png`
 
 <!-- PDF_PAGE: 503 -->
 
@@ -10311,7 +10311,7 @@ project.
 
 The improved case model protects ubiquitous language with bounded contexts and implements complex behavior in a domain model.
 
-[Original PDF p. 506 — asset-p0506-01](../figures/asset-p0506-01.png)
+[Original PDF p. 506 — asset-p0506-01 no Drive](https://drive.google.com/file/d/1Z_5V-FS87rz_8PWtBcQ_30IgCA5z_WKY/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0506-01.png`
 
 <!-- PDF_PAGE: 507 -->
 
@@ -10331,7 +10331,7 @@ Since we didn't make any money out of the way we move data around, and there wer
 
 Customer events reach event crunchers that feed Marketing, CRM and Analysis.
 
-[Original PDF p. 507 — asset-p0507-01](../figures/asset-p0507-01.png)
+[Original PDF p. 507 — asset-p0507-01 no Drive](https://drive.google.com/file/d/1AUUO9ccY1x8tSDT2AlMlQbvXcKJdTj34/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0507-01.png`
 
 <!-- PDF_PAGE: 508 -->
 
@@ -10364,7 +10364,7 @@ this process. They wanted to try out different percentages, tie percentages to
 
 The original application architecture treats infrastructure, active record, service and presentation as separate layers.
 
-[Original PDF p. 510 — asset-p0510-01](../figures/asset-p0510-01.png)
+[Original PDF p. 510 — asset-p0510-01 no Drive](https://drive.google.com/file/d/1wxq9GPHRYH48JH8nvBejdq31Dv4e3pyV/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0510-01.png`
 
 <!-- PDF_PAGE: 511 -->
 
@@ -10422,7 +10422,7 @@ However, things took quite an unexpected turn for our next project.
 
 Implementation choices follow from subdomains inside language boundaries: core uses domain modeling, supporting uses simpler patterns, and generic suggests buy or adopt.
 
-[Original PDF p. 512 — asset-p0512-01](../figures/asset-p0512-01.png)
+[Original PDF p. 512 — asset-p0512-01 no Drive](https://drive.google.com/file/d/1RKvSe3Clt_1ZZIJAJ8-Xye3vvfEsmorQ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0512-01.png`
 
 <!-- PDF_PAGE: 513 -->
 
@@ -10444,7 +10444,7 @@ Figure A-7. A microservices-based implementation of the marketing hub bounded co
 
 The case shows multiple microservices communicating through different direct and indirect paths.
 
-[Original PDF p. 513 — asset-p0513-01](../figures/asset-p0513-01.png)
+[Original PDF p. 513 — asset-p0513-01 no Drive](https://drive.google.com/file/d/1cdovB23vCAICEoZVyIHzRvUVa-WtNirZ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0513-01.png`
 
 <!-- PDF_PAGE: 514 -->
 

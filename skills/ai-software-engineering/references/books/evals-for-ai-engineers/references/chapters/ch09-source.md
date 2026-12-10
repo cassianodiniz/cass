@@ -83,7 +83,7 @@ for the next cycle.
 
 Code change runs golden dataset tests and LLM judge evals; both feed a deploy gate. Production monitors feed new failures back to the process.
 
-[Original PDF p. 228 — figure-p0228-01](../figures/figure-p0228-01.png)
+[Original PDF p. 228 — figure-p0228-01 no Drive](https://drive.google.com/file/d/1CxfMotDwqDVtObhWhT6GfX0HqohAWvSx/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0228-01.png`
 
 <!-- PDF_PAGE: 229 -->
 
@@ -575,7 +575,7 @@ The team pulls the flagged traces and does error analysis
 
 Deploy with observability, monitor online, detect failure, analyze errors and update evals, improve and run CI, then verify before redeploying.
 
-[Original PDF p. 244 — figure-p0244-01](../figures/figure-p0244-01.png)
+[Original PDF p. 244 — figure-p0244-01 no Drive](https://drive.google.com/file/d/14g7D8-SD0kvCpJvTX2pui4xPGWDvh3nK/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0244-01.png`
 
 <!-- PDF_PAGE: 245 -->
 

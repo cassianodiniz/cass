@@ -68,7 +68,7 @@ Table 2-1. The most common languages in Common Crawl, a popular dataset for trai
 
 > Original source layout: Table 2-1 has content clipped to the right of the population and Common Crawl percentage values. Preserve language, code, population and visible percentages, along with the visible fragment of the last column.
 
-[Original PDF p. 125 — clipped-p0125](../figures/clipped-p0125.png)
+[Original PDF p. 125 — clipped-p0125 no Drive](https://drive.google.com/file/d/11HugOoiW6J62pvWV7XPl_tljFCYVYwDO/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0125.png`
 
 <!-- PDF_PAGE: 126 -->
 
@@ -134,7 +134,7 @@ general-purpose models work much better for English than other languages,
 
 > Original source layout: Table 2-2 has a clipped rightmost heading and some partial numbers in that column. The language, speakers, world population share and Common Crawl share remain searchable.
 
-[Original PDF p. 127 — clipped-p0127](../figures/clipped-p0127.png)
+[Original PDF p. 127 — clipped-p0127 no Drive](https://drive.google.com/file/d/1uHNeMf05Cvre71VmMD6P_CZWWNZvnptm/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0127.png`
 
 <!-- PDF_PAGE: 128 -->
 
@@ -162,7 +162,7 @@ found that GPT-4 was able to solve problems in English more than three
 
 GPT-4 three-shot MMLU results across languages. The source charts language-by-language differences, with random guessing and English-language models as references.
 
-[Original PDF p. 128 — asset-p0128-01](../figures/asset-p0128-01.png)
+[Original PDF p. 128 — asset-p0128-01 no Drive](https://drive.google.com/file/d/16y7OZr3phvvPQ5fe84ihjCKFkaLCgVJS/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0128-01.png`
 
 <!-- PDF_PAGE: 129 -->
 
@@ -195,7 +195,7 @@ sufficiently understand under-represented languages to translate. Second,
 
 GPT-4 pass/fail proportions by language for the selected set of MMLU questions.
 
-[Original PDF p. 129 — asset-p0129-01](../figures/asset-p0129-01.png)
+[Original PDF p. 129 — asset-p0129-01 no Drive](https://drive.google.com/file/d/16EENVWtqlvxGLLv9NnZneq5-tFdJ2_Is/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0129-01.png`
 
 <!-- PDF_PAGE: 130 -->
 
@@ -254,7 +254,7 @@ As of this writing, there haven't been many analyses of domain distribution in v
 
 C4 domain distribution. The largest slices in the chart are business and industrial (16%), technology (15%) and news and media (13%).
 
-[Original PDF p. 132 — asset-p0132-01](../figures/asset-p0132-01.png)
+[Original PDF p. 132 — asset-p0132-01 no Drive](https://drive.google.com/file/d/18Nd5uEvD88T0mBTmZcxJKiHlgEdhX7gD/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0132-01.png`
 
 <!-- PDF_PAGE: 133 -->
 
@@ -371,7 +371,7 @@ There are two problems with seq2seq that Vaswani et al. (2017) addresses. First,
 
 RNN sequence-to-sequence passes a final hidden state to the decoder; the Transformer illustration exposes token-to-token attention across source and target.
 
-[Original PDF p. 137 — asset-p0137-01](../figures/asset-p0137-01.png)
+[Original PDF p. 137 — asset-p0137-01 no Drive](https://drive.google.com/file/d/1uOz0PlZ4lNDB7z9AfftqbEQvMSJzCoGe/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0137-01.png`
 
 <!-- PDF_PAGE: 138 -->
 
@@ -429,7 +429,7 @@ Let's look into how the attention function works. Given an input x , the key, va
 
 Scaled dot-product attention and a next-token example showing query-key similarity, weights, and value aggregation.
 
-[Original PDF p. 141 — asset-p0141-01](../figures/asset-p0141-01.png)
+[Original PDF p. 141 — asset-p0141-01 no Drive](https://drive.google.com/file/d/1_0QjAWB0Shi-JlbVUgLFp6aWtDp2Awvp/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0141-01.png`
 
 <!-- PDF_PAGE: 142 -->
 
@@ -484,7 +484,7 @@ Q = xW
           Q
 ```
 
-[Original PDF p. 142 — check-p142](../figures/check-p142.png)
+[Original PDF p. 142 — check-p142 no Drive](https://drive.google.com/file/d/1uPS03iJHatIN81Qmt8IQUvGj0JIoF8wE/view?usp=drivesdk) `Imagens/ai-engineering/check-p142.png`
 
 <!-- PDF_PAGE: 143 -->
 
@@ -585,7 +585,7 @@ Figure 2-6. A visualization of the weight composition of a transformer model.
 
 Schematic with embeddings, positional embeddings, N Transformer blocks, attention Q/K/V/O matrices, feedforward layers and output projection.
 
-[Original PDF p. 145 — asset-p0145-01](../figures/asset-p0145-01.png)
+[Original PDF p. 145 — asset-p0145-01 no Drive](https://drive.google.com/file/d/1qGl98lOREkK3au_akQbbe7yeDnnGZc3A/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0145-01.png`
 
 <!-- PDF_PAGE: 146 -->
 
@@ -637,7 +637,7 @@ many architectures have gone in and out of fashion. Seq2seq was in the
 
 > Original source layout: Table 2-4’s vocabulary and any later material at the right edge are clipped. The model, block count, hidden dimension and feedforward dimension are fully visible.
 
-[Original PDF p. 146 — clipped-p0146](../figures/clipped-p0146.png)
+[Original PDF p. 146 — clipped-p0146 no Drive](https://drive.google.com/file/d/1ElXjE9dwnjayqWEkgl8Mq7Ep3oEyncHX/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0146.png`
 
 <!-- PDF_PAGE: 147 -->
 
@@ -700,7 +700,7 @@ Figure 2-7. A visualization of the transformer, Mamba, and Jamba layers. Image a
 
 Jamba architecture alternates Mamba and attention layers and includes mixture-of-experts variants of both.
 
-[Original PDF p. 150 — asset-p0150-01](../figures/asset-p0150-01.png)
+[Original PDF p. 150 — asset-p0150-01 no Drive](https://drive.google.com/file/d/1nVEwMAsUcTBR9vjoJeCFbtNuTaiAkuCs/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0150-01.png`
 
 <!-- PDF_PAGE: 151 -->
 
@@ -915,7 +915,7 @@ Verified rendering of the visible elapsed-time expression: `(3.14 × 10^23) / (2
 
 The training-cost code box visibly uses 256 days and is cut off horizontally at the denominator. The preceding prose states that training would cost over $4 million at 70% utilization.
 
-[Original PDF p. 157 — clipped-p0157](../figures/clipped-p0157.png) · [Original PDF p. 157 — check-p157](../figures/check-p157.png)
+[Original PDF p. 157 — clipped-p0157 no Drive](https://drive.google.com/file/d/1aq-g2WepOp0_3Q9ASSTu8ewk0klM28qK/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0157.png` · [Original PDF p. 157 — check-p157 no Drive](https://drive.google.com/file/d/1cdXXacLdFlN9ouAH_rHZ_sP9FbisYrp8/view?usp=drivesdk) `Imagens/ai-engineering/check-p157.png`
 
 <!-- PDF_PAGE: 158 -->
 
@@ -971,7 +971,7 @@ The scaling law was developed for dense models trained on predominantly human-ge
 
 Chinchilla scaling illustrations chart training loss versus model size and estimate optimal parameter and token counts for compute budgets.
 
-[Original PDF p. 161 — asset-p0161-01](../figures/asset-p0161-01.png)
+[Original PDF p. 161 — asset-p0161-01 no Drive](https://drive.google.com/file/d/1rVwQthK0EstY0RjE1jUM35zuXKgPw03l/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0161-01.png`
 
 <!-- PDF_PAGE: 162 -->
 
@@ -1059,7 +1059,7 @@ they want on the internet, hoping it will influence future models to generate
 
 Projected effective stock and consumption of public data, including example dataset sizes and the projected utilization dates under different training assumptions.
 
-[Original PDF p. 166 — asset-p0166-01](../figures/asset-p0166-01.png)
+[Original PDF p. 166 — asset-p0166-01 no Drive](https://drive.google.com/file/d/1w-JKov9__ShLcTP4nvp83k0_QYku9iDw/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0166-01.png`
 
 <!-- PDF_PAGE: 167 -->
 
@@ -1179,7 +1179,7 @@ monster Shoggoth with a smiley face in Figure 2-11:
 
 Pretraining creates a pretrained model; demonstration data drives supervised fine-tuning; comparison data trains a reward model used for reinforcement learning from human feedback.
 
-[Original PDF p. 171 — asset-p0171-01](../figures/asset-p0171-01.png)
+[Original PDF p. 171 — asset-p0171-01 no Drive](https://drive.google.com/file/d/1W13_gujQW7ueH4QrUsky0gYCpVaE1hHh/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0171-01.png`
 
 <!-- PDF_PAGE: 172 -->
 
@@ -1205,7 +1205,7 @@ the popular solution for building foundation models today, but it’s not the
 
 Cartoon representation of unsupervised learning, supervised fine-tuning and reinforcement learning from human feedback.
 
-[Original PDF p. 172 — asset-p0172-01](../figures/asset-p0172-01.png)
+[Original PDF p. 172 — asset-p0172-01 no Drive](https://drive.google.com/file/d/1C8Bn40KZpUnzFfMrnhROb2RW1ZM7aAyx/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0172-01.png`
 
 <!-- PDF_PAGE: 173 -->
 
@@ -1263,7 +1263,7 @@ are important for AIs to learn how to conduct intelligent conversations.
 
 InstructGPT prompt categories, including generation (45.6%), open QA (12.4%), brainstorming (11.2%), chat (8.4%), rewrite (6.6%) and summarization (4.2%).
 
-[Original PDF p. 174 — asset-p0174-01](../figures/asset-p0174-01.png)
+[Original PDF p. 174 — asset-p0174-01 no Drive](https://drive.google.com/file/d/1P49ZZKYvlPXPBLrhkVlSEgVxxk7vxdl9/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0174-01.png`
 
 <!-- PDF_PAGE: 175 -->
 
@@ -1341,7 +1341,7 @@ Equality, Dies At 8
 7]
 ```
 
-[Original PDF p. 176 — check-p176](../figures/check-p176.png)
+[Original PDF p. 176 — check-p176 no Drive](https://drive.google.com/file/d/1lGbjsoGm2Dhcw4UPqGsYlLLcpHP6sqaC/view?usp=drivesdk) `Imagens/ai-engineering/check-p176.png`
 
 <!-- PDF_PAGE: 177 -->
 
@@ -1408,7 +1408,7 @@ experiences?             vagus nerve which tells the
                          sol.
 ```
 
-[Original PDF p. 177 — check-p177](../figures/check-p177.png)
+[Original PDF p. 177 — check-p177 no Drive](https://drive.google.com/file/d/1oHGEOP9iR5LzNO165rf7L_7wczSbYkfD/view?usp=drivesdk) `Imagens/ai-engineering/check-p177.png`
 
 <!-- PDF_PAGE: 178 -->
 
@@ -1564,7 +1564,7 @@ high?           y that.            high. I think it’s i
                                    of mind.
 ```
 
-[Original PDF p. 182 — check-p182](../figures/check-p182.png)
+[Original PDF p. 182 — check-p182 no Drive](https://drive.google.com/file/d/1T3ZvEh1MJqUwDmCKW4tml78zic3DyLns/view?usp=drivesdk) `Imagens/ai-engineering/check-p182.png`
 
 <!-- PDF_PAGE: 183 -->
 
@@ -1586,7 +1586,7 @@ Figure 2-13. The interface labelers used to generate comparison data for OpenAI'
 
 Human interface examples show rating one response against criteria and ordering multiple output candidates.
 
-[Original PDF p. 184 — asset-p0184-01](../figures/asset-p0184-01.png)
+[Original PDF p. 184 — asset-p0184-01 no Drive](https://drive.google.com/file/d/1ZQl9DOJDYhg5RTUKhEde8D6ZKZ2IcpZJ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0184-01.png`
 
 <!-- PDF_PAGE: 185 -->
 
@@ -1686,7 +1686,7 @@ When working with possible outcomes of different probabilities, a common strateg
 
 A next-token distribution example assigns 50% to “green,” 30% to “red,” and small probabilities to unrelated choices.
 
-[Original PDF p. 189 — asset-p0189-01](../figures/asset-p0189-01.png)
+[Original PDF p. 189 — asset-p0189-01 no Drive](https://drive.google.com/file/d/1-Oqkai0QdJbbJAbNGaQzE9XioFBg2QoH/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0189-01.png`
 
 <!-- PDF_PAGE: 190 -->
 
@@ -1714,7 +1714,7 @@ while probabilities have to be non-negative. To convert logits to
 
 The neural network maps input to a vector of logits for each vocabulary token, before conversion to a probability distribution.
 
-[Original PDF p. 190 — asset-p0190-01](../figures/asset-p0190-01.png)
+[Original PDF p. 190 — asset-p0190-01 no Drive](https://drive.google.com/file/d/1HFqsOf6dd22L-DqCsoPwkruHgb-ECZ1i/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0190-01.png`
 
 <!-- PDF_PAGE: 191 -->
 
@@ -1839,7 +1839,7 @@ A common debugging technique when working with an AI model is to look at the pro
 
 In the example with logits 1 and 2, higher softmax temperature brings the two output probabilities closer to each other.
 
-[Original PDF p. 194 — asset-p0194-01](../figures/asset-p0194-01.png)
+[Original PDF p. 194 — asset-p0194-01 no Drive](https://drive.google.com/file/d/1Xq8XBhHI97KFp4RnPAPUdcTGtCQPKqsF/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0194-01.png`
 
 <!-- PDF_PAGE: 195 -->
 
@@ -1861,7 +1861,7 @@ As you'll see throughout the book, logprobs are useful for building applications
 
 Network output yields logits; softmax maps logits to probabilities; logarithms yield log probabilities.
 
-[Original PDF p. 195 — asset-p0195-01](../figures/asset-p0195-01.png)
+[Original PDF p. 195 — asset-p0195-01 no Drive](https://drive.google.com/file/d/1qnUy29Nj6OPBD_z3LjcDoAvqegzqeRLb/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0195-01.png`
 
 <!-- PDF_PAGE: 196 -->
 
@@ -1897,7 +1897,7 @@ probability that a token must reach to be considered during sampling.
 
 Illustrative distribution with “yes” 60%, “maybe” 31%, “no” 8%, and smaller residual choices.
 
-[Original PDF p. 198 — asset-p0198-01](../figures/asset-p0198-01.png)
+[Original PDF p. 198 — asset-p0198-01 no Drive](https://drive.google.com/file/d/1PUDp-yn6tVzluaHLlljX4bkMru1mu5gf/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0198-01.png`
 
 <!-- PDF_PAGE: 199 -->
 
@@ -2001,7 +2001,7 @@ is negative). To avoid biasing toward short sequences, you can use the
 
 > Original source layout: The right ends of both probability example code blocks are clipped. Their complete underlying relationships are stated in the surrounding prose, which remains searchable.
 
-[Original PDF p. 201 — clipped-p0201](../figures/clipped-p0201.png)
+[Original PDF p. 201 — clipped-p0201 no Drive](https://drive.google.com/file/d/1lLCm4OYFTgMZYc_ZoLkFKjxAsQZJWooi/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0201.png`
 
 <!-- PDF_PAGE: 202 -->
 
@@ -2057,7 +2057,7 @@ pick the shortest candidate. If your application converts natural language to
 
 Test solve rate versus the number of completions per problem; the example peaks before the highest sample count.
 
-[Original PDF p. 204 — asset-p0204-01](../figures/asset-p0204-01.png)
+[Original PDF p. 204 — asset-p0204-01 no Drive](https://drive.google.com/file/d/11WjC3u2mxL_0pc8oIIrmAScJM0hxxzlR/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0204-01.png`
 
 <!-- PDF_PAGE: 205 -->
 
@@ -2191,7 +2191,7 @@ Test time compute has just been discussed in the previous section-keep on genera
 
 Constrained-generation examples: a selection among red, blue and green, and a digit-only regular expression for a simple arithmetic answer.
 
-[Original PDF p. 209 — asset-p0209-01](../figures/asset-p0209-01.png)
+[Original PDF p. 209 — asset-p0209-01 no Drive](https://drive.google.com/file/d/1WVb67i4s5UNQ2yrZtYlLm7XVETF_3upQ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0209-01.png`
 
 <!-- PDF_PAGE: 210 -->
 
@@ -2291,7 +2291,7 @@ on—needs its own grammar, constraint sampling is less generalizable. Its
 
 Constrained decoding filters out invalid vocabulary tokens before normalizing the valid-token logits with softmax.
 
-[Original PDF p. 212 — asset-p0212-01](../figures/asset-p0212-01.png)
+[Original PDF p. 212 — asset-p0212-01 no Drive](https://drive.google.com/file/d/1grhimQsulY_vx_dZdxlfGMwu2DJ3eiw6/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0212-01.png`
 
 <!-- PDF_PAGE: 213 -->
 
@@ -2356,7 +2356,7 @@ this question twice, a minute apart, your friend’s answers both times should
 
 A pretrained model produces an embedding; a classifier maps it to class logits; softmax gives class probabilities.
 
-[Original PDF p. 214 — asset-p0214-01](../figures/asset-p0214-01.png)
+[Original PDF p. 214 — asset-p0214-01 no Drive](https://drive.google.com/file/d/1pa_GoaA7hY8tAf8onoOx8JsopVv8FuQa/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0214-01.png`
 
 <!-- PDF_PAGE: 215 -->
 
@@ -2430,7 +2430,7 @@ the output generation on can also impact the output, as different machines
 
 The same rubric and essay obtain two different sample scores, 3/5 and 5/5.
 
-[Original PDF p. 217 — asset-p0217-01](../figures/asset-p0217-01.png)
+[Original PDF p. 217 — asset-p0217-01 no Drive](https://drive.google.com/file/d/1Oo-uyPToW_SHfcs5smesleEEM7021ibr/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0217-01.png`
 
 <!-- PDF_PAGE: 218 -->
 
@@ -2509,7 +2509,7 @@ Zhang et al. (2023) call this phenomenon snowballing hallucinations. After makin
 
 Illustrative hallucination: an image of a labeled bottle is answered with a milk ingredient list.
 
-[Original PDF p. 221 — asset-p0221-01](../figures/asset-p0221-01.png)
+[Original PDF p. 221 — asset-p0221-01 no Drive](https://drive.google.com/file/d/1n4-TOwUEbnRBZ0zil4OB_k0X34TE_mhP/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0221-01.png`
 
 <!-- PDF_PAGE: 222 -->
 
@@ -2529,7 +2529,7 @@ generated by the model (called the model’s actions). The second technique
 
 Snowballing hallucination example: the model invents a factorization for 9677 in one conversation and rejects divisibility by 13 in another.
 
-[Original PDF p. 222 — asset-p0222-01](../figures/asset-p0222-01.png)
+[Original PDF p. 222 — asset-p0222-01 no Drive](https://drive.google.com/file/d/1-EZHe6HoKYnaqig4a7KV05bHkPKY6K7E/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0222-01.png`
 
 <!-- PDF_PAGE: 223 -->
 
@@ -2588,7 +2588,7 @@ Figure 2-26. Hallucination is worse for the model that uses both RLHF and SFT (I
 
 InstructGPT, supervised fine-tuning, and GPT are compared on RealToxicity, TruthfulQA, hallucinations, and customer-assistant appropriateness; metric directions differ.
 
-[Original PDF p. 224 — asset-p0224-01](../figures/asset-p0224-01.png)
+[Original PDF p. 224 — asset-p0224-01 no Drive](https://drive.google.com/file/d/1IfJwlpEf2c0dJoo88ummWw5gwgLcHAiW/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0224-01.png`
 
 <!-- PDF_PAGE: 225 -->
 

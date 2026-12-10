@@ -1,6 +1,6 @@
 # Computer Security: Principles and Practice — Original chapter and section index
 
-- [Original English PDF](source/computer-security-en.pdf)
+- [Original English PDF no Drive](https://drive.google.com/file/d/1VfgSw6rP4_Q3DG5V-XinChipoR4FNG5A/view?usp=drivesdk)
 - [Full source by page](source/full-text.md)
 
 

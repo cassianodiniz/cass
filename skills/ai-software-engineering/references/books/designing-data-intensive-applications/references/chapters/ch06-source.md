@@ -16,7 +16,7 @@ Clearly, we must break away from the sequential and not limit the computers. We 
 
 Illustrated partitioning map references hash partitioning, key ranges, secondary indexes, rebalancing and request routing.
 
-[Original PDF p. 265 — asset-p0265-01](../figures/asset-p0265-01.png)
+[Original PDF p. 265 — asset-p0265-01 no Drive](https://drive.google.com/file/d/1KD1s1Vyk6HakeDsujTMSbYr7r40I654X/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0265-01.png`
 
 <!-- PDF_PAGE: 266 -->
 
@@ -100,7 +100,7 @@ Say you have a large amount of data, and you want to partition it. How do you de
 
 Four nodes can each lead a partition and follow other partitions; arrows show per-partition change streams.
 
-[Original PDF p. 268 — asset-p0268-01](../figures/asset-p0268-01.png)
+[Original PDF p. 268 — asset-p0268-01 no Drive](https://drive.google.com/file/d/12MqW2P2w-tV_PKcT2UhaPHpI_sp0VqzI/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0268-01.png`
 
 <!-- PDF_PAGE: 269 -->
 
@@ -141,7 +141,7 @@ partition boundaries in more detail in “Rebalancing Partitions”). This
 
 An encyclopedia's alphabetic volumes illustrate key-range partitioning and the possibility of uneven ranges.
 
-[Original PDF p. 269 — asset-p0269-01](../figures/asset-p0269-01.png)
+[Original PDF p. 269 — asset-p0269-01 no Drive](https://drive.google.com/file/d/1ZdVLrXeh25ds5qiZVxGIYraUn-fdKRJd/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0269-01.png`
 
 <!-- PDF_PAGE: 270 -->
 
@@ -169,7 +169,7 @@ This technique is good at distributing keys fairly among the partitions. The par
 
 Hashing timestamp-shaped keys spreads records among eight partitions rather than concentrating recent keys in one contiguous range.
 
-[Original PDF p. 271 — asset-p0271-01](../figures/asset-p0271-01.png)
+[Original PDF p. 271 — asset-p0271-01 no Drive](https://drive.google.com/file/d/1hMAiMcIdBe_1HT-NXQ5LJGeXFeyuu1il/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0271-01.png`
 
 <!-- PDF_PAGE: 272 -->
 
@@ -281,7 +281,7 @@ In this indexing approach, each partition is completely separate: each partition
 
 Document-partitioned local secondary indexes require a scatter-gather read for red cars across document partitions.
 
-[Original PDF p. 275 — asset-p0275-01](../figures/asset-p0275-01.png)
+[Original PDF p. 275 — asset-p0275-01 no Drive](https://drive.google.com/file/d/1im2v2x6BAFSO4Af06in3nTAHu3QcyL6z/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0275-01.png`
 
 <!-- PDF_PAGE: 276 -->
 
@@ -320,7 +320,7 @@ colors starting with the letters a to r appear in partition 0 and colors startin
 
 Term-partitioned global secondary indexes can route a red-car query to the partition responsible for the term.
 
-[Original PDF p. 276 — asset-p0276-01](../figures/asset-p0276-01.png)
+[Original PDF p. 276 — asset-p0276-01 no Drive](https://drive.google.com/file/d/1WGJwekloF7EchPH9GzacYjSP3BDuwkRl/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0276-01.png`
 
 <!-- PDF_PAGE: 277 -->
 
@@ -466,7 +466,7 @@ data, the size of each partition grows proportionally to the total amount of
 
 When a fifth node joins, existing partitions are reassigned without changing the keys belonging to each partition.
 
-[Original PDF p. 280 — asset-p0280-01](../figures/asset-p0280-01.png)
+[Original PDF p. 280 — asset-p0280-01 no Drive](https://drive.google.com/file/d/1eOMFcQ8yE5lOhCvMmd3zMogk_2HlYVkZ/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0280-01.png`
 
 <!-- PDF_PAGE: 281 -->
 
@@ -634,7 +634,7 @@ This is a challenging problem, because it is important that all participants agr
 
 Routing options include forwarding at a cluster node, a separate routing tier and a partition-aware client.
 
-[Original PDF p. 285 — asset-p0285-01](../figures/asset-p0285-01.png)
+[Original PDF p. 285 — asset-p0285-01 no Drive](https://drive.google.com/file/d/1M3RMBvQI5eV5SnVhVbO8wAVY-Tc5qQBj/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0285-01.png`
 
 <!-- PDF_PAGE: 286 -->
 
@@ -687,7 +687,7 @@ Parallel Query Execution
 
 Example routing tier consults ZooKeeper-maintained assignments; the diagram also shows key ranges, nodes and IP addresses.
 
-[Original PDF p. 286 — asset-p0286-01](../figures/asset-p0286-01.png)
+[Original PDF p. 286 — asset-p0286-01 no Drive](https://drive.google.com/file/d/1poShKNOdcvredwMKQojyxrOWhpMpyPD_/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0286-01.png`
 
 <!-- PDF_PAGE: 287 -->
 

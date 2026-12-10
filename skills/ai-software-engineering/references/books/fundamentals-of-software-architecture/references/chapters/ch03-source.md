@@ -360,7 +360,7 @@ $$LCOM = \begin{cases}
 
 $$LCOM_{96b} = \frac{1}{a}\sum_{j=1}^{a}\frac{m-\mu(A_j)}{m}.$$
 
-[Original PDF p. 88 — check-p88](../figures/check-p88.png)
+[Original PDF p. 88 — check-p88 no Drive](https://drive.google.com/file/d/1G9QDoUNknogGBazJSsK1Lsbxg2ArDdXx/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p88.png`
 
 <!-- PDF_PAGE: 89 -->
 
@@ -393,7 +393,7 @@ Using the LCOM metric can help architects find classes that are
 
 Usage of class fields A, B and C by methods m1, m2 and m3 illustrates differences in cohesion.
 
-[Original PDF p. 89 — asset-p0089-01](../figures/asset-p0089-01.png)
+[Original PDF p. 89 — asset-p0089-01 no Drive](https://drive.google.com/file/d/1JqmhpADP7S1RYL9rs06qAkf_mxKOVNa4/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0089-01.png`
 
 <!-- PDF_PAGE: 90 -->
 
@@ -509,7 +509,7 @@ $$A=\frac{\sum m^a}{\sum m^c+\sum m^a}.$$
 
 Here the raised letters identify abstract (`a`) and concrete (`c`) elements as explained beside the original equation.
 
-[Original PDF p. 92 — check-p92](../figures/check-p92.png)
+[Original PDF p. 92 — check-p92 no Drive](https://drive.google.com/file/d/1ewoVtO3wDBm_aVvee1CyVmLUjz30mPG0/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p92.png`
 
 <!-- PDF_PAGE: 93 -->
 
@@ -568,7 +568,7 @@ The raised letters label efferent and afferent coupling as in the printed equati
 
 $$D=|A+I-1|.$$
 
-[Original PDF p. 93 — check-p93](../figures/check-p93.png)
+[Original PDF p. 93 — check-p93 no Drive](https://drive.google.com/file/d/1ua9aIzpTP4nkAVa-FuCYHc1VcptvTEmF/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/check-p93.png`
 
 <!-- PDF_PAGE: 94 -->
 
@@ -591,7 +591,7 @@ mixture of these two competing concerns. For example, graphing a
 
 The main sequence plots idealized coupling between abstractness A and instability I from their respective 1 limits.
 
-[Original PDF p. 94 — asset-p0094-01](../figures/asset-p0094-01.png)
+[Original PDF p. 94 — asset-p0094-01 no Drive](https://drive.google.com/file/d/1mTtT9P4Kwb65jYkuR_vXwS2fafkQ5CGY/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0094-01.png`
 
 <!-- PDF_PAGE: 95 -->
 
@@ -615,7 +615,7 @@ Classes that fall too far into the upper righthand corner enter what architects
 
 The component's distance from the main sequence is marked D.
 
-[Original PDF p. 95 — asset-p0095-01](../figures/asset-p0095-01.png)
+[Original PDF p. 95 — asset-p0095-01 no Drive](https://drive.google.com/file/d/11rrClejlUBHJt6RSya6b_zmZ71zGdWfF/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0095-01.png`
 
 <!-- PDF_PAGE: 96 -->
 
@@ -641,7 +641,7 @@ a migration, or assess technical debt.
 
 Concrete stable modules near the origin risk the zone of pain; very abstract unstable modules enter the zone of uselessness.
 
-[Original PDF p. 96 — asset-p0096-01](../figures/asset-p0096-01.png)
+[Original PDF p. 96 — asset-p0096-01 no Drive](https://drive.google.com/file/d/17tRhEk0Rkx29Vr8WAOGwLQdlbNP9dwUB/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0096-01.png`
 
 <!-- PDF_PAGE: 97 -->
 
@@ -790,7 +790,7 @@ Locality
 
 Connascence classes progress from static name, type and meaning to dynamic execution, timing, value and identity, with a refactoring direction toward weaker coupling.
 
-[Original PDF p. 104 — asset-p0104-01](../figures/asset-p0104-01.png)
+[Original PDF p. 104 — asset-p0104-01 no Drive](https://drive.google.com/file/d/1IaaC8m0hJrRQn6Ta-RDiyG4O4KYC1Xdz/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0104-01.png`
 
 <!-- PDF_PAGE: 105 -->
 

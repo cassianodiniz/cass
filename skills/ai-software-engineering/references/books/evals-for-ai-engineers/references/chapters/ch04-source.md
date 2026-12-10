@@ -125,7 +125,7 @@ The workflow (Figure 4-1) requires effort, but it pays off.
 
 Collaborative evaluation workflow: prepare the annotation team, rubrics, shared set, and independent labels; measure agreement; resolve disagreements, revise and iterate; finalize rubrics and gold-standard labels.
 
-[Original PDF p. 104 — figure-p0104-01](../figures/figure-p0104-01.png)
+[Original PDF p. 104 — figure-p0104-01 no Drive](https://drive.google.com/file/d/1VdCGIF0utupQrEdqKwX3uM4Wi4pBAcfW/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0104-01.png`
 
 <!-- PDF_PAGE: 105 -->
 
@@ -151,7 +151,7 @@ Percent agreement is easy to compute and easy to interpret. But it has a serious
 
 Consider a scenario where 95% of your traces are Pass and only 5% are Fail. If both annotators simply labeled everything as Pass, they would agree on 95% of traces, even though neither is actually reading the traces carefully. The high agreement would be an artifact of the skewed label distribution, not evidence that the rubric is clear.
 
-[Original PDF p. 105 — page-p0105](../figures/page-p0105.png)
+[Original PDF p. 105 — page-p0105 no Drive](https://drive.google.com/file/d/1ItaMEBjq2NJJ3JLpVjL8w7sHyvacfnFS/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0105.png`
 
 <!-- PDF_PAGE: 106 -->
 
@@ -173,7 +173,7 @@ To compute Pe , you calculate how often each annotator uses each label, then com
 
 A Kappa of 1 means perfect agreement. The annotators agreed on everything, and none of that agreement is attributable to chance. A Kappa of 0 means the annotators agreed exactly as often as chance would predict, so their agreement is meaningless. A negative Kappa means they agreed less often than chance, which suggests systematic disagreement (perhaps they are using opposite interpretations of the rubric).
 
-[Original PDF p. 106 — page-p0106](../figures/page-p0106.png)
+[Original PDF p. 106 — page-p0106 no Drive](https://drive.google.com/file/d/1s-vhLy9I2OUB4ATRk_0aODPPCllxKkwe/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0106.png`
 
 <!-- PDF_PAGE: 107 -->
 
@@ -232,7 +232,7 @@ Step 3: Compute Kappa
 
 `Pₑ = (0.85 × 0.80) + (0.15 × 0.20) = 0.68 + 0.03 = 0.71`
 
-[Original PDF p. 107 — page-p0107](../figures/page-p0107.png)
+[Original PDF p. 107 — page-p0107 no Drive](https://drive.google.com/file/d/1x90CEv7WqICihF3fiTbwUdDxiIW8HnAd/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0107.png`
 
 <!-- PDF_PAGE: 108 -->
 
@@ -264,7 +264,7 @@ In practice, aim for κ ≥ 0.6 before treating your labels as reliable. Below t
 
 How strict you need to be depends on what you're using the labels for. For rubric iteration (that is, deciding whether your failure categories need splitting or merging), κ around 0.5 is workable. For validating an LLM judge against human labels, aim for at least 0.6. For labels that feed into model training or regulatory reporting, aim for 0.7 or higher. Note that κ ≥ 0.6 is very challenging for subjective tasks; in many real-world annotation projects, κ around 0.4 already represents meaningful progress.
 
-[Original PDF p. 108 — page-p0108](../figures/page-p0108.png)
+[Original PDF p. 108 — page-p0108 no Drive](https://drive.google.com/file/d/1vBwHUcNNyCTfOZaQrdiL6K9UjuQu4uBZ/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0108.png`
 
 <!-- PDF_PAGE: 109 -->
 
@@ -413,7 +413,7 @@ print (f"Cohen's Kappa:     {cohens_kappa  (annotations_a   ,
 annotations_b   ):.3f }")
 ```
 
-[Original PDF p. 111 — page-p0111](../figures/page-p0111.png)
+[Original PDF p. 111 — page-p0111 no Drive](https://drive.google.com/file/d/1Q2lvBEoCLp-9FiNNbSFeZweFZnFYqZ8k/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0111.png`
 
 <!-- PDF_PAGE: 112 -->
 
@@ -459,7 +459,7 @@ prioritizing which acceptable responses to improve further),
 
 `κ_w = (P_o(w) − P_e(w)) / (1 − P_e(w))`
 
-[Original PDF p. 112 — page-p0112](../figures/page-p0112.png)
+[Original PDF p. 112 — page-p0112 no Drive](https://drive.google.com/file/d/1c1aDuter_-Cac-2lCWOj0tA0s-_fAZS2/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0112.png`
 
 <!-- PDF_PAGE: 113 -->
 

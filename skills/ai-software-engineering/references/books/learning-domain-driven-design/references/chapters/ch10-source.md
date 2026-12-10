@@ -44,7 +44,7 @@ Changes that invalidate the bounded contexts' boundaries typically occur when th
 
 A new requirement overlaps two candidate contexts and provides evidence for testing their boundaries.
 
-[Original PDF p. 291 — asset-p0291-01](../figures/asset-p0291-01.png)
+[Original PDF p. 291 — asset-p0291-01 no Drive](https://drive.google.com/file/d/1KXamn_C3PhwHjlEhNYvxTy3bLcZa82Y_/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0291-01.png`
 
 <!-- PDF_PAGE: 292 -->
 
@@ -58,7 +58,7 @@ Figure 10-2. Wide bounded context boundaries
 
 A coarse starting context may group generic, core and supporting subdomains with dependency lines.
 
-[Original PDF p. 292 — asset-p0292-01](../figures/asset-p0292-01.png)
+[Original PDF p. 292 — asset-p0292-01 no Drive](https://drive.google.com/file/d/1wfs_pJVASInT4fGtRe3NdiTPnq6cTGbt/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0292-01.png`
 
 <!-- PDF_PAGE: 293 -->
 
@@ -89,7 +89,7 @@ We can use another heuristic to define the difference between complex and simple
 
 The logic decision tree distinguishes supporting or generic work from core work, then checks data complexity, money, analytics and auditing.
 
-[Original PDF p. 294 — asset-p0294-01](../figures/asset-p0294-01.png)
+[Original PDF p. 294 — asset-p0294-01 no Drive](https://drive.google.com/file/d/1_32Ovj1CkuAN4oLs1G4PRSUsmQAsZgde/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0294-01.png`
 
 <!-- PDF_PAGE: 295 -->
 
@@ -124,7 +124,7 @@ based on these heuristics.
 
 The architecture decision tree routes multiple persistent models to CQRS, otherwise considering transaction script, active record and domain model.
 
-[Original PDF p. 297 — asset-p0297-01](../figures/asset-p0297-01.png)
+[Original PDF p. 297 — asset-p0297-01 no Drive](https://drive.google.com/file/d/1DDtgs_KRH9dEs3wmuPNXLdBY1eDuMjTo/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0297-01.png`
 
 <!-- PDF_PAGE: 298 -->
 
@@ -146,7 +146,7 @@ The difference between the testing strategies in the figure is their emphasis on
 
 Testing pyramid, diamond and reversed pyramid allocate different emphasis to unit, integration and end-to-end tests.
 
-[Original PDF p. 298 — asset-p0298-01](../figures/asset-p0298-01.png)
+[Original PDF p. 298 — asset-p0298-01 no Drive](https://drive.google.com/file/d/1OP7TMuiN39vCrIgAPJ3u-xsi0GEwNGg2/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0298-01.png`
 
 <!-- PDF_PAGE: 299 -->
 
@@ -186,7 +186,7 @@ Figure 10-6. Testing strategy decision tree
 
 The testing heuristic associates transaction script with reversed pyramid, active record with diamond, and domain models with pyramid.
 
-[Original PDF p. 301 — asset-p0301-01](../figures/asset-p0301-01.png)
+[Original PDF p. 301 — asset-p0301-01 no Drive](https://drive.google.com/file/d/1riqpRj8WR4LeB_wmJw38Fmzo493cm04q/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0301-01.png`
 
 <!-- PDF_PAGE: 302 -->
 
@@ -209,7 +209,7 @@ tree gives you a solid starting point for making the essential design
 
 The combined decision path links subdomain type and business logic complexity to logic pattern, architecture and testing strategy.
 
-[Original PDF p. 302 — asset-p0302-01](../figures/asset-p0302-01.png)
+[Original PDF p. 302 — asset-p0302-01 no Drive](https://drive.google.com/file/d/1_S0Nlkz-7_0tDo8qBD5LFfrbPPt-Itpc/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0302-01.png`
 
 <!-- PDF_PAGE: 303 -->
 

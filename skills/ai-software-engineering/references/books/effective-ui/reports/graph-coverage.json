@@ -1,0 +1,134 @@
+{
+  "chapter_lines": {
+    "afterword-source.md": 21,
+    "ch01-source.md": 2372,
+    "ch02-source.md": 2168,
+    "ch03-source.md": 2377,
+    "ch04-source.md": 1706,
+    "ch05-source.md": 2017,
+    "ch06-source.md": 1925,
+    "ch07-source.md": 1752,
+    "ch08-source.md": 1668,
+    "ch09-source.md": 1046,
+    "credits-source.md": 141,
+    "front-source.md": 819,
+    "index-source.md": 609
+  },
+  "diagnostics": {
+    "node_count": 518,
+    "unverified_node_count": 0,
+    "raw_edge_count": 661,
+    "non_object_edges": 0,
+    "missing_endpoint_edges": 0,
+    "dangling_endpoint_edges": 0,
+    "external_reference_edges": 0,
+    "self_loop_edges": 0,
+    "valid_candidate_edges": 661,
+    "exact_duplicate_edges": 0,
+    "directed_unique_endpoint_pairs": 661,
+    "directed_same_endpoint_collapsed_edges": 0,
+    "undirected_unique_endpoint_pairs": 661,
+    "undirected_same_endpoint_collapsed_edges": 0,
+    "same_endpoint_group_count": 0,
+    "relation_variant_groups": 0,
+    "source_file_variant_groups": 0,
+    "source_location_variant_groups": 0,
+    "context_variant_groups": 0,
+    "post_build_graph_type": "DiGraph",
+    "post_build_node_count": 518,
+    "post_build_edge_count": 661,
+    "post_build_error": "",
+    "producer_suppression": {
+      "path": "graphify/extract.py",
+      "total_sites": 13,
+      "sites": [
+        {
+          "line": 2089,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids = {n[\"id\"] for n in nodes}"
+        },
+        {
+          "line": 2787,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids = {n[\"id\"] for n in nodes}"
+        },
+        {
+          "line": 2789,
+          "name": "seen_doc_refs",
+          "tuple_arity": 0,
+          "sample": "seen_doc_refs: set[str] = set()"
+        },
+        {
+          "line": 3415,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids: set[str] = {n[\"id\"] for n in nodes}"
+        },
+        {
+          "line": 3562,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids = {n.get(\"id\") for n in nodes}"
+        },
+        {
+          "line": 6034,
+          "name": "seen_keys",
+          "tuple_arity": 0,
+          "sample": "seen_keys: set[tuple] = set()"
+        },
+        {
+          "line": 6220,
+          "name": "seen_keys",
+          "tuple_arity": 0,
+          "sample": "seen_keys: set[tuple] = set()"
+        },
+        {
+          "line": 6328,
+          "name": "seen_bases",
+          "tuple_arity": 3,
+          "sample": "seen_bases: set[tuple[str, str, str]] = set()"
+        },
+        {
+          "line": 11305,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids: set[str] = set()"
+        },
+        {
+          "line": 11413,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids: set[str] = set()"
+        },
+        {
+          "line": 11492,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids: set[str] = set()"
+        },
+        {
+          "line": 12017,
+          "name": "seen_ids",
+          "tuple_arity": 0,
+          "sample": "seen_ids: set[str] = set()"
+        },
+        {
+          "line": 12018,
+          "name": "seen_edges",
+          "tuple_arity": 4,
+          "sample": "seen_edges: set[tuple[str, str, str, str | None]] = set()"
+        }
+      ],
+      "error": ""
+    },
+    "examples": []
+  },
+  "nodes": 518,
+  "edges": 661,
+  "reported_tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

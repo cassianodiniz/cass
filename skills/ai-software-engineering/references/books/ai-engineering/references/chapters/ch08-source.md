@@ -434,7 +434,7 @@ reference, Llama 2 and Llama 3 were trained using 2 trillion and 16 trillion
 
 Data quality and diversity example reports generation-quality scores of 3.49 for wikiHow, 3.33 for unfiltered Stack Exchange, and 3.83 for filtered Stack Exchange.
 
-[Original PDF p. 712 — asset-p0712-01](../figures/asset-p0712-01.png)
+[Original PDF p. 712 — asset-p0712-01 no Drive](https://drive.google.com/file/d/1JtT0bhnxSasLnIXXHbVjhYgZXEhH9xa2/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0712-01.png`
 
 <!-- PDF_PAGE: 713 -->
 
@@ -509,7 +509,7 @@ Before investing in curating a large dataset, you might want to start with a sma
 
 SNLI comparison: with 100 examples, model choice yields larger validation-accuracy differences than in the illustrated large-data case with 550K examples.
 
-[Original PDF p. 715 — asset-p0715-01](../figures/asset-p0715-01.png)
+[Original PDF p. 715 — asset-p0715-01 no Drive](https://drive.google.com/file/d/1ILBXdMLG-U_TGOAUQLAmWtidn1B6h8W5/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0715-01.png`
 
 <!-- PDF_PAGE: 716 -->
 
@@ -590,7 +590,7 @@ performance, the diversity of the examples matters, too. The paper “Scaling
 
 A conceptual learning curve has steep initial performance gains as examples are added and then a plateau.
 
-[Original PDF p. 718 — asset-p0718-01](../figures/asset-p0718-01.png)
+[Original PDF p. 718 — asset-p0718-01 no Drive](https://drive.google.com/file/d/1PFMSkxQt9eWIUB_-dFVtUjorVW3CLOMc/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0718-01.png`
 
 <!-- PDF_PAGE: 719 -->
 
@@ -623,7 +623,7 @@ How much data to use for finetuning is determined not just by what you need but 
 
 Held-out normalized performance versus number of finetuning tasks for 8B, 62B and 540B models.
 
-[Original PDF p. 720 — asset-p0720-01](../figures/asset-p0720-01.png)
+[Original PDF p. 720 — asset-p0720-01 no Drive](https://drive.google.com/file/d/1y82tAN9K7B9ru86eWOV-gxcyCgWQ8DNz/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0720-01.png`
 
 <!-- PDF_PAGE: 721 -->
 
@@ -895,7 +895,7 @@ Transaction   Status  : [Completed  /Pending  /Failed ]
 Description  :  [Transaction   Description  ]
 ```
 
-[Original PDF p. 732 — clipped-p0732](../figures/clipped-p0732.png)
+[Original PDF p. 732 — clipped-p0732 no Drive](https://drive.google.com/file/d/1NNGfoibH-60mJe472WBU4r8yueYTmF6i/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0732.png`
 
 <!-- PDF_PAGE: 733 -->
 
@@ -1042,7 +1042,7 @@ responses with AI-generated instructions? Some researchers, such as Köksal avoi
 
 Synthetic task construction example contrasts a seed brainstorming task with a generated task in a different domain.
 
-[Original PDF p. 743 — asset-p0743-01](../figures/asset-p0743-01.png)
+[Original PDF p. 743 — asset-p0743-01 no Drive](https://drive.google.com/file/d/1wSmiUrCBrK7hcOlVGLxGj2uhEuSrEVlN/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0743-01.png`
 
 <!-- PDF_PAGE: 744 -->
 
@@ -1310,7 +1310,7 @@ Most frequent synthetic verb–noun pairs from GPT-4 and GPT-3; the figure also 
 
 Overlaid GPT-4 and GPT-3 synthetic output sequence-length histograms, with frequency on a logarithmic axis.
 
-[Original PDF p. 757 — asset-p0757-01](../figures/asset-p0757-01.png) · [Original PDF p. 757 — asset-p0757-02](../figures/asset-p0757-02.png)
+[Original PDF p. 757 — asset-p0757-01 no Drive](https://drive.google.com/file/d/1pPXpmjZwCrDwlIrmqPVkwmUUxRhV8VZ7/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0757-01.png` · [Original PDF p. 757 — asset-p0757-02 no Drive](https://drive.google.com/file/d/1HYkf7kfWEJyeD_9yQantA6odkqDlPk5c/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0757-02.png`
 
 <!-- PDF_PAGE: 758 -->
 
@@ -1565,7 +1565,7 @@ match the format of the finetuning data. For example, if the training data
 
 The item flagged as a formula is the author’s literal prompt template: `{INPUT} -->`.
 
-[Original PDF p. 767 — check-p767](../figures/check-p767.png)
+[Original PDF p. 767 — check-p767 no Drive](https://drive.google.com/file/d/1OipKx0Ba2OFVcRX-DAQ5KD88mzUHjCNQ/view?usp=drivesdk) `Imagens/ai-engineering/check-p767.png`
 
 <!-- PDF_PAGE: 768 -->
 

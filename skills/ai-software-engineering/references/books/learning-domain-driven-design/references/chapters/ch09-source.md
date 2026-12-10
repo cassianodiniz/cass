@@ -82,7 +82,7 @@ A proxy translates the source model of the request into the target model.
 
 The synchronous proxy transforms both the outgoing request and the incoming response.
 
-[Original PDF p. 261 — asset-p0261-01](../figures/asset-p0261-01.png) · [Original PDF p. 261 — asset-p0261-02](../figures/asset-p0261-02.png)
+[Original PDF p. 261 — asset-p0261-01 no Drive](https://drive.google.com/file/d/1uhWvRONm87FguQ80nX0XmbOJSZIBHJWs/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0261-01.png` · [Original PDF p. 261 — asset-p0261-02 no Drive](https://drive.google.com/file/d/1OWZcnBTLrLnnbwCs6x8JUTDaEQUmbI63/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0261-02.png`
 
 <!-- PDF_PAGE: 262 -->
 
@@ -106,7 +106,7 @@ An API gateway publishes three interface versions for different downstream clien
 
 An API gateway can function as an anticorruption layer for downstream callers.
 
-[Original PDF p. 262 — asset-p0262-01](../figures/asset-p0262-01.png) · [Original PDF p. 262 — asset-p0262-02](../figures/asset-p0262-02.png)
+[Original PDF p. 262 — asset-p0262-01 no Drive](https://drive.google.com/file/d/1xCH-Zl_ieRPWzV4BrkoxPV7sUyG_z81j/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0262-01.png` · [Original PDF p. 262 — asset-p0262-02 no Drive](https://drive.google.com/file/d/1ZmtXHBmwX0bvd5uVFceHTFtcaOH5owS3/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0262-02.png`
 
 <!-- PDF_PAGE: 263 -->
 
@@ -126,7 +126,7 @@ In addition to translating the messages' model, the intercepting component can a
 
 The asynchronous message translator consumes a message in one model and emits another.
 
-[Original PDF p. 263 — asset-p0263-01](../figures/asset-p0263-01.png)
+[Original PDF p. 263 — asset-p0263-01 no Drive](https://drive.google.com/file/d/1O0GMT5_WIHGO0M1MnKJK4TOTFxiQNW9M/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0263-01.png`
 
 <!-- PDF_PAGE: 264 -->
 
@@ -140,7 +140,7 @@ The asynchronous message translator consumes a message in one model and emits an
 
 An upstream open-host service translates internal domain events into a published language.
 
-[Original PDF p. 264 — asset-p0264-01](../figures/asset-p0264-01.png)
+[Original PDF p. 264 — asset-p0264-01 no Drive](https://drive.google.com/file/d/1VR9oj4JlULgYE2x8vlt908KcwX9fMcNT/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0264-01.png`
 
 <!-- PDF_PAGE: 265 -->
 
@@ -164,7 +164,7 @@ Another common use case for aggregation of source data is combining multiple fin
 
 Three individual requests are combined into one batch.
 
-[Original PDF p. 265 — asset-p0265-01](../figures/asset-p0265-01.png)
+[Original PDF p. 265 — asset-p0265-01 no Drive](https://drive.google.com/file/d/1Pt63T7P0A_eYh0Y8FjGrPLBlIXgkyJ1g/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0265-01.png`
 
 <!-- PDF_PAGE: 266 -->
 
@@ -192,7 +192,7 @@ An asynchronous aggregator groups input requests before publishing a batch.
 
 A synchronous proxy stores incoming requests and combines them into an upstream batched request.
 
-[Original PDF p. 266 — asset-p0266-01](../figures/asset-p0266-01.png) · [Original PDF p. 266 — asset-p0266-02](../figures/asset-p0266-02.png)
+[Original PDF p. 266 — asset-p0266-01 no Drive](https://drive.google.com/file/d/1Jon4OVpk814IXmkYLFSiNNfh3vKr_xfO/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0266-01.png` · [Original PDF p. 266 — asset-p0266-02 no Drive](https://drive.google.com/file/d/1GGP_QhIJuhX16qR8eDnl6z45vlG20Hy1/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0266-02.png`
 
 <!-- PDF_PAGE: 267 -->
 
@@ -210,7 +210,7 @@ Figure 9-10. Simplifying the integration model using the anticorruption layer pa
 
 A stateful anticorruption layer uses storage to consolidate models from several upstream contexts.
 
-[Original PDF p. 267 — asset-p0267-01](../figures/asset-p0267-01.png)
+[Original PDF p. 267 — asset-p0267-01 no Drive](https://drive.google.com/file/d/1IoZrHnH2HvLtwK5TPWMmrwcrM8gQ0J_w/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0267-01.png`
 
 <!-- PDF_PAGE: 268 -->
 
@@ -368,7 +368,7 @@ When using a relational database, it's convenient to leverage the database's abi
 
 Domain events and state commit together; the message relay later publishes unpublished events.
 
-[Original PDF p. 271 — asset-p0271-01](../figures/asset-p0271-01.png)
+[Original PDF p. 271 — asset-p0271-01 no Drive](https://drive.google.com/file/d/1CeonznDJYbyHhnlxWiKuqO9fkebsTEyV/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0271-01.png`
 
 <!-- PDF_PAGE: 272 -->
 
@@ -414,7 +414,7 @@ Pull: polling publisher
 
 Aggregate state and an outbox table share the transaction, with a separate relay reading and publishing the outbox.
 
-[Original PDF p. 272 — asset-p0272-01](../figures/asset-p0272-01.png)
+[Original PDF p. 272 — asset-p0272-01 no Drive](https://drive.google.com/file/d/1yThlcP4mdvsLeYr429QIAXe4qx6pRSpp/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0272-01.png`
 
 <!-- PDF_PAGE: 273 -->
 
@@ -476,7 +476,7 @@ public void Process(CampaignActivated @event)
 
 The campaign publishing saga reacts to CampaignActivated, requests AdPublishing, and correlates success or rejection events with the aggregate.
 
-[Original PDF p. 275 — asset-p0275-01](../figures/asset-p0275-01.png)
+[Original PDF p. 275 — asset-p0275-01 no Drive](https://drive.google.com/file/d/1TtpXuHNPEzHi9OlXieE3_roY9jsVEmkS/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0275-01.png`
 
 <!-- PDF_PAGE: 276 -->
 
@@ -618,7 +618,7 @@ As a simple rule of thumb, if a saga contains if-else statements to choose the c
 
 The application instantiates a process manager that manages its own state and coordinates target components.
 
-[Original PDF p. 279 — asset-p0279-01](../figures/asset-p0279-01.png)
+[Original PDF p. 279 — asset-p0279-01 no Drive](https://drive.google.com/file/d/1TvwjbZB8w2hc6f0oJkyOyNwcKwFsOUXx/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0279-01.png`
 
 <!-- PDF_PAGE: 280 -->
 
@@ -638,7 +638,7 @@ From an implementation perspective, process managers are often implemented as ag
 
 A trip-booking process manager persists state while coordinating routing, flights, hotels and approval tracking.
 
-[Original PDF p. 280 — asset-p0280-01](../figures/asset-p0280-01.png)
+[Original PDF p. 280 — asset-p0280-01 no Drive](https://drive.google.com/file/d/1DNScl58hdvjvOoBdhqDvmtuF7RZNUT3E/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0280-01.png`
 
 <!-- PDF_PAGE: 281 -->
 

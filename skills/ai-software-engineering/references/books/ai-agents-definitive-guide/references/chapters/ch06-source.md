@@ -73,7 +73,7 @@ The first step in building this approval gate is moving from hardcoded rules to 
 
 Governance control plane: LangGraph handles the user interface, passes ToolRequest to an A2A governor, and receives the final answer. The governor produces audit log and A2A events. The governance gate routes approved work to a privileged executor or restricted work to human interruption.
 
-[Original figure 1 from PDF p. 224](../figures/page-0224-figure-1.png)
+[Original figure 1 from PDF p. 224 no Drive](https://drive.google.com/file/d/1fdKLKUpSfkiWFx6STjsHZ65OPgfrgIV2/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0224-figure-1.png`
 
 <!-- PDF_PAGE: 225 -->
 
@@ -321,7 +321,7 @@ This Docker setup works well for headless agent execution and governed workflows
 
 Path validation: relative paths are joined to the base. Absolute paths first require a boundary check. After resolving the path and links, an out-of-bound destination is blocked; a safe path can proceed to the file operation.
 
-[Original figure 1 from PDF p. 236](../figures/page-0236-figure-1.png)
+[Original figure 1 from PDF p. 236 no Drive](https://drive.google.com/file/d/1lkgAyf21Ug9d-jPwpKxJWY6hmr1dOPvl/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0236-figure-1.png`
 
 <!-- PDF_PAGE: 237 -->
 
@@ -339,7 +339,7 @@ For instance, you can run the agents inside a locked-down container and expose o
 
 Deployment boundary: browser to Streamlit on port 8501 only. Streamlit reaches FastAPI over localhost:8010. Agent calls and scheduler write inside the working directory. External APIs are reached outbound only.
 
-[Original figure 1 from PDF p. 237](../figures/page-0237-figure-1.png)
+[Original figure 1 from PDF p. 237 no Drive](https://drive.google.com/file/d/1paqL9PvcasjINb1gaeXU76ldTHwOhLPK/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0237-figure-1.png`
 
 <!-- PDF_PAGE: 238 -->
 
@@ -428,7 +428,7 @@ Figure 6-4. Sandbox state transitions. Fiaure 6-4. Sandbox state transitions.
 
 Sandbox.create enters Running. Pause preserves memory and files without executing code. Connect resumes from Paused. Kill releases resources and cannot be resumed.
 
-[Original figure 1 from PDF p. 242](../figures/page-0242-figure-1.png)
+[Original figure 1 from PDF p. 242 no Drive](https://drive.google.com/file/d/1pMVdoaK826XBfRkFA01IP1h1CBmrgDXy/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0242-figure-1.png`
 
 <!-- PDF_PAGE: 243 -->
 

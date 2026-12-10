@@ -1,6 +1,6 @@
 {
   "name": "cass",
-  "version": "4.10.0",
+  "version": "4.11.0",
   "description": "Dezesseis skills para trabalhar com IA: entrevista, planejamento com protótipo, construção com prova, revisão independente, pesquisa e design. spec-plan, implementar, gpt-implementar e build-review usam plan.md, checks.md e tasks.md, com scripts que conferem cada etapa. Inclui ask-me, auto-think, search, gpt-optimizer, design-critique, issue, oq, handoff, otimizar-arquitetura, aprender-com-a-sessao, writin-skills e ai-software-engineering.",
   "author": {
     "name": "Cassiano Diniz",

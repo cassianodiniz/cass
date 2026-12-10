@@ -48,7 +48,7 @@ Supporting       No             Low              Low             In-house/outsou
 | Generic | No | High | Low | Buy/adopt | Solved |
 | Supporting | No | Low | Low | In-house/outsource | Obvious |
 
-[Original PDF p. 486 — check-p486](../figures/check-p486.png)
+[Original PDF p. 486 — check-p486 no Drive](https://drive.google.com/file/d/1muN4hR0-KNhmfGodg4aotQsAaywhRxXT/view?usp=drivesdk) `Imagens/learning-domain-driven-design/check-p486.png`
 
 <!-- PDF_PAGE: 487 -->
 
@@ -72,7 +72,7 @@ Figure E-1. Decision tree summarizing heuristics for tactical decision-making
 
 The closing decision tree summarizes business logic, architecture and testing guidance by subdomain and model complexity.
 
-[Original PDF p. 488 — asset-p0488-01](../figures/asset-p0488-01.png)
+[Original PDF p. 488 — asset-p0488-01 no Drive](https://drive.google.com/file/d/1MsXd_d-AaH0r-rh9FmR5PXIimVMbHRBR/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0488-01.png`
 
 <!-- PDF_PAGE: 489 -->
 

@@ -172,7 +172,7 @@ Adjusting the system's modules is a relatively safe form of refactoring. You are
 
 Marketing reorganizes packages from technical layers into logical subdomains.
 
-[Original PDF p. 375 — asset-p0375-01](../figures/asset-p0375-01.png)
+[Original PDF p. 375 — asset-p0375-01 no Drive](https://drive.google.com/file/d/1BeJkLpKkWvOw2IJhpgqBqDZncacl0sG_/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0375-01.png`
 
 <!-- PDF_PAGE: 376 -->
 
@@ -205,7 +205,7 @@ When the minimum required bounded contexts are in place, examine the relationshi
 
 Optimization is extracted from the broad Marketing context into its own context.
 
-[Original PDF p. 377 — asset-p0377-01](../figures/asset-p0377-01.png)
+[Original PDF p. 377 — asset-p0377-01 no Drive](https://drive.google.com/file/d/1dal4175hsFrDbEajm_uqXngd4gPJNyvM/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0377-01.png`
 
 <!-- PDF_PAGE: 378 -->
 
@@ -269,7 +269,7 @@ Figure 13-3. A strangler fig growing on top of its host tree (source: https://un
 
 The strangler fig photograph depicts growth surrounding another tree.
 
-[Original PDF p. 382 — asset-p0382-01](../figures/asset-p0382-01.png)
+[Original PDF p. 382 — asset-p0382-01 no Drive](https://drive.google.com/file/d/1dO6j7HbPO4DDYhWmvh6AVXe7McW8R5V2/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0382-01.png`
 
 <!-- PDF_PAGE: 383 -->
 
@@ -307,7 +307,7 @@ complex integration between the contexts, which in many cases can entail
 
 The strangler migration façade routes some clients to legacy and some to modern functionality until migration finishes.
 
-[Original PDF p. 383 — asset-p0383-01](../figures/asset-p0383-01.png)
+[Original PDF p. 383 — asset-p0383-01 no Drive](https://drive.google.com/file/d/1QmZlOfnE5aRULoNOKbowbERYs_-goQ8V/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0383-01.png`
 
 <!-- PDF_PAGE: 384 -->
 
@@ -343,7 +343,7 @@ from state-based to event-sourced aggregates will be orders of magnitude
 
 Modern and legacy functionality initially share a database during migration; modern functionality eventually takes it over.
 
-[Original PDF p. 384 — asset-p0384-01](../figures/asset-p0384-01.png)
+[Original PDF p. 384 — asset-p0384-01 no Drive](https://drive.google.com/file/d/1-6cLkuKItGOy15C4ruQBzhiE-k0gvND_/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0384-01.png`
 
 <!-- PDF_PAGE: 385 -->
 

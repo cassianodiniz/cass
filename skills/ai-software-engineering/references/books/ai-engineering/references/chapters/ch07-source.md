@@ -180,7 +180,7 @@ not just in data and hardware, but also in ML talent. Therefore, finetuning is
 
 Code Llama family illustrates continued code and Python training, long-context finetuning, and instruction finetuning from Llama 2 models.
 
-[Original PDF p. 601 — asset-p0601-01](../figures/asset-p0601-01.png)
+[Original PDF p. 601 — asset-p0601-01 no Drive](https://drive.google.com/file/d/13GMdfPOdokb8Q8BSIAzGtNVDvG0Pklfu/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0601-01.png`
 
 <!-- PDF_PAGE: 602 -->
 
@@ -377,7 +377,7 @@ happen:
 
 Prompting includes examples at inference time; finetuning first uses examples to adapt a model and later feeds inputs to the adapted model.
 
-[Original PDF p. 611 — asset-p0611-01](../figures/asset-p0611-01.png)
+[Original PDF p. 611 — asset-p0611-01 no Drive](https://drive.google.com/file/d/1u-3ecI2BqRopP-TJekisUT6uxB9inDbc/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0611-01.png`
 
 <!-- PDF_PAGE: 612 -->
 
@@ -404,7 +404,7 @@ Another issue is when it fails to follow the expected output format. For example
 
 > Original source layout: Table 7-2 is clipped after the first finetuning column, and part of the last visible column’s heading and cells is cut. Preserve the Base model, Base model + RAG and FT-reg columns.
 
-[Original PDF p. 613 — clipped-p0613](../figures/clipped-p0613.png)
+[Original PDF p. 613 — clipped-p0613 no Drive](https://drive.google.com/file/d/1c6dBeY6CQHgBxZNoO9kzl9scmPIyeW7o/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0613.png`
 
 <!-- PDF_PAGE: 614 -->
 
@@ -434,7 +434,7 @@ So the workflow to adapt a model to a task might work as follows. Note that befo
 
 Illustrated progression from prompting and examples through retrieval and finetuning, with potential combination of retrieval and a finetuned model.
 
-[Original PDF p. 616 — asset-p0616-01](../figures/asset-p0616-01.png)
+[Original PDF p. 616 — asset-p0616-01 no Drive](https://drive.google.com/file/d/1Rj-ifEvS48FSnsg0lVXUFgYhtPu5QrKB/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0616-01.png`
 
 <!-- PDF_PAGE: 617 -->
 
@@ -513,7 +513,7 @@ It's useful to know how much memory a model needs so that you can use the right 
 
 Training-memory diagram distinguishes model parameters, layer activations, forward computation, loss and gradients during backpropagation.
 
-[Original PDF p. 622 — asset-p0622-01](../figures/asset-p0622-01.png)
+[Original PDF p. 622 — asset-p0622-01 no Drive](https://drive.google.com/file/d/1k0CU9ogwCVo3desa3ppmeuFjlP2214J-/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0622-01.png`
 
 <!-- PDF_PAGE: 623 -->
 
@@ -599,7 +599,7 @@ Before discussing how to reduce the memory needed for each value, it's useful to
 
 Bars compare baseline and reported activation-memory savings at several model sizes, with parameter and optimizer-state memory shown separately.
 
-[Original PDF p. 627 — asset-p0627-01](../figures/asset-p0627-01.png)
+[Original PDF p. 627 — asset-p0627-01 no Drive](https://drive.google.com/file/d/1y9I4Cy8iDVDeH6C1UNGEFCiXhFSzrnMb/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0627-01.png`
 
 <!-- PDF_PAGE: 628 -->
 
@@ -668,7 +668,7 @@ FP32 to FP16) means reducing its precision. Reducing precision can cause
 
 Number-format bit layouts compare FP32, FP16, BF16 and TF32 for exponent range and precision.
 
-[Original PDF p. 629 — asset-p0629-01](../figures/asset-p0629-01.png)
+[Original PDF p. 629 — asset-p0629-01 no Drive](https://drive.google.com/file/d/1e31PnB0z9xwvlrVC94KQ2k-0lspKW7Lm/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0629-01.png`
 
 <!-- PDF_PAGE: 630 -->
 
@@ -730,7 +730,7 @@ Table 7-3. Convert from FP32 values to lower-precision formats. Resultant inaccu
 
 The first two TF32 cells meet the viewport edge of the original. Recorded only the visible digits. Source note: “Values out of bound in FP16 are rounded to infinity.”
 
-[Original PDF p. 630 — clipped-p0630](../figures/clipped-p0630.png) · [Original PDF p. 630 — check-p630](../figures/check-p630.png)
+[Original PDF p. 630 — clipped-p0630 no Drive](https://drive.google.com/file/d/1Y_r9OuKLZYIcEMMlS90npTvTBrzlxQL1/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0630.png` · [Original PDF p. 630 — check-p630 no Drive](https://drive.google.com/file/d/1ajLuLalDQ0GYB0qtJnroLGpUXrkOEjMl/view?usp=drivesdk) `Imagens/ai-engineering/check-p630.png`
 
 <!-- PDF_PAGE: 631 -->
 
@@ -840,7 +840,7 @@ Reduced precision not only reduces the memory footprint but also often improves 
 
 > Original source layout: Table 7-4 is horizontally clipped on the right. Preserve model names, sizes, ARCᵉ, ARCᶜ, and visible HS scores.
 
-[Original PDF p. 635 — clipped-p0635](../figures/clipped-p0635.png)
+[Original PDF p. 635 — clipped-p0635 no Drive](https://drive.google.com/file/d/1TzQLrlIE2CeGr0SyFv6peGXEuS1OiLVe/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0635.png`
 
 <!-- PDF_PAGE: 636 -->
 
@@ -976,7 +976,7 @@ This brings up the question: How to achieve performance close to that of full fi
 
 Accuracy delta versus trainable parameters compares adapters with finetuning top layers.
 
-[Original PDF p. 642 — asset-p0642-01](../figures/asset-p0642-01.png)
+[Original PDF p. 642 — asset-p0642-01 no Drive](https://drive.google.com/file/d/1vK5k7czcQFJtx47DTcW27iKdA7gl2UjB/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0642-01.png`
 
 <!-- PDF_PAGE: 643 -->
 
@@ -992,7 +992,7 @@ Figure 7-8. By inserting two adapter modules into each transformer layer for a B
 
 Adapter modules use a down-projection, nonlinearity and up-projection with a residual path inside Transformer layers.
 
-[Original PDF p. 643 — asset-p0643-01](../figures/asset-p0643-01.png)
+[Original PDF p. 643 — asset-p0643-01 no Drive](https://drive.google.com/file/d/1mT00DN6dfZUnVscOIyQ279Q0djH9mEHC/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0643-01.png`
 
 <!-- PDF_PAGE: 644 -->
 
@@ -1077,7 +1077,7 @@ report issues or ask questions about it. Figure 7-10 shows the result. For “P-
 
 Soft prompts use learned embedding weights that accompany a hard prompt and the rest of the model.
 
-[Original PDF p. 647 — asset-p0647-01](../figures/asset-p0647-01.png)
+[Original PDF p. 647 — asset-p0647-01 no Drive](https://drive.google.com/file/d/1vDQBMriiHupVqShPg58r5KvtGPN4biXA/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0647-01.png`
 
 <!-- PDF_PAGE: 648 -->
 
@@ -1106,7 +1106,7 @@ works and how it solves the challenge posed by early adapter-based
 
 Hugging Face PEFT issue mentions for LoRA, QLoRA, prompt tuning, p-tuning, and prefix tuning; LoRA has the most mentions in the snapshot.
 
-[Original PDF p. 648 — asset-p0648-01](../figures/asset-p0648-01.png)
+[Original PDF p. 648 — asset-p0648-01 no Drive](https://drive.google.com/file/d/10r2FvwqibGsoBTfZcTcGV-fsdUVrzoeJ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0648-01.png`
 
 <!-- PDF_PAGE: 649 -->
 
@@ -1156,7 +1156,7 @@ Figure 7-11. To apply LoRA to a weight matrix W, decompose it into the product o
 
 LoRA adds a low-rank update AB to the existing weight matrix W to obtain W′.
 
-[Original PDF p. 650 — asset-p0650-01](../figures/asset-p0650-01.png)
+[Original PDF p. 650 — asset-p0650-01 no Drive](https://drive.google.com/file/d/1bFnirL88rd2T5_q7j3GgRMZN9P2Nv3rv/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0650-01.png`
 
 <!-- PDF_PAGE: 651 -->
 
@@ -1341,7 +1341,7 @@ which translates to a lower memory footprint.
 
 > Original source layout: Table 7-5 is clipped on the right. Visible columns compare query, key, value and output weight configurations for the given budget, with the visible rank and scores retained.
 
-[Original PDF p. 656 — clipped-p0656](../figures/clipped-p0656.png)
+[Original PDF p. 656 — clipped-p0656 no Drive](https://drive.google.com/file/d/1Cmma1X7emgh7eKgFmOipsBvQg-Ho3K8g/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0656.png`
 
 <!-- PDF_PAGE: 657 -->
 
@@ -1370,7 +1370,7 @@ Figure 7-12. Keeping LoRA adapters separate allows reuse of the same full-rank m
 
 Separate low-rank A/B pairs can be learned over the same base weights for different adapters.
 
-[Original PDF p. 658 — asset-p0658-01](../figures/asset-p0658-01.png)
+[Original PDF p. 658 — asset-p0658-01 no Drive](https://drive.google.com/file/d/11-Cc2TJYPqmE-g6j0dg6AQ8Ei5-v182p/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0658-01.png`
 
 <!-- PDF_PAGE: 659 -->
 
@@ -1524,7 +1524,7 @@ combined. Three approaches covered here are summing, layer stacking, and concate
 
 An ensemble combines member predictions at inference; model merging combines models into one model that generates the output.
 
-[Original PDF p. 668 — asset-p0668-01](../figures/asset-p0668-01.png)
+[Original PDF p. 668 — asset-p0668-01 no Drive](https://drive.google.com/file/d/1b04UbYdR0r5RIPVTrehM9JR8BBWMGDTy/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0668-01.png`
 
 <!-- PDF_PAGE: 669 -->
 
@@ -1544,7 +1544,7 @@ This approach involves adding the weight values of constituent models together. 
 
 Three model-combination shapes: element-wise summing, stacking layers, and concatenation.
 
-[Original PDF p. 669 — asset-p0669-01](../figures/asset-p0669-01.png)
+[Original PDF p. 669 — asset-p0669-01 no Drive](https://drive.google.com/file/d/1ys5GYhXkVAf0LvLSGN4_PNWZv4ObTxjC/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0669-01.png`
 
 <!-- PDF_PAGE: 670 -->
 
@@ -1590,7 +1590,7 @@ Linear transcription of the model-merge equation: `Merge(A, B) = (W_A A + W_B B)
 
 Element-wise averaging example computes new model weights from the corresponding weights of two source models.
 
-[Original PDF p. 670 — asset-p0670-01](../figures/asset-p0670-01.png) · [Original PDF p. 670 — check-p670](../figures/check-p670.png)
+[Original PDF p. 670 — asset-p0670-01 no Drive](https://drive.google.com/file/d/1Ihndqfq80CYuPe4pwLbgU5_p2JGN3zcl/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0670-01.png` · [Original PDF p. 670 — check-p670 no Drive](https://drive.google.com/file/d/1hRekvov3mdOEOD-l_Ub8ZkWioU4tc346/view?usp=drivesdk) `Imagens/ai-engineering/check-p670.png`
 
 <!-- PDF_PAGE: 671 -->
 
@@ -1657,7 +1657,7 @@ spherical surface. Depending on the interpolation, the merged vector can be any 
 
 Spherical interpolation diagram locates merged vector m on the arc between task vectors t₁ and t₂.
 
-[Original PDF p. 673 — asset-p0673-01](../figures/asset-p0673-01.png)
+[Original PDF p. 673 — asset-p0673-01 no Drive](https://drive.google.com/file/d/134LZOT_bmQu_mJkNWpP84hLeEWr3RLKd/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0673-01.png`
 
 <!-- PDF_PAGE: 674 -->
 
@@ -1677,7 +1677,7 @@ Figure 7-17. In Yadav et al.'s experiments, keeping the top 20% of the task vect
 
 Average performance rises sharply as some larger-magnitude task parameters are retained, then flattens across much of the plotted top-k range.
 
-[Original PDF p. 674 — asset-p0674-01](../figures/asset-p0674-01.png)
+[Original PDF p. 674 — asset-p0674-01 no Drive](https://drive.google.com/file/d/12bjysgqr7o7-z0pyL980K11UumGYi2u7/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0674-01.png`
 
 <!-- PDF_PAGE: 675 -->
 
@@ -1711,7 +1711,7 @@ with 32 layers. The procedure works as follows:
 
 Upcycling copies dense attention and normalization weights and replicates the MLP into experts, with a new router and weighted output.
 
-[Original PDF p. 677 — asset-p0677-01](../figures/asset-p0677-01.png)
+[Original PDF p. 677 — asset-p0677-01 no Drive](https://drive.google.com/file/d/1DV1A9ULDNij4yWMUyf1KNwT4gC5WkKfL/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0677-01.png`
 
 <!-- PDF_PAGE: 678 -->
 
@@ -1730,7 +1730,7 @@ Figure 7-19. Use depthwise scaling to create a 48-layer model from a 32-layer mo
 
 Depthwise scaling duplicates and combines blocks from a 32-layer model into 48 layers, followed by continued pretraining.
 
-[Original PDF p. 678 — asset-p0678-01](../figures/asset-p0678-01.png)
+[Original PDF p. 678 — asset-p0678-01 no Drive](https://drive.google.com/file/d/1X9wkecvLs0KySO72y_NzE0RTXaHj9mtC/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0678-01.png`
 
 <!-- PDF_PAGE: 679 -->
 
@@ -1750,7 +1750,7 @@ Concatenation isn't recommended because it doesn't reduce the memory footprint c
 
 Concatenating low-rank adapter components yields a merged adapter whose rank is the sum of the original ranks.
 
-[Original PDF p. 679 — asset-p0679-01](../figures/asset-p0679-01.png)
+[Original PDF p. 679 — asset-p0679-01 no Drive](https://drive.google.com/file/d/1wntclIbZsB8N_7e3B4wndvK-i_OSc9Zf/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0679-01.png`
 
 <!-- PDF_PAGE: 680 -->
 

@@ -42,7 +42,7 @@ Chapter Chapter 24
 
                    Page 1225 of 1641
 
-[Original PDF p. 1225 — check-p1225](../figures/check-p1225.png)
+[Original PDF p. 1225 — check-p1225 no Drive](https://drive.google.com/file/d/1-DGTXDmuT5ktjza84MJFCVPW4orTh9yI/view?usp=drivesdk) `Imagens/computer-security/check-p1225.png`
 
 <!-- PDF_PAGE: 1226 -->
 
@@ -91,7 +91,7 @@ In a wireless network, the access point broadcasts signals to the end point, suc
 
 The wireless model illustrates communication between an endpoint and an access point.
 
-[Original PDF p. 1228 — asset-p1228-01](../figures/asset-p1228-01.png) · [Original PDF p. 1228 — check-p1228](../figures/check-p1228.png)
+[Original PDF p. 1228 — asset-p1228-01 no Drive](https://drive.google.com/file/d/1evaDH9Mqe-bG2Z_z6MYad5HHdoeVTngd/view?usp=drivesdk) `Imagens/computer-security/asset-p1228-01.png` · [Original PDF p. 1228 — check-p1228 no Drive](https://drive.google.com/file/d/1IpSn2bzxQUBaJXsgarigq7JfLqsEJUJW/view?usp=drivesdk) `Imagens/computer-security/check-p1228.png`
 
 <!-- PDF_PAGE: 1229 -->
 
@@ -240,7 +240,7 @@ The four security elements of the mobile device are listed as follows: Firewall,
 
 The mobile device example shows configuration, VPN traffic, authentication, and firewall-scope controls.
 
-[Original PDF p. 1238 — asset-p1238-01](../figures/asset-p1238-01.png) · [Original PDF p. 1238 — check-p1238](../figures/check-p1238.png)
+[Original PDF p. 1238 — asset-p1238-01 no Drive](https://drive.google.com/file/d/1Jd6s25TD91X9WFWwMob-lf8rz6IzYRCr/view?usp=drivesdk) `Imagens/computer-security/asset-p1238-01.png` · [Original PDF p. 1238 — check-p1238 no Drive](https://drive.google.com/file/d/1dm9bftVDLE5xaRVFOK0LtuSfDv3tbsFk/view?usp=drivesdk) `Imagens/computer-security/check-p1238.png`
 
 <!-- PDF_PAGE: 1239 -->
 
@@ -292,7 +292,7 @@ rules for mobile device traffic.
 
                                  Page 1241 of 1641
 
-[Original PDF p. 1241 — check-p1241](../figures/check-p1241.png)
+[Original PDF p. 1241 — check-p1241 no Drive](https://drive.google.com/file/d/1TgXN3Y8QfxppFfZF7kzzP6p3cHKncRnZ/view?usp=drivesdk) `Imagens/computer-security/check-p1241.png`
 
 <!-- PDF_PAGE: 1242 -->
 
@@ -314,7 +314,7 @@ Table 24.1 IEEE 802.11 Terminology
 | MAC service data unit (MSDU)  | Information that is delivered as a unit between MAC users.                                                                                                  |
 | Station                       | Any device that contains an IEEE 802.11 conformant MAC and physical layer.                                                                                  |
 
-[Original PDF p. 1242 — check-p1242](../figures/check-p1242.png)
+[Original PDF p. 1242 — check-p1242 no Drive](https://drive.google.com/file/d/1rflfa9iBFZka-FTGcYCaH0O7f65o7dlm/view?usp=drivesdk) `Imagens/computer-security/check-p1242.png`
 
 <!-- PDF_PAGE: 1243 -->
 
@@ -346,7 +346,7 @@ The stack consists of three layers, listed from bottom to top, along with genera
 
 The IEEE layers diagram separates logical link, media access, and physical operations.
 
-[Original PDF p. 1244 — asset-p1244-01](../figures/asset-p1244-01.png) · [Original PDF p. 1244 — check-p1244](../figures/check-p1244.png)
+[Original PDF p. 1244 — asset-p1244-01 no Drive](https://drive.google.com/file/d/1IsfRrtuGDpXtSOLk-2Z4kQHLr1-nHNqd/view?usp=drivesdk) `Imagens/computer-security/asset-p1244-01.png` · [Original PDF p. 1244 — check-p1244 no Drive](https://drive.google.com/file/d/1PCAfE_vdLZZlaZsB6S2etivW0Z2U25SC/view?usp=drivesdk) `Imagens/computer-security/check-p1244.png`
 
 <!-- PDF_PAGE: 1245 -->
 
@@ -393,7 +393,7 @@ In most data-link control protocols, the data-link protocol entity is responsibl
 
 The MAC data unit labels control, source and destination addresses, payload, and a CRC trailer.
 
-[Original PDF p. 1246 — asset-p1246-01](../figures/asset-p1246-01.png) · [Original PDF p. 1246 — check-p1246](../figures/check-p1246.png)
+[Original PDF p. 1246 — asset-p1246-01 no Drive](https://drive.google.com/file/d/1jM1_3aLq5lGcS0omdiCNsLCj-SFm2VlG/view?usp=drivesdk) `Imagens/computer-security/asset-p1246-01.png` · [Original PDF p. 1246 — check-p1246 no Drive](https://drive.google.com/file/d/1DY0RjMc5EgQ6uaX2LlzAKg5rswcIeO8e/view?usp=drivesdk) `Imagens/computer-security/check-p1246.png`
 
 <!-- PDF_PAGE: 1247 -->
 
@@ -423,7 +423,7 @@ A simple configuration is shown in Figure 24.5 in which each station belongs to 
 
 Two infrastructure basic service sets share a distribution system through access points.
 
-[Original PDF p. 1248 — asset-p1248-01](../figures/asset-p1248-01.png) · [Original PDF p. 1248 — check-p1248](../figures/check-p1248.png)
+[Original PDF p. 1248 — asset-p1248-01 no Drive](https://drive.google.com/file/d/1yros7M4eEodG2-wKrXVL6rFR87mjj1Ck/view?usp=drivesdk) `Imagens/computer-security/asset-p1248-01.png` · [Original PDF p. 1248 — check-p1248 no Drive](https://drive.google.com/file/d/1mlWI-7Mcamv8hF4sddMbiM-ufhylGaFz/view?usp=drivesdk) `Imagens/computer-security/check-p1248.png`
 
 <!-- PDF_PAGE: 1249 -->
 
@@ -438,7 +438,7 @@ LAN to the LLC level.
 
                                Page 1249 of 1641
 
-[Original PDF p. 1249 — check-p1249](../figures/check-p1249.png)
+[Original PDF p. 1249 — check-p1249 no Drive](https://drive.google.com/file/d/1au5GPuGF-RXh4nLIlewJzerc_0-c2l45/view?usp=drivesdk) `Imagens/computer-security/check-p1249.png`
 
 <!-- PDF_PAGE: 1250 -->
 
@@ -446,7 +446,7 @@ LAN to the LLC level.
 
 Page 1250 of 1641
 
-[Original PDF p. 1250 — check-p1250](../figures/check-p1250.png)
+[Original PDF p. 1250 — check-p1250 no Drive](https://drive.google.com/file/d/19AFb4kfv0XfrUz49jKGvmfZfSh8NY3Gt/view?usp=drivesdk) `Imagens/computer-security/check-p1250.png`
 
 <!-- PDF_PAGE: 1251 -->
 
@@ -475,7 +475,7 @@ Table 24.2 IEEE 802.11 Services
 
 Scroll right to view entire table
 
-[Original PDF p. 1251 — check-p1251](../figures/check-p1251.png)
+[Original PDF p. 1251 — check-p1251 no Drive](https://drive.google.com/file/d/1qn1-j3qkPySlE2ez4nAsBGkYo21bxUpx/view?usp=drivesdk) `Imagens/computer-security/check-p1251.png`
 
 <!-- PDF_PAGE: 1252 -->
 
@@ -525,7 +525,7 @@ To deliver a message within a DS, the distribution service needs to know where t
 
                        Page 1254 of 1641
 
-[Original PDF p. 1254 — check-p1254](../figures/check-p1254.png)
+[Original PDF p. 1254 — check-p1254 no Drive](https://drive.google.com/file/d/1XEtNfc6GxtLSazWR11B9HSl1IfIuu9fT/view?usp=drivesdk) `Imagens/computer-security/check-p1254.png`
 
 <!-- PDF_PAGE: 1255 -->
 
@@ -587,7 +587,7 @@ Part (a): Services and Protocols . Initially, the robust security network, or R 
 
 The 802.11i figure groups the RSN services and cryptographic algorithms.
 
-[Original PDF p. 1257 — asset-p1257-01](../figures/asset-p1257-01.png) · [Original PDF p. 1257 — check-p1257](../figures/check-p1257.png)
+[Original PDF p. 1257 — asset-p1257-01 no Drive](https://drive.google.com/file/d/1kEgeQjGhtKl0hZXW9_miedNExhy_wXh5/view?usp=drivesdk) `Imagens/computer-security/asset-p1257-01.png` · [Original PDF p. 1257 — check-p1257 no Drive](https://drive.google.com/file/d/1moxiW4npp909gPAAM5yGXzikFQeHma4M/view?usp=drivesdk) `Imagens/computer-security/check-p1257.png`
 
 <!-- PDF_PAGE: 1258 -->
 
@@ -644,7 +644,7 @@ I E E 802.11 i consists of 5 phases of operation. Phase 1 - discovery, which inv
 
 The 802.11i operational phases are discovery, authentication, key management, protected data transfer, and termination.
 
-[Original PDF p. 1261 — asset-p1261-01](../figures/asset-p1261-01.png) · [Original PDF p. 1261 — check-p1261](../figures/check-p1261.png)
+[Original PDF p. 1261 — asset-p1261-01 no Drive](https://drive.google.com/file/d/1lSUVrCvNG9HpcCY1F-ROXy46WKxEiSZb/view?usp=drivesdk) `Imagens/computer-security/asset-p1261-01.png` · [Original PDF p. 1261 — check-p1261 no Drive](https://drive.google.com/file/d/1rrdKfhb6YN0b5_zjUXSTEAloqArPaWm4/view?usp=drivesdk) `Imagens/computer-security/check-p1261.png`
 
 <!-- PDF_PAGE: 1262 -->
 
@@ -652,7 +652,7 @@ The 802.11i operational phases are discovery, authentication, key management, pr
 
 Page 1262 of 1641
 
-[Original PDF p. 1262 — check-p1262](../figures/check-p1262.png)
+[Original PDF p. 1262 — check-p1262 no Drive](https://drive.google.com/file/d/1Jj4vg6nnMgY-OVS5B4BOkUxbEEHkY94t/view?usp=drivesdk) `Imagens/computer-security/check-p1262.png`
 
 <!-- PDF_PAGE: 1263 -->
 
@@ -683,7 +683,7 @@ a null authentication to the A P, and the A P performs the null authentication b
 
 The figure shows connection setup and authentication with 802.1X gating access to the controlled port.
 
-[Original PDF p. 1263 — asset-p1263-01](../figures/asset-p1263-01.png) · [Original PDF p. 1263 — check-p1263](../figures/check-p1263.png)
+[Original PDF p. 1263 — asset-p1263-01 no Drive](https://drive.google.com/file/d/1bxWywJYPzrU228cxtJhibaKV-EXXoQ6E/view?usp=drivesdk) `Imagens/computer-security/asset-p1263-01.png` · [Original PDF p. 1263 — check-p1263 no Drive](https://drive.google.com/file/d/1_5jwPwpz14nwC76g-sBoXVb75odMINtk/view?usp=drivesdk) `Imagens/computer-security/check-p1263.png`
 
 <!-- PDF_PAGE: 1264 -->
 
@@ -727,7 +727,7 @@ suite, which defines (1) the means by which the AP and STA perform mutual
 
                                 Page 1264 of 1641
 
-[Original PDF p. 1264 — check-p1264](../figures/check-p1264.png)
+[Original PDF p. 1264 — check-p1264 no Drive](https://drive.google.com/file/d/1Sjzpu7ISqGmvW0LI_NbrTs18l_GZG9-V/view?usp=drivesdk) `Imagens/computer-security/check-p1264.png`
 
 <!-- PDF_PAGE: 1265 -->
 
@@ -769,7 +769,7 @@ The discovery phase consists of three exchanges:
 
                                Page 1265 of 1641
 
-[Original PDF p. 1265 — check-p1265](../figures/check-p1265.png)
+[Original PDF p. 1265 — check-p1265 no Drive](https://drive.google.com/file/d/12Q0EPWMGWR0C74bsWiUCGcZbF7YoZoaI/view?usp=drivesdk) `Imagens/computer-security/check-p1265.png`
 
 <!-- PDF_PAGE: 1266 -->
 
@@ -783,7 +783,7 @@ is no match in capabilities between the AP and the STA, the AP refuses the Assoc
 
 Page 1267 of 1641
 
-[Original PDF p. 1267 — check-p1267](../figures/check-p1267.png)
+[Original PDF p. 1267 — check-p1267 no Drive](https://drive.google.com/file/d/1TuqK_P_lcHm0ho8gMsmEM1XIBMqY_rJp/view?usp=drivesdk) `Imagens/computer-security/check-p1267.png`
 
 <!-- PDF_PAGE: 1268 -->
 
@@ -825,7 +825,7 @@ between the supplicant and the other AS regardless of the authentication state
 
                                 Page 1268 of 1641
 
-[Original PDF p. 1268 — check-p1268](../figures/check-p1268.png)
+[Original PDF p. 1268 — check-p1268 no Drive](https://drive.google.com/file/d/1O00VkyCrNioXqiZviKyhStOi4-n3i1FA/view?usp=drivesdk) `Imagens/computer-security/check-p1268.png`
 
 <!-- PDF_PAGE: 1269 -->
 
@@ -864,7 +864,7 @@ consisting of the following three phases:
 
 The access point uses controlled and uncontrolled paths with an authentication server.
 
-[Original PDF p. 1269 — asset-p1269-01](../figures/asset-p1269-01.png) · [Original PDF p. 1269 — check-p1269](../figures/check-p1269.png)
+[Original PDF p. 1269 — asset-p1269-01 no Drive](https://drive.google.com/file/d/15TJ03idjpl8-3JGBI6HHmUeGXaWjEo-m/view?usp=drivesdk) `Imagens/computer-security/asset-p1269-01.png` · [Original PDF p. 1269 — check-p1269 no Drive](https://drive.google.com/file/d/1jviSxsbUURBif49I3EdxRVmNyuI8FBSG/view?usp=drivesdk) `Imagens/computer-security/check-p1269.png`
 
 <!-- PDF_PAGE: 1270 -->
 
@@ -909,7 +909,7 @@ Part (a): Two paths lead to the pairwise primary key, or P P K given as follows.
 
 The key hierarchy diagram distinguishes pairwise keys, group keys, and the keys used for different protections.
 
-[Original PDF p. 1272 — asset-p1272-01](../figures/asset-p1272-01.png) · [Original PDF p. 1272 — check-p1272](../figures/check-p1272.png)
+[Original PDF p. 1272 — asset-p1272-01 no Drive](https://drive.google.com/file/d/1Go_VuvHfEm0wxkyt6iPdNi6KSo6_4Hev/view?usp=drivesdk) `Imagens/computer-security/asset-p1272-01.png` · [Original PDF p. 1272 — check-p1272 no Drive](https://drive.google.com/file/d/1IELDMNd5m6-9ej-d_UYV6Ylr2TRgJ9VN/view?usp=drivesdk) `Imagens/computer-security/check-p1272.png`
 
 <!-- PDF_PAGE: 1273 -->
 
@@ -928,7 +928,7 @@ Table 24.3 IEEE 802.11i Keys for Data Confidentiality and Integrity Protocols
 | PPK            | Pairwise Primary Key                              | Used with other inputs to derive the PTK.                                                                   | 256           | Key generation key           |
 | GPK            | Group Primary Key                                 | Used with other inputs to derive the GTK.                                                                   | 128           | Key generation key           |
 
-[Original PDF p. 1273 — check-p1273](../figures/check-p1273.png)
+[Original PDF p. 1273 — check-p1273 no Drive](https://drive.google.com/file/d/1DOb6kX-jUspn-tta5YodQ22cZ4WA0lBB/view?usp=drivesdk) `Imagens/computer-security/check-p1273.png`
 
 <!-- PDF_PAGE: 1274 -->
 
@@ -984,7 +984,7 @@ Using the STA and AP addresses in the generation of the PTK provides
 
                              Page 1275 of 1641
 
-[Original PDF p. 1275 — check-p1275](../figures/check-p1275.png)
+[Original PDF p. 1275 — check-p1275 no Drive](https://drive.google.com/file/d/1aJ-v-3JaCAeq06zrQPTuHdE3clRbX-Z7/view?usp=drivesdk) `Imagens/computer-security/check-p1275.png`
 
 <!-- PDF_PAGE: 1276 -->
 
@@ -1025,7 +1025,7 @@ distributing pairwise keys. This exchange is known as the 4-way
 
                               Page 1276 of 1641
 
-[Original PDF p. 1276 — check-p1276](../figures/check-p1276.png)
+[Original PDF p. 1276 — check-p1276 no Drive](https://drive.google.com/file/d/1Whx2ZQj7y3n7RoN84imyp-dajKmtDGTz/view?usp=drivesdk) `Imagens/computer-security/check-p1276.png`
 
 <!-- PDF_PAGE: 1277 -->
 
@@ -1052,7 +1052,7 @@ exchange are as follows:
 
                                    Page 1277 of 1641
 
-[Original PDF p. 1277 — check-p1277](../figures/check-p1277.png)
+[Original PDF p. 1277 — check-p1277 no Drive](https://drive.google.com/file/d/1Zg5FmatWxfHwoRegxUX4UJrKMMxBYkcw/view?usp=drivesdk) `Imagens/computer-security/check-p1277.png`
 
 <!-- PDF_PAGE: 1278 -->
 
@@ -1069,7 +1069,7 @@ Figure 24.11 IEEE 802.11i Phases of Operation: 4-Way Handshake and Group Key Han
 
 The key management diagram shows the four-way and group key handshakes for the presented protocol.
 
-[Original PDF p. 1278 — asset-p1278-01](../figures/asset-p1278-01.png) · [Original PDF p. 1278 — check-p1278](../figures/check-p1278.png)
+[Original PDF p. 1278 — asset-p1278-01 no Drive](https://drive.google.com/file/d/1cDmjvPKsTwnTqRUAGVQi22d1WT3Vkv04/view?usp=drivesdk) `Imagens/computer-security/asset-p1278-01.png` · [Original PDF p. 1278 — check-p1278 no Drive](https://drive.google.com/file/d/1mt_dZU9_yjfiGeKkXSirb0PyvBylwTU-/view?usp=drivesdk) `Imagens/computer-security/check-p1278.png`
 
 <!-- PDF_PAGE: 1279 -->
 
@@ -1086,7 +1086,7 @@ The key management diagram shows the four-way and group key handshakes for the p
 
                            Page 1279 of 1641
 
-[Original PDF p. 1279 — check-p1279](../figures/check-p1279.png)
+[Original PDF p. 1279 — check-p1279 no Drive](https://drive.google.com/file/d/1lpRJpA8sL7J6Qi4prQ2dc65DF99L_pB3/view?usp=drivesdk) `Imagens/computer-security/check-p1279.png`
 
 <!-- PDF_PAGE: 1280 -->
 
@@ -1160,7 +1160,7 @@ The pairwise key expansion example identifies the PRF label, concatenated addres
 
 The source repeats the pairwise key expansion notation image.
 
-[Original PDF p. 1282 — asset-p1282-01](../figures/asset-p1282-01.png) · [Original PDF p. 1282 — asset-p1282-02](../figures/asset-p1282-02.png) · [Original PDF p. 1282 — asset-p1282-03](../figures/asset-p1282-03.png) · [Original PDF p. 1282 — asset-p1282-04](../figures/asset-p1282-04.png) · [Original PDF p. 1282 — check-p1282](../figures/check-p1282.png)
+[Original PDF p. 1282 — asset-p1282-01 no Drive](https://drive.google.com/file/d/1r-wNFcQ2z_hoOQlXuW-FaC5ryBmYAqP_/view?usp=drivesdk) `Imagens/computer-security/asset-p1282-01.png` · [Original PDF p. 1282 — asset-p1282-02 no Drive](https://drive.google.com/file/d/1yt3zepdN6z_krQBk6w14XtKBmjbE6Bon/view?usp=drivesdk) `Imagens/computer-security/asset-p1282-02.png` · [Original PDF p. 1282 — asset-p1282-03 no Drive](https://drive.google.com/file/d/1djh0HYmcG8UEADr2u-CW6WSif4--8zg5/view?usp=drivesdk) `Imagens/computer-security/asset-p1282-03.png` · [Original PDF p. 1282 — asset-p1282-04 no Drive](https://drive.google.com/file/d/1Z_2DdsWsiyO4G1mmNeq88AsvrZzAneJw/view?usp=drivesdk) `Imagens/computer-security/asset-p1282-04.png` · [Original PDF p. 1282 — check-p1282 no Drive](https://drive.google.com/file/d/1xMUEsRcTHPJoItuGLII6KZUrwM0LStEB/view?usp=drivesdk) `Imagens/computer-security/check-p1282.png`
 
 <!-- PDF_PAGE: 1283 -->
 
@@ -1190,7 +1190,7 @@ Figure 24.12 IEEE 802.11i Pseudorandom Function
 
 The keyed pseudorandom function diagram shows how HMAC consumes the label, data, and counter for each iteration.
 
-[Original PDF p. 1283 — asset-p1283-01](../figures/asset-p1283-01.png) · [Original PDF p. 1283 — check-p1283](../figures/check-p1283.png)
+[Original PDF p. 1283 — asset-p1283-01 no Drive](https://drive.google.com/file/d/17q4PtBzZ_Y8r9mo_HpgUMAZU6squzbz8/view?usp=drivesdk) `Imagens/computer-security/asset-p1283-01.png` · [Original PDF p. 1283 — check-p1283 no Drive](https://drive.google.com/file/d/1ikgwJBDEW3px_G7b5VuSa8W7128KiTWo/view?usp=drivesdk) `Imagens/computer-security/check-p1283.png`
 
 <!-- PDF_PAGE: 1284 -->
 
@@ -1221,7 +1221,7 @@ wireless LAN (WLAN)
 
                     Page 1285 of 1641
 
-[Original PDF p. 1285 — check-p1285](../figures/check-p1285.png)
+[Original PDF p. 1285 — check-p1285 no Drive](https://drive.google.com/file/d/16_t1Rkj5TccM0jbEwjcjWKUrbCjWvJVm/view?usp=drivesdk) `Imagens/computer-security/check-p1285.png`
 
 <!-- PDF_PAGE: 1286 -->
 
@@ -1277,7 +1277,7 @@ The procedure involves a workstation and an access point (A P). Initially, the s
 
 The review exercise illustrates a challenge-response exchange and the condition checked before successful authentication.
 
-[Original PDF p. 1288 — asset-p1288-01](../figures/asset-p1288-01.png) · [Original PDF p. 1288 — check-p1288](../figures/check-p1288.png)
+[Original PDF p. 1288 — asset-p1288-01 no Drive](https://drive.google.com/file/d/1cM0zXSLF7wwIBxr_bjZPRZ9GC4u-HYRi/view?usp=drivesdk) `Imagens/computer-security/asset-p1288-01.png` · [Original PDF p. 1288 — check-p1288 no Drive](https://drive.google.com/file/d/15vVwiQMObDyiDnJ3jyxsvi3VYsux5fGk/view?usp=drivesdk) `Imagens/computer-security/check-p1288.png`
 
 <!-- PDF_PAGE: 1289 -->
 

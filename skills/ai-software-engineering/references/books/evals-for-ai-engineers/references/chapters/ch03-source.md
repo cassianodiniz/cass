@@ -29,7 +29,7 @@ To make the discussion concrete, we use a running example: a real estate CRM ass
 
 Test cases including edge cases support an initial prompt, testing, refinement, held-out evaluation, and shipping.
 
-[Original PDF p. 69 — figure-p0069-01](../figures/figure-p0069-01.png)
+[Original PDF p. 69 — figure-p0069-01 no Drive](https://drive.google.com/file/d/1w96YInry6taAznYD6X1aMEy1Ch75Rq0H/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0069-01.png`
 
 <!-- PDF_PAGE: 70 -->
 
@@ -65,7 +65,7 @@ steps operationalize the early part of error analysis, moving from raw data to a
 
 Real or synthetic trace dataset → read and open code → axial code into a taxonomy → recode with refined failure modes. Repeat until the taxonomy stabilizes; output annotated pass/fail examples.
 
-[Original PDF p. 72 — figure-p0072-01](../figures/figure-p0072-01.png)
+[Original PDF p. 72 — figure-p0072-01 no Drive](https://drive.google.com/file/d/1RVENEpzausVN8B4VykFY6FnWx3SXzNan/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0072-01.png`
 
 <!-- PDF_PAGE: 73 -->
 
@@ -434,7 +434,7 @@ Table 3-1. Realistic open codes from reading traces
 | User asked to "set up showings for these two homes this weekend." Calendar API returned the agent as unavailable Saturday afternoon. Assistant proposed showings for both Saturday 2 p.m. and Sunday 11 a.m.               | assistant proposed a saturday slot that the calendar already showed as blocked; treated the calendar result as advisory instead of a hard constraint             |
 | User asked to "send a property list to my investor client in San Mateo." Assistant searched for high- return-on-investment (ROI) properties, but drafted a casual, emoji-heavy email pitching them as great starter homes. | tone and framing don't match an investor persona; email reads like it was written for a first-time buyer even though the search itself was investor- appropriate |
 
-[Original PDF p. 82 — page-p0082](../figures/page-p0082.png)
+[Original PDF p. 82 — page-p0082 no Drive](https://drive.google.com/file/d/1sbrGYfUE2jr739bE1oqa-OfY4yqZY4zH/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0082.png`
 
 <!-- PDF_PAGE: 83 -->
 
@@ -448,7 +448,7 @@ Table 3-1. Realistic open codes from reading traces
 | User asked, "what's a good offer price for 142 Oak St?" Assistant answered "$585k" with no comps lookup or market analysis tool call in the trace.                 | assistant produced a price recommendation without ever pulling comps; answer is confidently stated but not grounded in any retrieved data |
 | During a multi-step request, the listings search tool returned an error payload.                                                                                   | tool error ignored without being surfaced or retried;                                                                                     |
 
-[Original PDF p. 83 — page-p0083](../figures/page-p0083.png)
+[Original PDF p. 83 — page-p0083 no Drive](https://drive.google.com/file/d/1yk39eJ9RUXbpATnFNaRvrR6tJ6chHQMB/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0083.png`
 
 <!-- PDF_PAGE: 84 -->
 
@@ -464,7 +464,7 @@ Notice that these notes are not categories yet. They are raw observations, writt
 
 During open coding, do not try to group or formalize errors. Focus on collecting a rich set of raw observations. You can also assign each trace a holistic binary judgment, acceptable or unacceptable, as a fourth column. Making a clear yes-or-no decision forces sharper thinking than vague scores, and even when the judgment feels borderline, picking a side helps clarify what you consider a failure.
 
-[Original PDF p. 84 — page-p0084](../figures/page-p0084.png)
+[Original PDF p. 84 — page-p0084 no Drive](https://drive.google.com/file/d/1q0z4XvY0Q1bfv0MayHw0P_Gv3cMs9MiN/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0084.png`
 
 <!-- PDF_PAGE: 85 -->
 
@@ -655,7 +655,7 @@ Table 3-2. Labeling traces with structured failure modes.
 
 > Source layout: Table 3-2 is clipped horizontally in the supplied PDF. Retained four complete columns and the five visible values below the clipped “Wro” heading.
 
-[Original PDF p. 90 — page-p0090](../figures/page-p0090.png)
+[Original PDF p. 90 — page-p0090 no Drive](https://drive.google.com/file/d/1lFR6D8Hfl-AxvOQOIs5fq-1SxZFdaWcg/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0090.png`
 
 <!-- PDF_PAGE: 91 -->
 

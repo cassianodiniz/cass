@@ -4,6 +4,8 @@ Consulte os livros e o OWASP ASVS desta pasta para explicar um conceito, localiz
 
 ## Livros e padrão técnico
 
+Os [cinco livros de UX](SKILL.md#biblioteca) e os demais títulos também estão no [catálogo completo](references/library.json).
+
 | Fonte | Quando consultar |
 |---|---|
 | [AI Engineering](references/books/ai-engineering/GUIA.md), Chip Huyen | Consulte o sumário original dos 10 capítulos da edição em inglês. |

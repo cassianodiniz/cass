@@ -7,5 +7,10 @@
   "books/fundamentals-of-software-architecture/conselho.json",
   "books/learning-domain-driven-design/conselho.json",
   "books/learning-test-driven-development/conselho.json",
-  "books/owasp-asvs/conselho.json"
+  "books/owasp-asvs/conselho.json",
+  "books/agile-user-experience-design/conselho.json",
+  "books/eye-tracking-in-user-experience-design/conselho.json",
+  "books/effective-ui/conselho.json",
+  "books/design-for-how-people-think/conselho.json",
+  "books/designing-interfaces/conselho.json"
 ]

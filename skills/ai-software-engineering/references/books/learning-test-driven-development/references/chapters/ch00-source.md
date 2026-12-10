@@ -38,7 +38,7 @@ The three languages of the book are shown through their Go, Node.js and Python l
 
 Preface’s orange insect icon identifying important information.
 
-[Original PDF p. 33 — asset-14-p0033](../figures/asset-14-p0033.png)
+[Original PDF p. 33 — asset-14-p0033 no Drive](https://drive.google.com/file/d/1UQ7OXFYnKcLxZIb4YCLDnq6EAYyZrhsH/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-14-p0033.png`
 
 <!-- PDF_PAGE: 34 -->
 
@@ -151,7 +151,7 @@ Terminal example: git --version reports git version 2.32.0.
 
 Preface’s orange insect icon identifying important information.
 
-[Original PDF p. 36 — asset-15-p0036](../figures/asset-15-p0036.png) · [Original PDF p. 36 — asset-16-p0036](../figures/asset-16-p0036.png)
+[Original PDF p. 36 — asset-15-p0036 no Drive](https://drive.google.com/file/d/1uqHQbTVwuoVrFnI-5vfBver2f_OT9Mwe/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-15-p0036.png` · [Original PDF p. 36 — asset-16-p0036 no Drive](https://drive.google.com/file/d/1BeQf1EDoSV-8YQHs32utXvPugXEu6cEK/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-16-p0036.png`
 
 <!-- PDF_PAGE: 37 -->
 
@@ -202,7 +202,7 @@ Terminal example: go version reports go1.17 darwin/amd64.
 
 Preface’s orange insect icon identifying important information. | Go language marker, shown as the Go gopher.
 
-[Original PDF p. 37 — asset-17-p0037](../figures/asset-17-p0037.png)
+[Original PDF p. 37 — asset-17-p0037 no Drive](https://drive.google.com/file/d/1pbltDVZkcQDg4c-pS0AdcyaKEtJCsy-Z/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-17-p0037.png`
 
 <!-- PDF_PAGE: 38 -->
 
@@ -301,7 +301,7 @@ Terminal example: node -v reports v16.6.2.
 
 Python language marker, shown with the Python logo.
 
-[Original PDF p. 39 — asset-18-p0039](../figures/asset-18-p0039.png)
+[Original PDF p. 39 — asset-18-p0039 no Drive](https://drive.google.com/file/d/1UwfAzu7e4uVM9k3f9l0fiH9s99kOZBaC/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-18-p0039.png`
 
 <!-- PDF_PAGE: 40 -->
 
@@ -341,4 +341,4 @@ Python 2 versus Python 3 illustration expresses the author’s preference for fo
 
 Preface’s orange insect icon identifying important information.
 
-[Original PDF p. 40 — asset-19-p0040](../figures/asset-19-p0040.png) · [Original PDF p. 40 — asset-20-p0040](../figures/asset-20-p0040.png)
+[Original PDF p. 40 — asset-19-p0040 no Drive](https://drive.google.com/file/d/1XKa98Z142TB0wc8JZnB-rWoX0qHjqUk_/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-19-p0040.png` · [Original PDF p. 40 — asset-20-p0040 no Drive](https://drive.google.com/file/d/18AIWGGt-Gz0HAgosBfnpUXomzDbsvUw_/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-20-p0040.png`

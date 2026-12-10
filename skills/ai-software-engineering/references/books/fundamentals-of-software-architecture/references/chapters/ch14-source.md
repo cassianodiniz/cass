@@ -57,7 +57,7 @@ so usually requires some sort of load-balancing capability between the UI
 
 A single UI calls coarse-grained services that share a database in the basic service-based topology.
 
-[Original PDF p. 385 — asset-p0385-01](../figures/asset-p0385-01.png)
+[Original PDF p. 385 — asset-p0385-01 no Drive](https://drive.google.com/file/d/1ewXx6wY76oPCRbvbzwI5GIsp4NuhhsaV/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0385-01.png`
 
 <!-- PDF_PAGE: 386 -->
 
@@ -107,7 +107,7 @@ Figure 14-2.
 
 A domain service can have a technical layered internal structure or organize its internals around domains.
 
-[Original PDF p. 387 — asset-p0387-01](../figures/asset-p0387-01.png)
+[Original PDF p. 387 — asset-p0387-01 no Drive](https://drive.google.com/file/d/1tkRToa-cbcEAka-u46vG4GCwnQ1TOuNh/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0387-01.png`
 
 <!-- PDF_PAGE: 388 -->
 
@@ -188,7 +188,7 @@ Figure 14-3. Three user-interface variants in a service-based architecture
 
 A service-based style can use a monolithic, domain-partitioned or service-specific user interface.
 
-[Original PDF p. 391 — asset-p0391-01](../figures/asset-p0391-01.png)
+[Original PDF p. 391 — asset-p0391-01 no Drive](https://drive.google.com/file/d/1gDVHq_-_rJhg6FdS5DC0SyAbYm7GJ45R/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0391-01.png`
 
 <!-- PDF_PAGE: 392 -->
 
@@ -222,7 +222,7 @@ separate databases, the architect must make sure that no other domain
 
 A proxy or gateway API layer can separate a single UI from domain service APIs.
 
-[Original PDF p. 393 — asset-p0393-01](../figures/asset-p0393-01.png)
+[Original PDF p. 393 — asset-p0393-01 no Drive](https://drive.google.com/file/d/1VPmaxmYZJ3DjpYAIj0qzi_h-wIzeDAPG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0393-01.png`
 
 <!-- PDF_PAGE: 394 -->
 
@@ -245,7 +245,7 @@ Figure 14-5. Service-based architecture database topologies
 
 Service-based data topologies range from one shared database through groups of services to one database per service.
 
-[Original PDF p. 395 — asset-p0395-01](../figures/asset-p0395-01.png)
+[Original PDF p. 395 — asset-p0395-01 no Drive](https://drive.google.com/file/d/1IsCrjOHhGogYSCF-EZLadalq06WKcEti/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0395-01.png`
 
 <!-- PDF_PAGE: 396 -->
 
@@ -276,7 +276,7 @@ corresponding shared library containing the entity objects (and possibly
 
 A single shared entity library couples several services to changes in one database schema.
 
-[Original PDF p. 397 — asset-p0397-01](../figures/asset-p0397-01.png)
+[Original PDF p. 397 — asset-p0397-01 no Drive](https://drive.google.com/file/d/1qDL8n6tjocCPJMvbZ-2dCSdlmtacXzEG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0397-01.png`
 
 <!-- PDF_PAGE: 398 -->
 
@@ -302,7 +302,7 @@ all services, changing them requires coordinating all services that access the
 
 Domain-specific entity libraries and logical database schemas limit the scope of shared changes.
 
-[Original PDF p. 398 — asset-p0398-01](../figures/asset-p0398-01.png)
+[Original PDF p. 398 — asset-p0398-01 no Drive](https://drive.google.com/file/d/1EFmKQ-PptCzOfv-BFBhHH5gNPq3D9KAI/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0398-01.png`
 
 <!-- PDF_PAGE: 399 -->
 
@@ -422,7 +422,7 @@ that its structure is driven by domains rather than technical considerations
 
 Service-based style rating chart gives four stars for all four engineering traits, three for responsiveness, scalability and fault tolerance, and two for elasticity.
 
-[Original PDF p. 404 — asset-p0404-01](../figures/asset-p0404-01.png)
+[Original PDF p. 404 — asset-p0404-01 no Drive](https://drive.google.com/file/d/1-IGZzaSD92AcjG4LXZkL9TsEoxLl_-If/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0404-01.png`
 
 <!-- PDF_PAGE: 405 -->
 
@@ -448,7 +448,7 @@ to modularity based on domain scoping (testability), and the ability to
 
 Electronics recycling design has an internal operations quantum and an external customer-facing quantum with separate databases.
 
-[Original PDF p. 406 — asset-p0406-01](../figures/asset-p0406-01.png)
+[Original PDF p. 406 — asset-p0406-01 no Drive](https://drive.google.com/file/d/1xhx5pL0Tmo8Y3IQj3pr7ZB2AQemHMuij/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0406-01.png`
 
 <!-- PDF_PAGE: 407 -->
 
@@ -549,7 +549,7 @@ security (since external customers have no network path to access internal
 
 Cross-quantum state transfers support status and quoting without sharing the operational database in the example.
 
-[Original PDF p. 411 — asset-p0411-01](../figures/asset-p0411-01.png)
+[Original PDF p. 411 — asset-p0411-01 no Drive](https://drive.google.com/file/d/1Vb6ACOFnjcf_JrUfcIhk4RnSbFt3BG0g/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0411-01.png`
 
 <!-- PDF_PAGE: 412 -->
 

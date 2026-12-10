@@ -1,6 +1,6 @@
 # Designing Data-Intensive Applications — Original chapter and section index
 
-- [Original English PDF](source/designing-data-intensive-applications-en.pdf)
+- [Original English PDF no Drive](https://drive.google.com/file/d/1ugghp1-21-92qzRv4mE-N1ewn9kgHMc2/view?usp=drivesdk)
 - [Full source by page](source/full-text.md)
 
 

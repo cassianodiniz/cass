@@ -18,7 +18,7 @@ Vlad Khononov Foreword by Julie Lerman
 
 Original O'Reilly cover with title, subtitle, Vlad Khononov, foreword by Julie Lerman, and an illustrated primate.
 
-[Original PDF p. 1 — asset-p0001-01](../figures/asset-p0001-01.png)
+[Original PDF p. 1 — asset-p0001-01 no Drive](https://drive.google.com/file/d/1u2lkWXW3U2KPGTZDNOB8OPnpV4ZoZBtD/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0001-01.png`
 
 <!-- PDF_PAGE: 2 -->
 

@@ -8,7 +8,7 @@
 
 Original fifth-edition cover.
 
-[Original PDF p. 1 — asset-p0001-01](../figures/asset-p0001-01.png) · [Original PDF p. 1 — check-p0001](../figures/check-p0001.png)
+[Original PDF p. 1 — asset-p0001-01 no Drive](https://drive.google.com/file/d/1W9bgthvTT5nLMWwB-fozZkos9oWmMcJA/view?usp=drivesdk) `Imagens/computer-security/asset-p0001-01.png` · [Original PDF p. 1 — check-p0001 no Drive](https://drive.google.com/file/d/1CzDdOlmUymqO53r5LmNXbt3sfmaX-pz1/view?usp=drivesdk) `Imagens/computer-security/check-p0001.png`
 
 <!-- PDF_PAGE: 2 -->
 
@@ -103,7 +103,7 @@ Scout Automated Print Code
 
                              Page 6 of 1641
 
-[Original PDF p. 6 — check-p0006](../figures/check-p0006.png)
+[Original PDF p. 6 — check-p0006 no Drive](https://drive.google.com/file/d/1ny6WM_aroItJpAZKD5CJQ0sEoY9aRfBs/view?usp=drivesdk) `Imagens/computer-security/check-p0006.png`
 
 <!-- PDF_PAGE: 7 -->
 
@@ -172,7 +172,7 @@ https://www.pearson.com/report-bias.html
 
                                          Page 8 of 1641
 
-[Original PDF p. 8 — check-p0008](../figures/check-p0008.png)
+[Original PDF p. 8 — check-p0008 no Drive](https://drive.google.com/file/d/1Rr4FIlmRMXUHyjsZ_fcq6wHTVWFrpC94/view?usp=drivesdk) `Imagens/computer-security/check-p0008.png`
 
 <!-- PDF_PAGE: 9 -->
 
@@ -187,7 +187,7 @@ team at disability.support@pearson.com
 
                                         Page 9 of 1641
 
-[Original PDF p. 9 — check-p0009](../figures/check-p0009.png)
+[Original PDF p. 9 — check-p0009 no Drive](https://drive.google.com/file/d/1SaP3_GHL1bTqXJEgcaEX8evYKrkeGiKi/view?usp=drivesdk) `Imagens/computer-security/check-p0009.png`
 
 <!-- PDF_PAGE: 10 -->
 
@@ -260,7 +260,7 @@ Table P.1 Coverage of CSEC2017 Cybersecurity Curricula
 | Software Security  | • Fundamental design principles including least privilege, open design, and abstraction • Security requirements and role in design • Implementation issues • Static and dynamic testing • Configuring and patching • Ethics, especially in development, testing and vulnerability disclosure | 1-Overview Part 2-Software Security 19-Legal and Ethical Aspects                                                                   |
 | Component Security | • Vulnerabilities of system components • Component lifecycle                                                                                                                                                                                                                                 | 1-Overview 8-Intrusion Detection 10-Buffer Overflow 11-Software Security                                                           |
 
-[Original PDF p. 12 — check-p0012](../figures/check-p0012.png)
+[Original PDF p. 12 — check-p0012 no Drive](https://drive.google.com/file/d/1p2uedy7Tx2wJXoGsZkrIjL5G93EU9Hgt/view?usp=drivesdk) `Imagens/computer-security/check-p0012.png`
 
 <!-- PDF_PAGE: 13 -->
 
@@ -357,7 +357,7 @@ Instructor Support Materials
 
 Original QR code in the student resources section.
 
-[Original PDF p. 16 — asset-p0016-01](../figures/asset-p0016-01.png) · [Original PDF p. 16 — asset-p0016-02](../figures/asset-p0016-02.png) · [Original PDF p. 16 — check-p0016](../figures/check-p0016.png)
+[Original PDF p. 16 — asset-p0016-01 no Drive](https://drive.google.com/file/d/15DRtBPYkoG-mfqr2xvwlIIPwoopq10R9/view?usp=drivesdk) `Imagens/computer-security/asset-p0016-01.png` · [Original PDF p. 16 — asset-p0016-02 no Drive](https://drive.google.com/file/d/1H0kiIwQS0xuN2NJ27RI_ZuUgABN9VV6p/view?usp=drivesdk) `Imagens/computer-security/asset-p0016-02.png` · [Original PDF p. 16 — check-p0016 no Drive](https://drive.google.com/file/d/1wWXrdHLkeYMGWw1Yap5rPwNhSzUmcWj_/view?usp=drivesdk) `Imagens/computer-security/check-p0016.png`
 
 <!-- PDF_PAGE: 17 -->
 
@@ -448,7 +448,7 @@ X   Query set of C, the set of records satisfying C
 
      Page 20 of 1641
 
-[Original PDF p. 20 — check-p0020](../figures/check-p0020.png)
+[Original PDF p. 20 — check-p0020 no Drive](https://drive.google.com/file/d/10AQcapIPDghmJvrI6CP7zZ5oJSaeqHu_/view?usp=drivesdk) `Imagens/computer-security/check-p0020.png`
 
 <!-- PDF_PAGE: 21 -->
 
@@ -470,7 +470,7 @@ He created and maintains the Computer Science Student Resource Site at Computer 
 
 Original QR code in the authors section.
 
-[Original PDF p. 21 — asset-p0021-01](../figures/asset-p0021-01.png) · [Original PDF p. 21 — asset-p0021-02](../figures/asset-p0021-02.png) · [Original PDF p. 21 — check-p0021](../figures/check-p0021.png)
+[Original PDF p. 21 — asset-p0021-01 no Drive](https://drive.google.com/file/d/1WKJ6iQ_Xa8-UKIwSSkrI0bxPRo1zZ2_a/view?usp=drivesdk) `Imagens/computer-security/asset-p0021-01.png` · [Original PDF p. 21 — asset-p0021-02 no Drive](https://drive.google.com/file/d/1xxYtrtIGqvlqbabmiRjyo5FhGQGeK0tm/view?usp=drivesdk) `Imagens/computer-security/asset-p0021-02.png` · [Original PDF p. 21 — check-p0021 no Drive](https://drive.google.com/file/d/1zpT44anCUFNPoOD9RfgR5bT7Lo5fNe5e/view?usp=drivesdk) `Imagens/computer-security/check-p0021.png`
 
 <!-- PDF_PAGE: 22 -->
 
@@ -523,7 +523,7 @@ During his career, he has presented courses on cryptography, cybersecurity, data
 | Threats and Assets ................................................................................................................                                                                                                                                       | 55                                                                                                                              |
 | Figure 1.3 Scope of Computer Security ........................................................................                                                                                                                                                            | 55                                                                                                                              |
 
-[Original PDF p. 23 — check-p0023](../figures/check-p0023.png)
+[Original PDF p. 23 — check-p0023 no Drive](https://drive.google.com/file/d/1sVRbOK-kOdOeZIExhNEoYFZi3750jYJd/view?usp=drivesdk) `Imagens/computer-security/check-p0023.png`
 
 <!-- PDF_PAGE: 24 -->
 
@@ -704,7 +704,7 @@ An Access Control Model ........................................................
 
                                                           Page 27 of 1641
 
-[Original PDF p. 27 — check-p0027](../figures/check-p0027.png)
+[Original PDF p. 27 — check-p0027 no Drive](https://drive.google.com/file/d/1sCmAPEicOC0YqT-ZG25otg4MCYb4ik3f/view?usp=drivesdk) `Imagens/computer-security/check-p0027.png`
 
 <!-- PDF_PAGE: 28 -->
 
@@ -792,7 +792,7 @@ An Access Control Model ........................................................
 | Figure 18.3 Common Criteria Security Audit Class Decomposition                                                                                                                                                      | ......................... 949                                                                                                     |
 | Table 18.2 Auditable Items Suggested in X.816                                                                                                                                                                       | ........................................................ 954                                                                      |
 
-[Original PDF p. 29 — check-p0029](../figures/check-p0029.png)
+[Original PDF p. 29 — check-p0029 no Drive](https://drive.google.com/file/d/1a1nL14RGwJCii4UquTfQ4E1n0rlqhVqt/view?usp=drivesdk) `Imagens/computer-security/check-p0029.png`
 
 <!-- PDF_PAGE: 30 -->
 
@@ -1012,7 +1012,7 @@ An Access Control Model ........................................................
 | Case Studies ..................................................................................................................                                                                      | 1303                                                                                                                             |
 | A.8                                                                                                                                                                                                  |                                                                                                                                  |
 
-[Original PDF p. 34 — check-p0034](../figures/check-p0034.png)
+[Original PDF p. 34 — check-p0034 no Drive](https://drive.google.com/file/d/1FOMDugzI2QhLYBzi2bksVBH8U8VppuK4/view?usp=drivesdk) `Imagens/computer-security/check-p0034.png`
 
 <!-- PDF_PAGE: 35 -->
 
@@ -1178,7 +1178,7 @@ Figure 1.1 Essential Network and Computer Security Requirements
 
 Figure 1.1 places confidentiality, integrity, availability, authenticity, and accountability around data and services.
 
-[Original PDF p. 40 — asset-p0040-01](../figures/asset-p0040-01.png) · [Original PDF p. 40 — check-p0040](../figures/check-p0040.png)
+[Original PDF p. 40 — asset-p0040-01 no Drive](https://drive.google.com/file/d/1HwtUOnc_pA6oYKKu3T-vqh2xYWLxMvfy/view?usp=drivesdk) `Imagens/computer-security/asset-p0040-01.png` · [Original PDF p. 40 — check-p0040 no Drive](https://drive.google.com/file/d/1AOIXQ2gs_UM41AnU1VvTa7LpIIW7-l6R/view?usp=drivesdk) `Imagens/computer-security/check-p0040.png`
 
 <!-- PDF_PAGE: 41 -->
 
@@ -1237,7 +1237,7 @@ database needs to be restored to a trusted state quickly, and it should be possi
 
                                          Page 41 of 1641
 
-[Original PDF p. 41 — check-p0041](../figures/check-p0041.png)
+[Original PDF p. 41 — check-p0041 no Drive](https://drive.google.com/file/d/1fFeK3SNsT3W3VXUAx0pEAQQ9ldNYdkZu/view?usp=drivesdk) `Imagens/computer-security/check-p0041.png`
 
 <!-- PDF_PAGE: 42 -->
 
@@ -1281,7 +1281,7 @@ other ways to access the information, such as a hardcopy directory or the operat
 
                                         Page 42 of 1641
 
-[Original PDF p. 42 — check-p0042](../figures/check-p0042.png)
+[Original PDF p. 42 — check-p0042 no Drive](https://drive.google.com/file/d/1vx_Vkuo5E627wIEaZrRF9zSfd0Mz7zjP/view?usp=drivesdk) `Imagens/computer-security/check-p0042.png`
 
 <!-- PDF_PAGE: 43 -->
 
@@ -1362,7 +1362,7 @@ Threat
 
                                          Page 44 of 1641
 
-[Original PDF p. 44 — check-p0044](../figures/check-p0044.png)
+[Original PDF p. 44 — check-p0044 no Drive](https://drive.google.com/file/d/1CIuztTVq1Zb9O8BukSXveE8eeiT6ZCzi/view?usp=drivesdk) `Imagens/computer-security/check-p0044.png`
 
 <!-- PDF_PAGE: 45 -->
 
@@ -1392,7 +1392,7 @@ These three general types of vulnerability correspond to the concepts of integri
 
 Owners value assets and apply countermeasures to reduce risk. Threat agents cause threats that increase risk.
 
-[Original PDF p. 45 — asset-p0045-01](../figures/asset-p0045-01.png) · [Original PDF p. 45 — check-p0045](../figures/check-p0045.png)
+[Original PDF p. 45 — asset-p0045-01 no Drive](https://drive.google.com/file/d/1vN5jOIJdQVYZEhPJCNLUBc3kf7_TsV8g/view?usp=drivesdk) `Imagens/computer-security/asset-p0045-01.png` · [Original PDF p. 45 — check-p0045 no Drive](https://drive.google.com/file/d/11iXrvcFYXhkgPvVi778L_x_8VvtMHVUA/view?usp=drivesdk) `Imagens/computer-security/check-p0045.png`
 
 <!-- PDF_PAGE: 46 -->
 
@@ -1430,7 +1430,7 @@ Table 1.2
 | Deception A circumstance or event that may result in an authorized entity receiving false data and believing it to be true. | Masquerade: An unauthorized entity gains access to a system or performs a malicious act by posing as an authorized entity. Falsification: False data deceive an authorized entity. Repudiation: An entity deceives another by falsely denying responsibility for an act.                                                                                                                                                                                                                                                                                 |
 | Disruption A circumstance or event that interrupts or prevents the correct operation of system services and functions.      | Incapacitation: Prevents or interrupts system operation by disabling a system component. Corruption: Undesirably alters system operation by adversely modifying system functions or data.                                                                                                                                                                                                                                                                                                                                                                |
 
-[Original PDF p. 47 — check-p0047](../figures/check-p0047.png)
+[Original PDF p. 47 — check-p0047 no Drive](https://drive.google.com/file/d/1evZwt8_pYMWc_v1JU9GKMg_VF53t2oUM/view?usp=drivesdk) `Imagens/computer-security/check-p0047.png`
 
 <!-- PDF_PAGE: 48 -->
 
@@ -1490,7 +1490,7 @@ result in this threat consequence:
 
                                         Page 48 of 1641
 
-[Original PDF p. 48 — check-p0048](../figures/check-p0048.png)
+[Original PDF p. 48 — check-p0048 no Drive](https://drive.google.com/file/d/1RefmCW2UXOnQ_jrRX-9yRCXQElu9rbc6/view?usp=drivesdk) `Imagens/computer-security/check-p0048.png`
 
 <!-- PDF_PAGE: 49 -->
 
@@ -1563,7 +1563,7 @@ database needs to be restored to a trusted state quickly, and it should be possi
 
                                          Page 50 of 1641
 
-[Original PDF p. 50 — check-p0050](../figures/check-p0050.png)
+[Original PDF p. 50 — check-p0050 no Drive](https://drive.google.com/file/d/1Ym4483jyEG0m_K6MTl54CCDUSSyzaPnT/view?usp=drivesdk) `Imagens/computer-security/check-p0050.png`
 
 <!-- PDF_PAGE: 51 -->
 
@@ -1609,7 +1609,7 @@ other ways to access the information, such as a hardcopy directory or the operat
 
                                         Page 51 of 1641
 
-[Original PDF p. 51 — check-p0051](../figures/check-p0051.png)
+[Original PDF p. 51 — check-p0051 no Drive](https://drive.google.com/file/d/1OZm4NyCkkKDttMysZeZiBpNPwvlVJ5Cw/view?usp=drivesdk) `Imagens/computer-security/check-p0051.png`
 
 <!-- PDF_PAGE: 52 -->
 
@@ -1628,7 +1628,7 @@ Table 1.2 Threat Consequences and the Types of Threat Actions that Cause Each Co
 | Disruption A circumstance or event that interrupts or prevents the correct operation of system services and functions.      | Incapacitation: Prevents or interrupts system operation by disabling a system component. Corruption: Undesirably alters system operation by adversely modifying system functions or data. Obstruction: A threat action that interrupts delivery of system services by hindering system operation.                                                                                                                                                                                                                                                        |
 | Usurpation A circumstance or event that results in control of system services or functions by an unauthorized entity.       | Misappropriation: An entity assumes unauthorized logical or physical control of a system resource.                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
-[Original PDF p. 52 — check-p0052](../figures/check-p0052.png)
+[Original PDF p. 52 — check-p0052 no Drive](https://drive.google.com/file/d/1rncL4ow-bxwusUAKTjM8thyYm6XZczgC/view?usp=drivesdk) `Imagens/computer-security/check-p0052.png`
 
 <!-- PDF_PAGE: 53 -->
 
@@ -1710,7 +1710,7 @@ Table 1.3 Computer and Network Assets, with Examples of Threats
 
 Guards protect computer access and mediate data protection, user authentication, and network security.
 
-[Original PDF p. 55 — asset-p0055-01](../figures/asset-p0055-01.png) · [Original PDF p. 55 — check-p0055](../figures/check-p0055.png)
+[Original PDF p. 55 — asset-p0055-01 no Drive](https://drive.google.com/file/d/1bXNw6qmXkBXKy6FB0Ej9iP1wO-4XYcbd/view?usp=drivesdk) `Imagens/computer-security/asset-p0055-01.png` · [Original PDF p. 55 — check-p0055 no Drive](https://drive.google.com/file/d/17LS2YOMJi8xYlaDx0TubMOmHbDlJLnXs/view?usp=drivesdk) `Imagens/computer-security/check-p0055.png`
 
 <!-- PDF_PAGE: 56 -->
 
@@ -1770,7 +1770,7 @@ individual concerns of personal computer users. A much more widespread problem i
 
                                        Page 56 of 1641
 
-[Original PDF p. 56 — check-p0056](../figures/check-p0056.png)
+[Original PDF p. 56 — check-p0056 no Drive](https://drive.google.com/file/d/1cSBziNFlvHw6sem85gsnRaTONFHSBgb7/view?usp=drivesdk) `Imagens/computer-security/check-p0056.png`
 
 <!-- PDF_PAGE: 57 -->
 
@@ -1831,7 +1831,7 @@ communication that was taking place.
 
                                          Page 57 of 1641
 
-[Original PDF p. 57 — check-p0057](../figures/check-p0057.png)
+[Original PDF p. 57 — check-p0057 no Drive](https://drive.google.com/file/d/1LZ44q4nqRSUg5kcodukAGrfL6KEGMqym/view?usp=drivesdk) `Imagens/computer-security/check-p0057.png`
 
 <!-- PDF_PAGE: 58 -->
 
@@ -1907,7 +1907,7 @@ behalf of users, or devices, and authenticate (or verify) the identities of thos
 or devices, as a prerequisite to allowing access to organizational information systems.
                                         Page 59 of 1641
 
-[Original PDF p. 59 — check-p0059](../figures/check-p0059.png)
+[Original PDF p. 59 — check-p0059 no Drive](https://drive.google.com/file/d/1Grk355DcEQwMcRG9hUwVI47vwsOgVnHL/view?usp=drivesdk) `Imagens/computer-security/check-p0059.png`
 
 <!-- PDF_PAGE: 60 -->
 
@@ -2032,7 +2032,7 @@ to the users of the system or at most introduce minimal obstruction. In addition
 
                                         Page 63 of 1641
 
-[Original PDF p. 63 — check-p0063](../figures/check-p0063.png)
+[Original PDF p. 63 — check-p0063 no Drive](https://drive.google.com/file/d/1OpwknZNInww9c1M0RtzMICxMqxFoPsB4/view?usp=drivesdk) `Imagens/computer-security/check-p0063.png`
 
 <!-- PDF_PAGE: 64 -->
 
@@ -2093,7 +2093,7 @@ protected information or services. This technique is often referred to as defens
 
                                          Page 64 of 1641
 
-[Original PDF p. 64 — check-p0064](../figures/check-p0064.png)
+[Original PDF p. 64 — check-p0064 no Drive](https://drive.google.com/file/d/1khGmXVlHclAsN6Pwwn2uBoxd_VRpllnv/view?usp=drivesdk) `Imagens/computer-security/check-p0064.png`
 
 <!-- PDF_PAGE: 65 -->
 
@@ -2109,7 +2109,7 @@ the security goals map to the provided security mechanism.
 
                                       Page 65 of 1641
 
-[Original PDF p. 65 — check-p0065](../figures/check-p0065.png)
+[Original PDF p. 65 — check-p0065 no Drive](https://drive.google.com/file/d/1RoNebHISQyIFltVT9gzdFeAi_M2VZHwp/view?usp=drivesdk) `Imagens/computer-security/check-p0065.png`
 
 <!-- PDF_PAGE: 66 -->
 
@@ -2151,7 +2151,7 @@ Figure 1.4 Defense in Depth and Attack Surface
 
 Defense in depth and a smaller attack surface lower relative security risk in the matrix.
 
-[Original PDF p. 67 — asset-p0067-01](../figures/asset-p0067-01.png) · [Original PDF p. 67 — check-p0067](../figures/check-p0067.png)
+[Original PDF p. 67 — asset-p0067-01 no Drive](https://drive.google.com/file/d/11w6oXfcqcxpxwdit-ZNVwZBxTFexGBK5/view?usp=drivesdk) `Imagens/computer-security/asset-p0067-01.png` · [Original PDF p. 67 — check-p0067 no Drive](https://drive.google.com/file/d/1xObhPoqz8nKURhB6UzCSDMVTUNLdE1d2/view?usp=drivesdk) `Imagens/computer-security/check-p0067.png`
 
 <!-- PDF_PAGE: 68 -->
 
@@ -2185,7 +2185,7 @@ Five overall attack strategies can be identified, each of which exploits one or 
 
 Bank account compromise threat tree groups credential compromise, injection, credential guessing, policy violations, and session risks for threat modeling.
 
-[Original PDF p. 69 — asset-p0069-01](../figures/asset-p0069-01.png) · [Original PDF p. 69 — check-p0069](../figures/check-p0069.png)
+[Original PDF p. 69 — asset-p0069-01 no Drive](https://drive.google.com/file/d/1N_uP6nFYWl2k10VgCRGtE07_I-pFnsG0/view?usp=drivesdk) `Imagens/computer-security/asset-p0069-01.png` · [Original PDF p. 69 — check-p0069 no Drive](https://drive.google.com/file/d/1fRm8knQAWid2ray-OWC9p0fLFFN16KV5/view?usp=drivesdk) `Imagens/computer-security/check-p0069.png`
 
 <!-- PDF_PAGE: 70 -->
 
@@ -2213,7 +2213,7 @@ security. [LAMP04] suggests that a comprehensive security strategy involves thre
 
                                       Page 71 of 1641
 
-[Original PDF p. 71 — check-p0071](../figures/check-p0071.png)
+[Original PDF p. 71 — check-p0071 no Drive](https://drive.google.com/file/d/1KQkk9-fVR0bTOmSN0u39JeYZzQ3hyU4h/view?usp=drivesdk) `Imagens/computer-security/check-p0071.png`
 
 <!-- PDF_PAGE: 72 -->
 
@@ -2341,7 +2341,7 @@ A more detailed discussion of these organizations is contained in Appendix C. A 
 
                                   Page 76 of 1641
 
-[Original PDF p. 76 — check-p0076](../figures/check-p0076.png)
+[Original PDF p. 76 — check-p0076 no Drive](https://drive.google.com/file/d/1V3BvbmdJsIIazM1m7f5PjIMbZIv1qMXb/view?usp=drivesdk) `Imagens/computer-security/check-p0076.png`
 
 <!-- PDF_PAGE: 77 -->
 
@@ -2359,7 +2359,7 @@ Review Questions
 
                                        Page 77 of 1641
 
-[Original PDF p. 77 — check-p0077](../figures/check-p0077.png)
+[Original PDF p. 77 — check-p0077 no Drive](https://drive.google.com/file/d/1cKOi3DpFRNS7_twXXzkeky2pM1FU-Jzd/view?usp=drivesdk) `Imagens/computer-security/check-p0077.png`
 
 <!-- PDF_PAGE: 78 -->
 
@@ -2418,7 +2418,7 @@ Hint : Consider the design principle of fail-safe defaults.
 
 Opening graphic for Part 1, Computer Security Technology and Principles.
 
-[Original PDF p. 80 — asset-p0080-01](../figures/asset-p0080-01.png) · [Original PDF p. 80 — check-p0080](../figures/check-p0080.png)
+[Original PDF p. 80 — asset-p0080-01 no Drive](https://drive.google.com/file/d/1Q88Wq5738ZnD6JohP_T7cSYcZUHKKDJP/view?usp=drivesdk) `Imagens/computer-security/asset-p0080-01.png` · [Original PDF p. 80 — check-p0080 no Drive](https://drive.google.com/file/d/14qItKisU4r1q9t4yIgvojYrCNjezsVd_/view?usp=drivesdk) `Imagens/computer-security/check-p0080.png`
 
 <!-- PDF_PAGE: 81 -->
 
@@ -2432,7 +2432,7 @@ Opening graphic for Part 1, Computer Security Technology and Principles.
 
 Chapter 2 title graphic, Cryptographic Tools.
 
-[Original PDF p. 81 — asset-p0081-01](../figures/asset-p0081-01.png) · [Original PDF p. 81 — check-p0081](../figures/check-p0081.png)
+[Original PDF p. 81 — asset-p0081-01 no Drive](https://drive.google.com/file/d/1Dx2qWe9TvvRb-iQUsYOdQA0_N3CDNaC0/view?usp=drivesdk) `Imagens/computer-security/asset-p0081-01.png` · [Original PDF p. 81 — check-p0081 no Drive](https://drive.google.com/file/d/1aUPTXAA2gVHPv3glsjd-T_qhtPOzfi29/view?usp=drivesdk) `Imagens/computer-security/check-p0081.png`
 
 <!-- PDF_PAGE: 82 -->
 
@@ -2473,7 +2473,7 @@ There are two requirements for secure use of symmetric encryption:
 
 Symmetric encryption uses the same secret key for the encryption and decryption sides.
 
-[Original PDF p. 83 — asset-p0083-01](../figures/asset-p0083-01.png) · [Original PDF p. 83 — check-p0083](../figures/check-p0083.png)
+[Original PDF p. 83 — asset-p0083-01 no Drive](https://drive.google.com/file/d/1fz2fb-t1aGpSEUWO5h_RXi69hXPQemMj/view?usp=drivesdk) `Imagens/computer-security/asset-p0083-01.png` · [Original PDF p. 83 — check-p0083 no Drive](https://drive.google.com/file/d/1Ji0n11p7QuinuweCgUAkhPfCZypvro1G/view?usp=drivesdk) `Imagens/computer-security/check-p0083.png`
 
 <!-- PDF_PAGE: 84 -->
 
@@ -2547,7 +2547,7 @@ DES = Data Encryption Standard. AES = Advanced Encryption Standard.
 
 Table 2.1 compares DES, Triple DES, and AES block sizes and key lengths.
 
-[Original PDF p. 85 — asset-p0085-01](../figures/asset-p0085-01.png) · [Original PDF p. 85 — check-p0085](../figures/check-p0085.png)
+[Original PDF p. 85 — asset-p0085-01 no Drive](https://drive.google.com/file/d/19LQJLk_RMDUuWqFPQ52PwgxuYGjETh0D/view?usp=drivesdk) `Imagens/computer-security/asset-p0085-01.png` · [Original PDF p. 85 — check-p0085 no Drive](https://drive.google.com/file/d/147s6qfoRbr_Kn8di_fagv4pHr4syPl0L/view?usp=drivesdk) `Imagens/computer-security/check-p0085.png`
 
 <!-- PDF_PAGE: 86 -->
 
@@ -2612,7 +2612,7 @@ original DES was designed for mid-1970s hardware implementation and does not pro
 
 Table 2.2 compares key-space sizes and estimated exhaustive-search cost by assumed decryption rate.
 
-[Original PDF p. 86 — asset-p0086-01](../figures/asset-p0086-01.png) · [Original PDF p. 86 — check-p0086](../figures/check-p0086.png)
+[Original PDF p. 86 — asset-p0086-01 no Drive](https://drive.google.com/file/d/1D47b_3DNBFVKMms8d8RNQKtUKqvxDkVN/view?usp=drivesdk) `Imagens/computer-security/asset-p0086-01.png` · [Original PDF p. 86 — check-p0086 no Drive](https://drive.google.com/file/d/1-3c159-oWdgwERcKi7Vd5Ku27G-3MGB0/view?usp=drivesdk) `Imagens/computer-security/check-p0086.png`
 
 <!-- PDF_PAGE: 87 -->
 
@@ -2659,7 +2659,7 @@ Figure 2.2 Types of Symmetric Encryption
 
                                        Page 87 of 1641
 
-[Original PDF p. 87 — check-p0087](../figures/check-p0087.png)
+[Original PDF p. 87 — check-p0087 no Drive](https://drive.google.com/file/d/1-QUvtBUwRNXTTGG9SLRDJBHj9XXx_SBS/view?usp=drivesdk) `Imagens/computer-security/check-p0087.png`
 
 <!-- PDF_PAGE: 88 -->
 
@@ -2677,7 +2677,7 @@ Independent plaintext blocks become ciphertext blocks in the illustrated ECB blo
 
 Stream encryption combines data with a pseudorandom keystream obtained from the shared key.
 
-[Original PDF p. 88 — asset-p0088-01](../figures/asset-p0088-01.png) · [Original PDF p. 88 — asset-p0088-02](../figures/asset-p0088-02.png) · [Original PDF p. 88 — check-p0088](../figures/check-p0088.png)
+[Original PDF p. 88 — asset-p0088-01 no Drive](https://drive.google.com/file/d/1n_1w65fskaWYYm3wNTiQ-p6RoQx27aDd/view?usp=drivesdk) `Imagens/computer-security/asset-p0088-01.png` · [Original PDF p. 88 — asset-p0088-02 no Drive](https://drive.google.com/file/d/1RkZWT9JVyhwPHJC9qQWrLgr7PFXEnr3y/view?usp=drivesdk) `Imagens/computer-security/asset-p0088-02.png` · [Original PDF p. 88 — check-p0088 no Drive](https://drive.google.com/file/d/1_wf-6aM291ZeKfJ5UTQhKGmVlq1Ea2oa/view?usp=drivesdk) `Imagens/computer-security/check-p0088.png`
 
 <!-- PDF_PAGE: 89 -->
 
@@ -2714,7 +2714,7 @@ described in Chapter 1.
 Authentication Using Symmetric Encryption
                                         Page 90 of 1641
 
-[Original PDF p. 90 — check-p0090](../figures/check-p0090.png)
+[Original PDF p. 90 — check-p0090 no Drive](https://drive.google.com/file/d/1btpj3F91WQIXH0zIHyDgDDuQspgj3GYV/view?usp=drivesdk) `Imagens/computer-security/check-p0090.png`
 
 <!-- PDF_PAGE: 91 -->
 
@@ -2743,7 +2743,7 @@ Message Authentication without Message Encryption
 
                                         Page 91 of 1641
 
-[Original PDF p. 91 — check-p0091](../figures/check-p0091.png)
+[Original PDF p. 91 — check-p0091 no Drive](https://drive.google.com/file/d/1xsgj5cu2APOkE9t8l9FaCNx2zx8KlN-8/view?usp=drivesdk) `Imagens/computer-security/check-p0091.png`
 
 <!-- PDF_PAGE: 92 -->
 
@@ -2783,7 +2783,7 @@ A number of algorithms could be used to generate the code. Previously DES was us
 
 A message authentication code (MAC) is generated and compared using the shared secret key.
 
-[Original PDF p. 93 — asset-p0093-01](../figures/asset-p0093-01.png) · [Original PDF p. 93 — check-p0093](../figures/check-p0093.png)
+[Original PDF p. 93 — asset-p0093-01 no Drive](https://drive.google.com/file/d/1YP6j6UfT6XwWDq_pypTDehxs_QzIm29L/view?usp=drivesdk) `Imagens/computer-security/asset-p0093-01.png` · [Original PDF p. 93 — check-p0093 no Drive](https://drive.google.com/file/d/1ZcE05wyYnFL6ZD_BXHCx9PzmcBIYmVTq/view?usp=drivesdk) `Imagens/computer-security/check-p0093.png`
 
 <!-- PDF_PAGE: 94 -->
 
@@ -2820,7 +2820,7 @@ explained in Section 2.3. The public-key approach has two advantages: It provide
 
 A hash function maps a variable-length input to a fixed-length output, using padding and a length field in the figure.
 
-[Original PDF p. 94 — asset-p0094-01](../figures/asset-p0094-01.png) · [Original PDF p. 94 — check-p0094](../figures/check-p0094.png)
+[Original PDF p. 94 — asset-p0094-01 no Drive](https://drive.google.com/file/d/14KsTX5Nz5MYzGOQPphAJ_vSgWASWgAAK/view?usp=drivesdk) `Imagens/computer-security/asset-p0094-01.png` · [Original PDF p. 94 — check-p0094 no Drive](https://drive.google.com/file/d/1_ehqbZXDGEDcGMcSZx2405OlOY8J1vQ3/view?usp=drivesdk) `Imagens/computer-security/check-p0094.png`
 
 <!-- PDF_PAGE: 95 -->
 
@@ -2842,7 +2842,7 @@ Symmetric encryption protects the message digest used to check authentication in
 
 Public-key operation on the message digest is verified with the sender's public key in subfigure (b).
 
-[Original PDF p. 95 — asset-p0095-01](../figures/asset-p0095-01.png) · [Original PDF p. 95 — asset-p0095-02](../figures/asset-p0095-02.png) · [Original PDF p. 95 — check-p0095](../figures/check-p0095.png)
+[Original PDF p. 95 — asset-p0095-01 no Drive](https://drive.google.com/file/d/167DHbYuoe2DQ9_UqUHHa3hUPn0ad8GqA/view?usp=drivesdk) `Imagens/computer-security/asset-p0095-01.png` · [Original PDF p. 95 — asset-p0095-02 no Drive](https://drive.google.com/file/d/1lUW2U6fYdZNfFXw68i0yenx2YxshEcfO/view?usp=drivesdk) `Imagens/computer-security/asset-p0095-02.png` · [Original PDF p. 95 — check-p0095 no Drive](https://drive.google.com/file/d/1KZh_e3A5niKW8MZ6UxOWm8-FvoOVrGxy/view?usp=drivesdk) `Imagens/computer-security/check-p0095.png`
 
 <!-- PDF_PAGE: 96 -->
 
@@ -2863,7 +2863,7 @@ Note that the secret key is used as both a prefix and a suffix to the message. I
 
 A shared secret contributes to the hash in subfigure (c).
 
-[Original PDF p. 96 — asset-p0096-01](../figures/asset-p0096-01.png) · [Original PDF p. 96 — check-p0096](../figures/check-p0096.png)
+[Original PDF p. 96 — asset-p0096-01 no Drive](https://drive.google.com/file/d/1GCeKlnN57HJftMn_fKA6UaLO7bI5EdZK/view?usp=drivesdk) `Imagens/computer-security/asset-p0096-01.png` · [Original PDF p. 96 — check-p0096 no Drive](https://drive.google.com/file/d/1W-Zx_PL1BMmvsvtZh3UqTg3N1gt_Ejkk/view?usp=drivesdk) `Imagens/computer-security/check-p0096.png`
 
 <!-- PDF_PAGE: 97 -->
 
@@ -2924,7 +2924,7 @@ small amount that is sent to her by Bob. Suppose also that Bob can find two mess
 
                                          Page 98 of 1641
 
-[Original PDF p. 98 — check-p0098](../figures/check-p0098.png)
+[Original PDF p. 98 — check-p0098 no Drive](https://drive.google.com/file/d/1a26bkPFbUZYvragIEOMYTnIDE-U_Bhuv/view?usp=drivesdk) `Imagens/computer-security/check-p0098.png`
 
 <!-- PDF_PAGE: 99 -->
 
@@ -2981,7 +2981,7 @@ is generally referred to as SHA-1. SHA-1 produces a hash value of 160 bits. In 2
 
                                         Page 99 of 1641
 
-[Original PDF p. 99 — check-p0099](../figures/check-p0099.png)
+[Original PDF p. 99 — check-p0099 no Drive](https://drive.google.com/file/d/1yA3MEewNsCWJbaVwSE6TXKWaqVoI6BsP/view?usp=drivesdk) `Imagens/computer-security/check-p0099.png`
 
 <!-- PDF_PAGE: 100 -->
 
@@ -3049,7 +3049,7 @@ The sender encrypts to a recipient’s public key and the recipient decrypts usi
 
 A public-key illustration distinguishes sender private-key operations from use of the corresponding public key.
 
-[Original PDF p. 104 — asset-p0104-01](../figures/asset-p0104-01.png) · [Original PDF p. 104 — asset-p0104-02](../figures/asset-p0104-02.png) · [Original PDF p. 104 — check-p0104](../figures/check-p0104.png)
+[Original PDF p. 104 — asset-p0104-01 no Drive](https://drive.google.com/file/d/1SW43H_407hdjy2uZv_YxomuigDRbWdTu/view?usp=drivesdk) `Imagens/computer-security/asset-p0104-01.png` · [Original PDF p. 104 — asset-p0104-02 no Drive](https://drive.google.com/file/d/1b04r6HUkXXih773v4Y8uP8x7hbxxZ5ZL/view?usp=drivesdk) `Imagens/computer-security/asset-p0104-02.png` · [Original PDF p. 104 — check-p0104 no Drive](https://drive.google.com/file/d/1lH5mhux3qshc-oJmBdFgNBo8uJv7m41S/view?usp=drivesdk) `Imagens/computer-security/check-p0104.png`
 
 <!-- PDF_PAGE: 105 -->
 
@@ -3095,7 +3095,7 @@ Applications for Public-Key Cryptosystems
 
                                        Page 105 of 1641
 
-[Original PDF p. 105 — check-p0105](../figures/check-p0105.png)
+[Original PDF p. 105 — check-p0105 no Drive](https://drive.google.com/file/d/19cuaCcu_HPJT1LYEaWIdPYdASz9TpoGu/view?usp=drivesdk) `Imagens/computer-security/check-p0105.png`
 
 <!-- PDF_PAGE: 106 -->
 
@@ -3139,7 +3139,7 @@ Requirements for Public-Key Cryptography
 
 Table 2.3 compares digital signatures, symmetric key distribution, and secret-key encryption for four public-key families.
 
-[Original PDF p. 106 — asset-p0106-01](../figures/asset-p0106-01.png) · [Original PDF p. 106 — check-p0106](../figures/check-p0106.png)
+[Original PDF p. 106 — asset-p0106-01 no Drive](https://drive.google.com/file/d/1Bd2Gvr3ZTuLbYhVchwe-x4meaQ7vY4Pg/view?usp=drivesdk) `Imagens/computer-security/asset-p0106-01.png` · [Original PDF p. 106 — check-p0106 no Drive](https://drive.google.com/file/d/1BvppmsrGMLNiso9bwl3kSx6vF_67yuBm/view?usp=drivesdk) `Imagens/computer-security/check-p0106.png`
 
 <!-- PDF_PAGE: 107 -->
 
@@ -3195,7 +3195,7 @@ The sixth, optional property considered in the illustration is written as:
 
 $$M=D[\mathrm{PU}_b,E(\mathrm{PR}_b,M)]=D[\mathrm{PR}_b,E(\mathrm{PU}_b,M)].$$
 
-[Original PDF p. 107 — check-p0107](../figures/check-p0107.png)
+[Original PDF p. 107 — check-p0107 no Drive](https://drive.google.com/file/d/1AWpZN_MwFkDFIB1VCcdtyaMirRn7gnDY/view?usp=drivesdk) `Imagens/computer-security/check-p0107.png`
 
 <!-- PDF_PAGE: 108 -->
 
@@ -3249,7 +3249,7 @@ The vast majority of the products and standards that use public-key cryptography
 encryption and digital signatures use RSA. The bit length for secure RSA use has increased
                                       Page 108 of 1641
 
-[Original PDF p. 108 — check-p0108](../figures/check-p0108.png)
+[Original PDF p. 108 — check-p0108 no Drive](https://drive.google.com/file/d/1frtc97bd8DTMlc8DhQfvzrJD4QmjAZme/view?usp=drivesdk) `Imagens/computer-security/check-p0108.png`
 
 <!-- PDF_PAGE: 109 -->
 
@@ -3273,7 +3273,7 @@ Thus, the confidence level in ECC is not yet as high as that in RSA.
 
                                       Page 109 of 1641
 
-[Original PDF p. 109 — check-p0109](../figures/check-p0109.png)
+[Original PDF p. 109 — check-p0109 no Drive](https://drive.google.com/file/d/1H9bSBiod8p_skLUEV8GSz0YgdbHhnv-o/view?usp=drivesdk) `Imagens/computer-security/check-p0109.png`
 
 <!-- PDF_PAGE: 110 -->
 
@@ -3301,7 +3301,7 @@ management and distribution.
 Digital Signature
                                        Page 110 of 1641
 
-[Original PDF p. 110 — check-p0110](../figures/check-p0110.png)
+[Original PDF p. 110 — check-p0110 no Drive](https://drive.google.com/file/d/1_nA1z9shpW_UGOyDyE6DrOiofBWbenIw/view?usp=drivesdk) `Imagens/computer-security/check-p0110.png`
 
 <!-- PDF_PAGE: 111 -->
 
@@ -3333,7 +3333,7 @@ The digital signature does not provide confidentiality. That is, the message bei
 
 The sender signs a message digest and the recipient verifies the signature against the message.
 
-[Original PDF p. 112 — asset-p0112-01](../figures/asset-p0112-01.png) · [Original PDF p. 112 — check-p0112](../figures/check-p0112.png)
+[Original PDF p. 112 — asset-p0112-01 no Drive](https://drive.google.com/file/d/1nv0He3gf07ClRHgzWaUMLIZ3XfzAzhLr/view?usp=drivesdk) `Imagens/computer-security/asset-p0112-01.png` · [Original PDF p. 112 — check-p0112 no Drive](https://drive.google.com/file/d/1QT4mFxfspVw4ELTcI9Cilx-lmHSd_1Pe/view?usp=drivesdk) `Imagens/computer-security/check-p0112.png`
 
 <!-- PDF_PAGE: 113 -->
 
@@ -3355,7 +3355,7 @@ The key steps can be summarized as follows:
 
 The certification authority signs identity and public-key information and the relying party verifies it.
 
-[Original PDF p. 113 — asset-p0113-01](../figures/asset-p0113-01.png) · [Original PDF p. 113 — check-p0113](../figures/check-p0113.png)
+[Original PDF p. 113 — asset-p0113-01 no Drive](https://drive.google.com/file/d/1dR2EZj6RPum-1ZoL-KBzZL5PFWBfr81t/view?usp=drivesdk) `Imagens/computer-security/asset-p0113-01.png` · [Original PDF p. 113 — check-p0113 no Drive](https://drive.google.com/file/d/140nicxs7h_BezJxP2RiErmrMofTs1gHM/view?usp=drivesdk) `Imagens/computer-security/check-p0113.png`
 
 <!-- PDF_PAGE: 114 -->
 
@@ -3402,7 +3402,7 @@ securely is that they share a secret key. Suppose Bob wants to create a messagin
 
                                        Page 114 of 1641
 
-[Original PDF p. 114 — check-p0114](../figures/check-p0114.png)
+[Original PDF p. 114 — check-p0114 no Drive](https://drive.google.com/file/d/1c3ck-l7VfWD3Aq2KA2jzcoKgRaaTbsWY/view?usp=drivesdk) `Imagens/computer-security/check-p0114.png`
 
 <!-- PDF_PAGE: 115 -->
 
@@ -3435,7 +3435,7 @@ digital envelope, which can be used to protect a message without needing to firs
 sender and receiver to have the same secret key. A digital envelope is the equivalent of a
                                       Page 115 of 1641
 
-[Original PDF p. 115 — check-p0115](../figures/check-p0115.png)
+[Original PDF p. 115 — check-p0115 no Drive](https://drive.google.com/file/d/1UBraCZV8tFffkDNBsMdS3K8cazA5hYz_/view?usp=drivesdk) `Imagens/computer-security/check-p0115.png`
 
 <!-- PDF_PAGE: 116 -->
 
@@ -3474,7 +3474,7 @@ A digital envelope carries a symmetrically encrypted message and an encrypted se
 
 The recipient opens the digital envelope with the private key and decrypts the message with the session key.
 
-[Original PDF p. 116 — asset-p0116-01](../figures/asset-p0116-01.png) · [Original PDF p. 116 — asset-p0116-02](../figures/asset-p0116-02.png) · [Original PDF p. 116 — check-p0116](../figures/check-p0116.png)
+[Original PDF p. 116 — asset-p0116-01 no Drive](https://drive.google.com/file/d/1Ll_MWcU-ZTORg2bJqZObuk8HTpr-Woc-/view?usp=drivesdk) `Imagens/computer-security/asset-p0116-01.png` · [Original PDF p. 116 — asset-p0116-02 no Drive](https://drive.google.com/file/d/11DWPV0XmpgHLQdnIXFLnvsRDoWv0lr0H/view?usp=drivesdk) `Imagens/computer-security/asset-p0116-02.png` · [Original PDF p. 116 — check-p0116 no Drive](https://drive.google.com/file/d/1Gk8i8NRqEJ9XCsfukLdOjcxX7Une5Gt3/view?usp=drivesdk) `Imagens/computer-security/check-p0116.png`
 
 <!-- PDF_PAGE: 117 -->
 
@@ -3488,7 +3488,7 @@ continues, with further algorithms likely to be selected.
 
                                       Page 117 of 1641
 
-[Original PDF p. 117 — check-p0117](../figures/check-p0117.png)
+[Original PDF p. 117 — check-p0117 no Drive](https://drive.google.com/file/d/17QZf4YVLyr1CQLRe9EL9fDdlPPzyq2Hj/view?usp=drivesdk) `Imagens/computer-security/check-p0117.png`
 
 <!-- PDF_PAGE: 118 -->
 
@@ -3505,7 +3505,7 @@ Appendix D.
 The Use of Random Numbers
                                       Page 118 of 1641
 
-[Original PDF p. 118 — check-p0118](../figures/check-p0118.png)
+[Original PDF p. 118 — check-p0118 no Drive](https://drive.google.com/file/d/1fg5qyG9t75B5nBwJ3Y9BaMr-yrnk2lJG/view?usp=drivesdk) `Imagens/computer-security/check-p0118.png`
 
 <!-- PDF_PAGE: 119 -->
 
@@ -3585,7 +3585,7 @@ mechanisms can be made vulnerable. But beyond technical approaches, these approa
 
                                       Page 121 of 1641
 
-[Original PDF p. 121 — check-p0121](../figures/check-p0121.png)
+[Original PDF p. 121 — check-p0121 no Drive](https://drive.google.com/file/d/1Xug6OnL3R9BNSRZ6uENSFx9zlPyrF4T6/view?usp=drivesdk) `Imagens/computer-security/check-p0121.png`
 
 <!-- PDF_PAGE: 122 -->
 
@@ -3643,7 +3643,7 @@ in [COLL06]:
 
                                         Page 122 of 1641
 
-[Original PDF p. 122 — check-p0122](../figures/check-p0122.png)
+[Original PDF p. 122 — check-p0122 no Drive](https://drive.google.com/file/d/12_OEox8envVVRP0U_TYvSqUfi7hpOPvO/view?usp=drivesdk) `Imagens/computer-security/check-p0122.png`
 
 <!-- PDF_PAGE: 123 -->
 
@@ -3671,7 +3671,7 @@ Key Terms
 
                                       Page 123 of 1641
 
-[Original PDF p. 123 — check-p0123](../figures/check-p0123.png)
+[Original PDF p. 123 — check-p0123 no Drive](https://drive.google.com/file/d/1s9MEHt8LjW6MWrizjqagsnClb7Ze0i-r/view?usp=drivesdk) `Imagens/computer-security/check-p0123.png`
 
 <!-- PDF_PAGE: 124 -->
 
@@ -3757,7 +3757,7 @@ Problems
 
 The printed exercise defines the illustrative encryption expression as \(C=(P\oplus K_0)\boxplus K_1\). It uses 64-bit blocks and a 128-bit key split into two 64-bit halves. \(\boxplus\) is addition modulo \(2^{64}\).
 
-[Original PDF p. 126 — check-p0126](../figures/check-p0126.png)
+[Original PDF p. 126 — check-p0126 no Drive](https://drive.google.com/file/d/1hFBBuCFuCpVo-c4eycIedMfnNgjdIILA/view?usp=drivesdk) `Imagens/computer-security/check-p0126.png`
 
 <!-- PDF_PAGE: 127 -->
 
@@ -3828,7 +3828,7 @@ $$
 
 The function in the original exercise is \(F(M,K_j,K_k,\delta_i)=((M\ll4)\boxplus K_j)\oplus((M\gg5)\boxplus K_k)\oplus(M+\delta_i)\).
 
-[Original PDF p. 127 — check-p0127](../figures/check-p0127.png)
+[Original PDF p. 127 — check-p0127 no Drive](https://drive.google.com/file/d/1BIO58EBxX4I1Dosq_Yq9PNch_G-XIS_V/view?usp=drivesdk) `Imagens/computer-security/check-p0127.png`
 
 <!-- PDF_PAGE: 128 -->
 
@@ -3883,7 +3883,7 @@ c. (Sender authentication with cheating third party) Oscar claims that he sent
 
                                    Page 128 of 1641
 
-[Original PDF p. 128 — check-p0128](../figures/check-p0128.png)
+[Original PDF p. 128 — check-p0128 no Drive](https://drive.google.com/file/d/1ZY7mmRIbMaaQGxle9FThjjCRu9IUx7KR/view?usp=drivesdk) `Imagens/computer-security/check-p0128.png`
 
 <!-- PDF_PAGE: 129 -->
 
@@ -3937,7 +3937,7 @@ I     J    K     L
 
                                      Page 129 of 1641
 
-[Original PDF p. 129 — check-p0129](../figures/check-p0129.png)
+[Original PDF p. 129 — check-p0129 no Drive](https://drive.google.com/file/d/1oCENdSNH7U_ms4AijMDVbWFZ5YITCeK5/view?usp=drivesdk) `Imagens/computer-security/check-p0129.png`
 
 <!-- PDF_PAGE: 130 -->
 
@@ -3970,7 +3970,7 @@ Convention: The i th element of M1 corresponds to The i th row of M2 corresponds
 
 The textbook exercise presents M1, M2, and M3 as small matrices.
 
-[Original PDF p. 130 — asset-p0130-01](../figures/asset-p0130-01.png) · [Original PDF p. 130 — check-p0130](../figures/check-p0130.png)
+[Original PDF p. 130 — asset-p0130-01 no Drive](https://drive.google.com/file/d/1lGf6e61iRZ_mzYASJvagmdSmPXPdfdFu/view?usp=drivesdk) `Imagens/computer-security/asset-p0130-01.png` · [Original PDF p. 130 — check-p0130 no Drive](https://drive.google.com/file/d/1DhEDvUA46KJT12_BJgcoNl_O38pe-99S/view?usp=drivesdk) `Imagens/computer-security/check-p0130.png`
 
 <!-- PDF_PAGE: 131 -->
 
@@ -3986,7 +3986,7 @@ The textbook exercise presents M1, M2, and M3 as small matrices.
 
 Chapter 3 title graphic, User Authentication.
 
-[Original PDF p. 131 — asset-p0131-01](../figures/asset-p0131-01.png) · [Original PDF p. 131 — check-p0131](../figures/check-p0131.png)
+[Original PDF p. 131 — asset-p0131-01 no Drive](https://drive.google.com/file/d/1PdWwwhohUPKyWcATSArFyz1uLcg0Q1JE/view?usp=drivesdk) `Imagens/computer-security/asset-p0131-01.png` · [Original PDF p. 131 — check-p0131 no Drive](https://drive.google.com/file/d/1BOt-AQYCWnzJr0PD6BL0Ye2FPUMolT9f/view?usp=drivesdk) `Imagens/computer-security/check-p0131.png`
 
 <!-- PDF_PAGE: 132 -->
 
@@ -4036,7 +4036,7 @@ A Model for Digital User Authentication
 
                                       Page 132 of 1641
 
-[Original PDF p. 132 — check-p0132](../figures/check-p0132.png)
+[Original PDF p. 132 — check-p0132 no Drive](https://drive.google.com/file/d/12oVWJuViaLkisnVVZJI-FM2I2WXhsWD9/view?usp=drivesdk) `Imagens/computer-security/check-p0132.png`
 
 <!-- PDF_PAGE: 133 -->
 
@@ -4056,7 +4056,7 @@ Once a user is registered as a subscriber, the actual authentication process can
 
 The digital authentication model distinguishes registration authority, credential service provider, subscriber, verifier, and relying party.
 
-[Original PDF p. 133 — asset-p0133-01](../figures/asset-p0133-01.png) · [Original PDF p. 133 — check-p0133](../figures/check-p0133.png)
+[Original PDF p. 133 — asset-p0133-01 no Drive](https://drive.google.com/file/d/1vM3-qkuiVfQkRFcgd_8Xtb6aMCW5QCMm/view?usp=drivesdk) `Imagens/computer-security/asset-p0133-01.png` · [Original PDF p. 133 — check-p0133 no Drive](https://drive.google.com/file/d/1y-j9yrgfqJSIdnF5LxnJ4Rq6wl9XNUJf/view?usp=drivesdk) `Imagens/computer-security/check-p0133.png`
 
 <!-- PDF_PAGE: 134 -->
 
@@ -4118,7 +4118,7 @@ more common than biometrics. MFA adoption was usually part of a broader security
 
 Two successive checks illustrate the distinction between authentication factors and their combined pass/fail outcomes.
 
-[Original PDF p. 135 — asset-p0135-01](../figures/asset-p0135-01.png) · [Original PDF p. 135 — check-p0135](../figures/check-p0135.png)
+[Original PDF p. 135 — asset-p0135-01 no Drive](https://drive.google.com/file/d/1Gxf7Ex3ZNQw3Pq5yIh4eg2TZvBQ9kscQ/view?usp=drivesdk) `Imagens/computer-security/asset-p0135-01.png` · [Original PDF p. 135 — check-p0135 no Drive](https://drive.google.com/file/d/1jYnxwnsmnLvV7RcrLYm5jnBgh6RlhlPt/view?usp=drivesdk) `Imagens/computer-security/check-p0135.png`
 
 <!-- PDF_PAGE: 136 -->
 
@@ -4142,7 +4142,7 @@ degree of confidence in the identity proofing and authentication processes. The 
 
                                       Page 136 of 1641
 
-[Original PDF p. 136 — check-p0136](../figures/check-p0136.png)
+[Original PDF p. 136 — check-p0136 no Drive](https://drive.google.com/file/d/1KUIIsH0y2_5Es8TeqVby3VCnbrK5rqu1/view?usp=drivesdk) `Imagens/computer-security/check-p0136.png`
 
 <!-- PDF_PAGE: 137 -->
 
@@ -4198,7 +4198,7 @@ services require that a user provide not only a name or identifier (ID) but also
 
                                       Page 137 of 1641
 
-[Original PDF p. 137 — check-p0137](../figures/check-p0137.png)
+[Original PDF p. 137 — check-p0137 no Drive](https://drive.google.com/file/d/1-ZuwbpU0NaizCLgTnKqWh_YCKXfGmPRs/view?usp=drivesdk) `Imagens/computer-security/check-p0137.png`
 
 <!-- PDF_PAGE: 138 -->
 
@@ -4263,7 +4263,7 @@ Figure 3.3 UNIX Password Scheme
 
 The enrollment side stores a password hash alongside an independent salt and user identifier.
 
-[Original PDF p. 141 — asset-p0141-01](../figures/asset-p0141-01.png) · [Original PDF p. 141 — check-p0141](../figures/check-p0141.png)
+[Original PDF p. 141 — asset-p0141-01 no Drive](https://drive.google.com/file/d/146sOAg02mH63er6F7yPGG5lD2DxtP6Yz/view?usp=drivesdk) `Imagens/computer-security/asset-p0141-01.png` · [Original PDF p. 141 — check-p0141 no Drive](https://drive.google.com/file/d/1SZHHc4c9KcIW8fiCXzCMXB6WRIa_j3Uu/view?usp=drivesdk) `Imagens/computer-security/check-p0141.png`
 
 <!-- PDF_PAGE: 142 -->
 
@@ -4304,7 +4304,7 @@ program, called a password cracker, on that machine. The attacker should be able
 
 The verification side selects the salt by user ID, hashes the supplied password, and compares the output.
 
-[Original PDF p. 142 — asset-p0142-01](../figures/asset-p0142-01.png) · [Original PDF p. 142 — check-p0142](../figures/check-p0142.png)
+[Original PDF p. 142 — asset-p0142-01 no Drive](https://drive.google.com/file/d/1_Oy4d8G8I4Vswmw6zz9Punx-EWHGsk2Q/view?usp=drivesdk) `Imagens/computer-security/asset-p0142-01.png` · [Original PDF p. 142 — check-p0142 no Drive](https://drive.google.com/file/d/1X24ZXQ11w3-6lT9mDOnIEmcUEg-7UHFK/view?usp=drivesdk) `Imagens/computer-security/check-p0142.png`
 
 <!-- PDF_PAGE: 143 -->
 
@@ -4354,7 +4354,7 @@ Figure 3.4 The Percentage of Passwords Guessed after a Given Number of Guesses
 
 The curve compares the percentage of passwords guessed with an increasing count of guesses. Use it as a historical risk illustration.
 
-[Original PDF p. 146 — asset-p0146-01](../figures/asset-p0146-01.png) · [Original PDF p. 146 — check-p0146](../figures/check-p0146.png)
+[Original PDF p. 146 — asset-p0146-01 no Drive](https://drive.google.com/file/d/1gdVGjwNDb4XXqMJuzn4IoWUuow8bvTgm/view?usp=drivesdk) `Imagens/computer-security/asset-p0146-01.png` · [Original PDF p. 146 — check-p0146 no Drive](https://drive.google.com/file/d/1sijgcTGqyJB_Be_q4dQgKWqkQ5ql8z-7/view?usp=drivesdk) `Imagens/computer-security/check-p0146.png`
 
 <!-- PDF_PAGE: 147 -->
 
@@ -4459,7 +4459,7 @@ Table 3.2 Types of Cards Used as Tokens
 
                                        Page 150 of 1641
 
-[Original PDF p. 150 — check-p0150](../figures/check-p0150.png)
+[Original PDF p. 150 — check-p0150 no Drive](https://drive.google.com/file/d/17KhZcmRUQ09iAeBilRyJC2zbvi0NtkmN/view?usp=drivesdk) `Imagens/computer-security/check-p0150.png`
 
 <!-- PDF_PAGE: 151 -->
 
@@ -4498,7 +4498,7 @@ identification number (PIN). A typical application is a gift card. The memory ca
 
                                       Page 151 of 1641
 
-[Original PDF p. 151 — check-p0151](../figures/check-p0151.png)
+[Original PDF p. 151 — check-p0151 no Drive](https://drive.google.com/file/d/1BPJKTjC2xwXY8xcFNJr1agCCSdGHOLQG/view?usp=drivesdk) `Imagens/computer-security/check-p0151.png`
 
 <!-- PDF_PAGE: 152 -->
 
@@ -4533,7 +4533,7 @@ dimensions that are not mutually exclusive:
 
                                       Page 152 of 1641
 
-[Original PDF p. 152 — check-p0152](../figures/check-p0152.png)
+[Original PDF p. 152 — check-p0152 no Drive](https://drive.google.com/file/d/1i3Np_7D-LAybeNjKoV3rl-P5alR29vxF/view?usp=drivesdk) `Imagens/computer-security/check-p0152.png`
 
 <!-- PDF_PAGE: 153 -->
 
@@ -4571,7 +4571,7 @@ One of the more recent and most advanced eID deployments is the German eID card 
 
 A smart-card session separates activation, protocol negotiation, command data, and response data.
 
-[Original PDF p. 154 — asset-p0154-01](../figures/asset-p0154-01.png) · [Original PDF p. 154 — check-p0154](../figures/check-p0154.png)
+[Original PDF p. 154 — asset-p0154-01 no Drive](https://drive.google.com/file/d/1AkDFlPevq_ws8tXpEGlxqvW2PuUjC8DM/view?usp=drivesdk) `Imagens/computer-security/asset-p0154-01.png` · [Original PDF p. 154 — check-p0154 no Drive](https://drive.google.com/file/d/119XSApxiU7WoxsWgbxqbKwcy6VazKlIn/view?usp=drivesdk) `Imagens/computer-security/check-p0154.png`
 
 <!-- PDF_PAGE: 155 -->
 
@@ -4597,7 +4597,7 @@ Table 3.3 Electronic Functions and Data for eID Cards
 | ePass (mandatory) | Authorized offline inspection systems read the data.                 | CAN or MRZ      | Face image; two fingerprint images (optional); MRZ data | Offline biometric identity verification reserved for government access |
 |                   | Online applications read the data or access functions as authorized. | eID PIN         | Family and given names; artistic name and doctoral      | Identification; age verification; community ID                         |
 
-[Original PDF p. 155 — check-p0155](../figures/check-p0155.png)
+[Original PDF p. 155 — check-p0155 no Drive](https://drive.google.com/file/d/1Z9rIC52eBeCtvdd9xGSljskIIKhACXJ3/view?usp=drivesdk) `Imagens/computer-security/check-p0155.png`
 
 <!-- PDF_PAGE: 156 -->
 
@@ -4649,7 +4649,7 @@ requires authentication. The website sends back a redirect message that forwards
 
                                         Page 156 of 1641
 
-[Original PDF p. 156 — check-p0156](../figures/check-p0156.png)
+[Original PDF p. 156 — check-p0156 no Drive](https://drive.google.com/file/d/1-il4Jynsslira2J5PwOBRoSgKKaEiDF_/view?usp=drivesdk) `Imagens/computer-security/check-p0156.png`
 
 <!-- PDF_PAGE: 157 -->
 
@@ -4690,7 +4690,7 @@ back of the card or the six-digit card access number (CAN) printed on the front 
 
 The eID service authenticates the user and returns a response the relying application can verify.
 
-[Original PDF p. 157 — asset-p0157-01](../figures/asset-p0157-01.png) · [Original PDF p. 157 — check-p0157](../figures/check-p0157.png)
+[Original PDF p. 157 — asset-p0157-01 no Drive](https://drive.google.com/file/d/1Uuk_9zKPXdQJFDYLAPFIwZ02vNrBqqwj/view?usp=drivesdk) `Imagens/computer-security/asset-p0157-01.png` · [Original PDF p. 157 — check-p0157 no Drive](https://drive.google.com/file/d/1kmyVUYVOHn-cxwxIOspNYATRx-U-7oQS/view?usp=drivesdk) `Imagens/computer-security/check-p0157.png`
 
 <!-- PDF_PAGE: 158 -->
 
@@ -4713,7 +4713,7 @@ or hash function to cryptographically combine the secret key and the time or non
 
                                       Page 158 of 1641
 
-[Original PDF p. 158 — check-p0158](../figures/check-p0158.png)
+[Original PDF p. 158 — check-p0158 no Drive](https://drive.google.com/file/d/1C2wEzQGU1CtgGpokWSb3mM0_VX88PBco/view?usp=drivesdk) `Imagens/computer-security/check-p0158.png`
 
 <!-- PDF_PAGE: 159 -->
 
@@ -4778,7 +4778,7 @@ $$\mathrm{TOTP}(\mathrm{Key},T)=\mathrm{Truncate}(\mathrm{HMAC\text{-}SHA\text{-
 
 The textbook example uses Time0 = 0 and Step = 30 seconds by default. It reports six as the default digit count.
 
-[Original PDF p. 159 — check-p0159](../figures/check-p0159.png)
+[Original PDF p. 159 — check-p0159 no Drive](https://drive.google.com/file/d/1C0tEFQCNQBh3yN0OJpVAVh3PAS-_CAHo/view?usp=drivesdk) `Imagens/computer-security/check-p0159.png`
 
 <!-- PDF_PAGE: 160 -->
 
@@ -4820,7 +4820,7 @@ mobile coverage to receive the SMS or voice message. This method does not work i
 
                                       Page 161 of 1641
 
-[Original PDF p. 161 — check-p0161](../figures/check-p0161.png)
+[Original PDF p. 161 — check-p0161 no Drive](https://drive.google.com/file/d/1Pd5-C7sP5JRt6Az_Hun9WesvfscLKQhC/view?usp=drivesdk) `Imagens/computer-security/check-p0161.png`
 
 <!-- PDF_PAGE: 162 -->
 
@@ -4876,7 +4876,7 @@ Android phone, despite the security protections Android provides for apps. This 
 
                                        Page 162 of 1641
 
-[Original PDF p. 162 — check-p0162](../figures/check-p0162.png)
+[Original PDF p. 162 — check-p0162 no Drive](https://drive.google.com/file/d/1aZDsSs7n0_nVcDzK88j0DXuGgDzdFKTK/view?usp=drivesdk) `Imagens/computer-security/check-p0162.png`
 
 <!-- PDF_PAGE: 163 -->
 
@@ -4921,7 +4921,7 @@ fingerprint sensor, we see growing use of biometric authentication with these de
 
                                        Page 163 of 1641
 
-[Original PDF p. 163 — check-p0163](../figures/check-p0163.png)
+[Original PDF p. 163 — check-p0163 no Drive](https://drive.google.com/file/d/1t9Fb-mHpXt0mVHYK6fE7XZDKgFcTximi/view?usp=drivesdk) `Imagens/computer-security/check-p0163.png`
 
 <!-- PDF_PAGE: 164 -->
 
@@ -4955,7 +4955,7 @@ Figure 3.7 Cost versus Accuracy of Various Biometric Characteristics in User Aut
 
 The figure compares biometric methods on qualitative cost and accuracy axes.
 
-[Original PDF p. 165 — asset-p0165-01](../figures/asset-p0165-01.png) · [Original PDF p. 165 — check-p0165](../figures/check-p0165.png)
+[Original PDF p. 165 — asset-p0165-01 no Drive](https://drive.google.com/file/d/1NrPfrL372-cXLEFBGsDSi4ohOCgDTJUs/view?usp=drivesdk) `Imagens/computer-security/asset-p0165-01.png` · [Original PDF p. 165 — check-p0165 no Drive](https://drive.google.com/file/d/1wcQX2ng4EMC53klRGdjSdhqQQx1IqzAb/view?usp=drivesdk) `Imagens/computer-security/check-p0165.png`
 
 <!-- PDF_PAGE: 166 -->
 
@@ -5003,7 +5003,7 @@ cannot expect that there will be an exact match between the two templates. Rathe
 
 Enrollment, verification, and identification differ in how the biometric template is created and compared.
 
-[Original PDF p. 167 — asset-p0167-01](../figures/asset-p0167-01.png) · [Original PDF p. 167 — check-p0167](../figures/check-p0167.png)
+[Original PDF p. 167 — asset-p0167-01 no Drive](https://drive.google.com/file/d/1bMSSKU86i-1wyAlcdYasUmpJGz5_ghm7/view?usp=drivesdk) `Imagens/computer-security/asset-p0167-01.png` · [Original PDF p. 167 — check-p0167 no Drive](https://drive.google.com/file/d/14nYULIC3hSERX3Zxo5WnyVMg92OH6Z4T/view?usp=drivesdk) `Imagens/computer-security/check-p0167.png`
 
 <!-- PDF_PAGE: 168 -->
 
@@ -5043,7 +5043,7 @@ Figure 3.9 Profiles of a Biometric Characteristic of an Imposter and an Authoriz
 
                                         Page 168 of 1641
 
-[Original PDF p. 168 — check-p0168](../figures/check-p0168.png)
+[Original PDF p. 168 — check-p0168 no Drive](https://drive.google.com/file/d/1MjqXAX2SLSVNL2tGgV5pWUoOXvtXfEuU/view?usp=drivesdk) `Imagens/computer-security/check-p0168.png`
 
 <!-- PDF_PAGE: 169 -->
 
@@ -5059,7 +5059,7 @@ Figure 3.10 Idealized Biometric Measurement Operating Characteristic Curves (log
 
 The distributions overlap, so the biometric threshold trades off false matches and false nonmatches.
 
-[Original PDF p. 169 — asset-p0169-01](../figures/asset-p0169-01.png) · [Original PDF p. 169 — check-p0169](../figures/check-p0169.png)
+[Original PDF p. 169 — asset-p0169-01 no Drive](https://drive.google.com/file/d/1vrV9gJkrlh3k0t3hq20CLO9E2u6ykcx9/view?usp=drivesdk) `Imagens/computer-security/asset-p0169-01.png` · [Original PDF p. 169 — check-p0169 no Drive](https://drive.google.com/file/d/1wqn_ym2mRZSKniJh4fX8bFKn5Mx65vQc/view?usp=drivesdk) `Imagens/computer-security/check-p0169.png`
 
 <!-- PDF_PAGE: 170 -->
 
@@ -5083,7 +5083,7 @@ The biometric operating curves show how changing the decision threshold changes 
 
 The plotted biometric modalities are face, fingerprint, voice, hand, and iris.
 
-[Original PDF p. 170 — asset-p0170-01](../figures/asset-p0170-01.png) · [Original PDF p. 170 — asset-p0170-02](../figures/asset-p0170-02.png) · [Original PDF p. 170 — check-p0170](../figures/check-p0170.png)
+[Original PDF p. 170 — asset-p0170-01 no Drive](https://drive.google.com/file/d/1tiLvlcIAt6IybRpcm1slHf7-y4EFzRuK/view?usp=drivesdk) `Imagens/computer-security/asset-p0170-01.png` · [Original PDF p. 170 — asset-p0170-02 no Drive](https://drive.google.com/file/d/1kTsjm9AfXq4YhSyCAyh53zKgsAsqBgAs/view?usp=drivesdk) `Imagens/computer-security/asset-p0170-02.png` · [Original PDF p. 170 — check-p0170 no Drive](https://drive.google.com/file/d/1fvLHEd12aknkt8Dsfq6wbvTwLEEHrcnM/view?usp=drivesdk) `Imagens/computer-security/check-p0170.png`
 
 <!-- PDF_PAGE: 171 -->
 
@@ -5113,7 +5113,7 @@ Source : Based on [OGOR03].
 
 The figure compares illustrative remote authentication flows for passwords, tokens, and biometric factors.
 
-[Original PDF p. 172 — asset-p0172-01](../figures/asset-p0172-01.png) · [Original PDF p. 172 — check-p0172](../figures/check-p0172.png)
+[Original PDF p. 172 — asset-p0172-01 no Drive](https://drive.google.com/file/d/13JFjeuQRx99ceJ38f49bFv0eLZ7U6gFl/view?usp=drivesdk) `Imagens/computer-security/asset-p0172-01.png` · [Original PDF p. 172 — check-p0172 no Drive](https://drive.google.com/file/d/1alEescy3pl79Htb5ZMgXKZJiCyaDjs5I/view?usp=drivesdk) `Imagens/computer-security/check-p0172.png`
 
 <!-- PDF_PAGE: 173 -->
 
@@ -5170,7 +5170,7 @@ Table 3.4 Some Potential Attacks, Susceptible Authenticators, and Typical Defens
 | Eavesdropping, theft, and copying | Biometric        | Copying (spoofing) biometric                  | Copy detection at capture device and capture device authentication                                                         |
 |                                   | Password         | Replay stolen password response               | Challenge-response protocol                                                                                                |
 
-[Original PDF p. 177 — check-p0177](../figures/check-p0177.png)
+[Original PDF p. 177 — check-p0177 no Drive](https://drive.google.com/file/d/14wlssZXQ0HM-F5kpxpnoiACWpEhhyW4Q/view?usp=drivesdk) `Imagens/computer-security/check-p0177.png`
 
 <!-- PDF_PAGE: 178 -->
 
@@ -5228,7 +5228,7 @@ biometric parameter so as to generate the desired template. Dynamic biometrics a
 
                                        Page 178 of 1641
 
-[Original PDF p. 178 — check-p0178](../figures/check-p0178.png)
+[Original PDF p. 178 — check-p0178 no Drive](https://drive.google.com/file/d/1EI-7EJCGAnIxiSLe75kPiWzslSkKAH3W/view?usp=drivesdk) `Imagens/computer-security/check-p0178.png`
 
 <!-- PDF_PAGE: 179 -->
 
@@ -5262,7 +5262,7 @@ the UAE via seven international airports, three land ports, and seven sea ports.
 
                                        Page 179 of 1641
 
-[Original PDF p. 179 — check-p0179](../figures/check-p0179.png)
+[Original PDF p. 179 — check-p0179 no Drive](https://drive.google.com/file/d/1LKqWlaOsR6oFe6LfGlk0IiQN6fN2BPOV/view?usp=drivesdk) `Imagens/computer-security/check-p0179.png`
 
 <!-- PDF_PAGE: 180 -->
 
@@ -5310,7 +5310,7 @@ database.
 
                                        Page 180 of 1641
 
-[Original PDF p. 180 — check-p0180](../figures/check-p0180.png)
+[Original PDF p. 180 — check-p0180 no Drive](https://drive.google.com/file/d/18R2HEl2XscWfG1ApT1BYAG7sPDWBxl5d/view?usp=drivesdk) `Imagens/computer-security/check-p0180.png`
 
 <!-- PDF_PAGE: 181 -->
 
@@ -5328,7 +5328,7 @@ As with any security system, adversaries are always looking for countermeasures.
 
 The iris system connects enrollment workstations, matching engines, and the iris database.
 
-[Original PDF p. 181 — asset-p0181-01](../figures/asset-p0181-01.png) · [Original PDF p. 181 — check-p0181](../figures/check-p0181.png)
+[Original PDF p. 181 — asset-p0181-01 no Drive](https://drive.google.com/file/d/10f3VzawMpEno2Rzfb74MAmipAakk4JcZ/view?usp=drivesdk) `Imagens/computer-security/asset-p0181-01.png` · [Original PDF p. 181 — check-p0181 no Drive](https://drive.google.com/file/d/1WLoDHp3O17Tst5mlJzlbISZrGvyQgNOE/view?usp=drivesdk) `Imagens/computer-security/check-p0181.png`
 
 <!-- PDF_PAGE: 182 -->
 
@@ -5483,7 +5483,7 @@ g. g. 12345678
 
                                    Page 187 of 1641
 
-[Original PDF p. 187 — check-p0187](../figures/check-p0187.png)
+[Original PDF p. 187 — check-p0187 no Drive](https://drive.google.com/file/d/1c-h32-z9JoUcF7kGc0G6bUKKtm2HFPhZ/view?usp=drivesdk) `Imagens/computer-security/check-p0187.png`
 
 <!-- PDF_PAGE: 188 -->
 
@@ -5603,7 +5603,7 @@ CUI = controlled unclassified information
 
                                       Page 190 of 1641
 
-[Original PDF p. 190 — check-p0190](../figures/check-p0190.png)
+[Original PDF p. 190 — check-p0190 no Drive](https://drive.google.com/file/d/1719YbEMHilV1YHi3bgDI7ZaLyN41FvsP/view?usp=drivesdk) `Imagens/computer-security/check-p0190.png`
 
 <!-- PDF_PAGE: 191 -->
 
@@ -5639,7 +5639,7 @@ An access control mechanism mediates between a user (or a process executing on b
 
 The access-control context separates authentication, authorization, resource access, administration, and auditing.
 
-[Original PDF p. 192 — asset-p0192-01](../figures/asset-p0192-01.png) · [Original PDF p. 192 — check-p0192](../figures/check-p0192.png)
+[Original PDF p. 192 — asset-p0192-01 no Drive](https://drive.google.com/file/d/1kHr6f7TI3VIUHuzIwPgHUz8XhEnRO4pQ/view?usp=drivesdk) `Imagens/computer-security/asset-p0192-01.png` · [Original PDF p. 192 — check-p0192 no Drive](https://drive.google.com/file/d/1obpbMzybiQe8WWq6YE1GwW7p7HuG9nxn/view?usp=drivesdk) `Imagens/computer-security/check-p0192.png`
 
 <!-- PDF_PAGE: 193 -->
 
@@ -5791,7 +5791,7 @@ W
 
 The figure represents the same permissions as an access matrix, access-control lists, and capability lists.
 
-[Original PDF p. 197 — asset-p0197-01](../figures/asset-p0197-01.png) · [Original PDF p. 197 — check-p0197](../figures/check-p0197.png)
+[Original PDF p. 197 — asset-p0197-01 no Drive](https://drive.google.com/file/d/1xTh03bHgx7xz3-m9mjc3xfuDWPcsEZv3/view?usp=drivesdk) `Imagens/computer-security/asset-p0197-01.png` · [Original PDF p. 197 — check-p0197 no Drive](https://drive.google.com/file/d/1a5tnVxUNSU22T1nmBwv372Cowr9yckt3/view?usp=drivesdk) `Imagens/computer-security/check-p0197.png`
 
 <!-- PDF_PAGE: 198 -->
 
@@ -5826,7 +5826,7 @@ Table 4.2 Authorization Table for Files in Figure 4.2
 | C         | Read          | File 4   |
 | C         | Write         | File 4   |
 
-[Original PDF p. 198 — check-p0198](../figures/check-p0198.png)
+[Original PDF p. 198 — check-p0198 no Drive](https://drive.google.com/file/d/1pkVlgp2AF7G1Jo9NwON7WlL0VGzZbYHj/view?usp=drivesdk) `Imagens/computer-security/check-p0198.png`
 
 <!-- PDF_PAGE: 199 -->
 
@@ -5886,7 +5886,7 @@ The asterisk denotes that the copy flag is set.
 
 An access control matrix assigns rights for subjects, files, processes, and disks.
 
-[Original PDF p. 199 — asset-p0199-01](../figures/asset-p0199-01.png) · [Original PDF p. 199 — check-p0199](../figures/check-p0199.png)
+[Original PDF p. 199 — asset-p0199-01 no Drive](https://drive.google.com/file/d/1JM8D-z_9BUEuSjgPbBHQDa4abBicUpOe/view?usp=drivesdk) `Imagens/computer-security/asset-p0199-01.png` · [Original PDF p. 199 — check-p0199 no Drive](https://drive.google.com/file/d/19W8Mejc-f-XXuuwY3psIvy-lgdRjuwf2/view?usp=drivesdk) `Imagens/computer-security/check-p0199.png`
 
 <!-- PDF_PAGE: 200 -->
 
@@ -5906,7 +5906,7 @@ Figure 4.4 suggests that every access by a subject to an object is mediated by t
 
 System mechanisms apply permission checks before granting access to file, process, memory, or device objects.
 
-[Original PDF p. 200 — asset-p0200-01](../figures/asset-p0200-01.png) · [Original PDF p. 200 — check-p0200](../figures/check-p0200.png)
+[Original PDF p. 200 — asset-p0200-01 no Drive](https://drive.google.com/file/d/16qNY2mU4kuDGXwCNNBPWVDZlxiATfTGi/view?usp=drivesdk) `Imagens/computer-security/asset-p0200-01.png` · [Original PDF p. 200 — check-p0200 no Drive](https://drive.google.com/file/d/1KJpOA9AoqVHPk-d6bJV-CSeousxCSBOT/view?usp=drivesdk) `Imagens/computer-security/check-p0200.png`
 
 <!-- PDF_PAGE: 201 -->
 
@@ -5935,7 +5935,7 @@ The table inset shows alternative right symbols for the copy flag and ordinary r
 
 The table inset shows the access-matrix precondition using the control or owner right.
 
-[Original PDF p. 201 — asset-p0201-01](../figures/asset-p0201-01.png) · [Original PDF p. 201 — asset-p0201-05](../figures/asset-p0201-05.png) · [Original PDF p. 201 — check-p0201](../figures/check-p0201.png)
+[Original PDF p. 201 — asset-p0201-01 no Drive](https://drive.google.com/file/d/1-T8QqBGsyCNdloc4q7etwIUxVB9Wh3U2/view?usp=drivesdk) `Imagens/computer-security/asset-p0201-01.png` · [Original PDF p. 201 — asset-p0201-05 no Drive](https://drive.google.com/file/d/1O3oNq0mC0SUpC-wELcrG6SKPuM6z03KW/view?usp=drivesdk) `Imagens/computer-security/asset-p0201-05.png` · [Original PDF p. 201 — check-p0201 no Drive](https://drive.google.com/file/d/1rS8U414bVioO507iOlQoGO9dYlpnBItp/view?usp=drivesdk) `Imagens/computer-security/check-p0201.png`
 
 <!-- PDF_PAGE: 202 -->
 
@@ -5991,7 +5991,7 @@ Figure 4.5 UNIX File Access Control
 
 The figure compares traditional UNIX permission classes with an extended access-control list and mask.
 
-[Original PDF p. 205 — asset-p0205-01](../figures/asset-p0205-01.png) · [Original PDF p. 205 — check-p0205](../figures/check-p0205.png)
+[Original PDF p. 205 — asset-p0205-01 no Drive](https://drive.google.com/file/d/1LhLEw2ZQ64P9LqNeK7y4YPxe8dwGhA_p/view?usp=drivesdk) `Imagens/computer-security/asset-p0205-01.png` · [Original PDF p. 205 — check-p0205 no Drive](https://drive.google.com/file/d/1AkKddlzSI_im5eBcSJu-16jTGKx5El-S/view?usp=drivesdk) `Imagens/computer-security/check-p0205.png`
 
 <!-- PDF_PAGE: 206 -->
 
@@ -6120,7 +6120,7 @@ the DAC access control matrix, with roles as subjects. Typically, there are few 
 
 RBAC assigns users to roles and roles to resources instead of assigning every permission individually.
 
-[Original PDF p. 211 — asset-p0211-01](../figures/asset-p0211-01.png) · [Original PDF p. 211 — check-p0211](../figures/check-p0211.png)
+[Original PDF p. 211 — asset-p0211-01 no Drive](https://drive.google.com/file/d/1iytfWSiaP3-RRKUDFGatC0h73ozRbO0N/view?usp=drivesdk) `Imagens/computer-security/asset-p0211-01.png` · [Original PDF p. 211 — check-p0211 no Drive](https://drive.google.com/file/d/1JGflOVv1Cqi1A7MUYrNW48MGc68MsP_n/view?usp=drivesdk) `Imagens/computer-security/check-p0211.png`
 
 <!-- PDF_PAGE: 212 -->
 
@@ -6151,7 +6151,7 @@ RBAC Reference Models
 
 One matrix maps users to roles and a second applies roles to objects.
 
-[Original PDF p. 212 — asset-p0212-01](../figures/asset-p0212-01.png) · [Original PDF p. 212 — check-p0212](../figures/check-p0212.png)
+[Original PDF p. 212 — asset-p0212-01 no Drive](https://drive.google.com/file/d/1o40b9eeUrPT4O9v2s8fq4EiyBtECAfNq/view?usp=drivesdk) `Imagens/computer-security/asset-p0212-01.png` · [Original PDF p. 212 — check-p0212 no Drive](https://drive.google.com/file/d/1gwb2vE7Irgen8FmZrEX2qJa6HyqMVXNJ/view?usp=drivesdk) `Imagens/computer-security/check-p0212.png`
 
 <!-- PDF_PAGE: 213 -->
 
@@ -6202,7 +6202,7 @@ Base Model—
 
 The RBAC model separates base, hierarchy, constraints, and consolidated models and shows user, role, session, and permission relationships.
 
-[Original PDF p. 213 — asset-p0213-01](../figures/asset-p0213-01.png) · [Original PDF p. 213 — verified-table-0213](../figures/verified-table-0213.png) · [Original PDF p. 213 — check-p0213](../figures/check-p0213.png)
+[Original PDF p. 213 — asset-p0213-01 no Drive](https://drive.google.com/file/d/1WWqWOVjgwTnsl3psSV_Zo36HrhA0AG6L/view?usp=drivesdk) `Imagens/computer-security/asset-p0213-01.png` · [Original PDF p. 213 — verified-table-0213 no Drive](https://drive.google.com/file/d/1hRfW6Q05ntU6fyKoa0VKEfO31hMuPszW/view?usp=drivesdk) `Imagens/computer-security/verified-table-0213.png` · [Original PDF p. 213 — check-p0213 no Drive](https://drive.google.com/file/d/1rAww8xKbocBjtPmLQDLWXsU_sUVolWoS/view?usp=drivesdk) `Imagens/computer-security/check-p0213.png`
 
 <!-- PDF_PAGE: 214 -->
 
@@ -6267,7 +6267,7 @@ of roles a user can activate for a single session. Another form of constraint is
 
 The role hierarchy for the engineering department includes a director, project leads, engineering specializations, and engineer roles.
 
-[Original PDF p. 215 — asset-p0215-01](../figures/asset-p0215-01.png) · [Original PDF p. 215 — check-p0215](../figures/check-p0215.png)
+[Original PDF p. 215 — asset-p0215-01 no Drive](https://drive.google.com/file/d/19gtWW3DIXb9ye6NoHOqJMaqpFuaGA32b/view?usp=drivesdk) `Imagens/computer-security/asset-p0215-01.png` · [Original PDF p. 215 — check-p0215 no Drive](https://drive.google.com/file/d/1Y4iTAA7mfd0bomdBdPBRXAvWkJKBsiD_/view?usp=drivesdk) `Imagens/computer-security/check-p0215.png`
 
 <!-- PDF_PAGE: 216 -->
 
@@ -6292,7 +6292,7 @@ the          model.
 
                                        Page 216 of 1641
 
-[Original PDF p. 216 — check-p0216](../figures/check-p0216.png)
+[Original PDF p. 216 — check-p0216 no Drive](https://drive.google.com/file/d/1BQd1KFCjYQC94AfaNcaW8_mV0H9vkPiY/view?usp=drivesdk) `Imagens/computer-security/check-p0216.png`
 
 <!-- PDF_PAGE: 217 -->
 
@@ -6353,7 +6353,7 @@ The system designer or other authority can then define access control policies, 
 
 ABAC reaches permit or deny by evaluating subject, object, and environmental attributes against policy.
 
-[Original PDF p. 219 — asset-p0219-01](../figures/asset-p0219-01.png) · [Original PDF p. 219 — check-p0219](../figures/check-p0219.png)
+[Original PDF p. 219 — asset-p0219-01 no Drive](https://drive.google.com/file/d/1kaU8lroWqK-l7sBnUjuNt66GYA1Ls1VT/view?usp=drivesdk) `Imagens/computer-security/asset-p0219-01.png` · [Original PDF p. 219 — check-p0219 no Drive](https://drive.google.com/file/d/1cw4PpbY1vidrNZeKoPBNsi4oHm3qvlV1/view?usp=drivesdk) `Imagens/computer-security/check-p0219.png`
 
 <!-- PDF_PAGE: 220 -->
 
@@ -6395,7 +6395,7 @@ Figure 4.11 ACL and ABAC Trust Relationships
 
                                       Page 220 of 1641
 
-[Original PDF p. 220 — check-p0220](../figures/check-p0220.png)
+[Original PDF p. 220 — check-p0220 no Drive](https://drive.google.com/file/d/1U-fXBGEJNQUcOvXiEb-QkrYI-psCPK3b/view?usp=drivesdk) `Imagens/computer-security/check-p0220.png`
 
 <!-- PDF_PAGE: 221 -->
 
@@ -6405,7 +6405,7 @@ Figure 4.11 ACL and ABAC Trust Relationships
 
 The trust chains separate identity, authentication, authorization decisions, and enforcement, with ABAC adding attributes beyond ACLs.
 
-[Original PDF p. 221 — asset-p0221-01](../figures/asset-p0221-01.png) · [Original PDF p. 221 — check-p0221](../figures/check-p0221.png)
+[Original PDF p. 221 — asset-p0221-01 no Drive](https://drive.google.com/file/d/1Asv5QRSoqo0vbrU3uUpPJs5irgZajX3_/view?usp=drivesdk) `Imagens/computer-security/asset-p0221-01.png` · [Original PDF p. 221 — check-p0221 no Drive](https://drive.google.com/file/d/1rkRFRpTSlvTr4MDEJYfpEheXzME5XQ5p/view?usp=drivesdk) `Imagens/computer-security/check-p0221.png`
 
 <!-- PDF_PAGE: 222 -->
 
@@ -6515,7 +6515,7 @@ e(u) = Regular ∧ MovieType(m) = OldRelease)R3:can_access(u, m, e) ← R1 ∧ R
 |---------|--------------------|
 | G       | Everyone           |
 
-[Original PDF p. 223 — check-p0223](../figures/check-p0223.png)
+[Original PDF p. 223 — check-p0223 no Drive](https://drive.google.com/file/d/1PBF4Z5cDU1qMEKNf1RnRZpQ0c8qvj11c/view?usp=drivesdk) `Imagens/computer-security/check-p0223.png`
 
 <!-- PDF_PAGE: 224 -->
 
@@ -6547,7 +6547,7 @@ Figure 4.12 Identity, Credential, and Access Management (ICAM)
 
 Identity, Credential, and Access Management (ICAM) connects credential issuance, identity lifecycle, access management, and federation.
 
-[Original PDF p. 225 — asset-p0225-01](../figures/asset-p0225-01.png) · [Original PDF p. 225 — check-p0225](../figures/check-p0225.png)
+[Original PDF p. 225 — asset-p0225-01 no Drive](https://drive.google.com/file/d/1AEHlQmEO8jW1i_tiLT7sNF0tYjMTVwSb/view?usp=drivesdk) `Imagens/computer-security/asset-p0225-01.png` · [Original PDF p. 225 — check-p0225 no Drive](https://drive.google.com/file/d/1RkZ0_SAxuJ4fxax8xRD3FMotJoQZb473/view?usp=drivesdk) `Imagens/computer-security/check-p0225.png`
 
 <!-- PDF_PAGE: 226 -->
 
@@ -6649,7 +6649,7 @@ sensitive information and that they will abide by the user’s preferences and r
 
 Identity trust frameworks add providers, accreditation, and dispute handling to the identity information exchange.
 
-[Original PDF p. 232 — asset-p0232-01](../figures/asset-p0232-01.png) · [Original PDF p. 232 — check-p0232](../figures/check-p0232.png)
+[Original PDF p. 232 — asset-p0232-01 no Drive](https://drive.google.com/file/d/11h3fjpSgP7iOyq1ek_rj_Y7H5lkveqoG/view?usp=drivesdk) `Imagens/computer-security/asset-p0232-01.png` · [Original PDF p. 232 — check-p0232 no Drive](https://drive.google.com/file/d/1bj4qbOuU64GBO8e0qNsHYTlIwrFlRaht/view?usp=drivesdk) `Imagens/computer-security/check-p0232.png`
 
 <!-- PDF_PAGE: 233 -->
 
@@ -6663,7 +6663,7 @@ parties are actually those implemented by the parties, and how reliable those pa
 
                                        Page 233 of 1641
 
-[Original PDF p. 233 — check-p0233](../figures/check-p0233.png)
+[Original PDF p. 233 — check-p0233 no Drive](https://drive.google.com/file/d/1wBgoZf1fFlSbWr5zo9L0Q2FjGFRjvvhp/view?usp=drivesdk) `Imagens/computer-security/check-p0233.png`
 
 <!-- PDF_PAGE: 234 -->
 
@@ -6722,7 +6722,7 @@ obligations) to help ensure that commitments are delivered and (2) remedies for 
 
                                         Page 234 of 1641
 
-[Original PDF p. 234 — check-p0234](../figures/check-p0234.png)
+[Original PDF p. 234 — check-p0234 no Drive](https://drive.google.com/file/d/1UMVe6Uw4G4_aP3DmQ-ccyfiMpzM0S5e3/view?usp=drivesdk) `Imagens/computer-security/check-p0234.png`
 
 <!-- PDF_PAGE: 235 -->
 
@@ -6783,7 +6783,7 @@ with them to follow its trust framework requirements when conducting exchanges o
 
                                       Page 235 of 1641
 
-[Original PDF p. 235 — check-p0235](../figures/check-p0235.png)
+[Original PDF p. 235 — check-p0235 no Drive](https://drive.google.com/file/d/1dexf8FCqzrFGLHUtb7eAtNYfVHeu_9VL/view?usp=drivesdk) `Imagens/computer-security/check-p0235.png`
 
 <!-- PDF_PAGE: 236 -->
 
@@ -6797,7 +6797,7 @@ contract interpretation and enforcement.
 
                                        Page 236 of 1641
 
-[Original PDF p. 236 — check-p0236](../figures/check-p0236.png)
+[Original PDF p. 236 — check-p0236 no Drive](https://drive.google.com/file/d/10Bgu2ys34BKsjIo2iWm-IaZ1R7bHl8Rd/view?usp=drivesdk) `Imagens/computer-security/check-p0236.png`
 
 <!-- PDF_PAGE: 237 -->
 
@@ -6824,7 +6824,7 @@ Table 4.5 Functions and Roles for Banking Example
 | X      | share technician   | Clerk               |
 | Y      | support e-commerce | Junior              |
 
-[Original PDF p. 237 — check-p0237](../figures/check-p0237.png)
+[Original PDF p. 237 — check-p0237 no Drive](https://drive.google.com/file/d/134MQn8fpWQ8wFBTkNvZvi7VsBFznXgow/view?usp=drivesdk) `Imagens/computer-security/check-p0237.png`
 
 <!-- PDF_PAGE: 238 -->
 
@@ -6882,7 +6882,7 @@ Some figures about this system are of interest. Within the bank, there are 65 of
 
 The banking example separates HR user-role membership, application rights, and role-to-application authorization.
 
-[Original PDF p. 239 — asset-p0239-01](../figures/asset-p0239-01.png) · [Original PDF p. 239 — check-p0239](../figures/check-p0239.png)
+[Original PDF p. 239 — asset-p0239-01 no Drive](https://drive.google.com/file/d/1-_2gsvqMP6po6CQDAxhfhBinlNa-cFL-/view?usp=drivesdk) `Imagens/computer-security/asset-p0239-01.png` · [Original PDF p. 239 — check-p0239 no Drive](https://drive.google.com/file/d/1oOXaJV_iEOMp3sCtSOfy9EKyVe1k0dFd/view?usp=drivesdk) `Imagens/computer-security/check-p0239.png`
 
 <!-- PDF_PAGE: 240 -->
 
@@ -6956,7 +6956,7 @@ The banking example separates HR user-role membership, application rights, and r
 
                                Page 241 of 1641
 
-[Original PDF p. 241 — check-p0241](../figures/check-p0241.png)
+[Original PDF p. 241 — check-p0241 no Drive](https://drive.google.com/file/d/1rW9stWLtC4OidxAB90c5FnJJOlwgyTxO/view?usp=drivesdk) `Imagens/computer-security/check-p0241.png`
 
 <!-- PDF_PAGE: 242 -->
 
@@ -7028,7 +7028,7 @@ Figure 4.15 VAX/VMS Access Modes
 
 The protection rings place the kernel at the center and user programs in the outer ring.
 
-[Original PDF p. 244 — asset-p0244-01](../figures/asset-p0244-01.png) · [Original PDF p. 244 — check-p0244](../figures/check-p0244.png)
+[Original PDF p. 244 — asset-p0244-01 no Drive](https://drive.google.com/file/d/1UEsDGtSr1SNxGilPjA9d9FLgXkaZX8mI/view?usp=drivesdk) `Imagens/computer-security/asset-p0244-01.png` · [Original PDF p. 244 — check-p0244 no Drive](https://drive.google.com/file/d/1xtym61TU36loLmbVshUHDXn0dDwB1qp4/view?usp=drivesdk) `Imagens/computer-security/check-p0244.png`
 
 <!-- PDF_PAGE: 245 -->
 
@@ -7106,7 +7106,7 @@ databases. Next, we look at the issue of database access control, followed by a 
 
                                       Page 246 of 1641
 
-[Original PDF p. 246 — check-p0246](../figures/check-p0246.png)
+[Original PDF p. 246 — check-p0246 no Drive](https://drive.google.com/file/d/1VFS8GjVI5hQyeVzLN4iPfre_zS6qYxc3/view?usp=drivesdk) `Imagens/computer-security/check-p0246.png`
 
 <!-- PDF_PAGE: 247 -->
 
@@ -7120,7 +7120,7 @@ issues related to the deployment of large data centers.
 
                                      Page 247 of 1641
 
-[Original PDF p. 247 — check-p0247](../figures/check-p0247.png)
+[Original PDF p. 247 — check-p0247 no Drive](https://drive.google.com/file/d/17zW6bxYSpYVQknA4x07ZBnMhBlO3-21T/view?usp=drivesdk) `Imagens/computer-security/check-p0247.png`
 
 <!-- PDF_PAGE: 248 -->
 
@@ -7173,7 +7173,7 @@ Operating system security mechanisms typically control read and write access to 
 
 The database management system coordinates authorization, queries, transactions, concurrent access, and persistent storage.
 
-[Original PDF p. 250 — asset-p0250-01](../figures/asset-p0250-01.png) · [Original PDF p. 250 — check-p0250](../figures/check-p0250.png)
+[Original PDF p. 250 — asset-p0250-01 no Drive](https://drive.google.com/file/d/1QjDYEd4LJz3s7PY96muTfC7xOScJG2ct/view?usp=drivesdk) `Imagens/computer-security/asset-p0250-01.png` · [Original PDF p. 250 — check-p0250 no Drive](https://drive.google.com/file/d/1wx60uN7PYN8Qj21nIR8NQu_0x9JZG3u2/view?usp=drivesdk) `Imagens/computer-security/check-p0250.png`
 
 <!-- PDF_PAGE: 251 -->
 
@@ -7203,7 +7203,7 @@ Users and applications use a relational query language to access the database. T
 
 Phone numbers link the illustrative subscriber, current bill, and billing history tables.
 
-[Original PDF p. 252 — asset-p0252-01](../figures/asset-p0252-01.png) · [Original PDF p. 252 — check-p0252](../figures/check-p0252.png)
+[Original PDF p. 252 — asset-p0252-01 no Drive](https://drive.google.com/file/d/1UaH7sBUYuLH7XO-5yY2NnG7jb-ghzUCh/view?usp=drivesdk) `Imagens/computer-security/asset-p0252-01.png` · [Original PDF p. 252 — check-p0252 no Drive](https://drive.google.com/file/d/1fgvpzyXBM1-nNzu-_ZgJG7obc5-jmK_s/view?usp=drivesdk) `Imagens/computer-security/check-p0252.png`
 
 <!-- PDF_PAGE: 253 -->
 
@@ -7237,7 +7237,7 @@ To create a relationship between two tables, the attributes that define the prim
 
 The relational database figure shows records as rows and attributes as columns.
 
-[Original PDF p. 253 — asset-p0253-01](../figures/asset-p0253-01.png) · [Original PDF p. 253 — check-p0253](../figures/check-p0253.png)
+[Original PDF p. 253 — asset-p0253-01 no Drive](https://drive.google.com/file/d/1uw4WGaxZdq4KuyYM5LgKtnIEz5k0jk9F/view?usp=drivesdk) `Imagens/computer-security/asset-p0253-01.png` · [Original PDF p. 253 — check-p0253 no Drive](https://drive.google.com/file/d/1ciTnIuj4SktAmXoRdOW2rEw9DnYmpaea/view?usp=drivesdk) `Imagens/computer-security/check-p0253.png`
 
 <!-- PDF_PAGE: 254 -->
 
@@ -7297,7 +7297,7 @@ Primary key
 
 The departmental and employee tables use primary and foreign keys, and a derived view projects joined attributes.
 
-[Original PDF p. 254 — asset-p0254-01](../figures/asset-p0254-01.png) · [Original PDF p. 254 — check-p0254](../figures/check-p0254.png)
+[Original PDF p. 254 — asset-p0254-01 no Drive](https://drive.google.com/file/d/1aaPWcaPOxObY3wSpjQPOGkbiAYdPeF5w/view?usp=drivesdk) `Imagens/computer-security/asset-p0254-01.png` · [Original PDF p. 254 — check-p0254 no Drive](https://drive.google.com/file/d/1sLRBKrGIxHv-T79yCw_7M3qMviba4mDc/view?usp=drivesdk) `Imagens/computer-security/check-p0254.png`
 
 <!-- PDF_PAGE: 255 -->
 
@@ -7547,7 +7547,7 @@ revokes an access right, any cascaded access right is also revoked, unless that 
 
 Cascading authorizations show why revocation can affect users reached through a grant chain.
 
-[Original PDF p. 266 — asset-p0266-01](../figures/asset-p0266-01.png) · [Original PDF p. 266 — check-p0266](../figures/check-p0266.png)
+[Original PDF p. 266 — asset-p0266-01 no Drive](https://drive.google.com/file/d/15FrJG7hoDbf5XbdcBNDOLTAJB5_hlPUi/view?usp=drivesdk) `Imagens/computer-security/asset-p0266-01.png` · [Original PDF p. 266 — check-p0266 no Drive](https://drive.google.com/file/d/1U7Kc2zNTfVE7hbi69w1WNcRjpOmU7aCd/view?usp=drivesdk) `Imagens/computer-security/check-p0266.png`
 
 <!-- PDF_PAGE: 267 -->
 
@@ -7561,7 +7561,7 @@ proposed in [GRIF76].
 
                                       Page 267 of 1641
 
-[Original PDF p. 267 — check-p0267](../figures/check-p0267.png)
+[Original PDF p. 267 — check-p0267 no Drive](https://drive.google.com/file/d/1lG9eFDIEKcg0_hU-M7zRJM4WHMi-KEHu/view?usp=drivesdk) `Imagens/computer-security/check-p0267.png`
 
 <!-- PDF_PAGE: 268 -->
 
@@ -7594,7 +7594,7 @@ Table 5.2 Fixed Roles in Microsoft SQL Server
 | Fixed Server Roles | Fixed Server Roles                                                                           |
 | sysadmin           | Can perform any activity in SQL Server and have complete control over all database functions |
 
-[Original PDF p. 268 — check-p0268](../figures/check-p0268.png)
+[Original PDF p. 268 — check-p0268 no Drive](https://drive.google.com/file/d/1FqUy_goHQehQirsUkgJfkm0IBg9AIYgw/view?usp=drivesdk) `Imagens/computer-security/check-p0268.png`
 
 <!-- PDF_PAGE: 269 -->
 
@@ -7652,7 +7652,7 @@ assigned to the db_securityadmin role) may define a new role and associate acces
 
                                       Page 269 of 1641
 
-[Original PDF p. 269 — check-p0269](../figures/check-p0269.png)
+[Original PDF p. 269 — check-p0269 no Drive](https://drive.google.com/file/d/1q1c10Cm49YeEbBXbPDGGF18s5VMvCaQ9/view?usp=drivesdk) `Imagens/computer-security/check-p0269.png`
 
 <!-- PDF_PAGE: 270 -->
 
@@ -7673,7 +7673,7 @@ within the application logic.
 
                                        Page 270 of 1641
 
-[Original PDF p. 270 — check-p0270](../figures/check-p0270.png)
+[Original PDF p. 270 — check-p0270 no Drive](https://drive.google.com/file/d/14WADq4zXR158INZcQqbua35zWUhOUTzI/view?usp=drivesdk) `Imagens/computer-security/check-p0270.png`
 
 <!-- PDF_PAGE: 271 -->
 
@@ -7721,7 +7721,7 @@ FROM Inventory                   FROM Inventory
 
 Authorized non-sensitive queries and auxiliary metadata can create an inference channel to sensitive data.
 
-[Original PDF p. 271 — asset-p0271-01](../figures/asset-p0271-01.png) · [Original PDF p. 271 — check-p0271](../figures/check-p0271.png)
+[Original PDF p. 271 — asset-p0271-01 no Drive](https://drive.google.com/file/d/1ezyJxhrH0_TMAfeQYzptuADFTl2VZvsG/view?usp=drivesdk) `Imagens/computer-security/asset-p0271-01.png` · [Original PDF p. 271 — check-p0271 no Drive](https://drive.google.com/file/d/1HJKXI0C411n22hWQO7D51ur3zLqWY50n/view?usp=drivesdk) `Imagens/computer-security/check-p0271.png`
 
 <!-- PDF_PAGE: 272 -->
 
@@ -7774,7 +7774,7 @@ WHERE Department = “hardware”    WHERE Department = “hardware”
 
 The inventory example demonstrates how two views can reveal joined information beyond an individual view.
 
-[Original PDF p. 272 — asset-p0272-01](../figures/asset-p0272-01.png) · [Original PDF p. 272 — check-p0272](../figures/check-p0272.png)
+[Original PDF p. 272 — asset-p0272-01 no Drive](https://drive.google.com/file/d/1XR9X6Ylq_gVU_iVaQlaC-tHa5wRqlOeU/view?usp=drivesdk) `Imagens/computer-security/asset-p0272-01.png` · [Original PDF p. 272 — check-p0272 no Drive](https://drive.google.com/file/d/13__LJy2dBk5ki86HOYxVVhjR3rTZScfL/view?usp=drivesdk) `Imagens/computer-security/check-p0272.png`
 
 <!-- PDF_PAGE: 273 -->
 
@@ -7816,7 +7816,7 @@ specific inference detection techniques.
 
                                        Page 274 of 1641
 
-[Original PDF p. 274 — check-p0274](../figures/check-p0274.png)
+[Original PDF p. 274 — check-p0274 no Drive](https://drive.google.com/file/d/15uII9RQFc97ae9maHOmJq_vKKmRxWGTu/view?usp=drivesdk) `Imagens/computer-security/check-p0274.png`
 
 <!-- PDF_PAGE: 275 -->
 
@@ -7888,7 +7888,7 @@ the client could transform the preceding query into
 
 The encrypted database example separates query transformation, encrypted execution, local decryption, and metadata.
 
-[Original PDF p. 276 — asset-p0276-01](../figures/asset-p0276-01.png) · [Original PDF p. 276 — check-p0276](../figures/check-p0276.png)
+[Original PDF p. 276 — asset-p0276-01 no Drive](https://drive.google.com/file/d/18tWVWbkewBy18vZ8YBof_YpQy6Y2qbf0/view?usp=drivesdk) `Imagens/computer-security/asset-p0276-01.png` · [Original PDF p. 276 — check-p0276 no Drive](https://drive.google.com/file/d/1fiM8UrBzaVYHoj8Ge2o0m-C2jH9ywVoY/view?usp=drivesdk) `Imagens/computer-security/check-p0276.png`
 
 <!-- PDF_PAGE: 277 -->
 
@@ -7946,7 +7946,7 @@ WHERE Did = 1000110111001110
 
 The encrypted row notation distinguishes encrypted records and auxiliary index fields.
 
-[Original PDF p. 277 — asset-p0277-01](../figures/asset-p0277-01.png) · [Original PDF p. 277 — check-p0277](../figures/check-p0277.png)
+[Original PDF p. 277 — asset-p0277-01 no Drive](https://drive.google.com/file/d/1OWvBLmIahmoOfB6BlWDO6RMijIlbl-Ji/view?usp=drivesdk) `Imagens/computer-security/asset-p0277-01.png` · [Original PDF p. 277 — check-p0277 no Drive](https://drive.google.com/file/d/1CNWFW_si_pxxLgtLs9R06rqMLo2mm225/view?usp=drivesdk) `Imagens/computer-security/check-p0277.png`
 
 <!-- PDF_PAGE: 278 -->
 
@@ -8025,7 +8025,7 @@ Indexed encrypted values
 | 1100010010001101 … | 2 | 5 | 1 | 9 | 5 |
 | 0011010011111101 … | 5 | 5 | 2 | 4 | 9 |
 
-[Original PDF p. 278 — verified-table-0278](../figures/verified-table-0278.png) · [Original PDF p. 278 — check-p0278](../figures/check-p0278.png)
+[Original PDF p. 278 — verified-table-0278 no Drive](https://drive.google.com/file/d/1yBqClWGZPC-49V2-qv0AwCZUEsfSLvk9/view?usp=drivesdk) `Imagens/computer-security/verified-table-0278.png` · [Original PDF p. 278 — check-p0278 no Drive](https://drive.google.com/file/d/1puIBZ1bs8qpwwv0walmiLV3YL5IR761S/view?usp=drivesdk) `Imagens/computer-security/check-p0278.png`
 
 <!-- PDF_PAGE: 279 -->
 
@@ -8033,7 +8033,7 @@ Indexed encrypted values
 
 Page 279 of 1641
 
-[Original PDF p. 279 — check-p0279](../figures/check-p0279.png)
+[Original PDF p. 279 — check-p0279 no Drive](https://drive.google.com/file/d/1LYYN5pJIy3QtNqYgqAYN4_SuUl9JhwvD/view?usp=drivesdk) `Imagens/computer-security/check-p0279.png`
 
 <!-- PDF_PAGE: 280 -->
 
@@ -8061,7 +8061,7 @@ Key elements not shown in Figure 5.11 are cabling and cross connects, which we c
 
 The data center network hierarchy separates servers, switches, and external connectivity.
 
-[Original PDF p. 281 — asset-p0281-01](../figures/asset-p0281-01.png) · [Original PDF p. 281 — check-p0281](../figures/check-p0281.png)
+[Original PDF p. 281 — asset-p0281-01 no Drive](https://drive.google.com/file/d/172lUHrhbd4YxtTh0hVRG8O7vyJs388x2/view?usp=drivesdk) `Imagens/computer-security/asset-p0281-01.png` · [Original PDF p. 281 — check-p0281 no Drive](https://drive.google.com/file/d/1rZbFoWVfT2-PHWPRv-lXG4V3hS8EXjtn/view?usp=drivesdk) `Imagens/computer-security/check-p0281.png`
 
 <!-- PDF_PAGE: 282 -->
 
@@ -8128,7 +8128,7 @@ The standard specifies function areas, which helps to define equipment placement
 
 Data center controls grouped into data, network, physical, and site security.
 
-[Original PDF p. 283 — asset-p0283-01](../figures/asset-p0283-01.png) · [Original PDF p. 283 — check-p0283](../figures/check-p0283.png)
+[Original PDF p. 283 — asset-p0283-01 no Drive](https://drive.google.com/file/d/1ndDDe7OVc-ft5OLxGiRyd_fgEqbf5CtY/view?usp=drivesdk) `Imagens/computer-security/asset-p0283-01.png` · [Original PDF p. 283 — check-p0283 no Drive](https://drive.google.com/file/d/1gQLUc0Znn_l2OVBdxddyemAIXwrT0Kun/view?usp=drivesdk) `Imagens/computer-security/check-p0283.png`
 
 <!-- PDF_PAGE: 284 -->
 
@@ -8168,7 +8168,7 @@ Table 5.4 Data Center Tiers Defined in TIA-942
 
 The TIA-942 layout distinguishes entrance, equipment, distribution, and office spaces, with backbone and horizontal cabling.
 
-[Original PDF p. 284 — asset-p0284-01](../figures/asset-p0284-01.png) · [Original PDF p. 284 — check-p0284](../figures/check-p0284.png)
+[Original PDF p. 284 — asset-p0284-01 no Drive](https://drive.google.com/file/d/1IeQHwpB2Gw1cMMzPFlRtezLwVPTCCCAn/view?usp=drivesdk) `Imagens/computer-security/asset-p0284-01.png` · [Original PDF p. 284 — check-p0284 no Drive](https://drive.google.com/file/d/1jhVjOSZZ-xoxyqqQMY8xT6hGwL58Agtb/view?usp=drivesdk) `Imagens/computer-security/check-p0284.png`
 
 <!-- PDF_PAGE: 285 -->
 
@@ -8315,7 +8315,7 @@ Review the separation between user input and SQL structure and confirm that data
 
 The exercise diagram shows a chain of time-labelled delegations and the resulting revocation scope.
 
-[Original PDF p. 291 — asset-p0291-01](../figures/asset-p0291-01.png) · [Original PDF p. 291 — check-p0291](../figures/check-p0291.png)
+[Original PDF p. 291 — asset-p0291-01 no Drive](https://drive.google.com/file/d/1ML6-9ZEOO7-bMv5LQMvxSEAm-SFDSdv_/view?usp=drivesdk) `Imagens/computer-security/asset-p0291-01.png` · [Original PDF p. 291 — check-p0291 no Drive](https://drive.google.com/file/d/1KCURHTVJ3hfDlP_q4Fx_7eQH2yBAVNYB/view?usp=drivesdk) `Imagens/computer-security/check-p0291.png`
 
 <!-- PDF_PAGE: 292 -->
 
@@ -8423,7 +8423,7 @@ means malware uses to spread or propagate and then on the variety of actions or 
 used once the malware has reached a target. Propagation mechanisms include those used by
                                         Page 294 of 1641
 
-[Original PDF p. 294 — check-p0294](../figures/check-p0294.png)
+[Original PDF p. 294 — check-p0294 no Drive](https://drive.google.com/file/d/1hoFCVN1rbzWAJC9389x3zO0Z7umZSMrn/view?usp=drivesdk) `Imagens/computer-security/check-p0294.png`
 
 <!-- PDF_PAGE: 295 -->
 
@@ -8437,7 +8437,7 @@ and rootkits. The discussion concludes with a review of countermeasure approache
 
                                      Page 295 of 1641
 
-[Original PDF p. 295 — check-p0295](../figures/check-p0295.png)
+[Original PDF p. 295 — check-p0295 no Drive](https://drive.google.com/file/d/1PyJX409K-OiowWzpbypSf6zLhnTDFcP2/view?usp=drivesdk) `Imagens/computer-security/check-p0295.png`
 
 <!-- PDF_PAGE: 296 -->
 
@@ -8528,7 +8528,7 @@ annoying or disrupting the victim.” Hence, we are concerned with the threat
 
                                       Page 297 of 1641
 
-[Original PDF p. 297 — check-p0297](../figures/check-p0297.png)
+[Original PDF p. 297 — check-p0297 no Drive](https://drive.google.com/file/d/185Rda21Spwslaj7NTunR5CXCSELM4AxK/view?usp=drivesdk) `Imagens/computer-security/check-p0297.png`
 
 <!-- PDF_PAGE: 298 -->
 
@@ -8554,7 +8554,7 @@ countermeasure approaches.
 
                                 Page 298 of 1641
 
-[Original PDF p. 298 — check-p0298](../figures/check-p0298.png)
+[Original PDF p. 298 — check-p0298 no Drive](https://drive.google.com/file/d/1yZadlTzf7tfPyF8loh0l_cMV6ynJfvJN/view?usp=drivesdk) `Imagens/computer-security/check-p0298.png`
 
 <!-- PDF_PAGE: 299 -->
 
@@ -8585,7 +8585,7 @@ Table 6.1 Terminology for Malicious Software (Malware)
 | Spammer programs                 | Used to send large volumes of unwanted e-mail.                                                                                                                                                                                                          |
 | Spyware                          | Software that collects information from a computer and transmits it to another system by monitoring keystrokes, screen data, and/or                                                                                                                     |
 
-[Original PDF p. 299 — check-p0299](../figures/check-p0299.png)
+[Original PDF p. 299 — check-p0299 no Drive](https://drive.google.com/file/d/1v8GxZhf_1xkKEgkbRMih7BdS_c4Po9RW/view?usp=drivesdk) `Imagens/computer-security/check-p0299.png`
 
 <!-- PDF_PAGE: 300 -->
 
@@ -8688,7 +8688,7 @@ likely to succeed [SYMA16, MAND13]. Thus, multiple layers of defense are
 
                                  Page 304 of 1641
 
-[Original PDF p. 304 — check-p0304](../figures/check-p0304.png)
+[Original PDF p. 304 — check-p0304 no Drive](https://drive.google.com/file/d/14WPG_-Z3T_tyxgIJ673VsXbNaCICueFa/view?usp=drivesdk) `Imagens/computer-security/check-p0304.png`
 
 <!-- PDF_PAGE: 305 -->
 
@@ -8703,7 +8703,7 @@ of exfiltration traffic.
 
                                 Page 305 of 1641
 
-[Original PDF p. 305 — check-p0305](../figures/check-p0305.png)
+[Original PDF p. 305 — check-p0305 no Drive](https://drive.google.com/file/d/1WhcTZ4_opi0pw5LSYYRkcuzsWKEx6KZS/view?usp=drivesdk) `Imagens/computer-security/check-p0305.png`
 
 <!-- PDF_PAGE: 306 -->
 
@@ -8968,7 +8968,7 @@ horse program or scripting code.
 
                                 Page 329 of 1641
 
-[Original PDF p. 329 — check-p0329](../figures/check-p0329.png)
+[Original PDF p. 329 — check-p0329 no Drive](https://drive.google.com/file/d/1may-gmwBSabDKsU5t9Xd_CxXWAJl7ENe/view?usp=drivesdk) `Imagens/computer-security/check-p0329.png`
 
 <!-- PDF_PAGE: 330 -->
 
@@ -9215,7 +9215,7 @@ of malware we discuss in this chapter.
 
                                 Page 353 of 1641
 
-[Original PDF p. 353 — check-p0353](../figures/check-p0353.png)
+[Original PDF p. 353 — check-p0353 no Drive](https://drive.google.com/file/d/1F-aWJdvbTs0M1jdT2BTk-cRKLtXRMztt/view?usp=drivesdk) `Imagens/computer-security/check-p0353.png`
 
 <!-- PDF_PAGE: 354 -->
 
@@ -9301,7 +9301,7 @@ Host-Based Scanners and Signature-Based Anti-Virus
 
                                     Page 356 of 1641
 
-[Original PDF p. 356 — check-p0356](../figures/check-p0356.png)
+[Original PDF p. 356 — check-p0356 no Drive](https://drive.google.com/file/d/1ZFQDDWIsNCCFkN6_mxqoS0VYdRQhAfud/view?usp=drivesdk) `Imagens/computer-security/check-p0356.png`
 
 <!-- PDF_PAGE: 357 -->
 
@@ -9350,7 +9350,7 @@ The most difficult design issue with sandbox analysis is to determine how long
 to run each interpretation. Typically, malware elements are activated soon after
                                  Page 357 of 1641
 
-[Original PDF p. 357 — check-p0357](../figures/check-p0357.png)
+[Original PDF p. 357 — check-p0357 no Drive](https://drive.google.com/file/d/1iQwlhuaIfifruakCJc3fcNhJbVoZBGHe/view?usp=drivesdk) `Imagens/computer-security/check-p0357.png`
 
 <!-- PDF_PAGE: 358 -->
 
@@ -9401,7 +9401,7 @@ a program begins executing, but recent malware increasingly uses evasion
 
                                      Page 358 of 1641
 
-[Original PDF p. 358 — check-p0358](../figures/check-p0358.png)
+[Original PDF p. 358 — check-p0358 no Drive](https://drive.google.com/file/d/1QoHR2JN6tERDnDWPMuZqlWMIoi6qF8dy/view?usp=drivesdk) `Imagens/computer-security/check-p0358.png`
 
 <!-- PDF_PAGE: 359 -->
 
@@ -9450,7 +9450,7 @@ reliable way to recover is to do an entire new OS install on the infected
 
                                   Page 359 of 1641
 
-[Original PDF p. 359 — check-p0359](../figures/check-p0359.png)
+[Original PDF p. 359 — check-p0359 no Drive](https://drive.google.com/file/d/1jFPrSklOzzsc9yikTWVwQVp6OwrKa5_V/view?usp=drivesdk) `Imagens/computer-security/check-p0359.png`
 
 <!-- PDF_PAGE: 360 -->
 
@@ -9464,7 +9464,7 @@ hardware replacement may be needed.
 
                                  Page 360 of 1641
 
-[Original PDF p. 360 — check-p0360](../figures/check-p0360.png)
+[Original PDF p. 360 — check-p0360 no Drive](https://drive.google.com/file/d/1NDRt-V0vzvN6wiviGDTCgGBbmSTZlyhf/view?usp=drivesdk) `Imagens/computer-security/check-p0360.png`
 
 <!-- PDF_PAGE: 361 -->
 
@@ -9515,7 +9515,7 @@ to detect the attack. However, the primary objective is to try to detect and
 disable the botnet during its construction phase, using the various scanning
                                 Page 361 of 1641
 
-[Original PDF p. 361 — check-p0361](../figures/check-p0361.png)
+[Original PDF p. 361 — check-p0361 no Drive](https://drive.google.com/file/d/1K6zSvwGvE-7lxkdVw-tOfQr3m8dXGAuu/view?usp=drivesdk) `Imagens/computer-security/check-p0361.png`
 
 <!-- PDF_PAGE: 362 -->
 
@@ -9529,7 +9529,7 @@ to propagate this type of payload.
 
                                 Page 362 of 1641
 
-[Original PDF p. 362 — check-p0362](../figures/check-p0362.png)
+[Original PDF p. 362 — check-p0362 no Drive](https://drive.google.com/file/d/14k5sRNFpZKec8wac8HUeUah6CZKGE9wA/view?usp=drivesdk) `Imagens/computer-security/check-p0362.png`
 
 <!-- PDF_PAGE: 363 -->
 
@@ -9590,7 +9590,7 @@ The final location where anti-virus software is used is in a distributed configu
 
 - zero-day exploit
 
-[Original PDF p. 365 — check-p0365](../figures/check-p0365.png)
+[Original PDF p. 365 — check-p0365 no Drive](https://drive.google.com/file/d/1RX8u3rkjRnxzUv5_CyUOuOvXGVi8Icf7/view?usp=drivesdk) `Imagens/computer-security/check-p0365.png`
 
 <!-- PDF_PAGE: 366 -->
 
@@ -9752,7 +9752,7 @@ The Nature of Denial-of-Service Attacks
 
                                  Page 374 of 1641
 
-[Original PDF p. 374 — check-p0374](../figures/check-p0374.png)
+[Original PDF p. 374 — check-p0374 no Drive](https://drive.google.com/file/d/1wiUWMVkvoZGl-JihE28whNaIid-Z-hxm/view?usp=drivesdk) `Imagens/computer-security/check-p0374.png`
 
 <!-- PDF_PAGE: 375 -->
 
@@ -10136,7 +10136,7 @@ addresses, the use of a reverse path filter can help identify some such packets
 
                                   Page 407 of 1641
 
-[Original PDF p. 407 — check-p0407](../figures/check-p0407.png)
+[Original PDF p. 407 — check-p0407 no Drive](https://drive.google.com/file/d/1HAFOVeLtDTqqIVKwaoLHD1hVAUsr2b1D/view?usp=drivesdk) `Imagens/computer-security/check-p0407.png`
 
 <!-- PDF_PAGE: 408 -->
 
@@ -10187,7 +10187,7 @@ when it overflows, allowing a new connection attempt to proceed. This is
 
                                  Page 408 of 1641
 
-[Original PDF p. 408 — check-p0408](../figures/check-p0408.png)
+[Original PDF p. 408 — check-p0408 no Drive](https://drive.google.com/file/d/1GzUGHHeYDz7RS8uJ3RqIJ9R5FnPWAA9v/view?usp=drivesdk) `Imagens/computer-security/check-p0408.png`
 
 <!-- PDF_PAGE: 409 -->
 
@@ -10236,7 +10236,7 @@ connections. This is good general practice for high-performance servers and
 
                                   Page 409 of 1641
 
-[Original PDF p. 409 — check-p0409](../figures/check-p0409.png)
+[Original PDF p. 409 — check-p0409 no Drive](https://drive.google.com/file/d/1NSvOjfX-RA_wxzIZZPuVFNBSIZJ_u9Aq/view?usp=drivesdk) `Imagens/computer-security/check-p0409.png`
 
 <!-- PDF_PAGE: 410 -->
 
@@ -10250,7 +10250,7 @@ response to these types of attack.
 
                                   Page 410 of 1641
 
-[Original PDF p. 410 — check-p0410](../figures/check-p0410.png)
+[Original PDF p. 410 — check-p0410 no Drive](https://drive.google.com/file/d/1aDDdmvMhce6sN1xgKWxOCjeGqs-N0WV2/view?usp=drivesdk) `Imagens/computer-security/check-p0410.png`
 
 <!-- PDF_PAGE: 411 -->
 
@@ -10298,7 +10298,7 @@ used, this can be difficult and time consuming. Whether this is attempted may
 well depend on whether the organization intends to report the attack to the
                                   Page 411 of 1641
 
-[Original PDF p. 411 — check-p0411](../figures/check-p0411.png)
+[Original PDF p. 411 — check-p0411 no Drive](https://drive.google.com/file/d/1p0DuvW1DnEIKRV3qkl0nClU27szHFLMK/view?usp=drivesdk) `Imagens/computer-security/check-p0411.png`
 
 <!-- PDF_PAGE: 412 -->
 
@@ -10327,7 +10327,7 @@ We will discuss all these aspects of incident response further in Chapter 17.
 
                                  Page 412 of 1641
 
-[Original PDF p. 412 — check-p0412](../figures/check-p0412.png)
+[Original PDF p. 412 — check-p0412 no Drive](https://drive.google.com/file/d/1OI7X6aAdYEerd_gqveDv0RWQdrY06kCq/view?usp=drivesdk) `Imagens/computer-security/check-p0412.png`
 
 <!-- PDF_PAGE: 413 -->
 
@@ -10651,7 +10651,7 @@ IDSs are often classified based on the source and type of data analyzed as:
 
                              Page 428 of 1641
 
-[Original PDF p. 428 — check-p0428](../figures/check-p0428.png)
+[Original PDF p. 428 — check-p0428 no Drive](https://drive.google.com/file/d/1ctojdqSzkSRUUk6HlCUiqMvs7xxrq1r3/view?usp=drivesdk) `Imagens/computer-security/check-p0428.png`
 
 <!-- PDF_PAGE: 429 -->
 
@@ -10681,7 +10681,7 @@ In an important early study of intrusion [ANDE80], Anderson postulated that one 
 
 Overlap in authorized and intruder behavior creates a detection trade-off.
 
-[Original PDF p. 430 — asset-p0430-01](../figures/asset-p0430-01.png) · [Original PDF p. 430 — check-p0430](../figures/check-p0430.png)
+[Original PDF p. 430 — asset-p0430-01 no Drive](https://drive.google.com/file/d/16lm2r1SAOagZ7sgydQKC0DPGOU8ZCRDm/view?usp=drivesdk) `Imagens/computer-security/asset-p0430-01.png` · [Original PDF p. 430 — check-p0430 no Drive](https://drive.google.com/file/d/1srSEeVmECSGZHV7xpgQmd7S_Qm6C083K/view?usp=drivesdk) `Imagens/computer-security/check-p0430.png`
 
 <!-- PDF_PAGE: 431 -->
 
@@ -10769,7 +10769,7 @@ Anomaly Detection
 
                                      Page 434 of 1641
 
-[Original PDF p. 434 — check-p0434](../figures/check-p0434.png)
+[Original PDF p. 434 — check-p0434 no Drive](https://drive.google.com/file/d/1ndH21DaUsvHbE1RZoLaZsMKmSq0Q33A1/view?usp=drivesdk) `Imagens/computer-security/check-p0434.png`
 
 <!-- PDF_PAGE: 435 -->
 
@@ -10819,7 +10819,7 @@ characterize the observed training data into distinct classes. Formal tools
 
                                     Page 435 of 1641
 
-[Original PDF p. 435 — check-p0435](../figures/check-p0435.png)
+[Original PDF p. 435 — check-p0435 no Drive](https://drive.google.com/file/d/1thrOPpS3KZv2qQ15hjT94LkGIfXwEh0i/view?usp=drivesdk) `Imagens/computer-security/check-p0435.png`
 
 <!-- PDF_PAGE: 436 -->
 
@@ -10833,7 +10833,7 @@ above.
 
                                  Page 436 of 1641
 
-[Original PDF p. 436 — check-p0436](../figures/check-p0436.png)
+[Original PDF p. 436 — check-p0436 no Drive](https://drive.google.com/file/d/1w9MyLrWQirc82t8UaWbKwzuO-VHwRsl4/view?usp=drivesdk) `Imagens/computer-security/check-p0436.png`
 
 <!-- PDF_PAGE: 437 -->
 
@@ -10923,7 +10923,7 @@ particularly as seen in anti-virus (A/V), more correctly viewed as anti-malware,
 
                                  Page 441 of 1641
 
-[Original PDF p. 441 — check-p0441](../figures/check-p0441.png)
+[Original PDF p. 441 — check-p0441 no Drive](https://drive.google.com/file/d/1NywW65F_buQ0XSG4wxYpOILDU74mgl2W/view?usp=drivesdk) `Imagens/computer-security/check-p0441.png`
 
 <!-- PDF_PAGE: 442 -->
 
@@ -10944,7 +10944,7 @@ Windows systems, which continue to be targeted by intruders.
 
                                 Page 442 of 1641
 
-[Original PDF p. 442 — check-p0442](../figures/check-p0442.png)
+[Original PDF p. 442 — check-p0442 no Drive](https://drive.google.com/file/d/17-dYlxx2zNLxpP0NcebQ7Ut__YFiFWWh/view?usp=drivesdk) `Imagens/computer-security/check-p0442.png`
 
 <!-- PDF_PAGE: 443 -->
 
@@ -10976,7 +10976,7 @@ Figure 8.3 Agent Architecture
 
 A distributed IDS architecture sends host and LAN monitor observations to a central manager.
 
-[Original PDF p. 444 — asset-p0444-01](../figures/asset-p0444-01.png) · [Original PDF p. 444 — check-p0444](../figures/check-p0444.png)
+[Original PDF p. 444 — asset-p0444-01 no Drive](https://drive.google.com/file/d/1TF5I8m81F28N86QXfYCgMVebB38GZTLe/view?usp=drivesdk) `Imagens/computer-security/asset-p0444-01.png` · [Original PDF p. 444 — check-p0444 no Drive](https://drive.google.com/file/d/146Bow4tFi4UMH-8erGHc6zhN-8OkRhJS/view?usp=drivesdk) `Imagens/computer-security/check-p0444.png`
 
 <!-- PDF_PAGE: 445 -->
 
@@ -10992,7 +10992,7 @@ The LAN monitor agent also supplies information to the central manager. The LAN 
 
 The host audit record pipeline filters raw audit information, applies logic and analysis, and sends meaningful alerts to a manager.
 
-[Original PDF p. 445 — asset-p0445-01](../figures/asset-p0445-01.png) · [Original PDF p. 445 — check-p0445](../figures/check-p0445.png)
+[Original PDF p. 445 — asset-p0445-01 no Drive](https://drive.google.com/file/d/1_HWDfZveZpuu5fZCn8lYEinSnl2gPe7M/view?usp=drivesdk) `Imagens/computer-security/asset-p0445-01.png` · [Original PDF p. 445 — check-p0445 no Drive](https://drive.google.com/file/d/1HXSNiVD1c3H1qGo7cJWe5kEp_qFU-y9K/view?usp=drivesdk) `Imagens/computer-security/check-p0445.png`
 
 <!-- PDF_PAGE: 446 -->
 
@@ -11009,7 +11009,7 @@ otherwise remain undetected.
 
                                   Page 446 of 1641
 
-[Original PDF p. 446 — check-p0446](../figures/check-p0446.png)
+[Original PDF p. 446 — check-p0446 no Drive](https://drive.google.com/file/d/1inAnzmII_7BTRExK9dMP-9S6PnFK5Djx/view?usp=drivesdk) `Imagens/computer-security/check-p0446.png`
 
 <!-- PDF_PAGE: 447 -->
 
@@ -11047,7 +11047,7 @@ Another distinction is whether the sensor is monitoring a wired or wireless netw
 
 The NIDS sensor separates traffic monitoring from the management interface.
 
-[Original PDF p. 449 — asset-p0449-01](../figures/asset-p0449-01.png) · [Original PDF p. 449 — check-p0449](../figures/check-p0449.png)
+[Original PDF p. 449 — asset-p0449-01 no Drive](https://drive.google.com/file/d/1kwr1xNxxU5qSbqe_JCzV4FIMgcUgEtOe/view?usp=drivesdk) `Imagens/computer-security/asset-p0449-01.png` · [Original PDF p. 449 — check-p0449 no Drive](https://drive.google.com/file/d/1ss0G4aaZMbEtK255EaFXFUpQ6nOSBYaV/view?usp=drivesdk) `Imagens/computer-security/check-p0449.png`
 
 <!-- PDF_PAGE: 450 -->
 
@@ -11073,7 +11073,7 @@ A common location for a NIDS sensor is just inside the external firewall (locati
 
 The perimeter example compares placements on external, DMZ, internal-server, and workstation segments.
 
-[Original PDF p. 450 — asset-p0450-01](../figures/asset-p0450-01.png) · [Original PDF p. 450 — check-p0450](../figures/check-p0450.png)
+[Original PDF p. 450 — asset-p0450-01 no Drive](https://drive.google.com/file/d/1hWcb62APtGu99sE9QI-c6sxTbZqJPLSo/view?usp=drivesdk) `Imagens/computer-security/asset-p0450-01.png` · [Original PDF p. 450 — check-p0450 no Drive](https://drive.google.com/file/d/1ahXOJIrCl1YcqwFsMRQOGMChuA16t4pq/view?usp=drivesdk) `Imagens/computer-security/check-p0450.png`
 
 <!-- PDF_PAGE: 451 -->
 
@@ -11189,7 +11189,7 @@ The Intel designers provide the following motivation for this approach:
 
 Distributed detection combines network and platform events with policy enforcement and feedback.
 
-[Original PDF p. 456 — asset-p0456-01](../figures/asset-p0456-01.png) · [Original PDF p. 456 — check-p0456](../figures/check-p0456.png)
+[Original PDF p. 456 — asset-p0456-01 no Drive](https://drive.google.com/file/d/12vSA-6eMi2SFDuhub7q16XN-py60gNcc/view?usp=drivesdk) `Imagens/computer-security/asset-p0456-01.png` · [Original PDF p. 456 — check-p0456 no Drive](https://drive.google.com/file/d/1HMa-FQPA1CYb8c0cnuY_gcO_yCqlm5Dv/view?usp=drivesdk) `Imagens/computer-security/check-p0456.png`
 
 <!-- PDF_PAGE: 457 -->
 
@@ -11263,7 +11263,7 @@ of responses include logging the activity; recording the raw data (from the data
 
 Sensors emit events to an analyzer and manager, and operators receive notifications and support approved responses.
 
-[Original PDF p. 461 — asset-p0461-01](../figures/asset-p0461-01.png) · [Original PDF p. 461 — check-p0461](../figures/check-p0461.png)
+[Original PDF p. 461 — asset-p0461-01 no Drive](https://drive.google.com/file/d/1e_3ozBvXQ__M_Gut-yJOa7RhSUoMPLpp/view?usp=drivesdk) `Imagens/computer-security/asset-p0461-01.png` · [Original PDF p. 461 — check-p0461 no Drive](https://drive.google.com/file/d/1zGhLeQyeuOzqVDVFD-OyXJvIp6ViTqe6/view?usp=drivesdk) `Imagens/computer-security/check-p0461.png`
 
 <!-- PDF_PAGE: 462 -->
 
@@ -11284,7 +11284,7 @@ and exchange protocols for communication of intrusion detection information.
 
                                  Page 462 of 1641
 
-[Original PDF p. 462 — check-p0462](../figures/check-p0462.png)
+[Original PDF p. 462 — check-p0462 no Drive](https://drive.google.com/file/d/1jusU2ILJhAjT7aHFebEJtH9ZXOPzTNNP/view?usp=drivesdk) `Imagens/computer-security/check-p0462.png`
 
 <!-- PDF_PAGE: 463 -->
 
@@ -11331,7 +11331,7 @@ The network of externally available services, such as Web and mail, often called
 
 Honeypot placement alternatives appear before the external firewall, in a service network, and internally.
 
-[Original PDF p. 465 — asset-p0465-01](../figures/asset-p0465-01.png) · [Original PDF p. 465 — check-p0465](../figures/check-p0465.png)
+[Original PDF p. 465 — asset-p0465-01 no Drive](https://drive.google.com/file/d/1pFLduL1EKeFpTsC0JEYlqbs6Kb1OSeR6/view?usp=drivesdk) `Imagens/computer-security/asset-p0465-01.png` · [Original PDF p. 465 — check-p0465 no Drive](https://drive.google.com/file/d/1C5dL0v9uc6IyI8qpDbLYSOXoUFwBlCqE/view?usp=drivesdk) `Imagens/computer-security/check-p0465.png`
 
 <!-- PDF_PAGE: 466 -->
 
@@ -11400,7 +11400,7 @@ Snort Architecture
 
 The Snort pipeline decodes a packet, evaluates detection rules, and generates logs or alerts.
 
-[Original PDF p. 468 — asset-p0468-01](../figures/asset-p0468-01.png) · [Original PDF p. 468 — check-p0468](../figures/check-p0468.png)
+[Original PDF p. 468 — asset-p0468-01 no Drive](https://drive.google.com/file/d/1JGSQAV85o2c8mfh0VIX4JmHBY4jnS19x/view?usp=drivesdk) `Imagens/computer-security/asset-p0468-01.png` · [Original PDF p. 468 — check-p0468 no Drive](https://drive.google.com/file/d/1RNdKC6VnolumMxSzKUKkQzRhfURaBot6/view?usp=drivesdk) `Imagens/computer-security/check-p0468.png`
 
 <!-- PDF_PAGE: 469 -->
 
@@ -11415,7 +11415,7 @@ intrusion prevention to Chapter 9.
 
                                  Page 469 of 1641
 
-[Original PDF p. 469 — check-p0469](../figures/check-p0469.png)
+[Original PDF p. 469 — check-p0469 no Drive](https://drive.google.com/file/d/1ljhDpzQnn7-ghisVHfYZt7zqnmxGwk6Y/view?usp=drivesdk) `Imagens/computer-security/check-p0469.png`
 
 <!-- PDF_PAGE: 470 -->
 
@@ -11472,7 +11472,7 @@ Table 8.2 Snort Rule Actions
 
 A Snort rule header separates action, protocol, source, direction, and destination from rule options.
 
-[Original PDF p. 471 — asset-p0471-01](../figures/asset-p0471-01.png) · [Original PDF p. 471 — check-p0471](../figures/check-p0471.png)
+[Original PDF p. 471 — asset-p0471-01 no Drive](https://drive.google.com/file/d/1xft6LHXtYkJ45ARYPpmR90qkssmD_5ds/view?usp=drivesdk) `Imagens/computer-security/asset-p0471-01.png` · [Original PDF p. 471 — check-p0471 no Drive](https://drive.google.com/file/d/1ZWK8McFImszs1fsXEs0TLVTiYEZ-uwIh/view?usp=drivesdk) `Imagens/computer-security/check-p0471.png`
 
 <!-- PDF_PAGE: 472 -->
 
@@ -11509,7 +11509,7 @@ Table 8.3 Examples of Snort Rule Options
 | ttl         | Check the IP time-to-live value. This option was intended for use in the detection of traceroute attempts.                                                                                                            |
 | id          | Check the IP ID field for a specific value. Some tools (exploits, scanners, and other odd programs) set this field specifically for various purposes; for example, the value 31337 is very popular with some hackers. |
 
-[Original PDF p. 473 — check-p0473](../figures/check-p0473.png)
+[Original PDF p. 473 — check-p0473 no Drive](https://drive.google.com/file/d/1_DvHi4rk2zct_00D_u_kwITD_MyAsSjt/view?usp=drivesdk) `Imagens/computer-security/check-p0473.png`
 
 <!-- PDF_PAGE: 474 -->
 
@@ -11648,7 +11648,7 @@ techniques, or both used in NIDSs?
 
                                 Page 477 of 1641
 
-[Original PDF p. 477 — check-p0477](../figures/check-p0477.png)
+[Original PDF p. 477 — check-p0477 no Drive](https://drive.google.com/file/d/1zQ3fdwIdCkkZiFFO2cCyYqSUSXFcR356/view?usp=drivesdk) `Imagens/computer-security/check-p0477.png`
 
 <!-- PDF_PAGE: 478 -->
 
@@ -11666,7 +11666,7 @@ techniques, or both used in NIDSs?
 
 The axes show the relation between signature restrictiveness and alert frequency in a review exercise.
 
-[Original PDF p. 478 — asset-p0478-01](../figures/asset-p0478-01.png) · [Original PDF p. 478 — check-p0478](../figures/check-p0478.png)
+[Original PDF p. 478 — asset-p0478-01 no Drive](https://drive.google.com/file/d/1EbiTfyj57QubRM5vZKarODsU0eyGTXBx/view?usp=drivesdk) `Imagens/computer-security/asset-p0478-01.png` · [Original PDF p. 478 — check-p0478 no Drive](https://drive.google.com/file/d/1F5BbHFVyro9SvpNZUyaXLakNxEmhJ4bE/view?usp=drivesdk) `Imagens/computer-security/check-p0478.png`
 
 <!-- PDF_PAGE: 479 -->
 
@@ -11764,7 +11764,7 @@ the Internet.
 
                                 Page 482 of 1641
 
-[Original PDF p. 482 — check-p0482](../figures/check-p0482.png)
+[Original PDF p. 482 — check-p0482 no Drive](https://drive.google.com/file/d/1NZ__zGlW__eIIMnyMs0N_dunrPDM8elk/view?usp=drivesdk) `Imagens/computer-security/check-p0482.png`
 
 <!-- PDF_PAGE: 483 -->
 
@@ -11796,7 +11796,7 @@ doctrine of “defense in depth,” which is just as applicable to IT security.
 
                                  Page 484 of 1641
 
-[Original PDF p. 484 — check-p0484](../figures/check-p0484.png)
+[Original PDF p. 484 — check-p0484 no Drive](https://drive.google.com/file/d/1-eK_jzJgaCNOTgDzdJ54mdJtoJVRyJ59/view?usp=drivesdk) `Imagens/computer-security/check-p0484.png`
 
 <!-- PDF_PAGE: 485 -->
 
@@ -11877,7 +11877,7 @@ The packet filter is typically set up as a list of rules based on matches to fie
 
 Firewall diagram comparing packet filtering, stateful inspection, application-proxy, and circuit-level proxy placement.
 
-[Original PDF p. 489 — asset-p0489-01](../figures/asset-p0489-01.png) · [Original PDF p. 489 — check-p0489](../figures/check-p0489.png)
+[Original PDF p. 489 — asset-p0489-01 no Drive](https://drive.google.com/file/d/1RNAUS4pWp4k5H7QWwrhr-JtPjI-YgDXV/view?usp=drivesdk) `Imagens/computer-security/asset-p0489-01.png` · [Original PDF p. 489 — check-p0489 no Drive](https://drive.google.com/file/d/1cTiBycAJ_K9DlvgziLOXwVJv_WHmjVCx/view?usp=drivesdk) `Imagens/computer-security/check-p0489.png`
 
 <!-- PDF_PAGE: 490 -->
 
@@ -11990,7 +11990,7 @@ Table 9.2
 
 A stateful packet inspection firewall reviews the same packet information as a packet filtering firewall but also records information about TCP connections (see Figure 9.1c). Some stateful firewalls also keep track of TCP sequence numbers to prevent attacks that depend on the sequence number, such as session hijacking. Some even  inspect  limited  amounts  of  application  data  for  some  well-known protocols such as FTP, HTTP, IM, and SIPS commands, in order to identify and track related connections.
 
-[Original PDF p. 495 — check-p0495](../figures/check-p0495.png)
+[Original PDF p. 495 — check-p0495 no Drive](https://drive.google.com/file/d/14J7BtPUvCAnQT4G9LncT1kNyRWr_KcIy/view?usp=drivesdk) `Imagens/computer-security/check-p0495.png`
 
 <!-- PDF_PAGE: 496 -->
 
@@ -12087,7 +12087,7 @@ host-based firewalls.
 
                                 Page 502 of 1641
 
-[Original PDF p. 502 — check-p0502](../figures/check-p0502.png)
+[Original PDF p. 502 — check-p0502 no Drive](https://drive.google.com/file/d/1xWDKvbhM5togs2Ox_Ny8H1Q7smq_CGvQ/view?usp=drivesdk) `Imagens/computer-security/check-p0502.png`
 
 <!-- PDF_PAGE: 503 -->
 
@@ -12105,7 +12105,7 @@ environment. We will discuss these alternatives further in Section 12.8.
 
                                 Page 503 of 1641
 
-[Original PDF p. 503 — check-p0503](../figures/check-p0503.png)
+[Original PDF p. 503 — check-p0503 no Drive](https://drive.google.com/file/d/1uK2YozVGguq6uqpqWfbJDKK0ytvMYs-R/view?usp=drivesdk) `Imagens/computer-security/check-p0503.png`
 
 <!-- PDF_PAGE: 504 -->
 
@@ -12174,7 +12174,7 @@ Figure 9.2 Example Firewall Configuration
 
 The topology separates external and internal firewalls, service hosts in the DMZ, and the protected LAN.
 
-[Original PDF p. 508 — asset-p0508-01](../figures/asset-p0508-01.png) · [Original PDF p. 508 — check-p0508](../figures/check-p0508.png)
+[Original PDF p. 508 — asset-p0508-01 no Drive](https://drive.google.com/file/d/1KJ1srku5Y2lbnTRvzourpX_UNnjpfgGB/view?usp=drivesdk) `Imagens/computer-security/asset-p0508-01.png` · [Original PDF p. 508 — check-p0508 no Drive](https://drive.google.com/file/d/1dNUDMwvt9gXFteFfrYtZKno2ffXq2NAC/view?usp=drivesdk) `Imagens/computer-security/check-p0508.png`
 
 <!-- PDF_PAGE: 509 -->
 
@@ -12235,7 +12235,7 @@ A VPN Security Scenario
 
                                  Page 510 of 1641
 
-[Original PDF p. 510 — check-p0510](../figures/check-p0510.png)
+[Original PDF p. 510 — check-p0510 no Drive](https://drive.google.com/file/d/15xtU1QoJHQy3StQRTMJSRR0xajeJARE6/view?usp=drivesdk) `Imagens/computer-security/check-p0510.png`
 
 <!-- PDF_PAGE: 511 -->
 
@@ -12249,7 +12249,7 @@ A VPN Security Scenario A logical means of implementing an IPSec is in a firewal
 
 The topology uses IPsec policy at firewalls and clients to distinguish protected traffic across networks.
 
-[Original PDF p. 511 — asset-p0511-01](../figures/asset-p0511-01.png) · [Original PDF p. 511 — check-p0511](../figures/check-p0511.png)
+[Original PDF p. 511 — asset-p0511-01 no Drive](https://drive.google.com/file/d/1Mm16iX9YzDvITpV2Cf14xOwyFN1XeXs0/view?usp=drivesdk) `Imagens/computer-security/asset-p0511-01.png` · [Original PDF p. 511 — check-p0511 no Drive](https://drive.google.com/file/d/1ZfKxGCG0XVQz8OUIJP5PmmOtgmCH689t/view?usp=drivesdk) `Imagens/computer-security/check-p0511.png`
 
 <!-- PDF_PAGE: 512 -->
 
@@ -12275,7 +12275,7 @@ Figure 9.4 Example Distributed Firewall Configuration
 
                                   Page 512 of 1641
 
-[Original PDF p. 512 — check-p0512](../figures/check-p0512.png)
+[Original PDF p. 512 — check-p0512 no Drive](https://drive.google.com/file/d/1l5FehPQYNqUFngQ4vrQBN4YM5_RoeNhg/view?usp=drivesdk) `Imagens/computer-security/check-p0512.png`
 
 <!-- PDF_PAGE: 513 -->
 
@@ -12285,7 +12285,7 @@ Figure 9.4 Example Distributed Firewall Configuration
 
 The defense-in-depth diagram shows an external DMZ, internal DMZ, a protected network, and host-resident firewalls.
 
-[Original PDF p. 513 — asset-p0513-01](../figures/asset-p0513-01.png) · [Original PDF p. 513 — check-p0513](../figures/check-p0513.png)
+[Original PDF p. 513 — asset-p0513-01 no Drive](https://drive.google.com/file/d/1agcCtMLKiAb7vaXn-X0yJFKrKeSNhgni/view?usp=drivesdk) `Imagens/computer-security/asset-p0513-01.png` · [Original PDF p. 513 — check-p0513 no Drive](https://drive.google.com/file/d/1PpzPTEkkHWy6QoIp81NCrsw9Pf9E8q1F/view?usp=drivesdk) `Imagens/computer-security/check-p0513.png`
 
 <!-- PDF_PAGE: 514 -->
 
@@ -12413,7 +12413,7 @@ Figure 9.5
 
 The defensive pipeline correlates sensors and uses isolated analysis to test hypotheses and validate a possible fix.
 
-[Original PDF p. 521 — asset-p0521-01](../figures/asset-p0521-01.png) · [Original PDF p. 521 — check-p0521](../figures/check-p0521.png)
+[Original PDF p. 521 — asset-p0521-01 no Drive](https://drive.google.com/file/d/17GIkEuy7jZbm40YqrW780vfS4FooYoV5/view?usp=drivesdk) `Imagens/computer-security/asset-p0521-01.png` · [Original PDF p. 521 — check-p0521 no Drive](https://drive.google.com/file/d/1TUNzhyagED8gJ3fsz7VjEVRyJWDJKlwi/view?usp=drivesdk) `Imagens/computer-security/check-p0521.png`
 
 <!-- PDF_PAGE: 522 -->
 
@@ -12470,7 +12470,7 @@ Page 525 of 1641
 
 Unified threat management layers routing, VPN, firewall, antimalware, IDS, IPS, filtering, and traffic shaping.
 
-[Original PDF p. 525 — asset-p0525-01](../figures/asset-p0525-01.png) · [Original PDF p. 525 — check-p0525](../figures/check-p0525.png)
+[Original PDF p. 525 — asset-p0525-01 no Drive](https://drive.google.com/file/d/1aMJ-sE8o7IokEpcbd72CM9fEZ-XcFdal/view?usp=drivesdk) `Imagens/computer-security/asset-p0525-01.png` · [Original PDF p. 525 — check-p0525 no Drive](https://drive.google.com/file/d/1RRUdxMRLhbVy1nq1K-V9tNiFpQzlrLAG/view?usp=drivesdk) `Imagens/computer-security/check-p0525.png`
 
 <!-- PDF_PAGE: 526 -->
 
@@ -12484,7 +12484,7 @@ that the UTM device marketed by Secure Computing is designed to counter.
 
                                      Page 526 of 1641
 
-[Original PDF p. 526 — check-p0526](../figures/check-p0526.png)
+[Original PDF p. 526 — check-p0526 no Drive](https://drive.google.com/file/d/16WYWTvPnUi5g6XI5EPYuThrG9IVK1nj5/view?usp=drivesdk) `Imagens/computer-security/check-p0526.png`
 
 <!-- PDF_PAGE: 527 -->
 
@@ -12497,7 +12497,7 @@ Table 9.3 Sidewinder G2 Security Appliance Attack Protections Summary-TransportL
 | TCP                                                                                                                                                 | TCP                                                                                                                                                 | TCP                                                                                                                                                                                                                                                                      | TCP                                                                                                                                                                                                                                             |
 | • Invalid port numbers • Invalid sequence numbers • SYN floods • XMAS tree attacks • Invalid CRC values • Zero length • Random data as TCP • Header | • TCP hijack attempts • TCP spoofing attacks • Small PMTU attacks • SYN attack • Script Kiddie attacks • Packet crafting: different TCP options set | • Enforce correct TCP flags • Enforce TCP header length • Ensures a proper three-way handshake • Closes TCP session correctly • 2 sessions: one on the inside and one of the outside • Enforce correct TCP flag usage • Manages TCP session timeouts • Blocks SYN attack | • Reassembly of packets ensuring correctness • Properly handles TCP timeouts and retransmits timers • All TCP proxies are protected • Traffic Control through access lists • Drop TCP packets on ports not open • Proxies block packet crafting |
 
-[Original PDF p. 527 — check-p0527](../figures/check-p0527.png)
+[Original PDF p. 527 — check-p0527 no Drive](https://drive.google.com/file/d/1cAkBvzwHvzDrVT6NoAYifuiBTEFNLgxB/view?usp=drivesdk) `Imagens/computer-security/check-p0527.png`
 
 <!-- PDF_PAGE: 528 -->
 
@@ -12516,7 +12516,7 @@ Table 9.4 Sidewinder G2 Security Appliance Attack Protections SummaryApplication
 | ISC BIND 9 before 9.2.1 allows remote attackers to cause a denial of service (shutdown) via a malformed DNS packet that triggers an error condition that is not properly handled when the rdataset parameter to the dns_message_findtype() function in message.c is not NULL. | • Sidewinder G2 prevents malicious use of improperly formed DNS messages to affect firewall operations. • Prevents DNS query attacks • Prevents DNS answer attacks |
 | DNS information prevention and other DNS abuses.                                                                                                                                                                                                                              | • Prevent zone transfers and queries • True split DNS protect by Type Enforcement technology to allow public and private DNS zones.                                |
 
-[Original PDF p. 528 — check-p0528](../figures/check-p0528.png)
+[Original PDF p. 528 — check-p0528 no Drive](https://drive.google.com/file/d/1L_A2Nf9id8vwiak3dRkdarlF4mR90L84/view?usp=drivesdk) `Imagens/computer-security/check-p0528.png`
 
 <!-- PDF_PAGE: 529 -->
 
@@ -12548,7 +12548,7 @@ SQL Net man in the middle attacks                            •    Smart proxy 
 
                                           Page 529 of 1641
 
-[Original PDF p. 529 — check-p0529](../figures/check-p0529.png)
+[Original PDF p. 529 — check-p0529 no Drive](https://drive.google.com/file/d/1QJc6qo3HssUbtXWFHeDvwxfKoQCi-bbY/view?usp=drivesdk) `Imagens/computer-security/check-p0529.png`
 
 <!-- PDF_PAGE: 530 -->
 
@@ -12589,7 +12589,7 @@ information for marketing purposes                   capability built in with Si
 
                                   Page 532 of 1641
 
-[Original PDF p. 532 — check-p0532](../figures/check-p0532.png)
+[Original PDF p. 532 — check-p0532 no Drive](https://drive.google.com/file/d/1f8xbeGNltQW5Y_UdBrApHsj36apM-UEM/view?usp=drivesdk) `Imagens/computer-security/check-p0532.png`
 
 <!-- PDF_PAGE: 533 -->
 
@@ -12646,7 +12646,7 @@ Table 9.5
 |----|------------------|---------------|----------------|-------------|----------|
 |  1 | Any              | Any           | 192.168.1.0    | >1023 >1023 | Allow    |
 
-[Original PDF p. 535 — check-p0535](../figures/check-p0535.png)
+[Original PDF p. 535 — check-p0535 no Drive](https://drive.google.com/file/d/1BVxN10goStl2Cd8uhtdFLFCXXAIbhrKW/view?usp=drivesdk) `Imagens/computer-security/check-p0535.png`
 
 <!-- PDF_PAGE: 536 -->
 
@@ -12812,7 +12812,7 @@ occurrence are well-known and documented. Table 10.1 provides a brief
 
                               Page 542 of 1641
 
-[Original PDF p. 542 — check-p0542](../figures/check-p0542.png)
+[Original PDF p. 542 — check-p0542 no Drive](https://drive.google.com/file/d/1_UbwE80s5Bm4nY3EHzH4FDL0uT83tc0b/view?usp=drivesdk) `Imagens/computer-security/check-p0542.png`
 
 <!-- PDF_PAGE: 543 -->
 
@@ -12858,7 +12858,7 @@ history of some of the more notable incidents in the history of buffer
 
                               Page 543 of 1641
 
-[Original PDF p. 543 — check-p0543](../figures/check-p0543.png)
+[Original PDF p. 543 — check-p0543 no Drive](https://drive.google.com/file/d/11GqcOGuPB4FReJ64H6dsTN8K1seMR-ms/view?usp=drivesdk) `Imagens/computer-security/check-p0543.png`
 
 <!-- PDF_PAGE: 544 -->
 
@@ -12912,7 +12912,7 @@ Figure 10.2.42 This will typically be the case for local variables in a C functi
 
                                  Page 545 of 1641
 
-[Original PDF p. 545 — check-p0545](../figures/check-p0545.png)
+[Original PDF p. 545 — check-p0545 no Drive](https://drive.google.com/file/d/1bORLPPHLCZDuoXbY8qNs_je01ahBhvxW/view?usp=drivesdk) `Imagens/computer-security/check-p0545.png`
 
 <!-- PDF_PAGE: 546 -->
 
@@ -13255,7 +13255,7 @@ case. This may be seen in the large legacy body of potentially unsafe code in th
 
                                  Page 575 of 1641
 
-[Original PDF p. 575 — check-p0575](../figures/check-p0575.png)
+[Original PDF p. 575 — check-p0575 no Drive](https://drive.google.com/file/d/1lArU8EFDgiQDOnja1wMrWl6wgMwE76jg/view?usp=drivesdk) `Imagens/computer-security/check-p0575.png`
 
 <!-- PDF_PAGE: 576 -->
 
@@ -13306,7 +13306,7 @@ information about the size of the buffer and, hence, is unable to check for
 possible overflow. These examples emphasize both the need to always verify
                                   Page 576 of 1641
 
-[Original PDF p. 576 — check-p0576](../figures/check-p0576.png)
+[Original PDF p. 576 — check-p0576 no Drive](https://drive.google.com/file/d/1E1rUlIe2p60eRN3Fp7rf6xhGOiKMv20m/view?usp=drivesdk) `Imagens/computer-security/check-p0576.png`
 
 <!-- PDF_PAGE: 577 -->
 
@@ -13378,7 +13378,7 @@ short read_chunk(FILE fil, char *to)
 }
 ```
 
-[Original PDF p. 577 — check-p0577](../figures/check-p0577.png)
+[Original PDF p. 577 — check-p0577 no Drive](https://drive.google.com/file/d/184vY8GMvL6FNWiWQbi_LKo8X_7_uFRBQ/view?usp=drivesdk) `Imagens/computer-security/check-p0577.png`
 
 <!-- PDF_PAGE: 578 -->
 
@@ -13429,7 +13429,7 @@ that the canary value be unpredictable, and it should be different on different
 
                                   Page 578 of 1641
 
-[Original PDF p. 578 — check-p0578](../figures/check-p0578.png)
+[Original PDF p. 578 — check-p0578 no Drive](https://drive.google.com/file/d/1sHP8Uyi-Si0MDn_KqDvoMqOTTMiFnqMG/view?usp=drivesdk) `Imagens/computer-security/check-p0578.png`
 
 <!-- PDF_PAGE: 579 -->
 
@@ -13464,7 +13464,7 @@ recompiled to take advantage of these extensions.
 
                                   Page 579 of 1641
 
-[Original PDF p. 579 — check-p0579](../figures/check-p0579.png)
+[Original PDF p. 579 — check-p0579 no Drive](https://drive.google.com/file/d/1JrZ0CRatisyXfbl9yheUm2Z-RKOlyfAI/view?usp=drivesdk) `Imagens/computer-security/check-p0579.png`
 
 <!-- PDF_PAGE: 580 -->
 
@@ -13534,7 +13534,7 @@ Guard Pages
 
                                  Page 581 of 1641
 
-[Original PDF p. 581 — check-p0581](../figures/check-p0581.png)
+[Original PDF p. 581 — check-p0581 no Drive](https://drive.google.com/file/d/15uQigPah6541H6cerpDaYlH2pelMcqsc/view?usp=drivesdk) `Imagens/computer-security/check-p0581.png`
 
 <!-- PDF_PAGE: 582 -->
 
@@ -13686,7 +13686,7 @@ stack smashing
 
                         Page 594 of 1641
 
-[Original PDF p. 594 — check-p0594](../figures/check-p0594.png)
+[Original PDF p. 594 — check-p0594 no Drive](https://drive.google.com/file/d/1iaZL7cWghWBTcGjQUoE9jQt2eA4drWAC/view?usp=drivesdk) `Imagens/computer-security/check-p0594.png`
 
 <!-- PDF_PAGE: 595 -->
 
@@ -13814,7 +13814,7 @@ CWE TOP 25 Most Dangerous Software Errors (2022)
 
                                  Page 600 of 1641
 
-[Original PDF p. 600 — check-p0600](../figures/check-p0600.png)
+[Original PDF p. 600 — check-p0600 no Drive](https://drive.google.com/file/d/1p3mlnuHIwIGXKEQs7kc29h-Hs2DPqge2/view?usp=drivesdk) `Imagens/computer-security/check-p0600.png`
 
 <!-- PDF_PAGE: 601 -->
 
@@ -13908,7 +13908,7 @@ programming means that the programmer must carefully check any assumptions
 
 The program model separates input, processing, output, other programs, file system, DBMS, and network interactions.
 
-[Original PDF p. 604 — asset-p0604-01](../figures/asset-p0604-01.png) · [Original PDF p. 604 — check-p0604](../figures/check-p0604.png)
+[Original PDF p. 604 — asset-p0604-01 no Drive](https://drive.google.com/file/d/1YW5lNyBTWn3gf4XpfdMUlD03CxjqHhtV/view?usp=drivesdk) `Imagens/computer-security/asset-p0604-01.png` · [Original PDF p. 604 — check-p0604 no Drive](https://drive.google.com/file/d/1ix-oCuj5_r6moGL6a4b1BYjtEEYtMl3s/view?usp=drivesdk) `Imagens/computer-security/check-p0604.png`
 
 <!-- PDF_PAGE: 605 -->
 
@@ -13959,7 +13959,7 @@ analysis, as part of the design process. We will discuss this area more generall
 
                                  Page 605 of 1641
 
-[Original PDF p. 605 — check-p0605](../figures/check-p0605.png)
+[Original PDF p. 605 — check-p0605 no Drive](https://drive.google.com/file/d/1ftPH8_QkEGcOsE-iYRXP6MV62sBWruSR/view?usp=drivesdk) `Imagens/computer-security/check-p0605.png`
 
 <!-- PDF_PAGE: 606 -->
 
@@ -13991,7 +13991,7 @@ concerns.
 
                                  Page 606 of 1641
 
-[Original PDF p. 606 — check-p0606](../figures/check-p0606.png)
+[Original PDF p. 606 — check-p0606 no Drive](https://drive.google.com/file/d/1goojtzGOlR1Ex_eVa2yhtsngaNsZeins/view?usp=drivesdk) `Imagens/computer-security/check-p0606.png`
 
 <!-- PDF_PAGE: 607 -->
 
@@ -14151,7 +14151,7 @@ computer and data communications applications. However, it is unable to
 
                                  Page 618 of 1641
 
-[Original PDF p. 618 — check-p0618](../figures/check-p0618.png)
+[Original PDF p. 618 — check-p0618 no Drive](https://drive.google.com/file/d/14DXcc3I8901iRs7AMla1bk39n_ItxGbE/view?usp=drivesdk) `Imagens/computer-security/check-p0618.png`
 
 <!-- PDF_PAGE: 619 -->
 
@@ -14203,7 +14203,7 @@ a large number of input and output fields that require checking. [SAFE18] and
 
                                  Page 619 of 1641
 
-[Original PDF p. 619 — check-p0619](../figures/check-p0619.png)
+[Original PDF p. 619 — check-p0619 no Drive](https://drive.google.com/file/d/1wpRyh2zf47NQE0354pPXFZjc2iHGX4eO/view?usp=drivesdk) `Imagens/computer-security/check-p0619.png`
 
 <!-- PDF_PAGE: 620 -->
 
@@ -14240,7 +14240,7 @@ consistent with these assumptions.
 
                                 Page 620 of 1641
 
-[Original PDF p. 620 — check-p0620](../figures/check-p0620.png)
+[Original PDF p. 620 — check-p0620 no Drive](https://drive.google.com/file/d/1Sosh9JFmypj70Aj7OnQgQAESUHF4K3ax/view?usp=drivesdk) `Imagens/computer-security/check-p0620.png`
 
 <!-- PDF_PAGE: 621 -->
 
@@ -14320,7 +14320,7 @@ guesses correctly, then the server responds to any requests using the access
 rights and permissions of the authorized user. There is an additional complexity
                                  Page 624 of 1641
 
-[Original PDF p. 624 — check-p0624](../figures/check-p0624.png)
+[Original PDF p. 624 — check-p0624 no Drive](https://drive.google.com/file/d/1vTOHOIdNRq_IpVRNDgmtCrxViBvOL9AA/view?usp=drivesdk) `Imagens/computer-security/check-p0624.png`
 
 <!-- PDF_PAGE: 625 -->
 
@@ -14371,7 +14371,7 @@ sourced code, such as in applets [DEFW96]. These implementations permitted
 
                                  Page 625 of 1641
 
-[Original PDF p. 625 — check-p0625](../figures/check-p0625.png)
+[Original PDF p. 625 — check-p0625 no Drive](https://drive.google.com/file/d/1Xq0Cwv2yrewUepg6VpOilgt_ILmyuu2s/view?usp=drivesdk) `Imagens/computer-security/check-p0625.png`
 
 <!-- PDF_PAGE: 626 -->
 
@@ -14401,7 +14401,7 @@ distributed and used.
 
                                  Page 626 of 1641
 
-[Original PDF p. 626 — check-p0626](../figures/check-p0626.png)
+[Original PDF p. 626 — check-p0626 no Drive](https://drive.google.com/file/d/19SRBDajojvwgE0MfB5xoYLpctxsFRSET/view?usp=drivesdk) `Imagens/computer-security/check-p0626.png`
 
 <!-- PDF_PAGE: 627 -->
 
@@ -14508,7 +14508,7 @@ redefine the PATH variable to include a directory they control, which contains a
 
                                   Page 632 of 1641
 
-[Original PDF p. 632 — check-p0632](../figures/check-p0632.png)
+[Original PDF p. 632 — check-p0632 no Drive](https://drive.google.com/file/d/1U8zTuBNW5jRdxEb43xjIP1fHls2OhgLn/view?usp=drivesdk) `Imagens/computer-security/check-p0632.png`
 
 <!-- PDF_PAGE: 633 -->
 
@@ -14661,7 +14661,7 @@ lock is quite clear because the lockfile is seen in a directory listing. It also
 
                                   Page 643 of 1641
 
-[Original PDF p. 643 — check-p0643](../figures/check-p0643.png)
+[Original PDF p. 643 — check-p0643 no Drive](https://drive.google.com/file/d/1C88Tdt6DxqiBR_XmqeHqxo2_1H8b5xT8/view?usp=drivesdk) `Imagens/computer-security/check-p0643.png`
 
 <!-- PDF_PAGE: 644 -->
 
@@ -14751,7 +14751,7 @@ victim’s terminal if the victim permitted this. The displayed text was some
 
                                   Page 648 of 1641
 
-[Original PDF p. 648 — check-p0648](../figures/check-p0648.png)
+[Original PDF p. 648 — check-p0648 no Drive](https://drive.google.com/file/d/1bIPsuFzVDmbYJJA2RFDPF7DZOv2w_Zgq/view?usp=drivesdk) `Imagens/computer-security/check-p0648.png`
 
 <!-- PDF_PAGE: 649 -->
 
@@ -14803,7 +14803,7 @@ associated with the site. The issue here is that not all data were generated by,
 
                                   Page 649 of 1641
 
-[Original PDF p. 649 — check-p0649](../figures/check-p0649.png)
+[Original PDF p. 649 — check-p0649 no Drive](https://drive.google.com/file/d/1ZpLXNikchyx-ZEj3UlWYriEzGsE8BCRH/view?usp=drivesdk) `Imagens/computer-security/check-p0649.png`
 
 <!-- PDF_PAGE: 650 -->
 
@@ -14850,7 +14850,7 @@ suffered adverse publicity.
 
                                  Page 650 of 1641
 
-[Original PDF p. 650 — check-p0650](../figures/check-p0650.png)
+[Original PDF p. 650 — check-p0650 no Drive](https://drive.google.com/file/d/1PVOeMURVTzPfrpbfu0csz9QQ9wkjQX8B/view?usp=drivesdk) `Imagens/computer-security/check-p0650.png`
 
 <!-- PDF_PAGE: 651 -->
 
@@ -14885,7 +14885,7 @@ XSS reflection
 
                            Page 651 of 1641
 
-[Original PDF p. 651 — check-p0651](../figures/check-p0651.png)
+[Original PDF p. 651 — check-p0651 no Drive](https://drive.google.com/file/d/1GRyjyR3s1bxXC0tSGiT1QTe4RH3m5PHG/view?usp=drivesdk) `Imagens/computer-security/check-p0651.png`
 
 <!-- PDF_PAGE: 652 -->
 
@@ -15080,7 +15080,7 @@ maintenance of the operating system and the key applications in use, following
 
                                  Page 657 of 1641
 
-[Original PDF p. 657 — check-p0657](../figures/check-p0657.png)
+[Original PDF p. 657 — check-p0657 no Drive](https://drive.google.com/file/d/1GrRXmG9b3yr8AwJCHhqQU8APuehJHqRD/view?usp=drivesdk) `Imagens/computer-security/check-p0657.png`
 
 <!-- PDF_PAGE: 658 -->
 
@@ -15125,7 +15125,7 @@ investigated by ASD. The four strategies are:
 
 The operating-system architecture separates applications, kernel/firmware boundaries, and hardware.
 
-[Original PDF p. 658 — asset-p0658-01](../figures/asset-p0658-01.png) · [Original PDF p. 658 — check-p0658](../figures/check-p0658.png)
+[Original PDF p. 658 — asset-p0658-01 no Drive](https://drive.google.com/file/d/1qosts3kFTraeHNSmyYRKrcDEXS2Porh-/view?usp=drivesdk) `Imagens/computer-security/asset-p0658-01.png` · [Original PDF p. 658 — check-p0658 no Drive](https://drive.google.com/file/d/1_hS1hyH-xIAH2D3PyP1m9SddFgj7uiyI/view?usp=drivesdk) `Imagens/computer-security/check-p0658.png`
 
 <!-- PDF_PAGE: 659 -->
 
@@ -15246,7 +15246,7 @@ strategies we listed previously. Nearly all commonly used systems now provide
 
                                  Page 663 of 1641
 
-[Original PDF p. 663 — check-p0663](../figures/check-p0663.png)
+[Original PDF p. 663 — check-p0663 no Drive](https://drive.google.com/file/d/1wUb4pTJkiTyz5L57fozW8ZoPqMDxw5Nc/view?usp=drivesdk) `Imagens/computer-security/check-p0663.png`
 
 <!-- PDF_PAGE: 664 -->
 
@@ -15269,7 +15269,7 @@ as timely as possible.
 
                                 Page 664 of 1641
 
-[Original PDF p. 664 — check-p0664](../figures/check-p0664.png)
+[Original PDF p. 664 — check-p0664 no Drive](https://drive.google.com/file/d/1FUrAyaRpqttxooCtDSAw9k7CZ2EN4CLh/view?usp=drivesdk) `Imagens/computer-security/check-p0664.png`
 
 <!-- PDF_PAGE: 665 -->
 
@@ -15540,7 +15540,7 @@ update support, and these should be enabled for selected applications.
 
                                 Page 686 of 1641
 
-[Original PDF p. 686 — check-p0686](../figures/check-p0686.png)
+[Original PDF p. 686 — check-p0686 no Drive](https://drive.google.com/file/d/1L99XvRHOulZqZEqJU_o18z3lg8E-qdM_/view?usp=drivesdk) `Imagens/computer-security/check-p0686.png`
 
 <!-- PDF_PAGE: 687 -->
 
@@ -15589,7 +15589,7 @@ required and otherwise access the system as normal users. The User Account
 
                                   Page 687 of 1641
 
-[Original PDF p. 687 — check-p0687](../figures/check-p0687.png)
+[Original PDF p. 687 — check-p0687 no Drive](https://drive.google.com/file/d/1E0JBnw7FEqvORRo1CoKjzp8RdqNDExS_/view?usp=drivesdk) `Imagens/computer-security/check-p0687.png`
 
 <!-- PDF_PAGE: 688 -->
 
@@ -15605,7 +15605,7 @@ services that do not require elevated privileges.
 
                                Page 688 of 1641
 
-[Original PDF p. 688 — check-p0688](../figures/check-p0688.png)
+[Original PDF p. 688 — check-p0688 no Drive](https://drive.google.com/file/d/1G9C8i97CwMN7rpFbhYk3aGi3PS5IJTBx/view?usp=drivesdk) `Imagens/computer-security/check-p0688.png`
 
 <!-- PDF_PAGE: 689 -->
 
@@ -15697,7 +15697,7 @@ In mature environments, where virtualization hosts are clustered together for
 
                                  Page 693 of 1641
 
-[Original PDF p. 693 — check-p0693](../figures/check-p0693.png)
+[Original PDF p. 693 — check-p0693 no Drive](https://drive.google.com/file/d/1fTL5DnL9FoYlmXNjODwtgnNwGUan8Cci/view?usp=drivesdk) `Imagens/computer-security/check-p0693.png`
 
 <!-- PDF_PAGE: 694 -->
 
@@ -15729,7 +15729,7 @@ Key differences between the two hypervisor types are as follows:
 
 The comparison shows type 1 and type 2 hypervisors and application container virtualization.
 
-[Original PDF p. 694 — asset-p0694-01](../figures/asset-p0694-01.png) · [Original PDF p. 694 — check-p0694](../figures/check-p0694.png)
+[Original PDF p. 694 — asset-p0694-01 no Drive](https://drive.google.com/file/d/126vSlQ7fb7TEs8Y5JyKlE-0vWmNFkfb7/view?usp=drivesdk) `Imagens/computer-security/asset-p0694-01.png` · [Original PDF p. 694 — check-p0694 no Drive](https://drive.google.com/file/d/1cxSeSI_n8ElhvmvEHqtzwk8beco5tRT1/view?usp=drivesdk) `Imagens/computer-security/check-p0694.png`
 
 <!-- PDF_PAGE: 695 -->
 
@@ -15763,7 +15763,7 @@ For containers, only a small container engine is required as support. The contai
 
 Page 697 of 1641
 
-[Original PDF p. 697 — check-p0697](../figures/check-p0697.png)
+[Original PDF p. 697 — check-p0697 no Drive](https://drive.google.com/file/d/16318Up_6oNbAbox1zaLjPrt2kQzZiqUu/view?usp=drivesdk) `Imagens/computer-security/check-p0697.png`
 
 <!-- PDF_PAGE: 698 -->
 
@@ -15814,7 +15814,7 @@ process to secure and harden these additional layers. In addition to securing
 
                                  Page 698 of 1641
 
-[Original PDF p. 698 — check-p0698](../figures/check-p0698.png)
+[Original PDF p. 698 — check-p0698 no Drive](https://drive.google.com/file/d/1NuMp3Cceo0bEOvQcnzBDwZfGTW4BOnLA/view?usp=drivesdk) `Imagens/computer-security/check-p0698.png`
 
 <!-- PDF_PAGE: 699 -->
 
@@ -15828,7 +15828,7 @@ the hypervisor must also be secured.
 
                                 Page 699 of 1641
 
-[Original PDF p. 699 — check-p0699](../figures/check-p0699.png)
+[Original PDF p. 699 — check-p0699 no Drive](https://drive.google.com/file/d/1RGmIaHUlvimLQ1SbYEuRUPXlvmpLNKk7/view?usp=drivesdk) `Imagens/computer-security/check-p0699.png`
 
 <!-- PDF_PAGE: 700 -->
 
@@ -15916,7 +15916,7 @@ However, there may still be a need for some physical firewall systems,
 
                                   Page 702 of 1641
 
-[Original PDF p. 702 — check-p0702](../figures/check-p0702.png)
+[Original PDF p. 702 — check-p0702 no Drive](https://drive.google.com/file/d/1JkgdvPmHM8qfSkZNWifznirtSDTzoVeU/view?usp=drivesdk) `Imagens/computer-security/check-p0702.png`
 
 <!-- PDF_PAGE: 703 -->
 
@@ -15948,7 +15948,7 @@ managed.
 
                                   Page 703 of 1641
 
-[Original PDF p. 703 — check-p0703](../figures/check-p0703.png)
+[Original PDF p. 703 — check-p0703 no Drive](https://drive.google.com/file/d/15Sdtz70mU2_zpnbzXv9xoHfHoP1SzMJ9/view?usp=drivesdk) `Imagens/computer-security/check-p0703.png`
 
 <!-- PDF_PAGE: 704 -->
 
@@ -15982,7 +15982,7 @@ These are stiff requirements. The requirement for complete mediation means that 
 
 A reference monitor mediates subject-object requests and records audit data while using security policy.
 
-[Original PDF p. 706 — asset-p0706-01](../figures/asset-p0706-01.png) · [Original PDF p. 706 — check-p0706](../figures/check-p0706.png)
+[Original PDF p. 706 — asset-p0706-01 no Drive](https://drive.google.com/file/d/1fRxC7gLEZ0M7GbyC9vuphGgPRr9QsiUF/view?usp=drivesdk) `Imagens/computer-security/asset-p0706-01.png` · [Original PDF p. 706 — check-p0706 no Drive](https://drive.google.com/file/d/1JCcqZrk5HhaxYNXbGi_qjRv_QlYhz1PH/view?usp=drivesdk) `Imagens/computer-security/check-p0706.png`
 
 <!-- PDF_PAGE: 707 -->
 
@@ -16032,7 +16032,7 @@ categories:
    intent. Each of these classes contains a number of families. The requirements
                                  Page 707 of 1641
 
-[Original PDF p. 707 — check-p0707](../figures/check-p0707.png)
+[Original PDF p. 707 — check-p0707 no Drive](https://drive.google.com/file/d/1aYKKCvG-ycl7qFzTDJr8PuTlUbKXqigm/view?usp=drivesdk) `Imagens/computer-security/check-p0707.png`
 
 <!-- PDF_PAGE: 708 -->
 
@@ -16081,7 +16081,7 @@ agency in each country. In the United States, the NIST and the NSA jointly
 operate the Common Criteria Evaluation and Validation Scheme (CCEVS).
                                  Page 708 of 1641
 
-[Original PDF p. 708 — check-p0708](../figures/check-p0708.png)
+[Original PDF p. 708 — check-p0708 no Drive](https://drive.google.com/file/d/1rZXzdU0v7iWhXZZfNWcEErokiCKOv3y1/view?usp=drivesdk) `Imagens/computer-security/check-p0708.png`
 
 <!-- PDF_PAGE: 709 -->
 
@@ -16099,7 +16099,7 @@ countries.
 
                                 Page 709 of 1641
 
-[Original PDF p. 709 — check-p0709](../figures/check-p0709.png)
+[Original PDF p. 709 — check-p0709 no Drive](https://drive.google.com/file/d/1cVkhhalgKytZvtL5d29jCHydcYsqbsdl/view?usp=drivesdk) `Imagens/computer-security/check-p0709.png`
 
 <!-- PDF_PAGE: 710 -->
 
@@ -16180,7 +16180,7 @@ Figure 12.4, based on the most recent TPM specification, is a block diagram of t
 
 The TPM block diagram includes cryptographic engines, random generation, key generation, storage, and I/O.
 
-[Original PDF p. 715 — asset-p0715-01](../figures/asset-p0715-01.png) · [Original PDF p. 715 — check-p0715](../figures/check-p0715.png)
+[Original PDF p. 715 — asset-p0715-01 no Drive](https://drive.google.com/file/d/1z0RcmLbvgf38zW4Q3mayLwqRc0CJmtw7/view?usp=drivesdk) `Imagens/computer-security/asset-p0715-01.png` · [Original PDF p. 715 — check-p0715 no Drive](https://drive.google.com/file/d/1uGx3Ot18nE1BGyzgziLqCIyTo9wVSSWs/view?usp=drivesdk) `Imagens/computer-security/check-p0715.png`
 
 <!-- PDF_PAGE: 716 -->
 
@@ -16223,7 +16223,7 @@ encrypted version of the key to be stored with the file.
 
 A TPM verifies the platform environment before making the protected key available to decrypt a file.
 
-[Original PDF p. 717 — asset-p0717-01](../figures/asset-p0717-01.png) · [Original PDF p. 717 — check-p0717](../figures/check-p0717.png)
+[Original PDF p. 717 — asset-p0717-01 no Drive](https://drive.google.com/file/d/1RZwZ9UpMrYU92xk5H5x-BLrmTCP4W9Fd/view?usp=drivesdk) `Imagens/computer-security/asset-p0717-01.png` · [Original PDF p. 717 — check-p0717 no Drive](https://drive.google.com/file/d/1t8PEkqeDynKnzVExk1AVkqzMW__hLw1m/view?usp=drivesdk) `Imagens/computer-security/check-p0717.png`
 
 <!-- PDF_PAGE: 718 -->
 
@@ -16262,7 +16262,7 @@ virtualization
 
                         Page 718 of 1641
 
-[Original PDF p. 718 — check-p0718](../figures/check-p0718.png)
+[Original PDF p. 718 — check-p0718 no Drive](https://drive.google.com/file/d/1p68IhhxkfZrYUTwf7-btC04AMeUWfK-Y/view?usp=drivesdk) `Imagens/computer-security/check-p0718.png`
 
 <!-- PDF_PAGE: 719 -->
 
@@ -16311,7 +16311,7 @@ virtualization
 
                                Page 720 of 1641
 
-[Original PDF p. 720 — check-p0720](../figures/check-p0720.png)
+[Original PDF p. 720 — check-p0720 no Drive](https://drive.google.com/file/d/1wk73BFBG5tBsgiA4woN_bEvHrBjCOaYp/view?usp=drivesdk) `Imagens/computer-security/check-p0720.png`
 
 <!-- PDF_PAGE: 721 -->
 
@@ -16440,7 +16440,7 @@ Figure 13.1 Cloud Computing Elements
 
 NIST cloud model categories include essential characteristics, service models, and deployment models.
 
-[Original PDF p. 728 — asset-p0728-01](../figures/asset-p0728-01.png) · [Original PDF p. 728 — check-p0728](../figures/check-p0728.png)
+[Original PDF p. 728 — asset-p0728-01 no Drive](https://drive.google.com/file/d/1_aeHq7QtLtn45j2Tj9VdeYFNdRyZ4CB3/view?usp=drivesdk) `Imagens/computer-security/asset-p0728-01.png` · [Original PDF p. 728 — check-p0728 no Drive](https://drive.google.com/file/d/1egXZhmctf_5nCm1jYdp0mD7k1p6SG8fx/view?usp=drivesdk) `Imagens/computer-security/check-p0728.png`
 
 <!-- PDF_PAGE: 729 -->
 
@@ -16489,7 +16489,7 @@ of the underlying cloud infrastructure. The cloud service user does not manage
 
                                  Page 729 of 1641
 
-[Original PDF p. 729 — check-p0729](../figures/check-p0729.png)
+[Original PDF p. 729 — check-p0729 no Drive](https://drive.google.com/file/d/15J3I5AZo2vnAjcxU4mw9GyM4Eo4UquIT/view?usp=drivesdk) `Imagens/computer-security/check-p0729.png`
 
 <!-- PDF_PAGE: 730 -->
 
@@ -16520,7 +16520,7 @@ Figure 13.2 Separation of Responsibilities in Cloud Service Models
 
                                  Page 730 of 1641
 
-[Original PDF p. 730 — check-p0730](../figures/check-p0730.png)
+[Original PDF p. 730 — check-p0730 no Drive](https://drive.google.com/file/d/1aSEG8mVZMf9D9w1iWC6NkGptFYxOwNPB/view?usp=drivesdk) `Imagens/computer-security/check-p0730.png`
 
 <!-- PDF_PAGE: 731 -->
 
@@ -16530,7 +16530,7 @@ Figure 13.2 Separation of Responsibilities in Cloud Service Models
 
 The service stack compares customer and provider responsibility in on-premises, IaaS, PaaS, and SaaS deployments.
 
-[Original PDF p. 731 — asset-p0731-01](../figures/asset-p0731-01.png) · [Original PDF p. 731 — check-p0731](../figures/check-p0731.png)
+[Original PDF p. 731 — asset-p0731-01 no Drive](https://drive.google.com/file/d/1NoMV-naoNYjYynQUDKNFldaSkGsQHGmS/view?usp=drivesdk) `Imagens/computer-security/asset-p0731-01.png` · [Original PDF p. 731 — check-p0731 no Drive](https://drive.google.com/file/d/1wBmL-3yN-40YA3gL2VPPEVeY9K8L3kGe/view?usp=drivesdk) `Imagens/computer-security/check-p0731.png`
 
 <!-- PDF_PAGE: 732 -->
 
@@ -16586,7 +16586,7 @@ Table 13.1 Comparison of Cloud Deployment Models
 | Reliability | Very high          | Very high   | Medium            | Medium to high |
 | Cost        | High               | Medium      | Low               | Medium         |
 
-[Original PDF p. 734 — check-p0734](../figures/check-p0734.png)
+[Original PDF p. 734 — check-p0734 no Drive](https://drive.google.com/file/d/1tUVarlM4LjbhWgZpRw9Oj_q1JaB4gq0D/view?usp=drivesdk) `Imagens/computer-security/check-p0734.png`
 
 <!-- PDF_PAGE: 735 -->
 
@@ -16645,7 +16645,7 @@ Cloud consumers of PaaS can employ the tools and execution resources
 
 The cloud reference architecture separates consumer, provider, carrier, broker, and auditor responsibilities.
 
-[Original PDF p. 736 — asset-p0736-01](../figures/asset-p0736-01.png) · [Original PDF p. 736 — check-p0736](../figures/check-p0736.png)
+[Original PDF p. 736 — asset-p0736-01 no Drive](https://drive.google.com/file/d/16Rx_4pxApJa13PJ-z6sw0YkqKDTGlOVy/view?usp=drivesdk) `Imagens/computer-security/asset-p0736-01.png` · [Original PDF p. 736 — check-p0736 no Drive](https://drive.google.com/file/d/1rgXrlDCLNBRmHel_tZUHxogTMyP2c7uf/view?usp=drivesdk) `Imagens/computer-security/check-p0736.png`
 
 <!-- PDF_PAGE: 737 -->
 
@@ -16695,7 +16695,7 @@ number of LANs, servers, workstations, PCs, and mobile devices with a broad
 
                                  Page 737 of 1641
 
-[Original PDF p. 737 — check-p0737](../figures/check-p0737.png)
+[Original PDF p. 737 — check-p0737 no Drive](https://drive.google.com/file/d/1E_l8rMx36oYdlfGQilHvQM4s4otvU46u/view?usp=drivesdk) `Imagens/computer-security/check-p0737.png`
 
 <!-- PDF_PAGE: 738 -->
 
@@ -16720,7 +16720,7 @@ Figure 13.4 Interactions between Actors in Cloud Computing
 
 Cloud consumer and producer networks interact through a carrier, with broker and auditor roles shown.
 
-[Original PDF p. 738 — asset-p0738-01](../figures/asset-p0738-01.png) · [Original PDF p. 738 — check-p0738](../figures/check-p0738.png)
+[Original PDF p. 738 — asset-p0738-01 no Drive](https://drive.google.com/file/d/16HHGiZZHDc0cLNLb3BfPMAzfBnBb3p8R/view?usp=drivesdk) `Imagens/computer-security/asset-p0738-01.png` · [Original PDF p. 738 — check-p0738 no Drive](https://drive.google.com/file/d/15i1XtOC6E0OTn4H7kV1EPHgqELo8hW2b/view?usp=drivesdk) `Imagens/computer-security/check-p0738.png`
 
 <!-- PDF_PAGE: 739 -->
 
@@ -16767,7 +16767,7 @@ Recommendations
 
                                  Page 739 of 1641
 
-[Original PDF p. 739 — check-p0739](../figures/check-p0739.png)
+[Original PDF p. 739 — check-p0739 no Drive](https://drive.google.com/file/d/11sxsif9QM4ox7Mr4ty9MI3KBSHxEapoS/view?usp=drivesdk) `Imagens/computer-security/check-p0739.png`
 
 <!-- PDF_PAGE: 740 -->
 
@@ -16865,7 +16865,7 @@ code to access to sensitive portions of the provider’s infrastructure or the
 
                                  Page 742 of 1641
 
-[Original PDF p. 742 — check-p0742](../figures/check-p0742.png)
+[Original PDF p. 742 — check-p0742 no Drive](https://drive.google.com/file/d/19UbFdIZxBFppntwK__wGDCDZIG-CIw68/view?usp=drivesdk) `Imagens/computer-security/check-p0742.png`
 
 <!-- PDF_PAGE: 743 -->
 
@@ -16889,7 +16889,7 @@ that other protections are in place to avoid inadvertent data loss.
 
                                  Page 743 of 1641
 
-[Original PDF p. 743 — check-p0743](../figures/check-p0743.png)
+[Original PDF p. 743 — check-p0743 no Drive](https://drive.google.com/file/d/1ll5cDVRUA36P2OpSxqWMWBNRdeHkvgFV/view?usp=drivesdk) `Imagens/computer-security/check-p0743.png`
 
 <!-- PDF_PAGE: 744 -->
 
@@ -16907,7 +16907,7 @@ Table 13.3 Control Functions and Classes
 
 Another useful reference is [ACSC21c], which provides a list of cloud computing security considerations that both senior managers and technical staff should address. This list includes questions that address the following topics:
 
-[Original PDF p. 744 — check-p0744](../figures/check-p0744.png)
+[Original PDF p. 744 — check-p0744 no Drive](https://drive.google.com/file/d/1vqBaFdI1v9X75Vlbu9qQTFl7Fq7ZXDuf/view?usp=drivesdk) `Imagens/computer-security/check-p0744.png`
 
 <!-- PDF_PAGE: 745 -->
 
@@ -16968,7 +16968,7 @@ developed by the European Network and Information Security Agency
 
                                  Page 748 of 1641
 
-[Original PDF p. 748 — check-p0748](../figures/check-p0748.png)
+[Original PDF p. 748 — check-p0748 no Drive](https://drive.google.com/file/d/1NKpXrZcwUogpJWETtJBV5IT5G915h7qR/view?usp=drivesdk) `Imagens/computer-security/check-p0748.png`
 
 <!-- PDF_PAGE: 749 -->
 
@@ -17016,7 +17016,7 @@ depending on the service model, the CSP is responsible for the security of a
 
 Cloud asset and management responsibility differs by service model, including accounts, application patches, infrastructure, and facilities.
 
-[Original PDF p. 751 — asset-p0751-01](../figures/asset-p0751-01.png) · [Original PDF p. 751 — check-p0751](../figures/check-p0751.png)
+[Original PDF p. 751 — asset-p0751-01 no Drive](https://drive.google.com/file/d/17fzXuCdIzPwy5ko6nNq6B6ODjjH-dqNK/view?usp=drivesdk) `Imagens/computer-security/asset-p0751-01.png` · [Original PDF p. 751 — check-p0751 no Drive](https://drive.google.com/file/d/14cP9GQBWZfg4aPSYbJ6PzWKboHqVq6hp/view?usp=drivesdk) `Imagens/computer-security/check-p0751.png`
 
 <!-- PDF_PAGE: 752 -->
 
@@ -17056,7 +17056,7 @@ Figure 13.6 Elements of Cloud Security as a Service
 
                                  Page 752 of 1641
 
-[Original PDF p. 752 — check-p0752](../figures/check-p0752.png)
+[Original PDF p. 752 — check-p0752 no Drive](https://drive.google.com/file/d/1spf1GEjDIMGP5Q1LBa3gLdAC_KAu-mbs/view?usp=drivesdk) `Imagens/computer-security/check-p0752.png`
 
 <!-- PDF_PAGE: 753 -->
 
@@ -17072,7 +17072,7 @@ Data loss prevention (DLP) is the monitoring, protecting, and verifying the secu
 
 The cloud control map includes encryption, data loss prevention, monitoring, identity, security assessment, and recovery.
 
-[Original PDF p. 753 — asset-p0753-01](../figures/asset-p0753-01.png) · [Original PDF p. 753 — check-p0753](../figures/check-p0753.png)
+[Original PDF p. 753 — asset-p0753-01 no Drive](https://drive.google.com/file/d/11AFrU5KWXEtgrUS9oMS5ecT7w7HiK8mE/view?usp=drivesdk) `Imagens/computer-security/asset-p0753-01.png` · [Original PDF p. 753 — check-p0753 no Drive](https://drive.google.com/file/d/15fJUT4yUhOfehtcWY-I04Suv5YeyQt3L/view?usp=drivesdk) `Imagens/computer-security/check-p0753.png`
 
 <!-- PDF_PAGE: 754 -->
 
@@ -17121,7 +17121,7 @@ offer obvious benefits to a cloud service client. The CSP can provide backup at
 
                                  Page 754 of 1641
 
-[Original PDF p. 754 — check-p0754](../figures/check-p0754.png)
+[Original PDF p. 754 — check-p0754 no Drive](https://drive.google.com/file/d/1GL5DA7Thjy122VLa6uqVC-5HRTZSxlk2/view?usp=drivesdk) `Imagens/computer-security/check-p0754.png`
 
 <!-- PDF_PAGE: 755 -->
 
@@ -17143,7 +17143,7 @@ to the network security service.
 
                                   Page 755 of 1641
 
-[Original PDF p. 755 — check-p0755](../figures/check-p0755.png)
+[Original PDF p. 755 — check-p0755 no Drive](https://drive.google.com/file/d/1GZ1SQE_UfG7xrCB5vmPxpfQyHWFA8BZf/view?usp=drivesdk) `Imagens/computer-security/check-p0755.png`
 
 <!-- PDF_PAGE: 756 -->
 
@@ -17193,7 +17193,7 @@ module that controls VMs within the IaaS cloud computing platform. It
 
                                  Page 756 of 1641
 
-[Original PDF p. 756 — check-p0756](../figures/check-p0756.png)
+[Original PDF p. 756 — check-p0756 no Drive](https://drive.google.com/file/d/1BYuNKrifaJYOXXtDTFDGlg0b8KWOaULC/view?usp=drivesdk) `Imagens/computer-security/check-p0756.png`
 
 <!-- PDF_PAGE: 757 -->
 
@@ -17221,7 +17221,7 @@ Figure 13.7 Launching a Virtual Machine in OpenStack
 
 The OpenStack example shows Nova, Keystone, Glance, and Swift responsibilities during VM launch.
 
-[Original PDF p. 757 — asset-p0757-01](../figures/asset-p0757-01.png) · [Original PDF p. 757 — check-p0757](../figures/check-p0757.png)
+[Original PDF p. 757 — asset-p0757-01 no Drive](https://drive.google.com/file/d/1vMa2xP-wTBQETeHCBmvgEkRdYQ_sP04J/view?usp=drivesdk) `Imagens/computer-security/asset-p0757-01.png` · [Original PDF p. 757 — check-p0757 no Drive](https://drive.google.com/file/d/1EA8d6CMW5pT8eRTFQ4JKKX3YXfUD7Qbj/view?usp=drivesdk) `Imagens/computer-security/check-p0757.png`
 
 <!-- PDF_PAGE: 758 -->
 
@@ -17238,7 +17238,7 @@ has gone before. This section provides a brief overview of the Internet of thing
 
                                  Page 758 of 1641
 
-[Original PDF p. 758 — check-p0758](../figures/check-p0758.png)
+[Original PDF p. 758 — check-p0758 no Drive](https://drive.google.com/file/d/1c7zdPTbw_Ksa00zjVxTkUASV9fR9SOlg/view?usp=drivesdk) `Imagens/computer-security/check-p0758.png`
 
 <!-- PDF_PAGE: 759 -->
 
@@ -17290,7 +17290,7 @@ IoT Device
 
 The IoT device diagram separates sensors, actuators, microcontrollers, transceivers, and RFID.
 
-[Original PDF p. 761 — asset-p0761-01](../figures/asset-p0761-01.png) · [Original PDF p. 761 — check-p0761](../figures/check-p0761.png)
+[Original PDF p. 761 — asset-p0761-01 no Drive](https://drive.google.com/file/d/1a2dLcy35Ah2Yze8phH9IqZDNIJMqfxhR/view?usp=drivesdk) `Imagens/computer-security/asset-p0761-01.png` · [Original PDF p. 761 — check-p0761 no Drive](https://drive.google.com/file/d/1pT_6B5vPa1K_6929UHW1Cz4JyhZ2_pSM/view?usp=drivesdk) `Imagens/computer-security/check-p0761.png`
 
 <!-- PDF_PAGE: 762 -->
 
@@ -17315,7 +17315,7 @@ Edge
 
 The cloud, core, fog, and edge layers support different device counts and response patterns.
 
-[Original PDF p. 762 — asset-p0762-01](../figures/asset-p0762-01.png) · [Original PDF p. 762 — check-p0762](../figures/check-p0762.png)
+[Original PDF p. 762 — asset-p0762-01 no Drive](https://drive.google.com/file/d/1-OC8-zsSGAPPKu28i04390rHTF2LzIxd/view?usp=drivesdk) `Imagens/computer-security/asset-p0762-01.png` · [Original PDF p. 762 — check-p0762 no Drive](https://drive.google.com/file/d/1TU4gwkPlF9YiDFqld1CTKyhDUlDvqYKp/view?usp=drivesdk) `Imagens/computer-security/check-p0762.png`
 
 <!-- PDF_PAGE: 763 -->
 
@@ -17381,7 +17381,7 @@ Table 13.4 Comparison of Cloud and Fog Features
 
                                  Page 764 of 1641
 
-[Original PDF p. 764 — check-p0764](../figures/check-p0764.png)
+[Original PDF p. 764 — check-p0764 no Drive](https://drive.google.com/file/d/1YFprVUg83I1LYvFyuq4r9guLf7pZZcwH/view?usp=drivesdk) `Imagens/computer-security/check-p0764.png`
 
 <!-- PDF_PAGE: 765 -->
 
@@ -17431,7 +17431,7 @@ constrained or unconstrained devices attached to the gateway are outside the
 
 The IoT model distinguishes constrained devices, gateways, platforms, and multiple trust boundaries.
 
-[Original PDF p. 767 — asset-p0767-01](../figures/asset-p0767-01.png) · [Original PDF p. 767 — check-p0767](../figures/check-p0767.png)
+[Original PDF p. 767 — asset-p0767-01 no Drive](https://drive.google.com/file/d/149OwgXEY0DX9wfBlhhVeg65jqd_k0ZK1/view?usp=drivesdk) `Imagens/computer-security/asset-p0767-01.png` · [Original PDF p. 767 — check-p0767 no Drive](https://drive.google.com/file/d/1Ef0ItJX1Gs-9wE5UY-pBjNoWRRIesy0A/view?usp=drivesdk) `Imagens/computer-security/check-p0767.png`
 
 <!-- PDF_PAGE: 768 -->
 
@@ -17447,7 +17447,7 @@ to gateways have no secure communications with central devices.
 
                                 Page 768 of 1641
 
-[Original PDF p. 768 — check-p0768](../figures/check-p0768.png)
+[Original PDF p. 768 — check-p0768 no Drive](https://drive.google.com/file/d/1QNoOlYv1e_e3gFJqMBdOktAmjbZ8ugkR/view?usp=drivesdk) `Imagens/computer-security/check-p0768.png`
 
 <!-- PDF_PAGE: 769 -->
 
@@ -17506,7 +17506,7 @@ Page 772 of 1641
 
 The IoT diagram marks authentication, data transfer, data security, and privacy responsibilities across device and gateway layers.
 
-[Original PDF p. 772 — asset-p0772-01](../figures/asset-p0772-01.png) · [Original PDF p. 772 — check-p0772](../figures/check-p0772.png)
+[Original PDF p. 772 — asset-p0772-01 no Drive](https://drive.google.com/file/d/1J3j3-YKMTGVA6wilqw4hdpJuUgSwblhr/view?usp=drivesdk) `Imagens/computer-security/asset-p0772-01.png` · [Original PDF p. 772 — check-p0772 no Drive](https://drive.google.com/file/d/1sBllTlwYWIKxts0-JAcnhY84X_Sbscgc/view?usp=drivesdk) `Imagens/computer-security/check-p0772.png`
 
 <!-- PDF_PAGE: 773 -->
 
@@ -17556,7 +17556,7 @@ Figure 13.12 IoT Security Environment
 
                                  Page 774 of 1641
 
-[Original PDF p. 774 — check-p0774](../figures/check-p0774.png)
+[Original PDF p. 774 — check-p0774 no Drive](https://drive.google.com/file/d/1VXQJNB6J4zh-TaplY5j0GEHZzPNpflSE/view?usp=drivesdk) `Imagens/computer-security/check-p0774.png`
 
 <!-- PDF_PAGE: 775 -->
 
@@ -17591,7 +17591,7 @@ IoT model. [FRAH15] also proposes a secure IoT framework that defines the
 
 IoT control domains span role-based security, tamper detection, data confidentiality, and IP protection across distinct layers.
 
-[Original PDF p. 775 — asset-p0775-01](../figures/asset-p0775-01.png) · [Original PDF p. 775 — check-p0775](../figures/check-p0775.png)
+[Original PDF p. 775 — asset-p0775-01 no Drive](https://drive.google.com/file/d/1NAIYODzo5Vm3O6pR4sdZr9QN55-jEIJ6/view?usp=drivesdk) `Imagens/computer-security/asset-p0775-01.png` · [Original PDF p. 775 — check-p0775 no Drive](https://drive.google.com/file/d/110ViDwt2-t2Lsn6nAWR8sTuitB3WZst7/view?usp=drivesdk) `Imagens/computer-security/check-p0775.png`
 
 <!-- PDF_PAGE: 776 -->
 
@@ -17631,7 +17631,7 @@ shown in Figure 13.13. The four components are:
 
                                   Page 776 of 1641
 
-[Original PDF p. 776 — check-p0776](../figures/check-p0776.png)
+[Original PDF p. 776 — check-p0776 no Drive](https://drive.google.com/file/d/1c4ES9AZPz9Uyo0Onm_y4m-lUlnmkcq98/view?usp=drivesdk) `Imagens/computer-security/check-p0776.png`
 
 <!-- PDF_PAGE: 777 -->
 
@@ -17659,7 +17659,7 @@ common set of core capabilities for these devices which are useful across a
 
 The trust model layers authentication, authorization, network policy, and security analytics.
 
-[Original PDF p. 777 — asset-p0777-01](../figures/asset-p0777-01.png) · [Original PDF p. 777 — check-p0777](../figures/check-p0777.png)
+[Original PDF p. 777 — asset-p0777-01 no Drive](https://drive.google.com/file/d/1_BRLOEbIaAJjzPXkx8_errgXnRB9SuRz/view?usp=drivesdk) `Imagens/computer-security/asset-p0777-01.png` · [Original PDF p. 777 — check-p0777 no Drive](https://drive.google.com/file/d/1ZuRdmBB4NLrpoismZNskCoXkSVdYhJDu/view?usp=drivesdk) `Imagens/computer-security/check-p0777.png`
 
 <!-- PDF_PAGE: 778 -->
 
@@ -17674,7 +17674,7 @@ comply with NISTIR 8259 and related standards.
 
                                Page 778 of 1641
 
-[Original PDF p. 778 — check-p0778](../figures/check-p0778.png)
+[Original PDF p. 778 — check-p0778 no Drive](https://drive.google.com/file/d/1MczvAWosB-AFxi_BmuXSdpsUnbFvToPj/view?usp=drivesdk) `Imagens/computer-security/check-p0778.png`
 
 <!-- PDF_PAGE: 779 -->
 
@@ -17724,7 +17724,7 @@ these is the encryption algorithm Skipjack. Skipjack was developed in the 1990s
 
                                 Page 779 of 1641
 
-[Original PDF p. 779 — check-p0779](../figures/check-p0779.png)
+[Original PDF p. 779 — check-p0779 no Drive](https://drive.google.com/file/d/1bFKiTDQMVbI8WMImtaYt1uCZ5vLBdStT/view?usp=drivesdk) `Imagens/computer-security/check-p0779.png`
 
 <!-- PDF_PAGE: 780 -->
 
@@ -17773,7 +17773,7 @@ includes the encrypted data block, OCB authentication tag, and MiniSec
 counter.
                                  Page 780 of 1641
 
-[Original PDF p. 780 — check-p0780](../figures/check-p0780.png)
+[Original PDF p. 780 — check-p0780 no Drive](https://drive.google.com/file/d/1I4vZap-A2hciF6YC7Bsi87Ajm-pr9F3c/view?usp=drivesdk) `Imagens/computer-security/check-p0780.png`
 
 <!-- PDF_PAGE: 781 -->
 
@@ -17970,7 +17970,7 @@ Table 14.1 ISO/IEC 27000 Series of Standards on IT Security Techniques
 
                                 Page 788 of 1641
 
-[Original PDF p. 788 — check-p0788](../figures/check-p0788.png)
+[Original PDF p. 788 — check-p0788 no Drive](https://drive.google.com/file/d/1qXDWydiXgrbawJ2A6RMlFFwo_pxlQ4EX/view?usp=drivesdk) `Imagens/computer-security/check-p0788.png`
 
 <!-- PDF_PAGE: 789 -->
 
@@ -18021,7 +18021,7 @@ Figure 14.1 Overview of IT Security Management
 
 IT security management connects policy, organizational context, risk analysis, implementation, and follow-up.
 
-[Original PDF p. 791 — asset-p0791-01](../figures/asset-p0791-01.png) · [Original PDF p. 791 — check-p0791](../figures/check-p0791.png)
+[Original PDF p. 791 — asset-p0791-01 no Drive](https://drive.google.com/file/d/19aQJJhhg4JGNnDLGp9mgrS5gYrO4-t8q/view?usp=drivesdk) `Imagens/computer-security/asset-p0791-01.png` · [Original PDF p. 791 — check-p0791 no Drive](https://drive.google.com/file/d/1AxQRyncQMD02c4QidfOvasjWDRCsjm8J/view?usp=drivesdk) `Imagens/computer-security/check-p0791.png`
 
 <!-- PDF_PAGE: 792 -->
 
@@ -18039,7 +18039,7 @@ Figure 14.2 The Plan-Do-Check-Act Process Model
 
 The Plan–Do–Check–Act cycle shows ongoing information-security improvement and feedback.
 
-[Original PDF p. 792 — asset-p0792-01](../figures/asset-p0792-01.png) · [Original PDF p. 792 — check-p0792](../figures/check-p0792.png)
+[Original PDF p. 792 — asset-p0792-01 no Drive](https://drive.google.com/file/d/1TQiVFWU7yAKAJ8fSIU5lprLiZHkm5Ddf/view?usp=drivesdk) `Imagens/computer-security/asset-p0792-01.png` · [Original PDF p. 792 — check-p0792 no Drive](https://drive.google.com/file/d/1Ebrpo-ijhn6YmQEHdPKWbgpHzg4NX9jq/view?usp=drivesdk) `Imagens/computer-security/check-p0792.png`
 
 <!-- PDF_PAGE: 793 -->
 
@@ -18088,7 +18088,7 @@ organization, and the importance of the IT systems to the organization. The
 
                                  Page 793 of 1641
 
-[Original PDF p. 793 — check-p0793](../figures/check-p0793.png)
+[Original PDF p. 793 — check-p0793 no Drive](https://drive.google.com/file/d/1naON-9XDMBe2D5cS4Ze6ncjJT6hgF1XA/view?usp=drivesdk) `Imagens/computer-security/check-p0793.png`
 
 <!-- PDF_PAGE: 794 -->
 
@@ -18140,7 +18140,7 @@ policy was expected to follow many of the steps we now detail as part of the IT
 
                                   Page 794 of 1641
 
-[Original PDF p. 794 — check-p0794](../figures/check-p0794.png)
+[Original PDF p. 794 — check-p0794 no Drive](https://drive.google.com/file/d/1Rkdq_HEt3btS2vmPa6ILlR_19MTARXag/view?usp=drivesdk) `Imagens/computer-security/check-p0794.png`
 
 <!-- PDF_PAGE: 795 -->
 
@@ -18178,7 +18178,7 @@ plans, and assist with the investigation of incidents involving their systems.
 
                                 Page 796 of 1641
 
-[Original PDF p. 796 — check-p0796](../figures/check-p0796.png)
+[Original PDF p. 796 — check-p0796 no Drive](https://drive.google.com/file/d/1IUgy-xVEtwJ9wg_Sultc3h2u9O0NgkNY/view?usp=drivesdk) `Imagens/computer-security/check-p0796.png`
 
 <!-- PDF_PAGE: 797 -->
 
@@ -18228,7 +18228,7 @@ organization and from an initial high-level risk analysis that considers how
 
                                  Page 797 of 1641
 
-[Original PDF p. 797 — check-p0797](../figures/check-p0797.png)
+[Original PDF p. 797 — check-p0797 no Drive](https://drive.google.com/file/d/1RhgNCCKEdlpk1lNUCJmrwiidr_IGDl6z/view?usp=drivesdk) `Imagens/computer-security/check-p0797.png`
 
 <!-- PDF_PAGE: 798 -->
 
@@ -18244,7 +18244,7 @@ organization’s IT security objectives, strategies, and policies.
 
                                  Page 798 of 1641
 
-[Original PDF p. 798 — check-p0798](../figures/check-p0798.png)
+[Original PDF p. 798 — check-p0798 no Drive](https://drive.google.com/file/d/1qPeP_V7K7VoE15npXJPJSEh3BI3xpFzM/view?usp=drivesdk) `Imagens/computer-security/check-p0798.png`
 
 <!-- PDF_PAGE: 799 -->
 
@@ -18314,7 +18314,7 @@ Figure 14.3 Risk Assessment Process
 
 The NIST model prepares the assessment, identifies sources and weaknesses, determines likelihood and impact, communicates results, and maintains the assessment.
 
-[Original PDF p. 803 — asset-p0803-01](../figures/asset-p0803-01.png) · [Original PDF p. 803 — check-p0803](../figures/check-p0803.png)
+[Original PDF p. 803 — asset-p0803-01 no Drive](https://drive.google.com/file/d/1MzYAbPAjm86QbHQdvb4k9qVkE_3M0hwB/view?usp=drivesdk) `Imagens/computer-security/asset-p0803-01.png` · [Original PDF p. 803 — check-p0803 no Drive](https://drive.google.com/file/d/1wRWLpfQLadvYBs_75sIjf-7yfu0t08wn/view?usp=drivesdk) `Imagens/computer-security/check-p0803.png`
 
 <!-- PDF_PAGE: 804 -->
 
@@ -18338,7 +18338,7 @@ Figure 14.4
 
 The figure places sectors along an illustrative vulnerability scale. Its ordering describes the cited assessment context.
 
-[Original PDF p. 804 — asset-p0804-01](../figures/asset-p0804-01.png) · [Original PDF p. 804 — check-p0804](../figures/check-p0804.png)
+[Original PDF p. 804 — asset-p0804-01 no Drive](https://drive.google.com/file/d/1zU23P0dVCfz5qVSIot5cJQ9204hOcDgw/view?usp=drivesdk) `Imagens/computer-security/asset-p0804-01.png` · [Original PDF p. 804 — check-p0804 no Drive](https://drive.google.com/file/d/1fsdtEO5XhXPuwXxJnam3SbPCv3wHO3nt/view?usp=drivesdk) `Imagens/computer-security/check-p0804.png`
 
 <!-- PDF_PAGE: 805 -->
 
@@ -18388,7 +18388,7 @@ asset is “anything that needs to be protected” because it has value to the
 organization and contributes to the successful attainment of the organization’s
                                   Page 805 of 1641
 
-[Original PDF p. 805 — check-p0805](../figures/check-p0805.png)
+[Original PDF p. 805 — check-p0805 no Drive](https://drive.google.com/file/d/1JK27gRGBPZSxG9yt0xA-T7uMwgDsyK96/view?usp=drivesdk) `Imagens/computer-security/check-p0805.png`
 
 <!-- PDF_PAGE: 806 -->
 
@@ -18423,7 +18423,7 @@ their use by, and value to, the organization.
 
                                  Page 806 of 1641
 
-[Original PDF p. 806 — check-p0806](../figures/check-p0806.png)
+[Original PDF p. 806 — check-p0806 no Drive](https://drive.google.com/file/d/1FNrhCyI6re9ibHbeRAAqvZhsGumg8RhS/view?usp=drivesdk) `Imagens/computer-security/check-p0806.png`
 
 <!-- PDF_PAGE: 807 -->
 
@@ -18472,7 +18472,7 @@ deliberate. This is known as the threat source or threat agent. The classic
 
                                    Page 807 of 1641
 
-[Original PDF p. 807 — check-p0807](../figures/check-p0807.png)
+[Original PDF p. 807 — check-p0807 no Drive](https://drive.google.com/file/d/1QOHB0n8OAWpN7gBXPTmb_OkUNl5gEkqg/view?usp=drivesdk) `Imagens/computer-security/check-p0807.png`
 
 <!-- PDF_PAGE: 808 -->
 
@@ -18523,7 +18523,7 @@ their reason and capabilities for attacking this organization, including their:
 
                                  Page 808 of 1641
 
-[Original PDF p. 808 — check-p0808](../figures/check-p0808.png)
+[Original PDF p. 808 — check-p0808 no Drive](https://drive.google.com/file/d/1nqMr_VOmowO1a2qawaFCwxIWPmcRpnck/view?usp=drivesdk) `Imagens/computer-security/check-p0808.png`
 
 <!-- PDF_PAGE: 809 -->
 
@@ -18586,7 +18586,7 @@ tables similar to these, there is considerable variation in their detail. 74 The
 
                                  Page 810 of 1641
 
-[Original PDF p. 810 — check-p0810](../figures/check-p0810.png)
+[Original PDF p. 810 — check-p0810 no Drive](https://drive.google.com/file/d/1rHH3JmCq34xz7P0XikcGrhUaA4L2mpZZ/view?usp=drivesdk) `Imagens/computer-security/check-p0810.png`
 
 <!-- PDF_PAGE: 811 -->
 
@@ -18635,7 +18635,7 @@ a business decision in response to this information.
 
                                   Page 811 of 1641
 
-[Original PDF p. 811 — check-p0811](../figures/check-p0811.png)
+[Original PDF p. 811 — check-p0811 no Drive](https://drive.google.com/file/d/1HPhpUSalGfesgl4X5AaJBKNx_Hhrh7NG/view?usp=drivesdk) `Imagens/computer-security/check-p0811.png`
 
 <!-- PDF_PAGE: 812 -->
 
@@ -18682,7 +18682,7 @@ Table 14.3 Risk Consequences
 
                                   Page 812 of 1641
 
-[Original PDF p. 812 — check-p0812](../figures/check-p0812.png)
+[Original PDF p. 812 — check-p0812 no Drive](https://drive.google.com/file/d/1nAtG0AfZRMVei5-0ZKWKnq_90dqESWok/view?usp=drivesdk) `Imagens/computer-security/check-p0812.png`
 
 <!-- PDF_PAGE: 813 -->
 
@@ -18712,7 +18712,7 @@ Once the likelihood and consequence of each specific threat have been identified
 
 Table 14.4 Risk Level Determination and Meaning
 
-[Original PDF p. 814 — check-p0814](../figures/check-p0814.png)
+[Original PDF p. 814 — check-p0814 no Drive](https://drive.google.com/file/d/1Keam0GUaoYl13K8j09KHF2zwc1fc1u1n/view?usp=drivesdk) `Imagens/computer-security/check-p0814.png`
 
 <!-- PDF_PAGE: 815 -->
 
@@ -18763,7 +18763,7 @@ justification, and supporting evidence used. The aim of this documentation is to
 
                                     Page 815 of 1641
 
-[Original PDF p. 815 — check-p0815](../figures/check-p0815.png)
+[Original PDF p. 815 — check-p0815 no Drive](https://drive.google.com/file/d/17jsPRhYIdb7IKqkhK2StUOaF7pOXdh_G/view?usp=drivesdk) `Imagens/computer-security/check-p0815.png`
 
 <!-- PDF_PAGE: 816 -->
 
@@ -18794,7 +18794,7 @@ center
 
                                                Page 816 of 1641
 
-[Original PDF p. 816 — check-p0816](../figures/check-p0816.png)
+[Original PDF p. 816 — check-p0816 no Drive](https://drive.google.com/file/d/1UQAz0lk7qSp5pPI7ujP3QyU6fN4_LkFp/view?usp=drivesdk) `Imagens/computer-security/check-p0816.png`
 
 <!-- PDF_PAGE: 817 -->
 
@@ -18837,7 +18837,7 @@ If either of the last two options is chosen, then possible treatment controls ne
 
 The risk-treatment matrix weighs treatment cost against risk level and includes a region that requires judgment.
 
-[Original PDF p. 819 — asset-p0819-01](../figures/asset-p0819-01.png) · [Original PDF p. 819 — check-p0819](../figures/check-p0819.png)
+[Original PDF p. 819 — asset-p0819-01 no Drive](https://drive.google.com/file/d/1PYaFUGPKTyKKJFetAI4Gj94-HrJhPQZa/view?usp=drivesdk) `Imagens/computer-security/asset-p0819-01.png` · [Original PDF p. 819 — check-p0819 no Drive](https://drive.google.com/file/d/1iZ7u7B0l2zW6l7EcDK-6itamlAbsxdOM/view?usp=drivesdk) `Imagens/computer-security/check-p0819.png`
 
 <!-- PDF_PAGE: 820 -->
 
@@ -18892,7 +18892,7 @@ Table 14.6 Silver Star Mines—Risk Register
 
                                   Page 821 of 1641
 
-[Original PDF p. 821 — check-p0821](../figures/check-p0821.png)
+[Original PDF p. 821 — check-p0821 no Drive](https://drive.google.com/file/d/1RPx4kLffLYD-nFifVfVdwP56JkOD5YH0/view?usp=drivesdk) `Imagens/computer-security/check-p0821.png`
 
 <!-- PDF_PAGE: 822 -->
 
@@ -18957,7 +18957,7 @@ infected internal systems, compromise of the data was possible. With respect to
 internal use, the company had policies on the input and handling of a range of
                                  Page 823 of 1641
 
-[Original PDF p. 823 — check-p0823](../figures/check-p0823.png)
+[Original PDF p. 823 — check-p0823 no Drive](https://drive.google.com/file/d/1EPLt_vz2OiHoM6GO8jne5gdK6ooiATY_/view?usp=drivesdk) `Imagens/computer-security/check-p0823.png`
 
 <!-- PDF_PAGE: 824 -->
 
@@ -19009,7 +19009,7 @@ common applications are of major concern. The heavy use of e-mail by the
 
                                    Page 824 of 1641
 
-[Original PDF p. 824 — check-p0824](../figures/check-p0824.png)
+[Original PDF p. 824 — check-p0824 no Drive](https://drive.google.com/file/d/1IzmHcbjN4clV5JSkLzxIarHF0xE5dOCH/view?usp=drivesdk) `Imagens/computer-security/check-p0824.png`
 
 <!-- PDF_PAGE: 825 -->
 
@@ -19062,7 +19062,7 @@ Hence, the risk is shared with that group.
 
                                   Page 825 of 1641
 
-[Original PDF p. 825 — check-p0825](../figures/check-p0825.png)
+[Original PDF p. 825 — check-p0825 no Drive](https://drive.google.com/file/d/1PmMtWmSCPqSjhDIiCWNecT7jMIPzk-IU/view?usp=drivesdk) `Imagens/computer-security/check-p0825.png`
 
 <!-- PDF_PAGE: 826 -->
 
@@ -19070,7 +19070,7 @@ Hence, the risk is shared with that group.
 
 Page 826 of 1641
 
-[Original PDF p. 826 — check-p0826](../figures/check-p0826.png)
+[Original PDF p. 826 — check-p0826 no Drive](https://drive.google.com/file/d/1emeA6zimiDMJVUijCWqbqAOfFA6y1672/view?usp=drivesdk) `Imagens/computer-security/check-p0826.png`
 
 <!-- PDF_PAGE: 827 -->
 
@@ -19099,7 +19099,7 @@ vulnerability
 
                                  Page 827 of 1641
 
-[Original PDF p. 827 — check-p0827](../figures/check-p0827.png)
+[Original PDF p. 827 — check-p0827 no Drive](https://drive.google.com/file/d/1iuGCfu5WDhut7UAHVn_SDpdJfWaQvC3z/view?usp=drivesdk) `Imagens/computer-security/check-p0827.png`
 
 <!-- PDF_PAGE: 828 -->
 
@@ -19195,7 +19195,7 @@ Figure 15.1 IT Security Management Controls and Implementation
 
 Controls follow prioritization, risk response, option evaluation, selection, implementation, and monitoring.
 
-[Original PDF p. 832 — asset-p0832-01](../figures/asset-p0832-01.png) · [Original PDF p. 832 — check-p0832](../figures/check-p0832.png)
+[Original PDF p. 832 — asset-p0832-01 no Drive](https://drive.google.com/file/d/1jqt3QVxRpTjhfLVztLZlUcWxZsA0FJlS/view?usp=drivesdk) `Imagens/computer-security/asset-p0832-01.png` · [Original PDF p. 832 — check-p0832 no Drive](https://drive.google.com/file/d/1ZCrjsAE5P_b52P-eLnOXG5V08j4Q9aZg/view?usp=drivesdk) `Imagens/computer-security/check-p0832.png`
 
 <!-- PDF_PAGE: 833 -->
 
@@ -19242,7 +19242,7 @@ Requirements for Federal Information and Information Systems, March 2006),
 
 The control architecture groups preventive, detection/recovery, and supporting functions.
 
-[Original PDF p. 834 — asset-p0834-01](../figures/asset-p0834-01.png) · [Original PDF p. 834 — check-p0834](../figures/check-p0834.png)
+[Original PDF p. 834 — asset-p0834-01 no Drive](https://drive.google.com/file/d/1sZwQlfUS8uNZlQyyHyrdfxd0VoYceHHz/view?usp=drivesdk) `Imagens/computer-security/asset-p0834-01.png` · [Original PDF p. 834 — check-p0834 no Drive](https://drive.google.com/file/d/1vTaNtm9s-6XcHOUjX8WsRSPmYCinkxV_/view?usp=drivesdk) `Imagens/computer-security/check-p0834.png`
 
 <!-- PDF_PAGE: 835 -->
 
@@ -19268,7 +19268,7 @@ Table 15.1 NIST SP 800-53 Security and Privacy Control Families
 
                                   Page 835 of 1641
 
-[Original PDF p. 835 — check-p0835](../figures/check-p0835.png)
+[Original PDF p. 835 — check-p0835 no Drive](https://drive.google.com/file/d/1-wv98fxaccuTyUgUplGisCXI6nK1BLl6/view?usp=drivesdk) `Imagens/computer-security/check-p0835.png`
 
 <!-- PDF_PAGE: 836 -->
 
@@ -19313,7 +19313,7 @@ Table 15.2
 | Asset Management                     | To identify organizational assets and define appropriate protection responsibilities; to ensure that information receives an appropriate level of protection in accordance with its importance to the organization; to prevent unauthorized disclosure, modification, removal or destruction of information stored on media.                                  |
 | Access Control                       | To limit access to information and information processing facilities; to ensure authorized user access and to prevent unauthorized access to systems and services; to make users accountable for safeguarding their authentication information; to prevent unauthorized access to systems and applications.                                                   |
 
-[Original PDF p. 837 — check-p0837](../figures/check-p0837.png)
+[Original PDF p. 837 — check-p0837 no Drive](https://drive.google.com/file/d/124-9rZ4_JlxZYCD47D5KfpN9fqNHghX7/view?usp=drivesdk) `Imagens/computer-security/check-p0837.png`
 
 <!-- PDF_PAGE: 838 -->
 
@@ -19352,7 +19352,7 @@ Audit and Accountability Policy and Procedures, Event Logging, Content of Audit 
 
 ## Assessment, Authorization, and Monitoring
 
-[Original PDF p. 839 — check-p0839](../figures/check-p0839.png)
+[Original PDF p. 839 — check-p0839 no Drive](https://drive.google.com/file/d/1lArLmwDHvmuCWra5dvi_tSCRfq3O52Bq/view?usp=drivesdk) `Imagens/computer-security/check-p0839.png`
 
 <!-- PDF_PAGE: 840 -->
 
@@ -19462,7 +19462,7 @@ Authenticity, Component Disposal
 
                                    Page 843 of 1641
 
-[Original PDF p. 843 — check-p0843](../figures/check-p0843.png)
+[Original PDF p. 843 — check-p0843 no Drive](https://drive.google.com/file/d/1qbLDdHfSmQ5mCQcsLz4EgWlMRbx9qFLZ/view?usp=drivesdk) `Imagens/computer-security/check-p0843.png`
 
 <!-- PDF_PAGE: 844 -->
 
@@ -19514,7 +19514,7 @@ controls may be in addition to those controls already selected in the baseline o
 
                                  Page 844 of 1641
 
-[Original PDF p. 844 — check-p0844](../figures/check-p0844.png)
+[Original PDF p. 844 — check-p0844 no Drive](https://drive.google.com/file/d/1xhs5M9HgM_4BF0h8JDisPswqBMS07v_v/view?usp=drivesdk) `Imagens/computer-security/check-p0844.png`
 
 <!-- PDF_PAGE: 845 -->
 
@@ -19556,7 +19556,7 @@ implementing a given control is justified by the reduction in level of risk to
 
 New controls can reduce flaws, target a specific threat, or reduce the magnitude of impact and leave residual risk.
 
-[Original PDF p. 845 — asset-p0845-01](../figures/asset-p0845-01.png) · [Original PDF p. 845 — check-p0845](../figures/check-p0845.png)
+[Original PDF p. 845 — asset-p0845-01 no Drive](https://drive.google.com/file/d/1NjqqDn_MoSK3pGRboTrALfjNXEa9h4eL/view?usp=drivesdk) `Imagens/computer-security/asset-p0845-01.png` · [Original PDF p. 845 — check-p0845 no Drive](https://drive.google.com/file/d/1nOm38-9yX-kaXGkAoiKLOijtLYTwZjTd/view?usp=drivesdk) `Imagens/computer-security/check-p0845.png`
 
 <!-- PDF_PAGE: 846 -->
 
@@ -19590,7 +19590,7 @@ selection of controls and resulting residual risk.
 
                                  Page 846 of 1641
 
-[Original PDF p. 846 — check-p0846](../figures/check-p0846.png)
+[Original PDF p. 846 — check-p0846 no Drive](https://drive.google.com/file/d/1KcJfStL9hf9fX6io1lqvJJQDC4jt3nR_/view?usp=drivesdk) `Imagens/computer-security/check-p0846.png`
 
 <!-- PDF_PAGE: 847 -->
 
@@ -19630,7 +19630,7 @@ Table 15.4 Implementation Plan
 
                                  Page 847 of 1641
 
-[Original PDF p. 847 — check-p0847](../figures/check-p0847.png)
+[Original PDF p. 847 — check-p0847 no Drive](https://drive.google.com/file/d/1SCwltsgHnhyDo1idN1ZfDT0EVoW8MtYo/view?usp=drivesdk) `Imagens/computer-security/check-p0847.png`
 
 <!-- PDF_PAGE: 848 -->
 
@@ -19686,7 +19686,7 @@ further in Chapter 17, where we explore policies related to personnel security.
 
                                  Page 851 of 1641
 
-[Original PDF p. 851 — check-p0851](../figures/check-p0851.png)
+[Original PDF p. 851 — check-p0851 no Drive](https://drive.google.com/file/d/1ZfIdDWy15eY6zHXS8GyqeFahYnPjFoo9/view?usp=drivesdk) `Imagens/computer-security/check-p0851.png`
 
 <!-- PDF_PAGE: 852 -->
 
@@ -19774,7 +19774,7 @@ factors.
 
                                 Page 857 of 1641
 
-[Original PDF p. 857 — check-p0857](../figures/check-p0857.png)
+[Original PDF p. 857 — check-p0857 no Drive](https://drive.google.com/file/d/1DA88koWN_kutHfMMpu0a7V9dGTcF4u3K/view?usp=drivesdk) `Imagens/computer-security/check-p0857.png`
 
 <!-- PDF_PAGE: 858 -->
 
@@ -19823,7 +19823,7 @@ because the key applications they run have not been updated or validated to run
 
                                  Page 858 of 1641
 
-[Original PDF p. 858 — check-p0858](../figures/check-p0858.png)
+[Original PDF p. 858 — check-p0858 no Drive](https://drive.google.com/file/d/1BrycXwsPa9Y0PAH2Do3GDrsuUGGj-Vpi/view?usp=drivesdk) `Imagens/computer-security/check-p0858.png`
 
 <!-- PDF_PAGE: 859 -->
 
@@ -19874,7 +19874,7 @@ limited amount that can be done on the local site. The use of the generally
 
                                    Page 859 of 1641
 
-[Original PDF p. 859 — check-p0859](../figures/check-p0859.png)
+[Original PDF p. 859 — check-p0859 no Drive](https://drive.google.com/file/d/1xlxqv707qs1ItNyCpwgHBj-VfBHZNsMR/view?usp=drivesdk) `Imagens/computer-security/check-p0859.png`
 
 <!-- PDF_PAGE: 860 -->
 
@@ -19921,7 +19921,7 @@ Table 15.5 Silver Star Mines—Implementation Plan
 
                                  Page 860 of 1641
 
-[Original PDF p. 860 — check-p0860](../figures/check-p0860.png)
+[Original PDF p. 860 — check-p0860 no Drive](https://drive.google.com/file/d/1iASXxRl5Lm5UahyVEFt5BHWAJ3pEgnuT/view?usp=drivesdk) `Imagens/computer-security/check-p0860.png`
 
 <!-- PDF_PAGE: 861 -->
 
@@ -19970,7 +19970,7 @@ Scroll right to view entire table
 
                           Page 863 of 1641
 
-[Original PDF p. 863 — check-p0863](../figures/check-p0863.png)
+[Original PDF p. 863 — check-p0863 no Drive](https://drive.google.com/file/d/1uGmbRZ1UpYmi4G81wFwdTUNglvjK44hn/view?usp=drivesdk) `Imagens/computer-security/check-p0863.png`
 
 <!-- PDF_PAGE: 864 -->
 
@@ -20037,7 +20037,7 @@ Problems
 
                                Page 865 of 1641
 
-[Original PDF p. 865 — check-p0865](../figures/check-p0865.png)
+[Original PDF p. 865 — check-p0865 no Drive](https://drive.google.com/file/d/111ryyfz3Vj5VItY2JQTTQ1q7we9ZviKp/view?usp=drivesdk) `Imagens/computer-security/check-p0865.png`
 
 <!-- PDF_PAGE: 866 -->
 
@@ -20135,7 +20135,7 @@ Source
 
 : ComputerSite Engineering, Inc.
 
-[Original PDF p. 871 — check-p0871](../figures/check-p0871.png)
+[Original PDF p. 871 — check-p0871 no Drive](https://drive.google.com/file/d/1TLXfXClDwVHFmEAcLbG2HMNrrPwH7PLR/view?usp=drivesdk) `Imagens/computer-security/check-p0871.png`
 
 <!-- PDF_PAGE: 872 -->
 
@@ -20154,7 +20154,7 @@ Table 16.2 Fujita Tornado Intensity Scale
 | F4         | 207 - 260 mph 333 - 418 km/hr | Devastating damage. Well-constructed houses leveled; structures with weak foundation blown off some distance; cars thrown and large missiles generated.                                                |
 | F5         | 261 - 318 mph 419 - 512 km/hr | Incredible damage. Strong frame houses lifted off foundations and carried considerable distance to disintegrate; automobile-sized missiles fly through the air in excess of 100 yards; trees debarked. |
 
-[Original PDF p. 872 — check-p0872](../figures/check-p0872.png)
+[Original PDF p. 872 — check-p0872 no Drive](https://drive.google.com/file/d/1yvTlGO8KT5R2YTjWjdTMDVIFiIED4T3x/view?usp=drivesdk) `Imagens/computer-security/check-p0872.png`
 
 <!-- PDF_PAGE: 873 -->
 
@@ -20201,7 +20201,7 @@ complete destruction with significant and long-lasting damage to data centers
 
                                  Page 873 of 1641
 
-[Original PDF p. 873 — check-p0873](../figures/check-p0873.png)
+[Original PDF p. 873 — check-p0873 no Drive](https://drive.google.com/file/d/1dghry41obN_1QsdRMq32UzgSuUU9-XEM/view?usp=drivesdk) `Imagens/computer-security/check-p0873.png`
 
 <!-- PDF_PAGE: 874 -->
 
@@ -20231,7 +20231,7 @@ effects and the need for a major cleanup operation.
 
                                   Page 874 of 1641
 
-[Original PDF p. 874 — check-p0874](../figures/check-p0874.png)
+[Original PDF p. 874 — check-p0874 no Drive](https://drive.google.com/file/d/1yp6FgZ1PmoIPdMfiUzEdSWO2UcceYsdu/view?usp=drivesdk) `Imagens/computer-security/check-p0874.png`
 
 <!-- PDF_PAGE: 875 -->
 
@@ -20258,7 +20258,7 @@ Table 16.4 Temperature Thresholds for Damage to Computing Resources
 
 Source : Data taken from National Fire Protection Association.
 
-[Original PDF p. 875 — check-p0875](../figures/check-p0875.png)
+[Original PDF p. 875 — check-p0875 no Drive](https://drive.google.com/file/d/1aLW4lw1lHt2zwkXr6bSyMqOvPeZoEk_e/view?usp=drivesdk) `Imagens/computer-security/check-p0875.png`
 
 <!-- PDF_PAGE: 876 -->
 
@@ -20318,7 +20318,7 @@ Temperature                  Effect
 
 The source plot relates fire exposure duration to temperature for physical security design.
 
-[Original PDF p. 877 — asset-p0877-01](../figures/asset-p0877-01.png) · [Original PDF p. 877 — check-p0877](../figures/check-p0877.png)
+[Original PDF p. 877 — asset-p0877-01 no Drive](https://drive.google.com/file/d/10f6YYxI4HfOk27-HHwJ2gcs0u_J7G8Z9/view?usp=drivesdk) `Imagens/computer-security/asset-p0877-01.png` · [Original PDF p. 877 — check-p0877 no Drive](https://drive.google.com/file/d/1VJcWGkJFEc6MI5HFApxlnzV6ZpQjNJAz/view?usp=drivesdk) `Imagens/computer-security/check-p0877.png`
 
 <!-- PDF_PAGE: 878 -->
 
@@ -20517,7 +20517,7 @@ walls and locked doors. For example, a parking lot outside of a secure building
 
                                  Page 886 of 1641
 
-[Original PDF p. 886 — check-p0886](../figures/check-p0886.png)
+[Original PDF p. 886 — check-p0886 no Drive](https://drive.google.com/file/d/1dwIrWlvjiXKSeIhLonAXsZB1p3Js0kpr/view?usp=drivesdk) `Imagens/computer-security/check-p0886.png`
 
 <!-- PDF_PAGE: 887 -->
 
@@ -20531,7 +20531,7 @@ will be discussed in Chapter 24.
 
                                  Page 887 of 1641
 
-[Original PDF p. 887 — check-p0887](../figures/check-p0887.png)
+[Original PDF p. 887 — check-p0887 no Drive](https://drive.google.com/file/d/1wfi9_jEpaZfeEgHy6UMLMqnlVRDd-Kv_/view?usp=drivesdk) `Imagens/computer-security/check-p0887.png`
 
 <!-- PDF_PAGE: 888 -->
 
@@ -20607,7 +20607,7 @@ Figure 16.2 FIPS 201 PIV System Model
 
                                  Page 891 of 1641
 
-[Original PDF p. 891 — check-p0891](../figures/check-p0891.png)
+[Original PDF p. 891 — check-p0891 no Drive](https://drive.google.com/file/d/1WwZk7gsIMOmKz4Fy4HakViMwUYhjCqmG/view?usp=drivesdk) `Imagens/computer-security/check-p0891.png`
 
 <!-- PDF_PAGE: 892 -->
 
@@ -20623,7 +20623,7 @@ The other major component of the PIV system is the PIV card issuance and managem
 
 PIV separates card issuance and management, client authentication, and physical and logical relying subsystems.
 
-[Original PDF p. 892 — asset-p0892-01](../figures/asset-p0892-01.png) · [Original PDF p. 892 — check-p0892](../figures/check-p0892.png)
+[Original PDF p. 892 — asset-p0892-01 no Drive](https://drive.google.com/file/d/1kufz33jtvd7hSKJrE1ahaff6Lp_78Wak/view?usp=drivesdk) `Imagens/computer-security/asset-p0892-01.png` · [Original PDF p. 892 — check-p0892 no Drive](https://drive.google.com/file/d/1Ir7d-g6l3GZ2GEW13Lt-h4hpvwdvyW9A/view?usp=drivesdk) `Imagens/computer-security/check-p0892.png`
 
 <!-- PDF_PAGE: 893 -->
 
@@ -20645,7 +20645,7 @@ If the integration of physical and logical access control extends beyond a unifi
 
 The PIV deployment shows enrollment, card reading, certificates, access control, directories, and connected application services.
 
-[Original PDF p. 893 — asset-p0893-01](../figures/asset-p0893-01.png) · [Original PDF p. 893 — check-p0893](../figures/check-p0893.png)
+[Original PDF p. 893 — asset-p0893-01 no Drive](https://drive.google.com/file/d/1ezp1BwO3Ax6gD7yVlG75PdECFoB4JT_G/view?usp=drivesdk) `Imagens/computer-security/asset-p0893-01.png` · [Original PDF p. 893 — check-p0893 no Drive](https://drive.google.com/file/d/1yKawX9Pnj7XsoKuigQu9aAZbDMC_94U5/view?usp=drivesdk) `Imagens/computer-security/check-p0893.png`
 
 <!-- PDF_PAGE: 894 -->
 
@@ -20722,7 +20722,7 @@ Exclusion        A restricted area containing a security interest. Uncontrolled 
 
                                            Page 896 of 1641
 
-[Original PDF p. 896 — check-p0896](../figures/check-p0896.png)
+[Original PDF p. 896 — check-p0896 no Drive](https://drive.google.com/file/d/1jIcaJkVMgQujCAmfO_wPo2Gt1mRGzuyt/view?usp=drivesdk) `Imagens/computer-security/check-p0896.png`
 
 <!-- PDF_PAGE: 897 -->
 
@@ -20748,7 +20748,7 @@ appropriate countermeasure for the limited area. Combined with the
 
 The physical access model compares unrestricted, controlled, limited, and exclusion areas and the corresponding authentication levels.
 
-[Original PDF p. 897 — asset-p0897-01](../figures/asset-p0897-01.png) · [Original PDF p. 897 — check-p0897](../figures/check-p0897.png)
+[Original PDF p. 897 — asset-p0897-01 no Drive](https://drive.google.com/file/d/1nXVRxawSMKpsXY3ftD_9KTa39w9iFBE6/view?usp=drivesdk) `Imagens/computer-security/asset-p0897-01.png` · [Original PDF p. 897 — check-p0897 no Drive](https://drive.google.com/file/d/1ayLjUubQwT-1zWFhExS2Of_bD_izNHw9/view?usp=drivesdk) `Imagens/computer-security/check-p0897.png`
 
 <!-- PDF_PAGE: 898 -->
 
@@ -20771,7 +20771,7 @@ factors must be employed at the access point.
 
                                    Page 898 of 1641
 
-[Original PDF p. 898 — check-p0898](../figures/check-p0898.png)
+[Original PDF p. 898 — check-p0898 no Drive](https://drive.google.com/file/d/1K_uV3-u1yzKvxSIoZ47CZpe9vMPIAR2W/view?usp=drivesdk) `Imagens/computer-security/check-p0898.png`
 
 <!-- PDF_PAGE: 899 -->
 
@@ -20800,7 +20800,7 @@ undervoltage
 
                           Page 899 of 1641
 
-[Original PDF p. 899 — check-p0899](../figures/check-p0899.png)
+[Original PDF p. 899 — check-p0899 no Drive](https://drive.google.com/file/d/1EMKJqw2OFMFQ2J22Zpz8V7uLjqJvG5Rh/view?usp=drivesdk) `Imagens/computer-security/check-p0899.png`
 
 <!-- PDF_PAGE: 900 -->
 
@@ -20865,7 +20865,7 @@ SecurityPolicy.pdf? If so, discuss their significance.
 
                                      Page 901 of 1641
 
-[Original PDF p. 901 — check-p0901](../figures/check-p0901.png)
+[Original PDF p. 901 — check-p0901 no Drive](https://drive.google.com/file/d/1AneVjnRotJoVNe-TiwayNFamCOkncgau/view?usp=drivesdk) `Imagens/computer-security/check-p0901.png`
 
 <!-- PDF_PAGE: 902 -->
 
@@ -20894,7 +20894,7 @@ Evidence of compromise
 
                              Page 902 of 1641
 
-[Original PDF p. 902 — check-p0902](../figures/check-p0902.png)
+[Original PDF p. 902 — check-p0902 no Drive](https://drive.google.com/file/d/1N1ytqFrchOHE3yiF1d0jpMC1qt315GTv/view?usp=drivesdk) `Imagens/computer-security/check-p0902.png`
 
 <!-- PDF_PAGE: 903 -->
 
@@ -20920,7 +20920,7 @@ This chapter covers a number of topics that, for want of a better term, we categ
 
 Page 904 of 1641
 
-[Original PDF p. 904 — check-p0904](../figures/check-p0904.png)
+[Original PDF p. 904 — check-p0904 no Drive](https://drive.google.com/file/d/1aqNe65MUr_CAL1REtjbcBerY_xV8zH_9/view?usp=drivesdk) `Imagens/computer-security/check-p0904.png`
 
 <!-- PDF_PAGE: 905 -->
 
@@ -20940,7 +20940,7 @@ overview of the topic.
 
                               Page 905 of 1641
 
-[Original PDF p. 905 — check-p0905](../figures/check-p0905.png)
+[Original PDF p. 905 — check-p0905 no Drive](https://drive.google.com/file/d/1hIUtJOct4d9bTkyJprGSxt8AGhF-0ovy/view?usp=drivesdk) `Imagens/computer-security/check-p0905.png`
 
 <!-- PDF_PAGE: 906 -->
 
@@ -20984,7 +20984,7 @@ NIST SP 800-50 summarizes the four layers as follows:
 
 Security awareness, training, and education address different responsibilities and proficiency levels.
 
-[Original PDF p. 907 — asset-p0907-01](../figures/asset-p0907-01.png) · [Original PDF p. 907 — check-p0907](../figures/check-p0907.png)
+[Original PDF p. 907 — asset-p0907-01 no Drive](https://drive.google.com/file/d/1ifpoRD-BSR5rztXGc5yyqtzcXQAEetSa/view?usp=drivesdk) `Imagens/computer-security/asset-p0907-01.png` · [Original PDF p. 907 — check-p0907 no Drive](https://drive.google.com/file/d/1ESQoBeHr0WHM-bZY2eJfqL8il04zLHvC/view?usp=drivesdk) `Imagens/computer-security/check-p0907.png`
 
 <!-- PDF_PAGE: 908 -->
 
@@ -21009,7 +21009,7 @@ Table 17.1 Comparative Framework
 | Test measure     | True/false Multiple choice (identify learning) | Problem solving (apply learning)                                          | Essay (interpret learning)                                        |
 | Impact timeframe | Short term                                     | Intermediate                                                              | Long term                                                         |
 
-[Original PDF p. 908 — check-p0908](../figures/check-p0908.png)
+[Original PDF p. 908 — check-p0908 no Drive](https://drive.google.com/file/d/1FRovMJbEi8IdtTaBj-vWEQQv8cjs2Iqh/view?usp=drivesdk) `Imagens/computer-security/check-p0908.png`
 
 <!-- PDF_PAGE: 909 -->
 
@@ -21017,7 +21017,7 @@ Table 17.1 Comparative Framework
 
 Page 909 of 1641
 
-[Original PDF p. 909 — check-p0909](../figures/check-p0909.png)
+[Original PDF p. 909 — check-p0909 no Drive](https://drive.google.com/file/d/15hdJJ_7bcQfEZ3GjLxEaOIRjxiWlHOcU/view?usp=drivesdk) `Imagens/computer-security/check-p0909.png`
 
 <!-- PDF_PAGE: 910 -->
 
@@ -21161,7 +21161,7 @@ issues. Executives need to develop an understanding of security risks and costs.
 Executives need training on the development of risk management goals, means
                                  Page 914 of 1641
 
-[Original PDF p. 914 — check-p0914](../figures/check-p0914.png)
+[Original PDF p. 914 — check-p0914 no Drive](https://drive.google.com/file/d/1b6N6M90rcuPyF29I2uHNUbsIDqq8apvn/view?usp=drivesdk) `Imagens/computer-security/check-p0914.png`
 
 <!-- PDF_PAGE: 915 -->
 
@@ -21175,7 +21175,7 @@ awareness.
 
                                 Page 915 of 1641
 
-[Original PDF p. 915 — check-p0915](../figures/check-p0915.png)
+[Original PDF p. 915 — check-p0915 no Drive](https://drive.google.com/file/d/1boNaMfVfW4Xa2zvHmEjxVwnJVbi4opAw/view?usp=drivesdk) `Imagens/computer-security/check-p0915.png`
 
 <!-- PDF_PAGE: 916 -->
 
@@ -21261,7 +21261,7 @@ Figure 17.2 Security-Related Tasks by Job Description
 
 The role matrix groups example responsibilities for security professionals, executives, operations, administrators, and all staff.
 
-[Original PDF p. 920 — asset-p0920-01](../figures/asset-p0920-01.png) · [Original PDF p. 920 — check-p0920](../figures/check-p0920.png)
+[Original PDF p. 920 — asset-p0920-01 no Drive](https://drive.google.com/file/d/1Dw2YsY2D4H0dts6W5v538zw8LtjkcRXo/view?usp=drivesdk) `Imagens/computer-security/asset-p0920-01.png` · [Original PDF p. 920 — check-p0920 no Drive](https://drive.google.com/file/d/1WCgn-lA0R_Dn8D6Q0LmLHSpyHmerRBQ2/view?usp=drivesdk) `Imagens/computer-security/check-p0920.png`
 
 <!-- PDF_PAGE: 921 -->
 
@@ -21400,7 +21400,7 @@ the organization’s operations. A good incident response policy should indicate
 
                                  Page 925 of 1641
 
-[Original PDF p. 925 — check-p0925](../figures/check-p0925.png)
+[Original PDF p. 925 — check-p0925 no Drive](https://drive.google.com/file/d/1T3T31VnJQmy8eiq3ffEV0pg1ZWr6kVs6/view?usp=drivesdk) `Imagens/computer-security/check-p0925.png`
 
 <!-- PDF_PAGE: 926 -->
 
@@ -21450,7 +21450,7 @@ Table 17.2 Security Incident Terminolog
 
                                       Page 926 of 1641
 
-[Original PDF p. 926 — check-p0926](../figures/check-p0926.png)
+[Original PDF p. 926 — check-p0926 no Drive](https://drive.google.com/file/d/10fT-cx-gS2INjLEYkkzXCaE8pwlDh7XT/view?usp=drivesdk) `Imagens/computer-security/check-p0926.png`
 
 <!-- PDF_PAGE: 927 -->
 
@@ -21530,7 +21530,7 @@ security goals and objectives and specific needs identified in the risk assessme
 process. Deploying these tools usually involves significant resources, both
                                  Page 928 of 1641
 
-[Original PDF p. 928 — check-p0928](../figures/check-p0928.png)
+[Original PDF p. 928 — check-p0928 no Drive](https://drive.google.com/file/d/1Yu7I4GHo3b5y8MQ1SxJEcncRaldnT6Uv/view?usp=drivesdk) `Imagens/computer-security/check-p0928.png`
 
 <!-- PDF_PAGE: 929 -->
 
@@ -21548,7 +21548,7 @@ if necessary.
 
                                 Page 929 of 1641
 
-[Original PDF p. 929 — check-p0929](../figures/check-p0929.png)
+[Original PDF p. 929 — check-p0929 no Drive](https://drive.google.com/file/d/18rygqiOMCvUmLgY5QD4iVTSB_DT1Mvco/view?usp=drivesdk) `Imagens/computer-security/check-p0929.png`
 
 <!-- PDF_PAGE: 930 -->
 
@@ -21610,7 +21610,7 @@ breaches should be reported to third parties, such as the police or relevant CER
 
                                  Page 931 of 1641
 
-[Original PDF p. 931 — check-p0931](../figures/check-p0931.png)
+[Original PDF p. 931 — check-p0931 no Drive](https://drive.google.com/file/d/1syEaOnGxsIIEhO_Yk7FDr_hcPoc_h5Ep/view?usp=drivesdk) `Imagens/computer-security/check-p0931.png`
 
 <!-- PDF_PAGE: 932 -->
 
@@ -21657,7 +21657,7 @@ Figure 17.3 Incident Handling Life Cycle
 
                                   Page 932 of 1641
 
-[Original PDF p. 932 — check-p0932](../figures/check-p0932.png)
+[Original PDF p. 932 — check-p0932 no Drive](https://drive.google.com/file/d/1MbIy-LC3ZbYX1EA5g_qR7PIwxrJKZCMx/view?usp=drivesdk) `Imagens/computer-security/check-p0932.png`
 
 <!-- PDF_PAGE: 933 -->
 
@@ -21667,7 +21667,7 @@ Figure 17.3 Incident Handling Life Cycle
 
 Incident response intakes reports, triages them, coordinates analysis and assistance, and resolves confirmed incidents.
 
-[Original PDF p. 933 — asset-p0933-01](../figures/asset-p0933-01.png) · [Original PDF p. 933 — check-p0933](../figures/check-p0933.png)
+[Original PDF p. 933 — asset-p0933-01 no Drive](https://drive.google.com/file/d/1QsS74VVhxRLmzLwKGO1mn1rweLUwnsXZ/view?usp=drivesdk) `Imagens/computer-security/asset-p0933-01.png` · [Original PDF p. 933 — check-p0933 no Drive](https://drive.google.com/file/d/1NRoLlYWPlE-toWBtxtbpx0F5ZhDNNHR5/view?usp=drivesdk) `Imagens/computer-security/check-p0933.png`
 
 <!-- PDF_PAGE: 934 -->
 
@@ -21698,7 +21698,7 @@ Table 17.3 Examples of Possible Information Flow to and from the Incident-Handli
 | Intrusion Detection Services  | New incident report                                                                          | New attack profile to check for                                         |
 | Security Audit or Assessments | Notification of penetration test start and finish schedules                                  | Common attack scenarios                                                 |
 
-[Original PDF p. 935 — check-p0935](../figures/check-p0935.png)
+[Original PDF p. 935 — check-p0935 no Drive](https://drive.google.com/file/d/1eoIGm81hj4m_QmYcYNda5OXDPIHcrzBt/view?usp=drivesdk) `Imagens/computer-security/check-p0935.png`
 
 <!-- PDF_PAGE: 936 -->
 
@@ -21732,7 +21732,7 @@ Problems
 
                            Page 937 of 1641
 
-[Original PDF p. 937 — check-p0937](../figures/check-p0937.png)
+[Original PDF p. 937 — check-p0937 no Drive](https://drive.google.com/file/d/1Gudi9lAQ57wxegj46ageJfWA6feFaoPG/view?usp=drivesdk) `Imagens/computer-security/check-p0937.png`
 
 <!-- PDF_PAGE: 938 -->
 
@@ -21789,7 +21789,7 @@ Problems
 
                                 Page 939 of 1641
 
-[Original PDF p. 939 — check-p0939](../figures/check-p0939.png)
+[Original PDF p. 939 — check-p0939 no Drive](https://drive.google.com/file/d/1tnizuTbRvZJpplrsen06vaTnmjim3Elt/view?usp=drivesdk) `Imagens/computer-security/check-p0939.png`
 
 <!-- PDF_PAGE: 940 -->
 
@@ -21829,7 +21829,7 @@ law enforcement authorities?
 
                                Page 940 of 1641
 
-[Original PDF p. 940 — check-p0940](../figures/check-p0940.png)
+[Original PDF p. 940 — check-p0940 no Drive](https://drive.google.com/file/d/1QWqXgv5qqvbSwRe7DrjDiyAulIehh2uP/view?usp=drivesdk) `Imagens/computer-security/check-p0940.png`
 
 <!-- PDF_PAGE: 941 -->
 
@@ -21928,7 +21928,7 @@ analysis of audit data.
 
                                      Page 943 of 1641
 
-[Original PDF p. 943 — check-p0943](../figures/check-p0943.png)
+[Original PDF p. 943 — check-p0943 no Drive](https://drive.google.com/file/d/12YhOb5eKUe_jmQsKMP7lFKZwAUpSAfmQ/view?usp=drivesdk) `Imagens/computer-security/check-p0943.png`
 
 <!-- PDF_PAGE: 944 -->
 
@@ -21946,7 +21946,7 @@ breakdown of security auditing.
 
                                 Page 944 of 1641
 
-[Original PDF p. 944 — check-p0944](../figures/check-p0944.png)
+[Original PDF p. 944 — check-p0944 no Drive](https://drive.google.com/file/d/1hWTIDnRHzKClZRtMh2UR7QsDsHjJZ4mZ/view?usp=drivesdk) `Imagens/computer-security/check-p0944.png`
 
 <!-- PDF_PAGE: 945 -->
 
@@ -21983,7 +21983,7 @@ As was the case with intrusion detection, a distributed auditing function in whi
 
 The audit model separates event discrimination, recording, alarm processing, analysis, audit trail examination, and archive.
 
-[Original PDF p. 946 — asset-p0946-01](../figures/asset-p0946-01.png) · [Original PDF p. 946 — check-p0946](../figures/check-p0946.png)
+[Original PDF p. 946 — asset-p0946-01 no Drive](https://drive.google.com/file/d/1dRHuFdXqrgDRoI8Xaz2bJf5AAnR9t8AK/view?usp=drivesdk) `Imagens/computer-security/asset-p0946-01.png` · [Original PDF p. 946 — check-p0946 no Drive](https://drive.google.com/file/d/1HF_4_0H-PwQLOEzaU0da5xZBmdJNTt86/view?usp=drivesdk) `Imagens/computer-security/check-p0946.png`
 
 <!-- PDF_PAGE: 947 -->
 
@@ -22006,7 +22006,7 @@ Figure 18.2 Distributed Audit Trail Model (X.816)
 
 Distributed audit trails are dispatched from multiple hosts to a collector.
 
-[Original PDF p. 947 — asset-p0947-01](../figures/asset-p0947-01.png) · [Original PDF p. 947 — check-p0947](../figures/check-p0947.png)
+[Original PDF p. 947 — asset-p0947-01 no Drive](https://drive.google.com/file/d/1f78PwKXBbFqGpoQXLV7rMqXQUfs5zqBz/view?usp=drivesdk) `Imagens/computer-security/asset-p0947-01.png` · [Original PDF p. 947 — check-p0947 no Drive](https://drive.google.com/file/d/1P5QgUZc4BiUtr6oVn5hOLtM2yaaucupB/view?usp=drivesdk) `Imagens/computer-security/check-p0947.png`
 
 <!-- PDF_PAGE: 948 -->
 
@@ -22030,7 +22030,7 @@ Distributed audit trails are dispatched from multiple hosts to a collector.
 
 Security audit functions include audit data generation, selection, storage, alarms, analysis, and human review.
 
-[Original PDF p. 949 — asset-p0949-01](../figures/asset-p0949-01.png) · [Original PDF p. 949 — check-p0949](../figures/check-p0949.png)
+[Original PDF p. 949 — asset-p0949-01 no Drive](https://drive.google.com/file/d/1qCe13weLgkNjvLhs5tYbLOUmTkLlpn4G/view?usp=drivesdk) `Imagens/computer-security/asset-p0949-01.png` · [Original PDF p. 949 — check-p0949 no Drive](https://drive.google.com/file/d/1Dn7T-QYZaTpqZBiQ-4ZCUVVnq31lY7av/view?usp=drivesdk) `Imagens/computer-security/check-p0949.png`
 
 <!-- PDF_PAGE: 950 -->
 
@@ -22083,7 +22083,7 @@ This section surveys issues related to audit trails.
 
                                  Page 952 of 1641
 
-[Original PDF p. 952 — check-p0952](../figures/check-p0952.png)
+[Original PDF p. 952 — check-p0952 no Drive](https://drive.google.com/file/d/1FZesakbkNi6ivXw1r0n6ymBZwzgh_NG7/view?usp=drivesdk) `Imagens/computer-security/check-p0952.png`
 
 <!-- PDF_PAGE: 953 -->
 
@@ -22156,7 +22156,7 @@ Another useful list of auditable events (see Table 18.3) is contained in ISO
 
                                       Page 954 of 1641
 
-[Original PDF p. 954 — check-p0954](../figures/check-p0954.png)
+[Original PDF p. 954 — check-p0954 no Drive](https://drive.google.com/file/d/1ADsnQYtEhw48Ew4xoV-ASUDDeQFSV-vF/view?usp=drivesdk) `Imagens/computer-security/check-p0954.png`
 
 <!-- PDF_PAGE: 955 -->
 
@@ -22212,7 +22212,7 @@ system-level audit trail should capture data, such as login attempts, both
 
                                       Page 955 of 1641
 
-[Original PDF p. 955 — check-p0955](../figures/check-p0955.png)
+[Original PDF p. 955 — check-p0955 no Drive](https://drive.google.com/file/d/1HkN430nEXWR5wS4BdHAgE32ZHNsMF3p1/view?usp=drivesdk) `Imagens/computer-security/check-p0955.png`
 
 <!-- PDF_PAGE: 956 -->
 
@@ -22297,7 +22297,7 @@ Apr 9    12:43:53    host1    AA06441: to=<user1@host
 1>, delay=00:00:01, stat=Sent
 ```
 
-[Original PDF p. 956 — check-p0956](../figures/check-p0956.png)
+[Original PDF p. 956 — check-p0956 no Drive](https://drive.google.com/file/d/1YmFXrRuC8P8C19IbHeH047ya1tey2JZH/view?usp=drivesdk) `Imagens/computer-security/check-p0956.png`
 
 <!-- PDF_PAGE: 957 -->
 
@@ -22360,7 +22360,7 @@ col       user2    ttyp2    0.09 secs Fri Apr 8 16:00
 man       user2    ttyp2    0.14 secs Fri Apr 8 15:57
 ```
 
-[Original PDF p. 957 — check-p0957](../figures/check-p0957.png)
+[Original PDF p. 957 — check-p0957 no Drive](https://drive.google.com/file/d/15ro6UAXzYZ_duLN_ak2R4tE1xPpl3UEB/view?usp=drivesdk) `Imagens/computer-security/check-p0957.png`
 
 <!-- PDF_PAGE: 958 -->
 
@@ -22399,7 +22399,7 @@ and analysis. Examples are card-key systems and alarm systems. NIST SP 800-
 
                                  Page 958 of 1641
 
-[Original PDF p. 958 — check-p0958](../figures/check-p0958.png)
+[Original PDF p. 958 — check-p0958 no Drive](https://drive.google.com/file/d/15SwEaW0PPNn38mVX-CM71lwE3Yec-D_y/view?usp=drivesdk) `Imagens/computer-security/check-p0958.png`
 
 <!-- PDF_PAGE: 959 -->
 
@@ -22459,7 +22459,7 @@ Table 18.4 Windows Event Schema Elements
 | Channel into which the rendered event is published          | Level of severity for an event                                                                                       |
 | Complex data for a parameter supplied by the event provider | FormattedString WPP debug tracing field used in debug events in debug channels                                       |
 
-[Original PDF p. 961 — check-p0961](../figures/check-p0961.png)
+[Original PDF p. 961 — check-p0961 no Drive](https://drive.google.com/file/d/18GLrC9gowqEs2-1Nro7dgqgjbq7r-ukW/view?usp=drivesdk) `Imagens/computer-security/check-p0961.png`
 
 <!-- PDF_PAGE: 962 -->
 
@@ -22635,7 +22635,7 @@ Table 18.5 UNIX Syslog Facilities and Severity Levels
 | emerg      | Most severe messages, such as immediate system shutdown |
 | alert      | System conditions requiring immediate attention         |
 
-[Original PDF p. 968 — check-p0968](../figures/check-p0968.png)
+[Original PDF p. 968 — check-p0968 no Drive](https://drive.google.com/file/d/1a4_vJgeqi13oM6-mnYbY1wuRAKt0wcV3/view?usp=drivesdk) `Imagens/computer-security/check-p0968.png`
 
 <!-- PDF_PAGE: 969 -->
 
@@ -22662,7 +22662,7 @@ crit             Critical system conditions, such as failing hardware or softwar
 
                                     Page 969 of 1641
 
-[Original PDF p. 969 — check-p0969](../figures/check-p0969.png)
+[Original PDF p. 969 — check-p0969 no Drive](https://drive.google.com/file/d/145r9twETptPQrnVK_vgKP-cb21fLfcPg/view?usp=drivesdk) `Imagens/computer-security/check-p0969.png`
 
 <!-- PDF_PAGE: 970 -->
 
@@ -22723,7 +22723,7 @@ contents are mapped into the process’s virtual address space. Thus, if changes
 
                                   Page 971 of 1641
 
-[Original PDF p. 971 — check-p0971](../figures/check-p0971.png)
+[Original PDF p. 971 — check-p0971 no Drive](https://drive.google.com/file/d/1J63CPe3p0n-g0j8aDmSagpvefi8YcqGk/view?usp=drivesdk) `Imagens/computer-security/check-p0971.png`
 
 <!-- PDF_PAGE: 972 -->
 
@@ -22753,7 +22753,7 @@ Figure 18.7 The Use of an Interposable Library
 
 Library interposition illustrates how an audit wrapper can observe a selected application call.
 
-[Original PDF p. 972 — asset-p0972-01](../figures/asset-p0972-01.png) · [Original PDF p. 972 — check-p0972](../figures/check-p0972.png)
+[Original PDF p. 972 — asset-p0972-01 no Drive](https://drive.google.com/file/d/1Ff0Terar9Lj6OicIZxHio0W2PkCGy6K5/view?usp=drivesdk) `Imagens/computer-security/asset-p0972-01.png` · [Original PDF p. 972 — check-p0972 no Drive](https://drive.google.com/file/d/11y6ePBmefRKIyvmej2WiexnD3_yqJ2Qd/view?usp=drivesdk) `Imagens/computer-security/check-p0972.png`
 
 <!-- PDF_PAGE: 973 -->
 
@@ -22853,7 +22853,7 @@ The sequence of events is as follows:
 
 The audit instrumentation model connects application execution, the kernel module, the monitoring daemon, and audit libraries.
 
-[Original PDF p. 976 — asset-p0976-01](../figures/asset-p0976-01.png) · [Original PDF p. 976 — check-p0976](../figures/check-p0976.png)
+[Original PDF p. 976 — asset-p0976-01 no Drive](https://drive.google.com/file/d/1FxM1ji8F7HxwWa0FK2impVTJn-dzOJg8/view?usp=drivesdk) `Imagens/computer-security/asset-p0976-01.png` · [Original PDF p. 976 — check-p0976 no Drive](https://drive.google.com/file/d/1Gm57KyjBO2nbcoM546bVSPrAMlke87Uq/view?usp=drivesdk) `Imagens/computer-security/check-p0976.png`
 
 <!-- PDF_PAGE: 977 -->
 
@@ -22870,7 +22870,7 @@ technique described earlier.
 
                                  Page 977 of 1641
 
-[Original PDF p. 977 — check-p0977](../figures/check-p0977.png)
+[Original PDF p. 977 — check-p0977 no Drive](https://drive.google.com/file/d/1QdD_qBY-HwUBMslO_M8hqbrsR3KhFxoD/view?usp=drivesdk) `Imagens/computer-security/check-p0977.png`
 
 <!-- PDF_PAGE: 978 -->
 
@@ -22888,7 +22888,7 @@ analysis.
 
                                  Page 978 of 1641
 
-[Original PDF p. 978 — check-p0978](../figures/check-p0978.png)
+[Original PDF p. 978 — check-p0978 no Drive](https://drive.google.com/file/d/1a6FqUNrQc-pqE4Jnhr_Q6UPvO-xAdAql/view?usp=drivesdk) `Imagens/computer-security/check-p0978.png`
 
 <!-- PDF_PAGE: 979 -->
 
@@ -22928,7 +22928,7 @@ To perform effective reviews and analysis, administrators should have solid unde
 
                                 Page 980 of 1641
 
-[Original PDF p. 980 — check-p0980](../figures/check-p0980.png)
+[Original PDF p. 980 — check-p0980 no Drive](https://drive.google.com/file/d/1DGVhsrzBUHPDIlIUsb7iOUEwo2b_Azjp/view?usp=drivesdk) `Imagens/computer-security/check-p0980.png`
 
 <!-- PDF_PAGE: 981 -->
 
@@ -23014,7 +23014,7 @@ IP address of the default gateway, addresses of DNS servers, domain name, etc.)
 for the client stations. The DHCP server assigns clients IP addresses within a
                                    Page 983 of 1641
 
-[Original PDF p. 983 — check-p0983](../figures/check-p0983.png)
+[Original PDF p. 983 — check-p0983 no Drive](https://drive.google.com/file/d/13ydseQQwDDOnthLhjpj2-zrV64Uw2vf1/view?usp=drivesdk) `Imagens/computer-security/check-p0983.png`
 
 <!-- PDF_PAGE: 984 -->
 
@@ -23059,7 +23059,7 @@ before remote host.
 
                                   Page 984 of 1641
 
-[Original PDF p. 984 — check-p0984](../figures/check-p0984.png)
+[Original PDF p. 984 — check-p0984 no Drive](https://drive.google.com/file/d/1R4IgtnkrHSR2bibcilrBFBKiqWz2QGg1/view?usp=drivesdk) `Imagens/computer-security/check-p0984.png`
 
 <!-- PDF_PAGE: 985 -->
 
@@ -23170,7 +23170,7 @@ Table 18.6 Suggested List of Events to Be Audited
 
                                 Page 990 of 1641
 
-[Original PDF p. 990 — check-p0990](../figures/check-p0990.png)
+[Original PDF p. 990 — check-p0990 no Drive](https://drive.google.com/file/d/1a2F5U_XFS5ipdk7FT_BCmMdgXac9iz24/view?usp=drivesdk) `Imagens/computer-security/check-p0990.png`
 
 <!-- PDF_PAGE: 991 -->
 
@@ -23230,7 +23230,7 @@ OS operations                                                                   
 
                                       Page 991 of 1641
 
-[Original PDF p. 991 — check-p0991](../figures/check-p0991.png)
+[Original PDF p. 991 — check-p0991 no Drive](https://drive.google.com/file/d/1-aIue6HPq5O3FnbzKZPErjppaIDx_M8f/view?usp=drivesdk) `Imagens/computer-security/check-p0991.png`
 
 <!-- PDF_PAGE: 992 -->
 
@@ -23275,7 +23275,7 @@ Successful program access                     •       permissions       addres
 
                                    Page 992 of 1641
 
-[Original PDF p. 992 — check-p0992](../figures/check-p0992.png)
+[Original PDF p. 992 — check-p0992 no Drive](https://drive.google.com/file/d/1NezPHtzqMyUNrvN3LznBf9m1ZJL9hqEe/view?usp=drivesdk) `Imagens/computer-security/check-p0992.png`
 
 <!-- PDF_PAGE: 993 -->
 
@@ -23375,7 +23375,7 @@ Cybercrimes Cited in the Convention on Cybercrime
 
                                        Page 996 of 1641
 
-[Original PDF p. 996 — check-p0996](../figures/check-p0996.png)
+[Original PDF p. 996 — check-p0996 no Drive](https://drive.google.com/file/d/1n47xJ5ZiHoTZILVLmvdJ72Vo3y8Y5Sjo/view?usp=drivesdk) `Imagens/computer-security/check-p0996.png`
 
 <!-- PDF_PAGE: 997 -->
 
@@ -23422,7 +23422,7 @@ Article 8 Computer-related fraud
 
                                        Page 997 of 1641
 
-[Original PDF p. 997 — check-p0997](../figures/check-p0997.png)
+[Original PDF p. 997 — check-p0997 no Drive](https://drive.google.com/file/d/1BLGLgYvgPWYAxrXcvZFDivhn02SCHCuQ/view?usp=drivesdk) `Imagens/computer-security/check-p0997.png`
 
 <!-- PDF_PAGE: 998 -->
 
@@ -23467,7 +23467,7 @@ through 5, 7, 8, and 9.1.a and c. of this Convention.
 
                                     Page 998 of 1641
 
-[Original PDF p. 998 — check-p0998](../figures/check-p0998.png)
+[Original PDF p. 998 — check-p0998 no Drive](https://drive.google.com/file/d/1hSx19_vY9hB00amEP9DwQE6epnbyaIa1/view?usp=drivesdk) `Imagens/computer-security/check-p0998.png`
 
 <!-- PDF_PAGE: 999 -->
 
@@ -23488,7 +23488,7 @@ Table 19.2 CERT 2007 E-Crime Watch Survey Results
 | Phishing (someone posing as your company online in an attempt to gain personal data from your subscribers or employees) |                  46 |             5 |             35 |                   12 |
 | Theft of other (proprietary) info including customer                                                                    |                  40 |            23 |             16 |                    6 |
 
-[Original PDF p. 999 — check-p0999](../figures/check-p0999.png)
+[Original PDF p. 999 — check-p0999 no Drive](https://drive.google.com/file/d/10FkS4SwgKSgMygquCZGU7m7UU0H4k5_J/view?usp=drivesdk) `Imagens/computer-security/check-p0999.png`
 
 <!-- PDF_PAGE: 1000 -->
 
@@ -23563,7 +23563,7 @@ Copyright law protects the tangible or fixed expression of an idea, not the idea
 
 The figure distinguishes patents, trademarks, and copyrights as separate kinds of intellectual property.
 
-[Original PDF p. 1004 — asset-p1004-01](../figures/asset-p1004-01.png) · [Original PDF p. 1004 — check-p1004](../figures/check-p1004.png)
+[Original PDF p. 1004 — asset-p1004-01 no Drive](https://drive.google.com/file/d/1UBRZg0M5UrK9sEJaujh8NBaNqc-naTHr/view?usp=drivesdk) `Imagens/computer-security/asset-p1004-01.png` · [Original PDF p. 1004 — check-p1004 no Drive](https://drive.google.com/file/d/1Y3lle3gpCYnSDlhnEmQOcMu-z7RcZVvq/view?usp=drivesdk) `Imagens/computer-security/check-p1004.png`
 
 <!-- PDF_PAGE: 1005 -->
 
@@ -23699,7 +23699,7 @@ The system is accessed by parties in three roles. Rights holders are the content
 
 The digital-rights model separates content delivery, usage rules, payments, and license issuance.
 
-[Original PDF p. 1011 — asset-p1011-01](../figures/asset-p1011-01.png) · [Original PDF p. 1011 — check-p1011](../figures/check-p1011.png)
+[Original PDF p. 1011 — asset-p1011-01 no Drive](https://drive.google.com/file/d/1Np3WX4As-0ibJ9HDlgyUXLoq68jNq71x/view?usp=drivesdk) `Imagens/computer-security/asset-p1011-01.png` · [Original PDF p. 1011 — check-p1011 no Drive](https://drive.google.com/file/d/1mNW2j6F4Z9pyAAAFacEeCh1sKkndHYwH/view?usp=drivesdk) `Imagens/computer-security/check-p1011.png`
 
 <!-- PDF_PAGE: 1012 -->
 
@@ -23735,7 +23735,7 @@ the following:
 
 Digital-rights management has different roles, services, and functions such as protection, authorization, and billing.
 
-[Original PDF p. 1012 — asset-p1012-01](../figures/asset-p1012-01.png) · [Original PDF p. 1012 — check-p1012](../figures/check-p1012.png)
+[Original PDF p. 1012 — asset-p1012-01 no Drive](https://drive.google.com/file/d/1vDHl4njFaV3DN58jzrMNGz9Afp3qjSKo/view?usp=drivesdk) `Imagens/computer-security/asset-p1012-01.png` · [Original PDF p. 1012 — check-p1012 no Drive](https://drive.google.com/file/d/13KI6Uhf9DEF8a2FggRDN9Ahn_PQRkbYx/view?usp=drivesdk) `Imagens/computer-security/check-p1012.png`
 
 <!-- PDF_PAGE: 1013 -->
 
@@ -23754,7 +23754,7 @@ Delivery functions deal with the delivery of content to consumers.
 
                                 Page 1013 of 1641
 
-[Original PDF p. 1013 — check-p1013](../figures/check-p1013.png)
+[Original PDF p. 1013 — check-p1013 no Drive](https://drive.google.com/file/d/1c1uOOOZjSRgE88Xs4x0KNP0NJYu2iUwX/view?usp=drivesdk) `Imagens/computer-security/check-p1013.png`
 
 <!-- PDF_PAGE: 1014 -->
 
@@ -23864,7 +23864,7 @@ rather than the privacy of personal information concerning that individual.
 
 The privacy taxonomy distinguishes anonymity, pseudonymity, unlinkability, and unobservability.
 
-[Original PDF p. 1020 — asset-p1020-01](../figures/asset-p1020-01.png) · [Original PDF p. 1020 — check-p1020](../figures/check-p1020.png)
+[Original PDF p. 1020 — asset-p1020-01 no Drive](https://drive.google.com/file/d/1v4dtiq_kQqTcDnTLeL02XssoCKzwhumG/view?usp=drivesdk) `Imagens/computer-security/asset-p1020-01.png` · [Original PDF p. 1020 — check-p1020 no Drive](https://drive.google.com/file/d/1RYkmOIHJR0ZKtlInqxx-l0_7zysMEUl_/view?usp=drivesdk) `Imagens/computer-security/check-p1020.png`
 
 <!-- PDF_PAGE: 1021 -->
 
@@ -23927,7 +23927,7 @@ perceived benefits, and with what level of certainty can those benefits be
 
                                  Page 1022 of 1641
 
-[Original PDF p. 1022 — check-p1022](../figures/check-p1022.png)
+[Original PDF p. 1022 — check-p1022 no Drive](https://drive.google.com/file/d/1IUcl5dfhh7ArJ3ei0K6gDATnTEr3Y72E/view?usp=drivesdk) `Imagens/computer-security/check-p1022.png`
 
 <!-- PDF_PAGE: 1023 -->
 
@@ -23961,7 +23961,7 @@ intrusions permitted.
 
                                  Page 1023 of 1641
 
-[Original PDF p. 1023 — check-p1023](../figures/check-p1023.png)
+[Original PDF p. 1023 — check-p1023 no Drive](https://drive.google.com/file/d/13lC7Yo7FOYo4f9SngOCryP2zgK7SltQx/view?usp=drivesdk) `Imagens/computer-security/check-p1023.png`
 
 <!-- PDF_PAGE: 1024 -->
 
@@ -23991,7 +23991,7 @@ Figure 19.5 The Ethical Hierarchy
 
 The professional ethics model connects general human values, professional responsibility, and field-specific ethical obligations.
 
-[Original PDF p. 1026 — asset-p1026-01](../figures/asset-p1026-01.png) · [Original PDF p. 1026 — check-p1026](../figures/check-p1026.png)
+[Original PDF p. 1026 — asset-p1026-01 no Drive](https://drive.google.com/file/d/1fVNgXg06LA2u9Phixx8RMvoqHCdvltLj/view?usp=drivesdk) `Imagens/computer-security/asset-p1026-01.png` · [Original PDF p. 1026 — check-p1026 no Drive](https://drive.google.com/file/d/1OqwSieMPebSyGTo4AEOrJfWS1EczewqF/view?usp=drivesdk) `Imagens/computer-security/check-p1026.png`
 
 <!-- PDF_PAGE: 1027 -->
 
@@ -24024,7 +24024,7 @@ recommended by the consultant.
 
                                 Page 1028 of 1641
 
-[Original PDF p. 1028 — check-p1028](../figures/check-p1028.png)
+[Original PDF p. 1028 — check-p1028 no Drive](https://drive.google.com/file/d/1IeeuFvmXlhm14sgnUK_7zpJXhQfB4FOL/view?usp=drivesdk) `Imagens/computer-security/check-p1028.png`
 
 <!-- PDF_PAGE: 1029 -->
 
@@ -24093,7 +24093,7 @@ We illustrate the concept of a professional code of ethics for computer professi
 
 The original figure reproduces the ACM Code of Ethics categories and numbered items.
 
-[Original PDF p. 1030 — asset-p1030-01](../figures/asset-p1030-01.png) · [Original PDF p. 1030 — check-p1030](../figures/check-p1030.png)
+[Original PDF p. 1030 — asset-p1030-01 no Drive](https://drive.google.com/file/d/1_ZswoA8MMsJS24IONe5h9tkCFwcN6OwB/view?usp=drivesdk) `Imagens/computer-security/asset-p1030-01.png` · [Original PDF p. 1030 — check-p1030 no Drive](https://drive.google.com/file/d/15R43yLgdrDhmg4mY1RoKmyQu6WCyaCze/view?usp=drivesdk) `Imagens/computer-security/check-p1030.png`
 
 <!-- PDF_PAGE: 1031 -->
 
@@ -24128,7 +24128,7 @@ IEEE Code of Ethics text quoted from: https://www.ieee.org/about/corporate/gover
 
 The original figure reproduces the IEEE Code of Ethics categories and numbered items.
 
-[Original PDF p. 1031 — asset-p1031-01](../figures/asset-p1031-01.png) · [Original PDF p. 1031 — check-p1031](../figures/check-p1031.png)
+[Original PDF p. 1031 — asset-p1031-01 no Drive](https://drive.google.com/file/d/1N9E3qHpzpyCQ5DJKJdl-XSsyft79AMKu/view?usp=drivesdk) `Imagens/computer-security/asset-p1031-01.png` · [Original PDF p. 1031 — check-p1031 no Drive](https://drive.google.com/file/d/1mypmcZMAz2mtm8PP1J4DeDWIWRqU3f23/view?usp=drivesdk) `Imagens/computer-security/check-p1031.png`
 
 <!-- PDF_PAGE: 1032 -->
 
@@ -24150,7 +24150,7 @@ for work; (4) confidentiality of information; (5) public safety, health, and
 
 The original figure lists professional responsibilities from the cited computing ethics code.
 
-[Original PDF p. 1032 — asset-p1032-01](../figures/asset-p1032-01.png) · [Original PDF p. 1032 — check-p1032](../figures/check-p1032.png)
+[Original PDF p. 1032 — asset-p1032-01 no Drive](https://drive.google.com/file/d/1Gh8mzjeSI3tVmnMMRMwykDbXnYASbeLo/view?usp=drivesdk) `Imagens/computer-security/asset-p1032-01.png` · [Original PDF p. 1032 — check-p1032 no Drive](https://drive.google.com/file/d/1p0-OupJWWXzWkv6YpXBGEuST1Z3SpnXn/view?usp=drivesdk) `Imagens/computer-security/check-p1032.png`
 
 <!-- PDF_PAGE: 1033 -->
 
@@ -24174,7 +24174,7 @@ preceding subsection.
 
                                  Page 1033 of 1641
 
-[Original PDF p. 1033 — check-p1033](../figures/check-p1033.png)
+[Original PDF p. 1033 — check-p1033 no Drive](https://drive.google.com/file/d/1PWAjP46EAajYcOduufmMIkMMvc-LPOT9/view?usp=drivesdk) `Imagens/computer-security/check-p1033.png`
 
 <!-- PDF_PAGE: 1034 -->
 
@@ -24229,7 +24229,7 @@ Key Terms
 
                         Page 1036 of 1641
 
-[Original PDF p. 1036 — check-p1036](../figures/check-p1036.png)
+[Original PDF p. 1036 — check-p1036 no Drive](https://drive.google.com/file/d/1V1IX2JYfa5CJfpN03Woh-b-8APGrd2aJ/view?usp=drivesdk) `Imagens/computer-security/check-p1036.png`
 
 <!-- PDF_PAGE: 1037 -->
 
@@ -24293,7 +24293,7 @@ Information
 
                                 Page 1038 of 1641
 
-[Original PDF p. 1038 — check-p1038](../figures/check-p1038.png)
+[Original PDF p. 1038 — check-p1038 no Drive](https://drive.google.com/file/d/1lIqp2gy5I8LAmFu7mbbMo0TEJ5xBExxX/view?usp=drivesdk) `Imagens/computer-security/check-p1038.png`
 
 <!-- PDF_PAGE: 1039 -->
 
@@ -24340,7 +24340,7 @@ of establishing the existence and nature of personal data, and the main
 
                             Page 1039 of 1641
 
-[Original PDF p. 1039 — check-p1039](../figures/check-p1039.png)
+[Original PDF p. 1039 — check-p1039 no Drive](https://drive.google.com/file/d/1DV8cBQwDhdP4U9f8WKEaF0PtLWBz9mNA/view?usp=drivesdk) `Imagens/computer-security/check-p1039.png`
 
 <!-- PDF_PAGE: 1040 -->
 
@@ -24382,7 +24382,7 @@ information. Obtain a copy of the privacy policy for an organization to which
 
                                Page 1040 of 1641
 
-[Original PDF p. 1040 — check-p1040](../figures/check-p1040.png)
+[Original PDF p. 1040 — check-p1040 no Drive](https://drive.google.com/file/d/1JIbsIYq7fz659fq1T7QeqpRPdyoRkv4t/view?usp=drivesdk) `Imagens/computer-security/check-p1040.png`
 
 <!-- PDF_PAGE: 1041 -->
 
@@ -24435,7 +24435,7 @@ the code that address the theme.
 in the Student Support Files area of the Pearson Companion Website at
                                  Page 1041 of 1641
 
-[Original PDF p. 1041 — check-p1041](../figures/check-p1041.png)
+[Original PDF p. 1041 — check-p1041 no Drive](https://drive.google.com/file/d/1vdT7egt3O5ZT5uNR6nvKHKxzlhYzgzWr/view?usp=drivesdk) `Imagens/computer-security/check-p1041.png`
 
 <!-- PDF_PAGE: 1042 -->
 
@@ -24469,7 +24469,7 @@ through 19.8). Comment in each case on the differences.
 
                               Page 1042 of 1641
 
-[Original PDF p. 1042 — check-p1042](../figures/check-p1042.png)
+[Original PDF p. 1042 — check-p1042 no Drive](https://drive.google.com/file/d/1tpoGhOG_RDxhVlfnJaFHrjjbFgHj8DtJ/view?usp=drivesdk) `Imagens/computer-security/check-p1042.png`
 
 <!-- PDF_PAGE: 1043 -->
 
@@ -24592,7 +24592,7 @@ Table 20.1 Types of Attacks on Encrypted Messages
 | Known plaintext  | • Encryption algorithm • Ciphertext to be decoded • One or more plaintext - ciphertext pairs formed with the secret key                                                |
 | Chosen plaintext | • Encryption algorithm • Ciphertext to be decoded • Plaintext message chosen by cryptanalyst, together with its corresponding ciphertext generated with the secret key |
 
-[Original PDF p. 1048 — check-p1048](../figures/check-p1048.png)
+[Original PDF p. 1048 — check-p1048 no Drive](https://drive.google.com/file/d/1UKBnlp2fmBJhuuzxqF7MI-CCjvRaEBwN/view?usp=drivesdk) `Imagens/computer-security/check-p1048.png`
 
 <!-- PDF_PAGE: 1049 -->
 
@@ -24641,7 +24641,7 @@ Figure 20.1 Classical Feistel Network
 
 The Feistel network structure uses round keys, a round function, swaps, and XOR operations.
 
-[Original PDF p. 1051 — asset-p1051-01](../figures/asset-p1051-01.png) · [Original PDF p. 1051 — check-p1051](../figures/check-p1051.png)
+[Original PDF p. 1051 — asset-p1051-01 no Drive](https://drive.google.com/file/d/1V-DVJYqyP5zLRebKTxfluSF2jrTyNbDX/view?usp=drivesdk) `Imagens/computer-security/asset-p1051-01.png` · [Original PDF p. 1051 — check-p1051 no Drive](https://drive.google.com/file/d/1LrZX9U2nFOZq4jkTZ3IccKKBcHDHemtx/view?usp=drivesdk) `Imagens/computer-security/check-p1051.png`
 
 <!-- PDF_PAGE: 1052 -->
 
@@ -24731,7 +24731,7 @@ Figure 20.2 Triple DES
 
 $$C=E(K_3,D(K_2,E(K_1,P))).$$
 
-[Original PDF p. 1056 — check-p1056](../figures/check-p1056.png)
+[Original PDF p. 1056 — check-p1056 no Drive](https://drive.google.com/file/d/17nZb8tRoCLpaJW_6pbjXZ0IfM9sWeb9n/view?usp=drivesdk) `Imagens/computer-security/check-p1056.png`
 
 <!-- PDF_PAGE: 1057 -->
 
@@ -24776,7 +24776,7 @@ The diagram shows the inverse processing sequence, using keys \(K_3,K_2,K_1\) in
 
 Triple DES uses encrypt–decrypt–encrypt for encryption and the inverse sequence for decryption.
 
-[Original PDF p. 1057 — asset-p1057-01](../figures/asset-p1057-01.png) · [Original PDF p. 1057 — check-p1057](../figures/check-p1057.png)
+[Original PDF p. 1057 — asset-p1057-01 no Drive](https://drive.google.com/file/d/12aAw_9oE9hBI33OObGGXC0TuaeOUkTR1/view?usp=drivesdk) `Imagens/computer-security/asset-p1057-01.png` · [Original PDF p. 1057 — check-p1057 no Drive](https://drive.google.com/file/d/1jrLDseySX2k4Dn6wNU2Dh1t1jyd_9MN6/view?usp=drivesdk) `Imagens/computer-security/check-p1057.png`
 
 <!-- PDF_PAGE: 1058 -->
 
@@ -24804,7 +24804,7 @@ algorithm that is more secure and efficient.
 
                               Page 1059 of 1641
 
-[Original PDF p. 1059 — check-p1059](../figures/check-p1059.png)
+[Original PDF p. 1059 — check-p1059 no Drive](https://drive.google.com/file/d/1ekNirpJDcB-0tgy_3lnnHGSQDaNTJPQN/view?usp=drivesdk) `Imagens/computer-security/check-p1059.png`
 
 <!-- PDF_PAGE: 1060 -->
 
@@ -24826,7 +24826,7 @@ Page 1060 of 1641
 
 AES encryption and decryption diagrams show Add Round Key, substitution, shifts, Mix Columns, inverse operations, and key expansion.
 
-[Original PDF p. 1060 — asset-p1060-01](../figures/asset-p1060-01.png) · [Original PDF p. 1060 — check-p1060](../figures/check-p1060.png)
+[Original PDF p. 1060 — asset-p1060-01 no Drive](https://drive.google.com/file/d/10kAj7d3Xt04mqWiLgC-ChKD4lj4p3aoT/view?usp=drivesdk) `Imagens/computer-security/asset-p1060-01.png` · [Original PDF p. 1060 — check-p1060 no Drive](https://drive.google.com/file/d/1hJBvNHmY9AM71SmQAYqraYN5emxAH-Ed/view?usp=drivesdk) `Imagens/computer-security/check-p1060.png`
 
 <!-- PDF_PAGE: 1061 -->
 
@@ -24859,7 +24859,7 @@ Figure 20.4 AES Encryption Round
 
 The single AES round shows Sub Bytes, Shift Rows, Mix Columns, and Add Round Key on the state.
 
-[Original PDF p. 1062 — asset-p1062-01](../figures/asset-p1062-01.png) · [Original PDF p. 1062 — check-p1062](../figures/check-p1062.png)
+[Original PDF p. 1062 — asset-p1062-01 no Drive](https://drive.google.com/file/d/1Df3E-uDNM5vGmUp50NhpIidjRFZOXJzu/view?usp=drivesdk) `Imagens/computer-security/asset-p1062-01.png` · [Original PDF p. 1062 — check-p1062 no Drive](https://drive.google.com/file/d/1YdV136PL95qZd-65jmWgkTO2xjbqEWIG/view?usp=drivesdk) `Imagens/computer-security/check-p1062.png`
 
 <!-- PDF_PAGE: 1063 -->
 
@@ -24877,7 +24877,7 @@ and decryption going in opposite vertical directions. At each horizontal
 
                              Page 1063 of 1641
 
-[Original PDF p. 1063 — check-p1063](../figures/check-p1063.png)
+[Original PDF p. 1063 — check-p1063 no Drive](https://drive.google.com/file/d/1R3ANZiLex7iBoLpdHyA2FLcKwwk2UH8h/view?usp=drivesdk) `Imagens/computer-security/check-p1063.png`
 
 <!-- PDF_PAGE: 1064 -->
 
@@ -24908,7 +24908,7 @@ AES S-Boxes
 
                                 Page 1064 of 1641
 
-[Original PDF p. 1064 — check-p1064](../figures/check-p1064.png)
+[Original PDF p. 1064 — check-p1064 no Drive](https://drive.google.com/file/d/1zcryLeBY2N74zXkCK-jlJDxy_NCEXEX8/view?usp=drivesdk) `Imagens/computer-security/check-p1064.png`
 
 <!-- PDF_PAGE: 1065 -->
 
@@ -24966,7 +24966,7 @@ Page 1065 of 1641
 
 The source prints the AES S-box and inverse S-box as two hexadecimal lookup grids.
 
-[Original PDF p. 1065 — asset-p1065-01](../figures/asset-p1065-01.png) · [Original PDF p. 1065 — check-p1065](../figures/check-p1065.png)
+[Original PDF p. 1065 — asset-p1065-01 no Drive](https://drive.google.com/file/d/1wVhkilWibOFkWaiiZ51sIYXQ7auY2AlN/view?usp=drivesdk) `Imagens/computer-security/asset-p1065-01.png` · [Original PDF p. 1065 — check-p1065 no Drive](https://drive.google.com/file/d/1gxnptJmN7CdLBmFv6GG8zX3AXlCQw5LW/view?usp=drivesdk) `Imagens/computer-security/check-p1065.png`
 
 <!-- PDF_PAGE: 1066 -->
 
@@ -25035,7 +25035,7 @@ The AES worked example displays the input state and the output of Sub Bytes.
 
 The same AES state is rearranged by Shift Rows.
 
-[Original PDF p. 1066 — asset-p1066-01](../figures/asset-p1066-01.png) · [Original PDF p. 1066 — asset-p1066-02](../figures/asset-p1066-02.png) · [Original PDF p. 1066 — check-p1066](../figures/check-p1066.png)
+[Original PDF p. 1066 — asset-p1066-01 no Drive](https://drive.google.com/file/d/1FJFBieEgeOv-n-8yWPgoWNfZXWteFITT/view?usp=drivesdk) `Imagens/computer-security/asset-p1066-01.png` · [Original PDF p. 1066 — asset-p1066-02 no Drive](https://drive.google.com/file/d/1zc0QBeyaoWnvB4AgQQTjdTXgW_mFwnGD/view?usp=drivesdk) `Imagens/computer-security/asset-p1066-02.png` · [Original PDF p. 1066 — check-p1066 no Drive](https://drive.google.com/file/d/1gu-cvzyQwMib-aPxzL4FcjnIInx9_ZIz/view?usp=drivesdk) `Imagens/computer-security/check-p1066.png`
 
 <!-- PDF_PAGE: 1067 -->
 
@@ -25093,7 +25093,7 @@ level operation. The following is an example of AddRoundKey:
 
 The Mix Columns example mixes each post-shift column using the AES transform.
 
-[Original PDF p. 1067 — asset-p1067-01](../figures/asset-p1067-01.png) · [Original PDF p. 1067 — check-p1067](../figures/check-p1067.png)
+[Original PDF p. 1067 — asset-p1067-01 no Drive](https://drive.google.com/file/d/1dABBgV1IueyD7kiIg3Nxw5jiOJhClcN9/view?usp=drivesdk) `Imagens/computer-security/asset-p1067-01.png` · [Original PDF p. 1067 — check-p1067 no Drive](https://drive.google.com/file/d/1_B9vL7YxnqzdxWj17aphj0PotJEBQxEA/view?usp=drivesdk) `Imagens/computer-security/check-p1067.png`
 
 <!-- PDF_PAGE: 1068 -->
 
@@ -25153,7 +25153,7 @@ State after adding the round key:
 
 The Add Round Key example XORs the intermediate state with a round-key matrix.
 
-[Original PDF p. 1068 — asset-p1068-01](../figures/asset-p1068-01.png) · [Original PDF p. 1068 — check-p1068](../figures/check-p1068.png)
+[Original PDF p. 1068 — asset-p1068-01 no Drive](https://drive.google.com/file/d/1XQ8m94kaLHX0QqreLAMufy0rLke6QBNg/view?usp=drivesdk) `Imagens/computer-security/asset-p1068-01.png` · [Original PDF p. 1068 — check-p1068 no Drive](https://drive.google.com/file/d/1bhc4PJIXE-tdAQAkW8eGby4tY6mZHsyd/view?usp=drivesdk) `Imagens/computer-security/check-p1068.png`
 
 <!-- PDF_PAGE: 1069 -->
 
@@ -25228,7 +25228,7 @@ might be the better alternative. For applications that deal with blocks of data,
 11001100
 ```
 
-[Original PDF p. 1070 — check-p1070](../figures/check-p1070.png)
+[Original PDF p. 1070 — check-p1070 no Drive](https://drive.google.com/file/d/1OzB3O0tSovTOHhkkpNnVTvwLCF3PRw3p/view?usp=drivesdk) `Imagens/computer-security/check-p1070.png`
 
 <!-- PDF_PAGE: 1071 -->
 
@@ -25243,7 +25243,7 @@ application
 
                                 Page 1071 of 1641
 
-[Original PDF p. 1071 — check-p1071](../figures/check-p1071.png)
+[Original PDF p. 1071 — check-p1071 no Drive](https://drive.google.com/file/d/1f8FmVWf0wnN0bcxhMeelpQ1yuMBT9pe4/view?usp=drivesdk) `Imagens/computer-security/check-p1071.png`
 
 <!-- PDF_PAGE: 1072 -->
 
@@ -25302,7 +25302,7 @@ ChaCha20 State Matrix Initialization and Indexing
 
                                  Page 1073 of 1641
 
-[Original PDF p. 1073 — check-p1073](../figures/check-p1073.png)
+[Original PDF p. 1073 — check-p1073 no Drive](https://drive.google.com/file/d/14RHMGCv5o6eXL85vBj25maH1clxBau67/view?usp=drivesdk) `Imagens/computer-security/check-p1073.png`
 
 <!-- PDF_PAGE: 1074 -->
 
@@ -25350,7 +25350,7 @@ iagonal)
 
 The ChaCha20 state layout includes constants, key words, counter, nonce, and indexed word positions.
 
-[Original PDF p. 1074 — asset-p1074-01](../figures/asset-p1074-01.png) · [Original PDF p. 1074 — check-p1074](../figures/check-p1074.png)
+[Original PDF p. 1074 — asset-p1074-01 no Drive](https://drive.google.com/file/d/1oump9Gm9n9x1Zji5xWSv1aGB1hjsXuZY/view?usp=drivesdk) `Imagens/computer-security/asset-p1074-01.png` · [Original PDF p. 1074 — check-p1074 no Drive](https://drive.google.com/file/d/1cpgaHKRmnkc0I_smgXfKUBvylkv7Zdod/view?usp=drivesdk) `Imagens/computer-security/check-p1074.png`
 
 <!-- PDF_PAGE: 1075 -->
 
@@ -25406,7 +25406,7 @@ Table 20.3 Block Cipher Modes of Operation
 
                                 Page 1076 of 1641
 
-[Original PDF p. 1076 — check-p1076](../figures/check-p1076.png)
+[Original PDF p. 1076 — check-p1076 no Drive](https://drive.google.com/file/d/19qAMMsMbV49XHGXRwRa4FlaF5vgpwF0u/view?usp=drivesdk) `Imagens/computer-security/check-p1076.png`
 
 <!-- PDF_PAGE: 1077 -->
 
@@ -25480,7 +25480,7 @@ $$C_j=E(K,[C_{j-1}\oplus P_j]).$$
 
 CBC feeds the previous ciphertext block into the encryption and decryption relationship.
 
-[Original PDF p. 1080 — asset-p1080-01](../figures/asset-p1080-01.png) · [Original PDF p. 1080 — check-p1080](../figures/check-p1080.png)
+[Original PDF p. 1080 — asset-p1080-01 no Drive](https://drive.google.com/file/d/1DmufBBpzkADdG1Znxj1CBz2aKYfa16ni/view?usp=drivesdk) `Imagens/computer-security/asset-p1080-01.png` · [Original PDF p. 1080 — check-p1080 no Drive](https://drive.google.com/file/d/1NW8nzY_8g7SPPVy0kWjIekOvH_E-NL_p/view?usp=drivesdk) `Imagens/computer-security/check-p1080.png`
 
 <!-- PDF_PAGE: 1081 -->
 
@@ -25516,7 +25516,7 @@ P1
 
 CFB shows a shift-register feedback relationship for encryption and decryption.
 
-[Original PDF p. 1082 — asset-p1082-01](../figures/asset-p1082-01.png) · [Original PDF p. 1082 — check-p1082](../figures/check-p1082.png)
+[Original PDF p. 1082 — asset-p1082-01 no Drive](https://drive.google.com/file/d/1w9p_rhCIm7NjGNOU2-UcpYP5A0gJjEt2/view?usp=drivesdk) `Imagens/computer-security/asset-p1082-01.png` · [Original PDF p. 1082 — check-p1082 no Drive](https://drive.google.com/file/d/1PELACTux50mazhBspuwwjb9ChUdPT87g/view?usp=drivesdk) `Imagens/computer-security/check-p1082.png`
 
 <!-- PDF_PAGE: 1083 -->
 
@@ -25552,7 +25552,7 @@ The same reasoning holds for subsequent steps in the process .
 
 $$C_1=P_1\oplus S_s[E(K,\mathrm{IV})],\qquad P_1=C_1\oplus S_s[E(K,\mathrm{IV})].$$
 
-[Original PDF p. 1083 — check-p1083](../figures/check-p1083.png)
+[Original PDF p. 1083 — check-p1083 no Drive](https://drive.google.com/file/d/1pg8z23R2S4KE1MqO_IGPxzIGKX5icZoo/view?usp=drivesdk) `Imagens/computer-security/check-p1083.png`
 
 <!-- PDF_PAGE: 1084 -->
 
@@ -25576,7 +25576,7 @@ Figure 20.8 Counter (CTR) Mode
 
 CTR combines distinct counter blocks with plaintext or ciphertext through the same keystream operation.
 
-[Original PDF p. 1084 — asset-p1084-01](../figures/asset-p1084-01.png) · [Original PDF p. 1084 — check-p1084](../figures/check-p1084.png)
+[Original PDF p. 1084 — asset-p1084-01 no Drive](https://drive.google.com/file/d/1JEVUFmSlKLkJv_kOFybRcI9VwBEvhqI1/view?usp=drivesdk) `Imagens/computer-security/asset-p1084-01.png` · [Original PDF p. 1084 — check-p1084 no Drive](https://drive.google.com/file/d/14cTaqrjlStcHqhhBbgAyeWmZD_WX-TIB/view?usp=drivesdk) `Imagens/computer-security/check-p1084.png`
 
 <!-- PDF_PAGE: 1085 -->
 
@@ -25630,7 +25630,7 @@ The automated key distribution approach provides the flexibility and dynamic cha
 
 A key distribution center provides a session key in the textbook symmetric key distribution model.
 
-[Original PDF p. 1087 — asset-p1087-01](../figures/asset-p1087-01.png) · [Original PDF p. 1087 — check-p1087](../figures/check-p1087.png)
+[Original PDF p. 1087 — asset-p1087-01 no Drive](https://drive.google.com/file/d/1VCtN4XhdV4WidMnLIE9vqffcZL8SvFXa/view?usp=drivesdk) `Imagens/computer-security/asset-p1087-01.png` · [Original PDF p. 1087 — check-p1087 no Drive](https://drive.google.com/file/d/1bKILCgfQjlqM7_cCwmexIlAakn7e0Cgh/view?usp=drivesdk) `Imagens/computer-security/check-p1087.png`
 
 <!-- PDF_PAGE: 1088 -->
 
@@ -25784,7 +25784,7 @@ used in Internet of Things devices?
 
                                    Page 1092 of 1641
 
-[Original PDF p. 1092 — check-p1092](../figures/check-p1092.png)
+[Original PDF p. 1092 — check-p1092 no Drive](https://drive.google.com/file/d/1JXUclNtvP5VaFqiXiSVOBoQmP4XF0TTr/view?usp=drivesdk) `Imagens/computer-security/check-p1092.png`
 
 <!-- PDF_PAGE: 1093 -->
 
@@ -25819,7 +25819,7 @@ Use of Triple DES in CBC Mode
 
 The exercise compares one-loop CBC and three-loop CBC arrangements.
 
-[Original PDF p. 1094 — asset-p1094-01](../figures/asset-p1094-01.png) · [Original PDF p. 1094 — check-p1094](../figures/check-p1094.png)
+[Original PDF p. 1094 — asset-p1094-01 no Drive](https://drive.google.com/file/d/1MBZAHlnPupq0a8-ZEnAHt4vXlaRAUtxM/view?usp=drivesdk) `Imagens/computer-security/asset-p1094-01.png` · [Original PDF p. 1094 — check-p1094 no Drive](https://drive.google.com/file/d/1iOmev-3_WSB2UctTnV-x0KDp-l48z-FY/view?usp=drivesdk) `Imagens/computer-security/check-p1094.png`
 
 <!-- PDF_PAGE: 1095 -->
 
@@ -25862,7 +25862,7 @@ Figure 20.11
 
 The exercise compares ciphertext stealing for a partial block with an alternative construction.
 
-[Original PDF p. 1096 — asset-p1096-01](../figures/asset-p1096-01.png) · [Original PDF p. 1096 — check-p1096](../figures/check-p1096.png)
+[Original PDF p. 1096 — asset-p1096-01 no Drive](https://drive.google.com/file/d/1n5ldyVkjb84w5R92KpF7mMZdMjMr-Pyv/view?usp=drivesdk) `Imagens/computer-security/asset-p1096-01.png` · [Original PDF p. 1096 — check-p1096 no Drive](https://drive.google.com/file/d/1Q0YCnBEM2NQZfaBBzbkgwZabCdX6QURD/view?usp=drivesdk) `Imagens/computer-security/check-p1096.png`
 
 <!-- PDF_PAGE: 1097 -->
 
@@ -25898,7 +25898,7 @@ Public-Key Cryptography and Message Authentication
 
                                   Page 1097 of 1641
 
-[Original PDF p. 1097 — check-p1097](../figures/check-p1097.png)
+[Original PDF p. 1097 — check-p1097 no Drive](https://drive.google.com/file/d/1a1ckQlswWJU7PX7oIZMj610IXpaL10xH/view?usp=drivesdk) `Imagens/computer-security/check-p1097.png`
 
 <!-- PDF_PAGE: 1098 -->
 
@@ -25984,7 +25984,7 @@ $$C_i=b_{i1}\oplus b_{i2}\oplus\cdots\oplus b_{im}.$$
 
 The example illustrates how to combine the \(i\)th position across \(m\) input blocks. The following page explains why such a simple operation is unsuitable as a security hash.
 
-[Original PDF p. 1100 — check-p1100](../figures/check-p1100.png)
+[Original PDF p. 1100 — check-p1100 no Drive](https://drive.google.com/file/d/1InTX1aWGU4uYtD_HQ_Tu9IR8T8s2QxdQ/view?usp=drivesdk) `Imagens/computer-security/check-p1100.png`
 
 <!-- PDF_PAGE: 1101 -->
 
@@ -26016,7 +26016,7 @@ Although a simple XOR or rotated XOR (RXOR) is insufficient if only the hash cod
 
 The bit-wise XOR example combines message blocks to produce a simple illustrative hash code.
 
-[Original PDF p. 1101 — asset-p1101-01](../figures/asset-p1101-01.png) · [Original PDF p. 1101 — check-p1101](../figures/check-p1101.png)
+[Original PDF p. 1101 — asset-p1101-01 no Drive](https://drive.google.com/file/d/1HFuFiLYeaQthFfU4RgYif4TjjC4dlLG-/view?usp=drivesdk) `Imagens/computer-security/asset-p1101-01.png` · [Original PDF p. 1101 — check-p1101 no Drive](https://drive.google.com/file/d/1UMMRKN4kayySAR1x0DDG3wlP9qGkrpb1/view?usp=drivesdk) `Imagens/computer-security/check-p1101.png`
 
 <!-- PDF_PAGE: 1102 -->
 
@@ -26039,7 +26039,7 @@ permuted.
 
                                 Page 1102 of 1641
 
-[Original PDF p. 1102 — check-p1102](../figures/check-p1102.png)
+[Original PDF p. 1102 — check-p1102 no Drive](https://drive.google.com/file/d/1Swa5spaRZqpl-P_eyj_zc8yq1W1Y4MoU/view?usp=drivesdk) `Imagens/computer-security/check-p1102.png`
 
 <!-- PDF_PAGE: 1103 -->
 
@@ -26104,7 +26104,7 @@ Security           80          112        128           192         256         
            quite similar. The algorithm takes as input a message with a maximum length of
                                            Page 1104 of 1641
 
-[Original PDF p. 1104 — check-p1104](../figures/check-p1104.png)
+[Original PDF p. 1104 — check-p1104 no Drive](https://drive.google.com/file/d/1lKUYEQ3Jj7NsfU7IXDiOULxz02DFAHgf/view?usp=drivesdk) `Imagens/computer-security/check-p1104.png`
 
 <!-- PDF_PAGE: 1105 -->
 
@@ -26174,7 +26174,7 @@ Boolean functions based on AND, OR, NOT, and XOR.
 
 The image prints the eight initial SHA-512 hash words in hexadecimal.
 
-[Original PDF p. 1105 — asset-p1105-01](../figures/asset-p1105-01.png) · [Original PDF p. 1105 — check-p1105](../figures/check-p1105.png)
+[Original PDF p. 1105 — asset-p1105-01 no Drive](https://drive.google.com/file/d/1TDkqCncsLkg889z8gJcpUaKbRW8U5818/view?usp=drivesdk) `Imagens/computer-security/asset-p1105-01.png` · [Original PDF p. 1105 — check-p1105 no Drive](https://drive.google.com/file/d/1RJLsJ5QyWftzUZ6rKg2HvtRgYV9Ngq82/view?usp=drivesdk) `Imagens/computer-security/check-p1105.png`
 
 <!-- PDF_PAGE: 1106 -->
 
@@ -26197,7 +26197,7 @@ X
 
 SHA-512 pads and divides the input into 1,024-bit blocks before chaining the compression results.
 
-[Original PDF p. 1106 — asset-p1106-01](../figures/asset-p1106-01.png) · [Original PDF p. 1106 — check-p1106](../figures/check-p1106.png)
+[Original PDF p. 1106 — asset-p1106-01 no Drive](https://drive.google.com/file/d/139UlG8Za47fGE8fEXcJZoNN28lLGQZRF/view?usp=drivesdk) `Imagens/computer-security/asset-p1106-01.png` · [Original PDF p. 1106 — check-p1106 no Drive](https://drive.google.com/file/d/1xMrRkyaW9qwDM_FBo0aWKzM9u0m9eR-w/view?usp=drivesdk) `Imagens/computer-security/check-p1106.png`
 
 <!-- PDF_PAGE: 1107 -->
 
@@ -26213,7 +26213,7 @@ produces results that are well mixed; that is, it is unlikely that two messages
 
 The SHA-512 compression diagram shows the message schedule and 80 rounds.
 
-[Original PDF p. 1107 — asset-p1107-01](../figures/asset-p1107-01.png) · [Original PDF p. 1107 — check-p1107](../figures/check-p1107.png)
+[Original PDF p. 1107 — asset-p1107-01 no Drive](https://drive.google.com/file/d/1ZorL4IBEvSlkxlROAMYCqAL8H8i-n6cb/view?usp=drivesdk) `Imagens/computer-security/asset-p1107-01.png` · [Original PDF p. 1107 — check-p1107 no Drive](https://drive.google.com/file/d/1ALdDnP4hlcTMsnRbHFlSRVVTRtGw_4WR/view?usp=drivesdk) `Imagens/computer-security/check-p1107.png`
 
 <!-- PDF_PAGE: 1108 -->
 
@@ -26309,7 +26309,7 @@ The HMAC notation panel defines the embedded hash, key, blocks, pads, and length
 
 A second source rendering repeats the HMAC notation panel.
 
-[Original PDF p. 1112 — asset-p1112-01](../figures/asset-p1112-01.png) · [Original PDF p. 1112 — asset-p1112-02](../figures/asset-p1112-02.png) · [Original PDF p. 1112 — check-p1112](../figures/check-p1112.png)
+[Original PDF p. 1112 — asset-p1112-01 no Drive](https://drive.google.com/file/d/1ggSzr5CntXCsW8yLCyTXJ8obXqFbLJBk/view?usp=drivesdk) `Imagens/computer-security/asset-p1112-01.png` · [Original PDF p. 1112 — asset-p1112-02 no Drive](https://drive.google.com/file/d/1WE3qaYoIBvHLOAbeKU36f5BOdalNac6q/view?usp=drivesdk) `Imagens/computer-security/asset-p1112-02.png` · [Original PDF p. 1112 — check-p1112 no Drive](https://drive.google.com/file/d/1zWHPVTVKVjXBK4D4UmhAfwiBvK50IKZh/view?usp=drivesdk) `Imagens/computer-security/check-p1112.png`
 
 <!-- PDF_PAGE: 1113 -->
 
@@ -26335,7 +26335,7 @@ The HMAC diagram uses inner and outer keyed hash operations and the two pads.
 
 The displayed HMAC equation combines the padded key, two pad constants, and message.
 
-[Original PDF p. 1113 — asset-p1113-01](../figures/asset-p1113-01.png) · [Original PDF p. 1113 — asset-p1113-02](../figures/asset-p1113-02.png) · [Original PDF p. 1113 — check-p1113](../figures/check-p1113.png)
+[Original PDF p. 1113 — asset-p1113-01 no Drive](https://drive.google.com/file/d/1n-yq8cDv0Z8671E7OUGq1-Z8TElIGy-k/view?usp=drivesdk) `Imagens/computer-security/asset-p1113-01.png` · [Original PDF p. 1113 — asset-p1113-02 no Drive](https://drive.google.com/file/d/1o1i2l8Ck2faRNCGLD9k4a-pKnZIYPBKI/view?usp=drivesdk) `Imagens/computer-security/asset-p1113-02.png` · [Original PDF p. 1113 — check-p1113 no Drive](https://drive.google.com/file/d/16AyYnu5pKQIQoRzj9GqZmLSdKFuWtZHv/view?usp=drivesdk) `Imagens/computer-security/check-p1113.png`
 
 <!-- PDF_PAGE: 1114 -->
 
@@ -26401,7 +26401,7 @@ requires 264 observed blocks (272 bits) generated using the same key. On a 1-
 
                                  Page 1115 of 1641
 
-[Original PDF p. 1115 — check-p1115](../figures/check-p1115.png)
+[Original PDF p. 1115 — check-p1115 no Drive](https://drive.google.com/file/d/1GjGMAq9OcKtZSEuNfROlZHdsDAOfHR7Z/view?usp=drivesdk) `Imagens/computer-security/check-p1115.png`
 
 <!-- PDF_PAGE: 1116 -->
 
@@ -26417,7 +26417,7 @@ function for HMAC, although use of MD5 is now uncommon.
 
                                Page 1116 of 1641
 
-[Original PDF p. 1116 — check-p1116](../figures/check-p1116.png)
+[Original PDF p. 1116 — check-p1116 no Drive](https://drive.google.com/file/d/1XXNpFM1Atji468L80CeNGQ2ujLuv-EP-/view?usp=drivesdk) `Imagens/computer-security/check-p1116.png`
 
 <!-- PDF_PAGE: 1117 -->
 
@@ -26445,7 +26445,7 @@ The diagram uses the following terms. n refers to block length in bits. UpperCas
 
 OCB authenticated encryption offsets message blocks and supplies a final tag.
 
-[Original PDF p. 1118 — asset-p1118-01](../figures/asset-p1118-01.png) · [Original PDF p. 1118 — check-p1118](../figures/check-p1118.png)
+[Original PDF p. 1118 — asset-p1118-01 no Drive](https://drive.google.com/file/d/1u0K-65xlI6gixTdfk6STZ2x_p4-tZizE/view?usp=drivesdk) `Imagens/computer-security/asset-p1118-01.png` · [Original PDF p. 1118 — check-p1118 no Drive](https://drive.google.com/file/d/1F4w4XwyuJeUf6so9hacKn3TGSsusUtYk/view?usp=drivesdk) `Imagens/computer-security/check-p1118.png`
 
 <!-- PDF_PAGE: 1119 -->
 
@@ -26503,7 +26503,7 @@ in a manner outside the scope of the specification.
 
                                   Page 1120 of 1641
 
-[Original PDF p. 1120 — check-p1120](../figures/check-p1120.png)
+[Original PDF p. 1120 — check-p1120 no Drive](https://drive.google.com/file/d/1VyDyZuHl54rhRXOWv6rUOK91nH8DUuzi/view?usp=drivesdk) `Imagens/computer-security/check-p1120.png`
 
 <!-- PDF_PAGE: 1121 -->
 
@@ -26548,7 +26548,7 @@ easy to see that decryption is the inverse of encryption. We have
 
                                   Page 1121 of 1641
 
-[Original PDF p. 1121 — check-p1121](../figures/check-p1121.png)
+[Original PDF p. 1121 — check-p1121 no Drive](https://drive.google.com/file/d/1RxaItgcEpw0lERfimoYwwrxFhiQO9zvr/view?usp=drivesdk) `Imagens/computer-security/check-p1121.png`
 
 <!-- PDF_PAGE: 1122 -->
 
@@ -26570,7 +26570,7 @@ algorithm OCB-Decrypt K (N, M) Partition M into M[1] . . . M[m] L←L(0)←EK(0�
 
 The figure displays the textbook OCB encryption and decryption algorithms.
 
-[Original PDF p. 1122 — asset-p1122-01](../figures/asset-p1122-01.png) · [Original PDF p. 1122 — check-p1122](../figures/check-p1122.png)
+[Original PDF p. 1122 — asset-p1122-01 no Drive](https://drive.google.com/file/d/1aEHzswKj9hc6ThIzMbe_8a2JxGTLkZu8/view?usp=drivesdk) `Imagens/computer-security/asset-p1122-01.png` · [Original PDF p. 1122 — check-p1122 no Drive](https://drive.google.com/file/d/1cuT0NPoAowrpemwxmsxGlJ4mowPSCJlv/view?usp=drivesdk) `Imagens/computer-security/check-p1122.png`
 
 <!-- PDF_PAGE: 1123 -->
 
@@ -26630,7 +26630,7 @@ This is equivalent to saying
 
                                  Page 1124 of 1641
 
-[Original PDF p. 1124 — check-p1124](../figures/check-p1124.png)
+[Original PDF p. 1124 — check-p1124 no Drive](https://drive.google.com/file/d/1yoDoh4w-Y9szZdKRns2jEE5n1o3GfaOG/view?usp=drivesdk) `Imagens/computer-security/check-p1124.png`
 
 <!-- PDF_PAGE: 1125 -->
 
@@ -26680,7 +26680,7 @@ An example, from [SING99], is shown in Figure 21.8. For this example, the keys w
 
 The RSA overview distinguishes key generation, public and private components, encryption, and decryption.
 
-[Original PDF p. 1125 — asset-p1125-01](../figures/asset-p1125-01.png) · [Original PDF p. 1125 — check-p1125](../figures/check-p1125.png)
+[Original PDF p. 1125 — asset-p1125-01 no Drive](https://drive.google.com/file/d/1AX-60r7clHYCqceuPFUCc0zO68tUqye6/view?usp=drivesdk) `Imagens/computer-security/asset-p1125-01.png` · [Original PDF p. 1125 — check-p1125 no Drive](https://drive.google.com/file/d/1nfy50injaSFG-saF7zda_hmQ-IZOHYB8/view?usp=drivesdk) `Imagens/computer-security/check-p1125.png`
 
 <!-- PDF_PAGE: 1126 -->
 
@@ -26729,7 +26729,7 @@ For decryption, we calculate 𝑀 = 1123 mod 187:
 
 The small RSA example maps plaintext 88 to ciphertext 11 and back to plaintext 88.
 
-[Original PDF p. 1126 — asset-p1126-01](../figures/asset-p1126-01.png) · [Original PDF p. 1126 — check-p1126](../figures/check-p1126.png)
+[Original PDF p. 1126 — asset-p1126-01 no Drive](https://drive.google.com/file/d/153BeM8RAu1bGKL2dzO4hOll_1Zy0Zvj-/view?usp=drivesdk) `Imagens/computer-security/asset-p1126-01.png` · [Original PDF p. 1126 — check-p1126 no Drive](https://drive.google.com/file/d/1ktHSVckEUuCuxdQrqGWxhxY4Ue9CfeyO/view?usp=drivesdk) `Imagens/computer-security/check-p1126.png`
 
 <!-- PDF_PAGE: 1127 -->
 
@@ -26776,7 +26776,7 @@ Table 21.2 Progress in Factorization
 
                                 Page 1127 of 1641
 
-[Original PDF p. 1127 — check-p1127](../figures/check-p1127.png)
+[Original PDF p. 1127 — check-p1127 no Drive](https://drive.google.com/file/d/1arkoV8mK3eq3W9AjGj4ephjttJRpEyGT/view?usp=drivesdk) `Imagens/computer-security/check-p1127.png`
 
 <!-- PDF_PAGE: 1128 -->
 
@@ -26857,7 +26857,7 @@ RSA Data Security reports a 2 to 10% performance penalty for blinding.
 
                                  Page 1131 of 1641
 
-[Original PDF p. 1131 — check-p1131](../figures/check-p1131.png)
+[Original PDF p. 1131 — check-p1131 no Drive](https://drive.google.com/file/d/1tgH4CsuHWS2rtgWY43Up8gKnuRo_nWIa/view?usp=drivesdk) `Imagens/computer-security/check-p1131.png`
 
 <!-- PDF_PAGE: 1132 -->
 
@@ -26906,7 +26906,7 @@ We denote this value as
 
                                        Page 1132 of 1641
 
-[Original PDF p. 1132 — check-p1132](../figures/check-p1132.png)
+[Original PDF p. 1132 — check-p1132 no Drive](https://drive.google.com/file/d/17yn5nl6SCfe2-piw0TScKxfDO4FwpnQv/view?usp=drivesdk) `Imagens/computer-security/check-p1132.png`
 
 <!-- PDF_PAGE: 1133 -->
 
@@ -26936,7 +26936,7 @@ two calculations produce identical results:
 
                                        Page 1133 of 1641
 
-[Original PDF p. 1133 — check-p1133](../figures/check-p1133.png)
+[Original PDF p. 1133 — check-p1133 no Drive](https://drive.google.com/file/d/1XLxERmrINtO5UGB6Km8skVEpAuBVhbQq/view?usp=drivesdk) `Imagens/computer-security/check-p1133.png`
 
 <!-- PDF_PAGE: 1134 -->
 
@@ -26962,7 +26962,7 @@ For example, to determine the private key of user B, an adversary must compute
 
 The Diffie-Hellman figure separates shared public parameters, each party’s private/public key pair, and shared-secret computation.
 
-[Original PDF p. 1134 — asset-p1134-01](../figures/asset-p1134-01.png) · [Original PDF p. 1134 — check-p1134](../figures/check-p1134.png)
+[Original PDF p. 1134 — asset-p1134-01 no Drive](https://drive.google.com/file/d/1aqDpKwarDt1GPh_Kg4w2Xw6UVnKNqpK-/view?usp=drivesdk) `Imagens/computer-security/asset-p1134-01.png` · [Original PDF p. 1134 — check-p1134 no Drive](https://drive.google.com/file/d/1WJL0fiuigTr1L_UBDJv9ySiU_ahnMXcl/view?usp=drivesdk) `Imagens/computer-security/check-p1134.png`
 
 <!-- PDF_PAGE: 1135 -->
 
@@ -27009,7 +27009,7 @@ Figure 21.10 shows a simple key exchange protocol that makes use of the
 Diffie-Hellman calculation. Suppose user A wishes to set up a connection with
                                       Page 1135 of 1641
 
-[Original PDF p. 1135 — check-p1135](../figures/check-p1135.png)
+[Original PDF p. 1135 — check-p1135 no Drive](https://drive.google.com/file/d/1ZIDio8j3Ij9OSUG-c5CHADiKru3N2LB5/view?usp=drivesdk) `Imagens/computer-security/check-p1135.png`
 
 <!-- PDF_PAGE: 1136 -->
 
@@ -27034,7 +27034,7 @@ Diffie-Hellman Key Exchange
 
 The Alice and Bob diagram illustrates a textbook Diffie-Hellman exchange and independent shared-secret derivation.
 
-[Original PDF p. 1136 — asset-p1136-01](../figures/asset-p1136-01.png) · [Original PDF p. 1136 — check-p1136](../figures/check-p1136.png)
+[Original PDF p. 1136 — asset-p1136-01 no Drive](https://drive.google.com/file/d/1jzWo2G-GpDiE75UjKddUWrmSWMBejrho/view?usp=drivesdk) `Imagens/computer-security/asset-p1136-01.png` · [Original PDF p. 1136 — check-p1136 no Drive](https://drive.google.com/file/d/1Zz6k6NcUg3yVZ9fyq_sb77wv1RJQLwE2/view?usp=drivesdk) `Imagens/computer-security/check-p1136.png`
 
 <!-- PDF_PAGE: 1137 -->
 
@@ -27076,7 +27076,7 @@ digital signatures and public-key certificates; as mentioned in Chapter 2.
 
                                 Page 1138 of 1641
 
-[Original PDF p. 1138 — check-p1138](../figures/check-p1138.png)
+[Original PDF p. 1138 — check-p1138 no Drive](https://drive.google.com/file/d/1Rgpj4buZXWjm7bu1w9V0AK1xbTl8rved/view?usp=drivesdk) `Imagens/computer-security/check-p1138.png`
 
 <!-- PDF_PAGE: 1139 -->
 
@@ -27118,7 +27118,7 @@ it is only recently that products have begun to appear, and that there has been
 
                                 Page 1139 of 1641
 
-[Original PDF p. 1139 — check-p1139](../figures/check-p1139.png)
+[Original PDF p. 1139 — check-p1139 no Drive](https://drive.google.com/file/d/16hLFdQZu7Z8fkcmbQzmajH8ZkVv979WE/view?usp=drivesdk) `Imagens/computer-security/check-p1139.png`
 
 <!-- PDF_PAGE: 1140 -->
 
@@ -27152,7 +27152,7 @@ include these new algorithms as they become accepted and standardized.
 
                                 Page 1140 of 1641
 
-[Original PDF p. 1140 — check-p1140](../figures/check-p1140.png)
+[Original PDF p. 1140 — check-p1140 no Drive](https://drive.google.com/file/d/14K3fSfniJm9AJDSA4_cembCWVGQWVStW/view?usp=drivesdk) `Imagens/computer-security/check-p1140.png`
 
 <!-- PDF_PAGE: 1141 -->
 
@@ -27187,7 +27187,7 @@ Key Terms
 
                          Page 1141 of 1641
 
-[Original PDF p. 1141 — check-p1141](../figures/check-p1141.png)
+[Original PDF p. 1141 — check-p1141 no Drive](https://drive.google.com/file/d/1vcgQkCfWRLFHHOU0XBjTGrFjijJRuzC3/view?usp=drivesdk) `Imagens/computer-security/check-p1141.png`
 
 <!-- PDF_PAGE: 1142 -->
 
@@ -27258,7 +27258,7 @@ The exercise image shows a hash-like sum reduced modulo n.
 
 The exercise image shows the sum of squared components reduced modulo n.
 
-[Original PDF p. 1143 — asset-p1143-01](../figures/asset-p1143-01.png) · [Original PDF p. 1143 — asset-p1143-02](../figures/asset-p1143-02.png) · [Original PDF p. 1143 — check-p1143](../figures/check-p1143.png)
+[Original PDF p. 1143 — asset-p1143-01 no Drive](https://drive.google.com/file/d/1bvNCwesVZDfeY5NjwfSDH0IMxmTUV_EX/view?usp=drivesdk) `Imagens/computer-security/asset-p1143-01.png` · [Original PDF p. 1143 — asset-p1143-02 no Drive](https://drive.google.com/file/d/11EasNENxPRG7eKJOP5Z82uWMAVAMwYST/view?usp=drivesdk) `Imagens/computer-security/asset-p1143-02.png` · [Original PDF p. 1143 — check-p1143 no Drive](https://drive.google.com/file/d/1BvlCLARkz4cQ_7d7CgvAwWsDl9kIB7z9/view?usp=drivesdk) `Imagens/computer-security/check-p1143.png`
 
 <!-- PDF_PAGE: 1144 -->
 
@@ -27309,7 +27309,7 @@ sent to a user whose public key is          What is the plaintext M?
 
 The HMAC diagram separates the state precomputed for a key from the operations computed for each message.
 
-[Original PDF p. 1145 — asset-p1145-01](../figures/asset-p1145-01.png) · [Original PDF p. 1145 — check-p1145](../figures/check-p1145.png)
+[Original PDF p. 1145 — asset-p1145-01 no Drive](https://drive.google.com/file/d/16atC694MxtNnGFcfHV-mvcHaknn9P5Sa/view?usp=drivesdk) `Imagens/computer-security/asset-p1145-01.png` · [Original PDF p. 1145 — check-p1145 no Drive](https://drive.google.com/file/d/1R0IYWMQ7SXYGq7a59ZyG2BNK_87kWw-P/view?usp=drivesdk) `Imagens/computer-security/check-p1145.png`
 
 <!-- PDF_PAGE: 1146 -->
 
@@ -27369,7 +27369,7 @@ This is an expression from the exercise with its stated assumptions and example 
 
 The RSA exercise inset displays the textbook expression for D in the specified example.
 
-[Original PDF p. 1146 — asset-p1146-01](../figures/asset-p1146-01.png) · [Original PDF p. 1146 — check-p1146](../figures/check-p1146.png)
+[Original PDF p. 1146 — asset-p1146-01 no Drive](https://drive.google.com/file/d/1sFk-Cf9mlAOMBPZGAuujwyB0JQX79ZpP/view?usp=drivesdk) `Imagens/computer-security/asset-p1146-01.png` · [Original PDF p. 1146 — check-p1146 no Drive](https://drive.google.com/file/d/1QC_1Y3xg56hZwEofjtddb7ToQmKEO2m3/view?usp=drivesdk) `Imagens/computer-security/check-p1146.png`
 
 <!-- PDF_PAGE: 1147 -->
 
@@ -27444,7 +27444,7 @@ enhancement to the MIME Internet e-mail format standard.
 
                               Page 1149 of 1641
 
-[Original PDF p. 1149 — check-p1149](../figures/check-p1149.png)
+[Original PDF p. 1149 — check-p1149 no Drive](https://drive.google.com/file/d/1b0E06Tq5WwW_LefnsZd2cHtjj07NBnQs/view?usp=drivesdk) `Imagens/computer-security/check-p1149.png`
 
 <!-- PDF_PAGE: 1150 -->
 
@@ -27492,7 +27492,7 @@ Table 22.1 S/MIME Content Types
 | Application | pkcs7-mime | signedData         | A signed S/MIME entity                                                                   |
 |             | pkcs7-mime | envelopedData      | An encrypted S/MIME entity                                                               |
 
-[Original PDF p. 1152 — check-p1152](../figures/check-p1152.png)
+[Original PDF p. 1152 — check-p1152 no Drive](https://drive.google.com/file/d/134-_6bUnG0TACxIDDFeAoEm6EmXmTSUC/view?usp=drivesdk) `Imagens/computer-security/check-p1152.png`
 
 <!-- PDF_PAGE: 1153 -->
 
@@ -27517,7 +27517,7 @@ Part (a): Sender signs, and then encrypts message . The sign function, such as R
 
 The S/MIME example signs and wraps a message and then verifies it after decryption.
 
-[Original PDF p. 1153 — asset-p1153-01](../figures/asset-p1153-01.png) · [Original PDF p. 1153 — check-p1153](../figures/check-p1153.png)
+[Original PDF p. 1153 — asset-p1153-01 no Drive](https://drive.google.com/file/d/1ZoG8wh5H-a5EMMkIa5ZJVVV429MVSvGJ/view?usp=drivesdk) `Imagens/computer-security/asset-p1153-01.png` · [Original PDF p. 1153 — check-p1153 no Drive](https://drive.google.com/file/d/16OD4trgvfMyhc1rOw96QkFnc1z6icG4G/view?usp=drivesdk) `Imagens/computer-security/check-p1153.png`
 
 <!-- PDF_PAGE: 1154 -->
 
@@ -27564,7 +27564,7 @@ the signature alone or the signature plus the message are mapped into printable
 
                                 Page 1154 of 1641
 
-[Original PDF p. 1154 — check-p1154](../figures/check-p1154.png)
+[Original PDF p. 1154 — check-p1154 no Drive](https://drive.google.com/file/d/1Go9Pk-o2v0daBsrWFuWJ_LfOG_1uRdAq/view?usp=drivesdk) `Imagens/computer-security/check-p1154.png`
 
 <!-- PDF_PAGE: 1155 -->
 
@@ -27608,7 +27608,7 @@ X.509v3 that we discuss in Chapter 23.
 
                                 Page 1155 of 1641
 
-[Original PDF p. 1155 — check-p1155](../figures/check-p1155.png)
+[Original PDF p. 1155 — check-p1155 no Drive](https://drive.google.com/file/d/1iSx75CDiRSsOPIINXDy0QtUGXpwXsnH3/view?usp=drivesdk) `Imagens/computer-security/check-p1155.png`
 
 <!-- PDF_PAGE: 1156 -->
 
@@ -27659,7 +27659,7 @@ Two other concepts need to be defined. An administrative management domain (ADMD
 
 The mail architecture distinguishes user, submission, transfer, delivery, and store functions.
 
-[Original PDF p. 1159 — asset-p1159-01](../figures/asset-p1159-01.png) · [Original PDF p. 1159 — check-p1159](../figures/check-p1159.png)
+[Original PDF p. 1159 — asset-p1159-01 no Drive](https://drive.google.com/file/d/1kmA3IC8X7v1EWuhCLYY2_ac0MM8pXMW7/view?usp=drivesdk) `Imagens/computer-security/asset-p1159-01.png` · [Original PDF p. 1159 — check-p1159 no Drive](https://drive.google.com/file/d/1x7uFZg-pYP4esBvq_SppTNqv7vT6Ewk3/view?usp=drivesdk) `Imagens/computer-security/check-p1159.png`
 
 <!-- PDF_PAGE: 1160 -->
 
@@ -27673,7 +27673,7 @@ mapping between the name of a host on the Internet and its numerical address.
 
                               Page 1160 of 1641
 
-[Original PDF p. 1160 — check-p1160](../figures/check-p1160.png)
+[Original PDF p. 1160 — check-p1160 no Drive](https://drive.google.com/file/d/1X0qiwHCYtEvkEM4t0zewWr46L14ud5FQ/view?usp=drivesdk) `Imagens/computer-security/check-p1160.png`
 
 <!-- PDF_PAGE: 1161 -->
 
@@ -27713,7 +27713,7 @@ headers, is signed by the e-mail provider using the provider’s private key. Th
 
                                Page 1161 of 1641
 
-[Original PDF p. 1161 — check-p1161](../figures/check-p1161.png)
+[Original PDF p. 1161 — check-p1161 no Drive](https://drive.google.com/file/d/1_Ea4jWubR_JLJ_CmisFxN-KUQ5wwV9BN/view?usp=drivesdk) `Imagens/computer-security/check-p1161.png`
 
 <!-- PDF_PAGE: 1162 -->
 
@@ -27745,7 +27745,7 @@ A), and a receiving message user agent. Initially, the message user agent, or M
 
 DKIM signing occurs at the originating network and verification uses the sender’s published DNS public key.
 
-[Original PDF p. 1162 — asset-p1162-01](../figures/asset-p1162-01.png) · [Original PDF p. 1162 — check-p1162](../figures/check-p1162.png)
+[Original PDF p. 1162 — asset-p1162-01 no Drive](https://drive.google.com/file/d/1S_3--2PkLzC4w242P1EimBkZ4SnNdebx/view?usp=drivesdk) `Imagens/computer-security/asset-p1162-01.png` · [Original PDF p. 1162 — check-p1162 no Drive](https://drive.google.com/file/d/15UC9MAv1tgO0DI5OevmoN6dUP1kbnPX-/view?usp=drivesdk) `Imagens/computer-security/check-p1162.png`
 
 <!-- PDF_PAGE: 1163 -->
 
@@ -27787,7 +27787,7 @@ Two important TLS concepts are the TLS session and the TLS connection, which are
 
 The TLS stack diagram positions handshake, record, and application protocols over TCP/IP.
 
-[Original PDF p. 1165 — asset-p1165-01](../figures/asset-p1165-01.png) · [Original PDF p. 1165 — check-p1165](../figures/check-p1165.png)
+[Original PDF p. 1165 — asset-p1165-01 no Drive](https://drive.google.com/file/d/1LzusChfBYYq-ZNH9LDlEnHmYeNcMbJ6l/view?usp=drivesdk) `Imagens/computer-security/asset-p1165-01.png` · [Original PDF p. 1165 — check-p1165 no Drive](https://drive.google.com/file/d/1SMFFK9IjhZJCZ55yj1GEPQShHFmUZaG3/view?usp=drivesdk) `Imagens/computer-security/check-p1165.png`
 
 <!-- PDF_PAGE: 1166 -->
 
@@ -27823,7 +27823,7 @@ The operation involves the following six components mentioned in the diagram fro
 
 The original TLS record diagram shows the transformation and header sequence for the configuration described in the chapter.
 
-[Original PDF p. 1167 — asset-p1167-01](../figures/asset-p1167-01.png) · [Original PDF p. 1167 — check-p1167](../figures/check-p1167.png)
+[Original PDF p. 1167 — asset-p1167-01 no Drive](https://drive.google.com/file/d/1tXETlUedSnEsQ7-dl7mrxt5stANQDGY0/view?usp=drivesdk) `Imagens/computer-security/asset-p1167-01.png` · [Original PDF p. 1167 — check-p1167 no Drive](https://drive.google.com/file/d/1j9VMYWSKDRfKgp3yue-jJVqG1iyGoflM/view?usp=drivesdk) `Imagens/computer-security/check-p1167.png`
 
 <!-- PDF_PAGE: 1168 -->
 
@@ -27880,7 +27880,7 @@ client, which sends a client_hello message with the following parameters:
 
 The source shows the message phases of the illustrated TLS handshake version.
 
-[Original PDF p. 1170 — asset-p1170-01](../figures/asset-p1170-01.png) · [Original PDF p. 1170 — check-p1170](../figures/check-p1170.png)
+[Original PDF p. 1170 — asset-p1170-01 no Drive](https://drive.google.com/file/d/1fhSybd4DKZwW5ulCD6yU601svjOdEum1/view?usp=drivesdk) `Imagens/computer-security/asset-p1170-01.png` · [Original PDF p. 1170 — check-p1170 no Drive](https://drive.google.com/file/d/1pruiV6kh_x42u7fC-rZpwWQRoPSLpUnQ/view?usp=drivesdk) `Imagens/computer-security/check-p1170.png`
 
 <!-- PDF_PAGE: 1171 -->
 
@@ -27922,7 +27922,7 @@ server_hello parameters are acceptable. If all is satisfactory, the client sends
 
                                  Page 1171 of 1641
 
-[Original PDF p. 1171 — check-p1171](../figures/check-p1171.png)
+[Original PDF p. 1171 — check-p1171 no Drive](https://drive.google.com/file/d/1E1Jh4w3lhmuoKuOXQ0jxmxJMo22ze4YB/view?usp=drivesdk) `Imagens/computer-security/check-p1171.png`
 
 <!-- PDF_PAGE: 1172 -->
 
@@ -27966,7 +27966,7 @@ only willing to send heartbeat_request messages.
 
                                 Page 1172 of 1641
 
-[Original PDF p. 1172 — check-p1172](../figures/check-p1172.png)
+[Original PDF p. 1172 — check-p1172 no Drive](https://drive.google.com/file/d/1XkAUbthVzfECbKMcIdrdUhrzF3pJcyRs/view?usp=drivesdk) `Imagens/computer-security/check-p1172.png`
 
 <!-- PDF_PAGE: 1173 -->
 
@@ -28216,7 +28216,7 @@ Figure 22.8 IPsec ESP Format
 
 The IPsec ESP header and trailer diagram marks fields and distinguishes confidentiality from authentication coverage.
 
-[Original PDF p. 1190 — asset-p1190-01](../figures/asset-p1190-01.png) · [Original PDF p. 1190 — check-p1190](../figures/check-p1190.png)
+[Original PDF p. 1190 — asset-p1190-01 no Drive](https://drive.google.com/file/d/1ZOS7aODuzpf9SA4rvx4RDuUFwuNejHve/view?usp=drivesdk) `Imagens/computer-security/asset-p1190-01.png` · [Original PDF p. 1190 — check-p1190 no Drive](https://drive.google.com/file/d/1rBFerbyBG4GwRAZIdkMqFq_-8G6SHwpT/view?usp=drivesdk) `Imagens/computer-security/check-p1190.png`
 
 <!-- PDF_PAGE: 1191 -->
 
@@ -28258,7 +28258,7 @@ unprotected packets generated by such hosts are tunneled through external
 
                                 Page 1191 of 1641
 
-[Original PDF p. 1191 — check-p1191](../figures/check-p1191.png)
+[Original PDF p. 1191 — check-p1191 no Drive](https://drive.google.com/file/d/1P9QJz-f7KnINodH3vDLQQm_FDqyvOx3j/view?usp=drivesdk) `Imagens/computer-security/check-p1191.png`
 
 <!-- PDF_PAGE: 1192 -->
 
@@ -28288,7 +28288,7 @@ IP packet, including the inner IP header.
 
                                  Page 1192 of 1641
 
-[Original PDF p. 1192 — check-p1192](../figures/check-p1192.png)
+[Original PDF p. 1192 — check-p1192 no Drive](https://drive.google.com/file/d/14O79_GN6mHxPk35TrlpCBNcqjT9HPM4F/view?usp=drivesdk) `Imagens/computer-security/check-p1192.png`
 
 <!-- PDF_PAGE: 1193 -->
 
@@ -28316,7 +28316,7 @@ tunnel mode
 
                           Page 1193 of 1641
 
-[Original PDF p. 1193 — check-p1193](../figures/check-p1193.png)
+[Original PDF p. 1193 — check-p1193 no Drive](https://drive.google.com/file/d/1B2Gy_W8iqYjRSkKbB-tCqAORYUB2UUzl/view?usp=drivesdk) `Imagens/computer-security/check-p1193.png`
 
 <!-- PDF_PAGE: 1194 -->
 
@@ -28391,7 +28391,7 @@ not yet been received.
 
 The replay-defense example checks a received sequence number against a sliding window.
 
-[Original PDF p. 1196 — asset-p1196-01](../figures/asset-p1196-01.png) · [Original PDF p. 1196 — check-p1196](../figures/check-p1196.png)
+[Original PDF p. 1196 — asset-p1196-01 no Drive](https://drive.google.com/file/d/1LkwEl7XwRjhWR16LiMG_HOuf6TI2LUGl/view?usp=drivesdk) `Imagens/computer-security/asset-p1196-01.png` · [Original PDF p. 1196 — check-p1196 no Drive](https://drive.google.com/file/d/1fzq9ck6LT9v1coxRlOJs6NjAXjxN6DwI/view?usp=drivesdk) `Imagens/computer-security/check-p1196.png`
 
 <!-- PDF_PAGE: 1197 -->
 
@@ -28427,7 +28427,7 @@ as follows:
 
                           Page 1197 of 1641
 
-[Original PDF p. 1197 — check-p1197](../figures/check-p1197.png)
+[Original PDF p. 1197 — check-p1197 no Drive](https://drive.google.com/file/d/1cpPks5np593sTVvVhsHRO10UF3U53VPb/view?usp=drivesdk) `Imagens/computer-security/check-p1197.png`
 
 <!-- PDF_PAGE: 1198 -->
 
@@ -28510,7 +28510,7 @@ Step 3. This step is given below the image of Step 1. The workstation prompts th
 
 The Kerberos diagram distinguishes the authentication server, ticket granting server, client, and application server.
 
-[Original PDF p. 1201 — asset-p1201-01](../figures/asset-p1201-01.png) · [Original PDF p. 1201 — check-p1201](../figures/check-p1201.png)
+[Original PDF p. 1201 — asset-p1201-01 no Drive](https://drive.google.com/file/d/1vExqQYPKqrf5bo-40MoF_d3AojoNL3E4/view?usp=drivesdk) `Imagens/computer-security/asset-p1201-01.png` · [Original PDF p. 1201 — check-p1201 no Drive](https://drive.google.com/file/d/1B7_OXY7E22AC-5yP4KPulmiU42QM2idZ/view?usp=drivesdk) `Imagens/computer-security/check-p1201.png`
 
 <!-- PDF_PAGE: 1202 -->
 
@@ -28553,7 +28553,7 @@ sends a message to the AS that includes the user’s ID and a request
 
                              Page 1202 of 1641
 
-[Original PDF p. 1202 — check-p1202](../figures/check-p1202.png)
+[Original PDF p. 1202 — check-p1202 no Drive](https://drive.google.com/file/d/19Sh00-Et1u16Hq2XGhOrbzivuoO4fGB4/view?usp=drivesdk) `Imagens/computer-security/check-p1202.png`
 
 <!-- PDF_PAGE: 1203 -->
 
@@ -28595,7 +28595,7 @@ user and the second course is a security risk. Therefore, the AS
 supplies a ticket good not for a specific application service, but for a
                              Page 1203 of 1641
 
-[Original PDF p. 1203 — check-p1203](../figures/check-p1203.png)
+[Original PDF p. 1203 — check-p1203 no Drive](https://drive.google.com/file/d/1ysOMJ1EOmdm7HJt5yedA5jbrkOv71jSe/view?usp=drivesdk) `Imagens/computer-security/check-p1203.png`
 
 <!-- PDF_PAGE: 1204 -->
 
@@ -28638,7 +28638,7 @@ the incoming information to authenticate the user.
 
                              Page 1204 of 1641
 
-[Original PDF p. 1204 — check-p1204](../figures/check-p1204.png)
+[Original PDF p. 1204 — check-p1204 no Drive](https://drive.google.com/file/d/1KuOo1Rwh_jU4b4wvGWh-Y_SE0RtA7Lok/view?usp=drivesdk) `Imagens/computer-security/check-p1204.png`
 
 <!-- PDF_PAGE: 1205 -->
 
@@ -28680,7 +28680,7 @@ prove anyone’s identity, but is a way to distribute keys securely. It is
 the authenticator that proves the client’s identity. Because the
                              Page 1205 of 1641
 
-[Original PDF p. 1205 — check-p1205](../figures/check-p1205.png)
+[Original PDF p. 1205 — check-p1205 no Drive](https://drive.google.com/file/d/1SopJ20jpCZzFcNovZw1gpHM-mujsC3fd/view?usp=drivesdk) `Imagens/computer-security/check-p1205.png`
 
 <!-- PDF_PAGE: 1206 -->
 
@@ -28720,7 +28720,7 @@ between the two or to exchange a new session key for that purpose.
 
                              Page 1206 of 1641
 
-[Original PDF p. 1206 — check-p1206](../figures/check-p1206.png)
+[Original PDF p. 1206 — check-p1206 no Drive](https://drive.google.com/file/d/1aqntDcNnlUiTtg4QQ5e9-n-yzteqGvHN/view?usp=drivesdk) `Imagens/computer-security/check-p1206.png`
 
 <!-- PDF_PAGE: 1207 -->
 
@@ -28757,7 +28757,7 @@ The two Kerberos servers are registered with each other.
 
 The two-realm Kerberos example illustrates ticket requests across trusted realms.
 
-[Original PDF p. 1208 — asset-p1208-01](../figures/asset-p1208-01.png) · [Original PDF p. 1208 — check-p1208](../figures/check-p1208.png)
+[Original PDF p. 1208 — asset-p1208-01 no Drive](https://drive.google.com/file/d/1cq-jwLADEdTPe3gEEzfE-XJ-255jtRFv/view?usp=drivesdk) `Imagens/computer-security/asset-p1208-01.png` · [Original PDF p. 1208 — check-p1208 no Drive](https://drive.google.com/file/d/1V0rgRGFLglB7ZboOMt67ChM31pFK-uEm/view?usp=drivesdk) `Imagens/computer-security/check-p1208.png`
 
 <!-- PDF_PAGE: 1209 -->
 
@@ -28825,7 +28825,7 @@ Part (b) Certificate revocation list: The list is represented as a stack with th
 
 The X.509 figure shows certificate and revocation-list fields, including the certificate validity interval and signature.
 
-[Original PDF p. 1213 — asset-p1213-01](../figures/asset-p1213-01.png) · [Original PDF p. 1213 — check-p1213](../figures/check-p1213.png)
+[Original PDF p. 1213 — asset-p1213-01 no Drive](https://drive.google.com/file/d/18V_LzLiuyFWhdvkB00c_ACZyIUjl7Wsi/view?usp=drivesdk) `Imagens/computer-security/asset-p1213-01.png` · [Original PDF p. 1213 — check-p1213 no Drive](https://drive.google.com/file/d/1QNZhXpvRRkggxA8bAz9Id_ovKavLgADw/view?usp=drivesdk) `Imagens/computer-security/check-p1213.png`
 
 <!-- PDF_PAGE: 1214 -->
 
@@ -28880,7 +28880,7 @@ applications actually do this. The recent Heartbleed Open SSL bug, which has
 
                                  Page 1215 of 1641
 
-[Original PDF p. 1215 — check-p1215](../figures/check-p1215.png)
+[Original PDF p. 1215 — check-p1215 no Drive](https://drive.google.com/file/d/1Dam1X6radjkWuTVXa0kxPjThuNeoXK-J/view?usp=drivesdk) `Imagens/computer-security/check-p1215.png`
 
 <!-- PDF_PAGE: 1216 -->
 
@@ -28917,7 +28917,7 @@ alternative likely soon.
 
                                 Page 1216 of 1641
 
-[Original PDF p. 1216 — check-p1216](../figures/check-p1216.png)
+[Original PDF p. 1216 — check-p1216 no Drive](https://drive.google.com/file/d/1qPfK6JoUkP5FH8CUupqvDBvaFjvxqFmX/view?usp=drivesdk) `Imagens/computer-security/check-p1216.png`
 
 <!-- PDF_PAGE: 1217 -->
 
@@ -28961,7 +28961,7 @@ labeled Cross-Certification points to the third block labeled Certificate
 
 The PKIX figure connects end entities, registration authority, certificate authority, repository, and CRL issuer.
 
-[Original PDF p. 1218 — asset-p1218-01](../figures/asset-p1218-01.png) · [Original PDF p. 1218 — check-p1218](../figures/check-p1218.png)
+[Original PDF p. 1218 — asset-p1218-01 no Drive](https://drive.google.com/file/d/1yzT0CagiTgVc1c94bRXtzQcI0dDbl9Sa/view?usp=drivesdk) `Imagens/computer-security/asset-p1218-01.png` · [Original PDF p. 1218 — check-p1218 no Drive](https://drive.google.com/file/d/1sPfsz4I8UuM7f8KbpE36TwGMr_3EbIVJ/view?usp=drivesdk) `Imagens/computer-security/check-p1218.png`
 
 <!-- PDF_PAGE: 1219 -->
 
@@ -28982,7 +28982,7 @@ a certificate, and Cross certification between CAs.
 
                                 Page 1219 of 1641
 
-[Original PDF p. 1219 — check-p1219](../figures/check-p1219.png)
+[Original PDF p. 1219 — check-p1219 no Drive](https://drive.google.com/file/d/1DauoXfohMhOc2F9-P-NJjx1YMVbwTYLQ/view?usp=drivesdk) `Imagens/computer-security/check-p1219.png`
 
 <!-- PDF_PAGE: 1220 -->
 
@@ -29010,7 +29010,7 @@ Key Terms
 
                          Page 1220 of 1641
 
-[Original PDF p. 1220 — check-p1220](../figures/check-p1220.png)
+[Original PDF p. 1220 — check-p1220 no Drive](https://drive.google.com/file/d/1NuSZcMevX9BZCLg2XIXSvyvhwoZz4kWc/view?usp=drivesdk) `Imagens/computer-security/check-p1220.png`
 
 <!-- PDF_PAGE: 1221 -->
 
@@ -29082,7 +29082,7 @@ Certificate:
 
                                 Page 1222 of 1641
 
-[Original PDF p. 1222 — check-p1222](../figures/check-p1222.png)
+[Original PDF p. 1222 — check-p1222 no Drive](https://drive.google.com/file/d/1TdVgvGnzablRWb_9_TpCXuaOmGEYfbiZ/view?usp=drivesdk) `Imagens/computer-security/check-p1222.png`
 
 <!-- PDF_PAGE: 1223 -->
 
@@ -29145,7 +29145,7 @@ Chapter Chapter 24
 
                    Page 1225 of 1641
 
-[Original PDF p. 1225 — check-p1225](../figures/check-p1225.png)
+[Original PDF p. 1225 — check-p1225 no Drive](https://drive.google.com/file/d/1-DGTXDmuT5ktjza84MJFCVPW4orTh9yI/view?usp=drivesdk) `Imagens/computer-security/check-p1225.png`
 
 <!-- PDF_PAGE: 1226 -->
 
@@ -29194,7 +29194,7 @@ In a wireless network, the access point broadcasts signals to the end point, suc
 
 The wireless model illustrates communication between an endpoint and an access point.
 
-[Original PDF p. 1228 — asset-p1228-01](../figures/asset-p1228-01.png) · [Original PDF p. 1228 — check-p1228](../figures/check-p1228.png)
+[Original PDF p. 1228 — asset-p1228-01 no Drive](https://drive.google.com/file/d/1evaDH9Mqe-bG2Z_z6MYad5HHdoeVTngd/view?usp=drivesdk) `Imagens/computer-security/asset-p1228-01.png` · [Original PDF p. 1228 — check-p1228 no Drive](https://drive.google.com/file/d/1IpSn2bzxQUBaJXsgarigq7JfLqsEJUJW/view?usp=drivesdk) `Imagens/computer-security/check-p1228.png`
 
 <!-- PDF_PAGE: 1229 -->
 
@@ -29343,7 +29343,7 @@ The four security elements of the mobile device are listed as follows: Firewall,
 
 The mobile device example shows configuration, VPN traffic, authentication, and firewall-scope controls.
 
-[Original PDF p. 1238 — asset-p1238-01](../figures/asset-p1238-01.png) · [Original PDF p. 1238 — check-p1238](../figures/check-p1238.png)
+[Original PDF p. 1238 — asset-p1238-01 no Drive](https://drive.google.com/file/d/1Jd6s25TD91X9WFWwMob-lf8rz6IzYRCr/view?usp=drivesdk) `Imagens/computer-security/asset-p1238-01.png` · [Original PDF p. 1238 — check-p1238 no Drive](https://drive.google.com/file/d/1dm9bftVDLE5xaRVFOK0LtuSfDv3tbsFk/view?usp=drivesdk) `Imagens/computer-security/check-p1238.png`
 
 <!-- PDF_PAGE: 1239 -->
 
@@ -29395,7 +29395,7 @@ rules for mobile device traffic.
 
                                  Page 1241 of 1641
 
-[Original PDF p. 1241 — check-p1241](../figures/check-p1241.png)
+[Original PDF p. 1241 — check-p1241 no Drive](https://drive.google.com/file/d/1TgXN3Y8QfxppFfZF7kzzP6p3cHKncRnZ/view?usp=drivesdk) `Imagens/computer-security/check-p1241.png`
 
 <!-- PDF_PAGE: 1242 -->
 
@@ -29417,7 +29417,7 @@ Table 24.1 IEEE 802.11 Terminology
 | MAC service data unit (MSDU)  | Information that is delivered as a unit between MAC users.                                                                                                  |
 | Station                       | Any device that contains an IEEE 802.11 conformant MAC and physical layer.                                                                                  |
 
-[Original PDF p. 1242 — check-p1242](../figures/check-p1242.png)
+[Original PDF p. 1242 — check-p1242 no Drive](https://drive.google.com/file/d/1rflfa9iBFZka-FTGcYCaH0O7f65o7dlm/view?usp=drivesdk) `Imagens/computer-security/check-p1242.png`
 
 <!-- PDF_PAGE: 1243 -->
 
@@ -29449,7 +29449,7 @@ The stack consists of three layers, listed from bottom to top, along with genera
 
 The IEEE layers diagram separates logical link, media access, and physical operations.
 
-[Original PDF p. 1244 — asset-p1244-01](../figures/asset-p1244-01.png) · [Original PDF p. 1244 — check-p1244](../figures/check-p1244.png)
+[Original PDF p. 1244 — asset-p1244-01 no Drive](https://drive.google.com/file/d/1IsfRrtuGDpXtSOLk-2Z4kQHLr1-nHNqd/view?usp=drivesdk) `Imagens/computer-security/asset-p1244-01.png` · [Original PDF p. 1244 — check-p1244 no Drive](https://drive.google.com/file/d/1PCAfE_vdLZZlaZsB6S2etivW0Z2U25SC/view?usp=drivesdk) `Imagens/computer-security/check-p1244.png`
 
 <!-- PDF_PAGE: 1245 -->
 
@@ -29496,7 +29496,7 @@ In most data-link control protocols, the data-link protocol entity is responsibl
 
 The MAC data unit labels control, source and destination addresses, payload, and a CRC trailer.
 
-[Original PDF p. 1246 — asset-p1246-01](../figures/asset-p1246-01.png) · [Original PDF p. 1246 — check-p1246](../figures/check-p1246.png)
+[Original PDF p. 1246 — asset-p1246-01 no Drive](https://drive.google.com/file/d/1jM1_3aLq5lGcS0omdiCNsLCj-SFm2VlG/view?usp=drivesdk) `Imagens/computer-security/asset-p1246-01.png` · [Original PDF p. 1246 — check-p1246 no Drive](https://drive.google.com/file/d/1DY0RjMc5EgQ6uaX2LlzAKg5rswcIeO8e/view?usp=drivesdk) `Imagens/computer-security/check-p1246.png`
 
 <!-- PDF_PAGE: 1247 -->
 
@@ -29526,7 +29526,7 @@ A simple configuration is shown in Figure 24.5 in which each station belongs to 
 
 Two infrastructure basic service sets share a distribution system through access points.
 
-[Original PDF p. 1248 — asset-p1248-01](../figures/asset-p1248-01.png) · [Original PDF p. 1248 — check-p1248](../figures/check-p1248.png)
+[Original PDF p. 1248 — asset-p1248-01 no Drive](https://drive.google.com/file/d/1yros7M4eEodG2-wKrXVL6rFR87mjj1Ck/view?usp=drivesdk) `Imagens/computer-security/asset-p1248-01.png` · [Original PDF p. 1248 — check-p1248 no Drive](https://drive.google.com/file/d/1mlWI-7Mcamv8hF4sddMbiM-ufhylGaFz/view?usp=drivesdk) `Imagens/computer-security/check-p1248.png`
 
 <!-- PDF_PAGE: 1249 -->
 
@@ -29541,7 +29541,7 @@ LAN to the LLC level.
 
                                Page 1249 of 1641
 
-[Original PDF p. 1249 — check-p1249](../figures/check-p1249.png)
+[Original PDF p. 1249 — check-p1249 no Drive](https://drive.google.com/file/d/1au5GPuGF-RXh4nLIlewJzerc_0-c2l45/view?usp=drivesdk) `Imagens/computer-security/check-p1249.png`
 
 <!-- PDF_PAGE: 1250 -->
 
@@ -29549,7 +29549,7 @@ LAN to the LLC level.
 
 Page 1250 of 1641
 
-[Original PDF p. 1250 — check-p1250](../figures/check-p1250.png)
+[Original PDF p. 1250 — check-p1250 no Drive](https://drive.google.com/file/d/19AFb4kfv0XfrUz49jKGvmfZfSh8NY3Gt/view?usp=drivesdk) `Imagens/computer-security/check-p1250.png`
 
 <!-- PDF_PAGE: 1251 -->
 
@@ -29578,7 +29578,7 @@ Table 24.2 IEEE 802.11 Services
 
 Scroll right to view entire table
 
-[Original PDF p. 1251 — check-p1251](../figures/check-p1251.png)
+[Original PDF p. 1251 — check-p1251 no Drive](https://drive.google.com/file/d/1qn1-j3qkPySlE2ez4nAsBGkYo21bxUpx/view?usp=drivesdk) `Imagens/computer-security/check-p1251.png`
 
 <!-- PDF_PAGE: 1252 -->
 
@@ -29628,7 +29628,7 @@ To deliver a message within a DS, the distribution service needs to know where t
 
                        Page 1254 of 1641
 
-[Original PDF p. 1254 — check-p1254](../figures/check-p1254.png)
+[Original PDF p. 1254 — check-p1254 no Drive](https://drive.google.com/file/d/1XEtNfc6GxtLSazWR11B9HSl1IfIuu9fT/view?usp=drivesdk) `Imagens/computer-security/check-p1254.png`
 
 <!-- PDF_PAGE: 1255 -->
 
@@ -29690,7 +29690,7 @@ Part (a): Services and Protocols . Initially, the robust security network, or R 
 
 The 802.11i figure groups the RSN services and cryptographic algorithms.
 
-[Original PDF p. 1257 — asset-p1257-01](../figures/asset-p1257-01.png) · [Original PDF p. 1257 — check-p1257](../figures/check-p1257.png)
+[Original PDF p. 1257 — asset-p1257-01 no Drive](https://drive.google.com/file/d/1kEgeQjGhtKl0hZXW9_miedNExhy_wXh5/view?usp=drivesdk) `Imagens/computer-security/asset-p1257-01.png` · [Original PDF p. 1257 — check-p1257 no Drive](https://drive.google.com/file/d/1moxiW4npp909gPAAM5yGXzikFQeHma4M/view?usp=drivesdk) `Imagens/computer-security/check-p1257.png`
 
 <!-- PDF_PAGE: 1258 -->
 
@@ -29747,7 +29747,7 @@ I E E 802.11 i consists of 5 phases of operation. Phase 1 - discovery, which inv
 
 The 802.11i operational phases are discovery, authentication, key management, protected data transfer, and termination.
 
-[Original PDF p. 1261 — asset-p1261-01](../figures/asset-p1261-01.png) · [Original PDF p. 1261 — check-p1261](../figures/check-p1261.png)
+[Original PDF p. 1261 — asset-p1261-01 no Drive](https://drive.google.com/file/d/1lSUVrCvNG9HpcCY1F-ROXy46WKxEiSZb/view?usp=drivesdk) `Imagens/computer-security/asset-p1261-01.png` · [Original PDF p. 1261 — check-p1261 no Drive](https://drive.google.com/file/d/1rrdKfhb6YN0b5_zjUXSTEAloqArPaWm4/view?usp=drivesdk) `Imagens/computer-security/check-p1261.png`
 
 <!-- PDF_PAGE: 1262 -->
 
@@ -29755,7 +29755,7 @@ The 802.11i operational phases are discovery, authentication, key management, pr
 
 Page 1262 of 1641
 
-[Original PDF p. 1262 — check-p1262](../figures/check-p1262.png)
+[Original PDF p. 1262 — check-p1262 no Drive](https://drive.google.com/file/d/1Jj4vg6nnMgY-OVS5B4BOkUxbEEHkY94t/view?usp=drivesdk) `Imagens/computer-security/check-p1262.png`
 
 <!-- PDF_PAGE: 1263 -->
 
@@ -29786,7 +29786,7 @@ a null authentication to the A P, and the A P performs the null authentication b
 
 The figure shows connection setup and authentication with 802.1X gating access to the controlled port.
 
-[Original PDF p. 1263 — asset-p1263-01](../figures/asset-p1263-01.png) · [Original PDF p. 1263 — check-p1263](../figures/check-p1263.png)
+[Original PDF p. 1263 — asset-p1263-01 no Drive](https://drive.google.com/file/d/1bxWywJYPzrU228cxtJhibaKV-EXXoQ6E/view?usp=drivesdk) `Imagens/computer-security/asset-p1263-01.png` · [Original PDF p. 1263 — check-p1263 no Drive](https://drive.google.com/file/d/1_5jwPwpz14nwC76g-sBoXVb75odMINtk/view?usp=drivesdk) `Imagens/computer-security/check-p1263.png`
 
 <!-- PDF_PAGE: 1264 -->
 
@@ -29830,7 +29830,7 @@ suite, which defines (1) the means by which the AP and STA perform mutual
 
                                 Page 1264 of 1641
 
-[Original PDF p. 1264 — check-p1264](../figures/check-p1264.png)
+[Original PDF p. 1264 — check-p1264 no Drive](https://drive.google.com/file/d/1Sjzpu7ISqGmvW0LI_NbrTs18l_GZG9-V/view?usp=drivesdk) `Imagens/computer-security/check-p1264.png`
 
 <!-- PDF_PAGE: 1265 -->
 
@@ -29872,7 +29872,7 @@ The discovery phase consists of three exchanges:
 
                                Page 1265 of 1641
 
-[Original PDF p. 1265 — check-p1265](../figures/check-p1265.png)
+[Original PDF p. 1265 — check-p1265 no Drive](https://drive.google.com/file/d/12Q0EPWMGWR0C74bsWiUCGcZbF7YoZoaI/view?usp=drivesdk) `Imagens/computer-security/check-p1265.png`
 
 <!-- PDF_PAGE: 1266 -->
 
@@ -29886,7 +29886,7 @@ is no match in capabilities between the AP and the STA, the AP refuses the Assoc
 
 Page 1267 of 1641
 
-[Original PDF p. 1267 — check-p1267](../figures/check-p1267.png)
+[Original PDF p. 1267 — check-p1267 no Drive](https://drive.google.com/file/d/1TuqK_P_lcHm0ho8gMsmEM1XIBMqY_rJp/view?usp=drivesdk) `Imagens/computer-security/check-p1267.png`
 
 <!-- PDF_PAGE: 1268 -->
 
@@ -29928,7 +29928,7 @@ between the supplicant and the other AS regardless of the authentication state
 
                                 Page 1268 of 1641
 
-[Original PDF p. 1268 — check-p1268](../figures/check-p1268.png)
+[Original PDF p. 1268 — check-p1268 no Drive](https://drive.google.com/file/d/1O00VkyCrNioXqiZviKyhStOi4-n3i1FA/view?usp=drivesdk) `Imagens/computer-security/check-p1268.png`
 
 <!-- PDF_PAGE: 1269 -->
 
@@ -29967,7 +29967,7 @@ consisting of the following three phases:
 
 The access point uses controlled and uncontrolled paths with an authentication server.
 
-[Original PDF p. 1269 — asset-p1269-01](../figures/asset-p1269-01.png) · [Original PDF p. 1269 — check-p1269](../figures/check-p1269.png)
+[Original PDF p. 1269 — asset-p1269-01 no Drive](https://drive.google.com/file/d/15TJ03idjpl8-3JGBI6HHmUeGXaWjEo-m/view?usp=drivesdk) `Imagens/computer-security/asset-p1269-01.png` · [Original PDF p. 1269 — check-p1269 no Drive](https://drive.google.com/file/d/1jviSxsbUURBif49I3EdxRVmNyuI8FBSG/view?usp=drivesdk) `Imagens/computer-security/check-p1269.png`
 
 <!-- PDF_PAGE: 1270 -->
 
@@ -30012,7 +30012,7 @@ Part (a): Two paths lead to the pairwise primary key, or P P K given as follows.
 
 The key hierarchy diagram distinguishes pairwise keys, group keys, and the keys used for different protections.
 
-[Original PDF p. 1272 — asset-p1272-01](../figures/asset-p1272-01.png) · [Original PDF p. 1272 — check-p1272](../figures/check-p1272.png)
+[Original PDF p. 1272 — asset-p1272-01 no Drive](https://drive.google.com/file/d/1Go_VuvHfEm0wxkyt6iPdNi6KSo6_4Hev/view?usp=drivesdk) `Imagens/computer-security/asset-p1272-01.png` · [Original PDF p. 1272 — check-p1272 no Drive](https://drive.google.com/file/d/1IELDMNd5m6-9ej-d_UYV6Ylr2TRgJ9VN/view?usp=drivesdk) `Imagens/computer-security/check-p1272.png`
 
 <!-- PDF_PAGE: 1273 -->
 
@@ -30031,7 +30031,7 @@ Table 24.3 IEEE 802.11i Keys for Data Confidentiality and Integrity Protocols
 | PPK            | Pairwise Primary Key                              | Used with other inputs to derive the PTK.                                                                   | 256           | Key generation key           |
 | GPK            | Group Primary Key                                 | Used with other inputs to derive the GTK.                                                                   | 128           | Key generation key           |
 
-[Original PDF p. 1273 — check-p1273](../figures/check-p1273.png)
+[Original PDF p. 1273 — check-p1273 no Drive](https://drive.google.com/file/d/1DOb6kX-jUspn-tta5YodQ22cZ4WA0lBB/view?usp=drivesdk) `Imagens/computer-security/check-p1273.png`
 
 <!-- PDF_PAGE: 1274 -->
 
@@ -30087,7 +30087,7 @@ Using the STA and AP addresses in the generation of the PTK provides
 
                              Page 1275 of 1641
 
-[Original PDF p. 1275 — check-p1275](../figures/check-p1275.png)
+[Original PDF p. 1275 — check-p1275 no Drive](https://drive.google.com/file/d/1aJ-v-3JaCAeq06zrQPTuHdE3clRbX-Z7/view?usp=drivesdk) `Imagens/computer-security/check-p1275.png`
 
 <!-- PDF_PAGE: 1276 -->
 
@@ -30128,7 +30128,7 @@ distributing pairwise keys. This exchange is known as the 4-way
 
                               Page 1276 of 1641
 
-[Original PDF p. 1276 — check-p1276](../figures/check-p1276.png)
+[Original PDF p. 1276 — check-p1276 no Drive](https://drive.google.com/file/d/1Whx2ZQj7y3n7RoN84imyp-dajKmtDGTz/view?usp=drivesdk) `Imagens/computer-security/check-p1276.png`
 
 <!-- PDF_PAGE: 1277 -->
 
@@ -30155,7 +30155,7 @@ exchange are as follows:
 
                                    Page 1277 of 1641
 
-[Original PDF p. 1277 — check-p1277](../figures/check-p1277.png)
+[Original PDF p. 1277 — check-p1277 no Drive](https://drive.google.com/file/d/1Zg5FmatWxfHwoRegxUX4UJrKMMxBYkcw/view?usp=drivesdk) `Imagens/computer-security/check-p1277.png`
 
 <!-- PDF_PAGE: 1278 -->
 
@@ -30172,7 +30172,7 @@ Figure 24.11 IEEE 802.11i Phases of Operation: 4-Way Handshake and Group Key Han
 
 The key management diagram shows the four-way and group key handshakes for the presented protocol.
 
-[Original PDF p. 1278 — asset-p1278-01](../figures/asset-p1278-01.png) · [Original PDF p. 1278 — check-p1278](../figures/check-p1278.png)
+[Original PDF p. 1278 — asset-p1278-01 no Drive](https://drive.google.com/file/d/1cDmjvPKsTwnTqRUAGVQi22d1WT3Vkv04/view?usp=drivesdk) `Imagens/computer-security/asset-p1278-01.png` · [Original PDF p. 1278 — check-p1278 no Drive](https://drive.google.com/file/d/1mt_dZU9_yjfiGeKkXSirb0PyvBylwTU-/view?usp=drivesdk) `Imagens/computer-security/check-p1278.png`
 
 <!-- PDF_PAGE: 1279 -->
 
@@ -30189,7 +30189,7 @@ The key management diagram shows the four-way and group key handshakes for the p
 
                            Page 1279 of 1641
 
-[Original PDF p. 1279 — check-p1279](../figures/check-p1279.png)
+[Original PDF p. 1279 — check-p1279 no Drive](https://drive.google.com/file/d/1lpRJpA8sL7J6Qi4prQ2dc65DF99L_pB3/view?usp=drivesdk) `Imagens/computer-security/check-p1279.png`
 
 <!-- PDF_PAGE: 1280 -->
 
@@ -30263,7 +30263,7 @@ The pairwise key expansion example identifies the PRF label, concatenated addres
 
 The source repeats the pairwise key expansion notation image.
 
-[Original PDF p. 1282 — asset-p1282-01](../figures/asset-p1282-01.png) · [Original PDF p. 1282 — asset-p1282-02](../figures/asset-p1282-02.png) · [Original PDF p. 1282 — asset-p1282-03](../figures/asset-p1282-03.png) · [Original PDF p. 1282 — asset-p1282-04](../figures/asset-p1282-04.png) · [Original PDF p. 1282 — check-p1282](../figures/check-p1282.png)
+[Original PDF p. 1282 — asset-p1282-01 no Drive](https://drive.google.com/file/d/1r-wNFcQ2z_hoOQlXuW-FaC5ryBmYAqP_/view?usp=drivesdk) `Imagens/computer-security/asset-p1282-01.png` · [Original PDF p. 1282 — asset-p1282-02 no Drive](https://drive.google.com/file/d/1yt3zepdN6z_krQBk6w14XtKBmjbE6Bon/view?usp=drivesdk) `Imagens/computer-security/asset-p1282-02.png` · [Original PDF p. 1282 — asset-p1282-03 no Drive](https://drive.google.com/file/d/1djh0HYmcG8UEADr2u-CW6WSif4--8zg5/view?usp=drivesdk) `Imagens/computer-security/asset-p1282-03.png` · [Original PDF p. 1282 — asset-p1282-04 no Drive](https://drive.google.com/file/d/1Z_2DdsWsiyO4G1mmNeq88AsvrZzAneJw/view?usp=drivesdk) `Imagens/computer-security/asset-p1282-04.png` · [Original PDF p. 1282 — check-p1282 no Drive](https://drive.google.com/file/d/1xMUEsRcTHPJoItuGLII6KZUrwM0LStEB/view?usp=drivesdk) `Imagens/computer-security/check-p1282.png`
 
 <!-- PDF_PAGE: 1283 -->
 
@@ -30293,7 +30293,7 @@ Figure 24.12 IEEE 802.11i Pseudorandom Function
 
 The keyed pseudorandom function diagram shows how HMAC consumes the label, data, and counter for each iteration.
 
-[Original PDF p. 1283 — asset-p1283-01](../figures/asset-p1283-01.png) · [Original PDF p. 1283 — check-p1283](../figures/check-p1283.png)
+[Original PDF p. 1283 — asset-p1283-01 no Drive](https://drive.google.com/file/d/17q4PtBzZ_Y8r9mo_HpgUMAZU6squzbz8/view?usp=drivesdk) `Imagens/computer-security/asset-p1283-01.png` · [Original PDF p. 1283 — check-p1283 no Drive](https://drive.google.com/file/d/1ikgwJBDEW3px_G7b5VuSa8W7128KiTWo/view?usp=drivesdk) `Imagens/computer-security/check-p1283.png`
 
 <!-- PDF_PAGE: 1284 -->
 
@@ -30324,7 +30324,7 @@ wireless LAN (WLAN)
 
                     Page 1285 of 1641
 
-[Original PDF p. 1285 — check-p1285](../figures/check-p1285.png)
+[Original PDF p. 1285 — check-p1285 no Drive](https://drive.google.com/file/d/16_t1Rkj5TccM0jbEwjcjWKUrbCjWvJVm/view?usp=drivesdk) `Imagens/computer-security/check-p1285.png`
 
 <!-- PDF_PAGE: 1286 -->
 
@@ -30380,7 +30380,7 @@ The procedure involves a workstation and an access point (A P). Initially, the s
 
 The review exercise illustrates a challenge-response exchange and the condition checked before successful authentication.
 
-[Original PDF p. 1288 — asset-p1288-01](../figures/asset-p1288-01.png) · [Original PDF p. 1288 — check-p1288](../figures/check-p1288.png)
+[Original PDF p. 1288 — asset-p1288-01 no Drive](https://drive.google.com/file/d/1cM0zXSLF7wwIBxr_bjZPRZ9GC4u-HYRi/view?usp=drivesdk) `Imagens/computer-security/asset-p1288-01.png` · [Original PDF p. 1288 — check-p1288 no Drive](https://drive.google.com/file/d/15vVwiQMObDyiDnJ3jyxsvi3VYsux5fGk/view?usp=drivesdk) `Imagens/computer-security/check-p1288.png`
 
 <!-- PDF_PAGE: 1289 -->
 
@@ -30436,7 +30436,7 @@ In this text, we have tried to present the concepts of computer security as clea
 
                         Page 1291 of 1641
 
-[Original PDF p. 1291 — check-p1291](../figures/check-p1291.png)
+[Original PDF p. 1291 — check-p1291 no Drive](https://drive.google.com/file/d/16O8-YCWP1qTW9RtaRSjhuRo4FJYJa8Tb/view?usp=drivesdk) `Imagens/computer-security/check-p1291.png`
 
 <!-- PDF_PAGE: 1292 -->
 
@@ -30593,7 +30593,7 @@ most of these papers in the “Support Files” folder.
 
                                 Page 1304 of 1641
 
-[Original PDF p. 1304 — check-p1304](../figures/check-p1304.png)
+[Original PDF p. 1304 — check-p1304 no Drive](https://drive.google.com/file/d/1D0R-16oKSARrbQssvJOdQQOBbxg9fQn6/view?usp=drivesdk) `Imagens/computer-security/check-p1304.png`
 
 <!-- PDF_PAGE: 1305 -->
 
@@ -30633,7 +30633,7 @@ referenced in this text.
 
                              Page 1306 of 1641
 
-[Original PDF p. 1306 — check-p1306](../figures/check-p1306.png)
+[Original PDF p. 1306 — check-p1306 no Drive](https://drive.google.com/file/d/1WSqUpmHdyw4v8P_M4s37kBlYY90xOk0r/view?usp=drivesdk) `Imagens/computer-security/check-p1306.png`
 
 <!-- PDF_PAGE: 1307 -->
 
@@ -30649,7 +30649,7 @@ The use of negative integers would introduce no essential differences.
 
                                 Page 1307 of 1641
 
-[Original PDF p. 1307 — check-p1307](../figures/check-p1307.png)
+[Original PDF p. 1307 — check-p1307 no Drive](https://drive.google.com/file/d/1Omz0V8pPVWLYtzxhIwcE3u1fszfbAIXO/view?usp=drivesdk) `Imagens/computer-security/check-p1307.png`
 
 <!-- PDF_PAGE: 1308 -->
 
@@ -30732,7 +30732,7 @@ $$a=\prod_{p\in P}p^{a_p},\qquad a_p\ge 0.$$
 
 The prime-factorization notation writes an integer as a product of prime powers with nonnegative exponents.
 
-[Original PDF p. 1309 — asset-p1309-01](../figures/asset-p1309-01.png) · [Original PDF p. 1309 — check-p1309](../figures/check-p1309.png)
+[Original PDF p. 1309 — asset-p1309-01 no Drive](https://drive.google.com/file/d/1CGkYQwKM00_GWdJh4KzVeGUGdzY-Usmx/view?usp=drivesdk) `Imagens/computer-security/asset-p1309-01.png` · [Original PDF p. 1309 — check-p1309 no Drive](https://drive.google.com/file/d/1E1qcpKiaf_4rLY0SGnU6Go4Vr0k2_5cx/view?usp=drivesdk) `Imagens/computer-security/check-p1309.png`
 
 <!-- PDF_PAGE: 1310 -->
 
@@ -30789,7 +30789,7 @@ $$k=\gcd(a,b)\implies k_p=\min(a_p,b_p)\quad\text{for all }p.$$
 
 The GCD relation chooses the minimum of the two prime exponents.
 
-[Original PDF p. 1310 — asset-p1310-01](../figures/asset-p1310-01.png) · [Original PDF p. 1310 — check-p1310](../figures/check-p1310.png)
+[Original PDF p. 1310 — asset-p1310-01 no Drive](https://drive.google.com/file/d/1mqB2HZz5pfi4iNP4cmKoFDN30sh5Qbyq/view?usp=drivesdk) `Imagens/computer-security/asset-p1310-01.png` · [Original PDF p. 1310 — check-p1310 no Drive](https://drive.google.com/file/d/16vsfcZ-HNwoG57A31TGg28b6Lltq6D_P/view?usp=drivesdk) `Imagens/computer-security/check-p1310.png`
 
 <!-- PDF_PAGE: 1311 -->
 
@@ -30813,7 +30813,7 @@ Figure B.1 The Relationship
 
 The number line explains quotient and remainder and illustrates 70 = 4 × 15 + 10.
 
-[Original PDF p. 1311 — asset-p1311-01](../figures/asset-p1311-01.png) · [Original PDF p. 1311 — check-p1311](../figures/check-p1311.png)
+[Original PDF p. 1311 — asset-p1311-01 no Drive](https://drive.google.com/file/d/1BpmLiPSYipQ3EF6eFjG07Kc28hexyexr/view?usp=drivesdk) `Imagens/computer-security/asset-p1311-01.png` · [Original PDF p. 1311 — check-p1311 no Drive](https://drive.google.com/file/d/1VY8h1J6XSQTf-nzInwDZ4E0L4_I0quYq/view?usp=drivesdk) `Imagens/computer-security/check-p1311.png`
 
 <!-- PDF_PAGE: 1312 -->
 
@@ -30855,7 +30855,7 @@ $$a=\lfloor a/n\rfloor\times n+(a\bmod n).$$
 
 The modular arithmetic identity decomposes a into a multiple of n and its remainder.
 
-[Original PDF p. 1312 — asset-p1312-01](../figures/asset-p1312-01.png) · [Original PDF p. 1312 — check-p1312](../figures/check-p1312.png)
+[Original PDF p. 1312 — asset-p1312-01 no Drive](https://drive.google.com/file/d/1BY9mVzqyzcQPJAG9NStq2-q62p4ia_o0/view?usp=drivesdk) `Imagens/computer-security/asset-p1312-01.png` · [Original PDF p. 1312 — check-p1312 no Drive](https://drive.google.com/file/d/1H5JomREydDuHnth7rDafRqevMUSnOhhj/view?usp=drivesdk) `Imagens/computer-security/check-p1312.png`
 
 <!-- PDF_PAGE: 1313 -->
 
@@ -30908,7 +30908,7 @@ The proof rewrites addition using remainders before reducing the sum modulo n.
 
 The source repeats the modular addition proof figure.
 
-[Original PDF p. 1313 — asset-p1313-01](../figures/asset-p1313-01.png) · [Original PDF p. 1313 — asset-p1313-02](../figures/asset-p1313-02.png) · [Original PDF p. 1313 — check-p1313](../figures/check-p1313.png)
+[Original PDF p. 1313 — asset-p1313-01 no Drive](https://drive.google.com/file/d/18cIZ06ULSDYhP_C4n5A2vpXkCxyLBiQe/view?usp=drivesdk) `Imagens/computer-security/asset-p1313-01.png` · [Original PDF p. 1313 — asset-p1313-02 no Drive](https://drive.google.com/file/d/1QMSS-ZE8AtD29jzcDciMluYpZhZNzyV5/view?usp=drivesdk) `Imagens/computer-security/asset-p1313-02.png` · [Original PDF p. 1313 — check-p1313 no Drive](https://drive.google.com/file/d/1zeAJRDJ25aULYlfm1dKCmPAhIL1_9gha/view?usp=drivesdk) `Imagens/computer-security/check-p1313.png`
 
 <!-- PDF_PAGE: 1314 -->
 
@@ -30970,7 +30970,7 @@ The original inset identifies the condition needed for modular cancellation.
 
 The proof cancels the multiplicative factor using its inverse modulo n.
 
-[Original PDF p. 1314 — asset-p1314-01](../figures/asset-p1314-01.png) · [Original PDF p. 1314 — asset-p1314-02](../figures/asset-p1314-02.png) · [Original PDF p. 1314 — asset-p1314-03](../figures/asset-p1314-03.png) · [Original PDF p. 1314 — check-p1314](../figures/check-p1314.png)
+[Original PDF p. 1314 — asset-p1314-01 no Drive](https://drive.google.com/file/d/1Sd757SrdUEfUesjgUCgYfsnW5u679OOg/view?usp=drivesdk) `Imagens/computer-security/asset-p1314-01.png` · [Original PDF p. 1314 — asset-p1314-02 no Drive](https://drive.google.com/file/d/1jUjSu-xnQpE9CD8ve_kgvDxVFEWqNV9S/view?usp=drivesdk) `Imagens/computer-security/asset-p1314-02.png` · [Original PDF p. 1314 — asset-p1314-03 no Drive](https://drive.google.com/file/d/1fUNJLyxx8gYnwBv_aHoqWW2ijazsqhqN/view?usp=drivesdk) `Imagens/computer-security/asset-p1314-03.png` · [Original PDF p. 1314 — check-p1314 no Drive](https://drive.google.com/file/d/1M6r8hVEdjEYgaoubzITK8LTcbfqlQoyx/view?usp=drivesdk) `Imagens/computer-security/check-p1314.png`
 
 <!-- PDF_PAGE: 1315 -->
 
@@ -30985,7 +30985,7 @@ Fermat’s theorem and Euler’s theorem.
 
                               Page 1315 of 1641
 
-[Original PDF p. 1315 — check-p1315](../figures/check-p1315.png)
+[Original PDF p. 1315 — check-p1315 no Drive](https://drive.google.com/file/d/1-9E8icNUuwEFVle0o3t6NN3uZH-piPd5/view?usp=drivesdk) `Imagens/computer-security/check-p1315.png`
 
 <!-- PDF_PAGE: 1316 -->
 
@@ -31049,7 +31049,7 @@ $$a^{p-1}(p-1)!\equiv(p-1)!\pmod p.$$
 
 The displayed equations derive the factorial relation used in the Fermat proof.
 
-[Original PDF p. 1316 — asset-p1316-01](../figures/asset-p1316-01.png) · [Original PDF p. 1316 — check-p1316](../figures/check-p1316.png)
+[Original PDF p. 1316 — asset-p1316-01 no Drive](https://drive.google.com/file/d/1hSjhv8vaiQdRbZSi_LiIc5IruF_AWREK/view?usp=drivesdk) `Imagens/computer-security/asset-p1316-01.png` · [Original PDF p. 1316 — check-p1316 no Drive](https://drive.google.com/file/d/1gYVuPSvUP-Jq9HFkbahnB6MwxIWCs12Q/view?usp=drivesdk) `Imagens/computer-security/check-p1316.png`
 
 <!-- PDF_PAGE: 1317 -->
 
@@ -31068,7 +31068,7 @@ relatively prime to p, but this form does not.
 
                                  Page 1317 of 1641
 
-[Original PDF p. 1317 — check-p1317](../figures/check-p1317.png)
+[Original PDF p. 1317 — check-p1317 no Drive](https://drive.google.com/file/d/1Jeo_EGgL6mm5YCJ1hmfbmn0cDTYDrL2x/view?usp=drivesdk) `Imagens/computer-security/check-p1317.png`
 
 <!-- PDF_PAGE: 1318 -->
 
@@ -31102,7 +31102,7 @@ Table B.1 lists the first 30 values of The value is without meaning, but is defi
 
 The image lists the residues used by the example of relatively prime values.
 
-[Original PDF p. 1318 — asset-p1318-01](../figures/asset-p1318-01.png) · [Original PDF p. 1318 — check-p1318](../figures/check-p1318.png)
+[Original PDF p. 1318 — asset-p1318-01 no Drive](https://drive.google.com/file/d/1nuH2LYuziUECN-789-v26OD4bO3CwOYD/view?usp=drivesdk) `Imagens/computer-security/asset-p1318-01.png` · [Original PDF p. 1318 — check-p1318 no Drive](https://drive.google.com/file/d/1x-SpxfNg32CkE0mIcglGbRtYFKhFAATU/view?usp=drivesdk) `Imagens/computer-security/check-p1318.png`
 
 <!-- PDF_PAGE: 1319 -->
 
@@ -31185,7 +31185,7 @@ The example assumes distinct primes p and q.
 
 The inset gives the displayed algebraic definition of w.
 
-[Original PDF p. 1319 — asset-p1319-01](../figures/asset-p1319-01.png) · [Original PDF p. 1319 — asset-p1319-04](../figures/asset-p1319-04.png) · [Original PDF p. 1319 — asset-p1319-05](../figures/asset-p1319-05.png) · [Original PDF p. 1319 — asset-p1319-06](../figures/asset-p1319-06.png) · [Original PDF p. 1319 — asset-p1319-07](../figures/asset-p1319-07.png) · [Original PDF p. 1319 — asset-p1319-08](../figures/asset-p1319-08.png) · [Original PDF p. 1319 — verified-table-1319](../figures/verified-table-1319.png) · [Original PDF p. 1319 — check-p1319](../figures/check-p1319.png)
+[Original PDF p. 1319 — asset-p1319-01 no Drive](https://drive.google.com/file/d/1Lv-TXJR2A0C4TVM2ADFbuuRaweZxtpFT/view?usp=drivesdk) `Imagens/computer-security/asset-p1319-01.png` · [Original PDF p. 1319 — asset-p1319-04 no Drive](https://drive.google.com/file/d/1nEAVr_jytBo08Q2aoiT18IPz1mVCtkX1/view?usp=drivesdk) `Imagens/computer-security/asset-p1319-04.png` · [Original PDF p. 1319 — asset-p1319-05 no Drive](https://drive.google.com/file/d/1aRMrrQIO2z07rIDMy2yoDguhbY8hoAkN/view?usp=drivesdk) `Imagens/computer-security/asset-p1319-05.png` · [Original PDF p. 1319 — asset-p1319-06 no Drive](https://drive.google.com/file/d/1MATVwMoW6J0PF-ga2wUFJqRNQvTPj3VK/view?usp=drivesdk) `Imagens/computer-security/asset-p1319-06.png` · [Original PDF p. 1319 — asset-p1319-07 no Drive](https://drive.google.com/file/d/1OOIe3hElDI_k62yKFKuajSnZ-fHA_JVV/view?usp=drivesdk) `Imagens/computer-security/asset-p1319-07.png` · [Original PDF p. 1319 — asset-p1319-08 no Drive](https://drive.google.com/file/d/1OBIHNd760sa_PWYpzzbEdZIsOmKwYNbI/view?usp=drivesdk) `Imagens/computer-security/asset-p1319-08.png` · [Original PDF p. 1319 — verified-table-1319 no Drive](https://drive.google.com/file/d/1Gt_jqjVk3NtaSHOrI8gVOkVUKuNk3vd1/view?usp=drivesdk) `Imagens/computer-security/verified-table-1319.png` · [Original PDF p. 1319 — check-p1319 no Drive](https://drive.google.com/file/d/1zSkhfu-ZetSHDSGoHH6T7E3lRSMPJsNa/view?usp=drivesdk) `Imagens/computer-security/check-p1319.png`
 
 <!-- PDF_PAGE: 1320 -->
 
@@ -31208,7 +31208,7 @@ where the 12 integers are
 
                                   Page 1320 of 1641
 
-[Original PDF p. 1320 — check-p1320](../figures/check-p1320.png)
+[Original PDF p. 1320 — check-p1320 no Drive](https://drive.google.com/file/d/1-AIoJJ0llAiZCD6fBwbb2SIlDXTbWdMi/view?usp=drivesdk) `Imagens/computer-security/check-p1320.png`
 
 <!-- PDF_PAGE: 1321 -->
 
@@ -31254,7 +31254,7 @@ Therefore,
 
                                   Page 1321 of 1641
 
-[Original PDF p. 1321 — check-p1321](../figures/check-p1321.png)
+[Original PDF p. 1321 — check-p1321 no Drive](https://drive.google.com/file/d/1OEfBdPgyMQ-iaif5_iawGVwgnLBP1tOW/view?usp=drivesdk) `Imagens/computer-security/check-p1321.png`
 
 <!-- PDF_PAGE: 1322 -->
 
@@ -31280,7 +31280,7 @@ This is the same line of reasoning we applied to the proof of Fermat’s theorem
 
                                     Page 1322 of 1641
 
-[Original PDF p. 1322 — check-p1322](../figures/check-p1322.png)
+[Original PDF p. 1322 — check-p1322 no Drive](https://drive.google.com/file/d/13l42jQWjADU_lnFS1R7SPP4sNBP5287H/view?usp=drivesdk) `Imagens/computer-security/check-p1322.png`
 
 <!-- PDF_PAGE: 1323 -->
 
@@ -31394,7 +31394,7 @@ IESG. The RFCs are the working notes of the Internet research and
 
                                 Page 1327 of 1641
 
-[Original PDF p. 1327 — check-p1327](../figures/check-p1327.png)
+[Original PDF p. 1327 — check-p1327 no Drive](https://drive.google.com/file/d/1MzRDX98IJtWe4uXhaEGwJ75btYp4heIQ/view?usp=drivesdk) `Imagens/computer-security/check-p1327.png`
 
 <!-- PDF_PAGE: 1328 -->
 
@@ -31439,7 +31439,7 @@ Table C.1 IETF Areas
 
                                Page 1328 of 1641
 
-[Original PDF p. 1328 — check-p1328](../figures/check-p1328.png)
+[Original PDF p. 1328 — check-p1328 no Drive](https://drive.google.com/file/d/1gUSvDGTtkZ3gavHdl5Xr8m_x50bx2MZb/view?usp=drivesdk) `Imagens/computer-security/check-p1328.png`
 
 <!-- PDF_PAGE: 1329 -->
 
@@ -31462,7 +31462,7 @@ Transport      Transport layer          Differentiated services
 
                     Page 1329 of 1641
 
-[Original PDF p. 1329 — check-p1329](../figures/check-p1329.png)
+[Original PDF p. 1329 — check-p1329 no Drive](https://drive.google.com/file/d/1mkW41qi-wAwXwDeTS3Z_rc15Tzz0jnxS/view?usp=drivesdk) `Imagens/computer-security/check-p1329.png`
 
 <!-- PDF_PAGE: 1330 -->
 
@@ -31498,7 +31498,7 @@ The brown boxes in the diagram represent temporary states, which should be occup
 
 The standards-process diagram distinguishes proposed, draft, Internet standard, best current practice, experimental, informational, and historic states as presented in this edition.
 
-[Original PDF p. 1331 — asset-p1331-01](../figures/asset-p1331-01.png) · [Original PDF p. 1331 — check-p1331](../figures/check-p1331.png)
+[Original PDF p. 1331 — asset-p1331-01 no Drive](https://drive.google.com/file/d/1ANG-SaiX267vxOr6OmOYlrY-6MY9lGdR/view?usp=drivesdk) `Imagens/computer-security/asset-p1331-01.png` · [Original PDF p. 1331 — check-p1331 no Drive](https://drive.google.com/file/d/1vwjvqMikmsYbwpRo7upsVDiG__0NZchR/view?usp=drivesdk) `Imagens/computer-security/check-p1331.png`
 
 <!-- PDF_PAGE: 1332 -->
 
@@ -31539,7 +31539,7 @@ Finally, an Informational Specification is published for the general information
 
 Page 1335 of 1641
 
-[Original PDF p. 1335 — check-p1335](../figures/check-p1335.png)
+[Original PDF p. 1335 — check-p1335 no Drive](https://drive.google.com/file/d/1KlmUmaUxNADXFE6MAogmRhwL5Ogq4hSv/view?usp=drivesdk) `Imagens/computer-security/check-p1335.png`
 
 <!-- PDF_PAGE: 1336 -->
 
@@ -31570,7 +31570,7 @@ them are widely used in industry. AES and DES are prime examples.
 
                               Page 1337 of 1641
 
-[Original PDF p. 1337 — check-p1337](../figures/check-p1337.png)
+[Original PDF p. 1337 — check-p1337 no Drive](https://drive.google.com/file/d/1o4x9Z9FQkXrc6PjYCQ8ntckc9DdDnaW2/view?usp=drivesdk) `Imagens/computer-security/check-p1337.png`
 
 <!-- PDF_PAGE: 1338 -->
 
@@ -31806,7 +31806,7 @@ as randomization, crops up frequently in the design of algorithms. In essence,
 
                                  Page 1352 of 1641
 
-[Original PDF p. 1352 — check-p1352](../figures/check-p1352.png)
+[Original PDF p. 1352 — check-p1352 no Drive](https://drive.google.com/file/d/1-rZgbVjFLTpIJyQnbtaVo-QXV3jNk4kR/view?usp=drivesdk) `Imagens/computer-security/check-p1352.png`
 
 <!-- PDF_PAGE: 1353 -->
 
@@ -31821,7 +31821,7 @@ desired level of confidence.
 
                                 Page 1353 of 1641
 
-[Original PDF p. 1353 — check-p1353](../figures/check-p1353.png)
+[Original PDF p. 1353 — check-p1353 no Drive](https://drive.google.com/file/d/1itQokBsvbNBFcxboKUGweOexqnCrTyk5/view?usp=drivesdk) `Imagens/computer-security/check-p1353.png`
 
 <!-- PDF_PAGE: 1354 -->
 
@@ -31910,7 +31910,7 @@ The generated term Xₙ is bounded by the modulus.
 
 The inset prints the 2³¹ bound used in the generator discussion.
 
-[Original PDF p. 1356 — asset-p1356-01](../figures/asset-p1356-01.png) · [Original PDF p. 1356 — asset-p1356-02](../figures/asset-p1356-02.png) · [Original PDF p. 1356 — asset-p1356-03](../figures/asset-p1356-03.png) · [Original PDF p. 1356 — check-p1356](../figures/check-p1356.png)
+[Original PDF p. 1356 — asset-p1356-01 no Drive](https://drive.google.com/file/d/1MBJGhtkMakiavQ9uAdsfrgvYt83FDDrt/view?usp=drivesdk) `Imagens/computer-security/asset-p1356-01.png` · [Original PDF p. 1356 — asset-p1356-02 no Drive](https://drive.google.com/file/d/1-Gted0CHQewhDXJZCmz8d4Qr-G63gGda/view?usp=drivesdk) `Imagens/computer-security/asset-p1356-02.png` · [Original PDF p. 1356 — asset-p1356-03 no Drive](https://drive.google.com/file/d/1tfCtLLWGptjxIAvRurbsmZbEBcI2Qw1b/view?usp=drivesdk) `Imagens/computer-security/asset-p1356-03.png` · [Original PDF p. 1356 — check-p1356 no Drive](https://drive.google.com/file/d/1TgHYebdiw5HhKbnbY4V7Dv-BdlUmkweD/view?usp=drivesdk) `Imagens/computer-security/check-p1356.png`
 
 <!-- PDF_PAGE: 1357 -->
 
@@ -31966,7 +31966,7 @@ The terms X₀, X₁, and X₂ are listed in the generator example.
 
 The inset contains X₃ in the next step of the example.
 
-[Original PDF p. 1357 — asset-p1357-01](../figures/asset-p1357-01.png) · [Original PDF p. 1357 — asset-p1357-02](../figures/asset-p1357-02.png) · [Original PDF p. 1357 — check-p1357](../figures/check-p1357.png)
+[Original PDF p. 1357 — asset-p1357-01 no Drive](https://drive.google.com/file/d/16LEwD_pigwjDUTST_mhQO2fWTDk6j9yv/view?usp=drivesdk) `Imagens/computer-security/asset-p1357-01.png` · [Original PDF p. 1357 — asset-p1357-02 no Drive](https://drive.google.com/file/d/1LeJYmjs25kcyVgEJWmRuNhIcKyiM0c7O/view?usp=drivesdk) `Imagens/computer-security/asset-p1357-02.png` · [Original PDF p. 1357 — check-p1357 no Drive](https://drive.google.com/file/d/1-UF6GD4eYERBlF2-kN-k0_e1k6qvE5Xc/view?usp=drivesdk) `Imagens/computer-security/check-p1357.png`
 
 <!-- PDF_PAGE: 1358 -->
 
@@ -31980,7 +31980,7 @@ random number (mod m).
 
                               Page 1358 of 1641
 
-[Original PDF p. 1358 — check-p1358](../figures/check-p1358.png)
+[Original PDF p. 1358 — check-p1358 no Drive](https://drive.google.com/file/d/1DENu10FO7qO6-aE9r7o_nw9YyOhyuhTa/view?usp=drivesdk) `Imagens/computer-security/check-p1358.png`
 
 <!-- PDF_PAGE: 1359 -->
 
@@ -32015,7 +32015,7 @@ knowledge of one or more earlier session keys.
 
 The image lists the state sequence from X₀ to Xₙ₋₁.
 
-[Original PDF p. 1359 — asset-p1359-01](../figures/asset-p1359-01.png) · [Original PDF p. 1359 — check-p1359](../figures/check-p1359.png)
+[Original PDF p. 1359 — asset-p1359-01 no Drive](https://drive.google.com/file/d/1qwTnsufu-ueCLSrBNN1nSiNCIqwQtR8i/view?usp=drivesdk) `Imagens/computer-security/asset-p1359-01.png` · [Original PDF p. 1359 — check-p1359 no Drive](https://drive.google.com/file/d/1fEQfJcRWceKOTlnDAmf9_6I8isOryLMp/view?usp=drivesdk) `Imagens/computer-security/check-p1359.png`
 
 <!-- PDF_PAGE: 1360 -->
 
@@ -32038,7 +32038,7 @@ full period PRNG rather than a simple counter.
 
 The counter-based generator encrypts each successive counter under its key.
 
-[Original PDF p. 1360 — asset-p1360-01](../figures/asset-p1360-01.png) · [Original PDF p. 1360 — check-p1360](../figures/check-p1360.png)
+[Original PDF p. 1360 — asset-p1360-01 no Drive](https://drive.google.com/file/d/1d45Eo7uDzAXCPFbN8sSUMqigAy9JugrH/view?usp=drivesdk) `Imagens/computer-security/asset-p1360-01.png` · [Original PDF p. 1360 — check-p1360 no Drive](https://drive.google.com/file/d/1P0NYbmYn_bn9FJCe9vHiLXmqYifRaleh/view?usp=drivesdk) `Imagens/computer-security/check-p1360.png`
 
 <!-- PDF_PAGE: 1361 -->
 
@@ -32096,7 +32096,7 @@ DES encryptions. The scheme is driven by two pseudorandom inputs, the date
 
 The historical EDE generator diagram connects three encryption steps, the date-time value, output, and updated state.
 
-[Original PDF p. 1362 — asset-p1362-01](../figures/asset-p1362-01.png) · [Original PDF p. 1362 — check-p1362](../figures/check-p1362.png)
+[Original PDF p. 1362 — asset-p1362-01 no Drive](https://drive.google.com/file/d/19OuWxjc4OEnmdzBDV4BC_M3jEovMTSG9/view?usp=drivesdk) `Imagens/computer-security/asset-p1362-01.png` · [Original PDF p. 1362 — check-p1362 no Drive](https://drive.google.com/file/d/1HXZ8PtwiG8LwzabWJDa6FEnUrnjIzVOx/view?usp=drivesdk) `Imagens/computer-security/check-p1362.png`
 
 <!-- PDF_PAGE: 1363 -->
 
@@ -32114,7 +32114,7 @@ V𝑖+1 .
 
                                 Page 1363 of 1641
 
-[Original PDF p. 1363 — check-p1363](../figures/check-p1363.png)
+[Original PDF p. 1363 — check-p1363 no Drive](https://drive.google.com/file/d/1DEMUMxCUYLqXl0FfQIb1uPsK1SKnhJFN/view?usp=drivesdk) `Imagens/computer-security/check-p1363.png`
 
 <!-- PDF_PAGE: 1364 -->
 
@@ -32150,7 +32150,7 @@ example of BBS operation. Here, 𝑛 = 192649 = 383 × 503 and the seed 𝑠 =
 
                                    Page 1364 of 1641
 
-[Original PDF p. 1364 — check-p1364](../figures/check-p1364.png)
+[Original PDF p. 1364 — check-p1364 no Drive](https://drive.google.com/file/d/1Nu-ONVfOZHRXWsZYcFMMISYlUQTKF0Z5/view?usp=drivesdk) `Imagens/computer-security/check-p1364.png`
 
 <!-- PDF_PAGE: 1365 -->
 
@@ -32197,7 +32197,7 @@ that can even allow you to state that the next bit will be 1 (or 0) with probabi
 
                                  Page 1365 of 1641
 
-[Original PDF p. 1365 — check-p1365](../figures/check-p1365.png)
+[Original PDF p. 1365 — check-p1365 no Drive](https://drive.google.com/file/d/15Me846wC2Dl6R5VfdbziSV80oV14XaIp/view?usp=drivesdk) `Imagens/computer-security/check-p1365.png`
 
 <!-- PDF_PAGE: 1366 -->
 
@@ -32212,7 +32212,7 @@ need to determine its two prime factors p and q.
 
                                  Page 1366 of 1641
 
-[Original PDF p. 1366 — check-p1366](../figures/check-p1366.png)
+[Original PDF p. 1366 — check-p1366 no Drive](https://drive.google.com/file/d/1yLV5AxxUd8D76Q41rEtJDmWIfu8M1PxN/view?usp=drivesdk) `Imagens/computer-security/check-p1366.png`
 
 <!-- PDF_PAGE: 1367 -->
 
@@ -32250,7 +32250,7 @@ In this section, we look at several MACs based on the use of a block cipher.
 
                                Page 1369 of 1641
 
-[Original PDF p. 1369 — check-p1369](../figures/check-p1369.png)
+[Original PDF p. 1369 — check-p1369 no Drive](https://drive.google.com/file/d/19GwrX7DgLO_TNGJJU75mkZeXF7GFlW-Z/view?usp=drivesdk) `Imagens/computer-security/check-p1369.png`
 
 <!-- PDF_PAGE: 1370 -->
 
@@ -32281,7 +32281,7 @@ or 168 bits. CMAC is calculated as follows (see Figure E.1):
 
                                  Page 1370 of 1641
 
-[Original PDF p. 1370 — check-p1370](../figures/check-p1370.png)
+[Original PDF p. 1370 — check-p1370 no Drive](https://drive.google.com/file/d/1O3v9RS0LsMiRXBNLH2vVw-SRjwj3hdIC/view?usp=drivesdk) `Imagens/computer-security/check-p1370.png`
 
 <!-- PDF_PAGE: 1371 -->
 
@@ -32319,7 +32319,7 @@ The inset contains X₃ in the next step of the example.
 
 CMAC differs in its treatment of a complete final block and a padded final block.
 
-[Original PDF p. 1371 — asset-p1357-02](../figures/asset-p1357-02.png) · [Original PDF p. 1371 — asset-p1371-01](../figures/asset-p1371-01.png) · [Original PDF p. 1371 — check-p1371](../figures/check-p1371.png)
+[Original PDF p. 1371 — asset-p1357-02 no Drive](https://drive.google.com/file/d/1LeJYmjs25kcyVgEJWmRuNhIcKyiM0c7O/view?usp=drivesdk) `Imagens/computer-security/asset-p1357-02.png` · [Original PDF p. 1371 — asset-p1371-01 no Drive](https://drive.google.com/file/d/1w_a3JgojNsovNUzdSRtyTIbTKREmQmBp/view?usp=drivesdk) `Imagens/computer-security/asset-p1371-01.png` · [Original PDF p. 1371 — check-p1371 no Drive](https://drive.google.com/file/d/1bJGJOz8WaHnIcMRGKqMCGpqd9qSDFDrw/view?usp=drivesdk) `Imagens/computer-security/check-p1371.png`
 
 <!-- PDF_PAGE: 1372 -->
 
@@ -32334,7 +32334,7 @@ manner from the first subkey.
 
                                 Page 1372 of 1641
 
-[Original PDF p. 1372 — check-p1372](../figures/check-p1372.png)
+[Original PDF p. 1372 — check-p1372 no Drive](https://drive.google.com/file/d/1dTAbF42tM1EFQ2yxcUBkhP1151Xa5RUY/view?usp=drivesdk) `Imagens/computer-security/check-p1372.png`
 
 <!-- PDF_PAGE: 1373 -->
 
@@ -32370,7 +32370,7 @@ For encryption, a sequence of counters is generated that must be independent of 
 
 CCM combines authentication of formatted inputs with counter-mode protection of plaintext and tag.
 
-[Original PDF p. 1375 — asset-p1375-01](../figures/asset-p1375-01.png) · [Original PDF p. 1375 — check-p1375](../figures/check-p1375.png)
+[Original PDF p. 1375 — asset-p1375-01 no Drive](https://drive.google.com/file/d/1clqhqMOPhmRwtsws8mnPfgS6I9n9nAUs/view?usp=drivesdk) `Imagens/computer-security/asset-p1375-01.png` · [Original PDF p. 1375 — check-p1375 no Drive](https://drive.google.com/file/d/1Kwh3n8AowDAnTi-SY6fYYH7HQOAdqM1x/view?usp=drivesdk) `Imagens/computer-security/check-p1375.png`
 
 <!-- PDF_PAGE: 1376 -->
 
@@ -32417,7 +32417,7 @@ parallel, because the computations are independent of one another.
 
 The GCM component diagram shows GHASH and the counter-based GCTR transform.
 
-[Original PDF p. 1377 — asset-p1377-01](../figures/asset-p1377-01.png) · [Original PDF p. 1377 — check-p1377](../figures/check-p1377.png)
+[Original PDF p. 1377 — asset-p1377-01 no Drive](https://drive.google.com/file/d/1RmrxJB5QFwxz6p1Im0HWXqayWBLSJp5g/view?usp=drivesdk) `Imagens/computer-security/asset-p1377-01.png` · [Original PDF p. 1377 — check-p1377 no Drive](https://drive.google.com/file/d/18c8W-qt_TPjSUYKR9he3U7vROcgqDx0r/view?usp=drivesdk) `Imagens/computer-security/check-p1377.png`
 
 <!-- PDF_PAGE: 1378 -->
 
@@ -32468,7 +32468,7 @@ representation of the nonnegative integer x. The steps are as follows:
 
                                     Page 1378 of 1641
 
-[Original PDF p. 1378 — check-p1378](../figures/check-p1378.png)
+[Original PDF p. 1378 — check-p1378 no Drive](https://drive.google.com/file/d/1ZrvxwqHTsbDVB9NxKtrRgAnpidUXPMyf/view?usp=drivesdk) `Imagens/computer-security/check-p1378.png`
 
 <!-- PDF_PAGE: 1379 -->
 
@@ -32503,7 +32503,7 @@ data denoted by A, 0 superscript v, a ciphertext denoted by C, 0 superscript u,
 
 The GCM authenticated-encryption figure combines associated data, ciphertext, GHASH, GCTR, and a tag.
 
-[Original PDF p. 1379 — asset-p1379-01](../figures/asset-p1379-01.png) · [Original PDF p. 1379 — check-p1379](../figures/check-p1379.png)
+[Original PDF p. 1379 — asset-p1379-01 no Drive](https://drive.google.com/file/d/1pa5T0zhejlRDIJ9Al8GXLmOWYGoR_4ka/view?usp=drivesdk) `Imagens/computer-security/asset-p1379-01.png` · [Original PDF p. 1379 — check-p1379 no Drive](https://drive.google.com/file/d/1g-_9tj2tVr5kPO_xSJGjFV3T_ZN-1iCk/view?usp=drivesdk) `Imagens/computer-security/check-p1379.png`
 
 <!-- PDF_PAGE: 1380 -->
 
@@ -32537,7 +32537,7 @@ operation for high-speed packet networks.
 
                                   Page 1380 of 1641
 
-[Original PDF p. 1380 — check-p1380](../figures/check-p1380.png)
+[Original PDF p. 1380 — check-p1380 no Drive](https://drive.google.com/file/d/1Q4aB9XUUKZLfzRtwzDmz09t1-cMdYXa_/view?usp=drivesdk) `Imagens/computer-security/check-p1380.png`
 
 <!-- PDF_PAGE: 1381 -->
 
@@ -32555,7 +32555,7 @@ TCP/IP is a result of protocol research and development conducted on the experim
 
 Page 1382 of 1641
 
-[Original PDF p. 1382 — check-p1382](../figures/check-p1382.png)
+[Original PDF p. 1382 — check-p1382 no Drive](https://drive.google.com/file/d/1ptQ35oR0DsOWZc1caVMeVC64PpxeWGW7/view?usp=drivesdk) `Imagens/computer-security/check-p1382.png`
 
 <!-- PDF_PAGE: 1383 -->
 
@@ -32595,7 +32595,7 @@ destination computer, so the network may route the data to the appropriate
 
                                 Page 1383 of 1641
 
-[Original PDF p. 1383 — check-p1383](../figures/check-p1383.png)
+[Original PDF p. 1383 — check-p1383 no Drive](https://drive.google.com/file/d/1k5q5iDUmPlolp6VVu32c9Ic0CR0uHxMS/view?usp=drivesdk) `Imagens/computer-security/check-p1383.png`
 
 <!-- PDF_PAGE: 1384 -->
 
@@ -32638,7 +32638,7 @@ separate module is needed that is peculiar to that application.
 
                                  Page 1384 of 1641
 
-[Original PDF p. 1384 — check-p1384](../figures/check-p1384.png)
+[Original PDF p. 1384 — check-p1384 no Drive](https://drive.google.com/file/d/1Oc9C-rMGTwbyPwTDwYXF1rBihxTXGUjs/view?usp=drivesdk) `Imagens/computer-security/check-p1384.png`
 
 <!-- PDF_PAGE: 1385 -->
 
@@ -32687,7 +32687,7 @@ Word 2: segment length, bits 0 to 16; checksum, bits 16 to 31.
 
 The TCP and UDP headers expose protocol-specific fields and sizes.
 
-[Original PDF p. 1386 — asset-p1386-01](../figures/asset-p1386-01.png) · [Original PDF p. 1386 — check-p1386](../figures/check-p1386.png)
+[Original PDF p. 1386 — asset-p1386-01 no Drive](https://drive.google.com/file/d/1FP9R1IaVDvaA7I7mAYlhbtJObyWXZ5E2/view?usp=drivesdk) `Imagens/computer-security/asset-p1386-01.png` · [Original PDF p. 1386 — check-p1386 no Drive](https://drive.google.com/file/d/1bHhe6zUJf49yMv7s-Q0zUmP6uVlsZC0i/view?usp=drivesdk) `Imagens/computer-security/check-p1386.png`
 
 <!-- PDF_PAGE: 1387 -->
 
@@ -32715,7 +32715,7 @@ Hosts Ay and B each consist of a T C P with three ports, a global internet addre
 
 The TCP/IP diagram shows host-level logical connections and router-level communication over underlying networks.
 
-[Original PDF p. 1388 — asset-p1388-01](../figures/asset-p1388-01.png) · [Original PDF p. 1388 — check-p1388](../figures/check-p1388.png)
+[Original PDF p. 1388 — asset-p1388-01 no Drive](https://drive.google.com/file/d/1sj-XzEP3wn_0BAzTjwv4WaZMxpcXTDMm/view?usp=drivesdk) `Imagens/computer-security/asset-p1388-01.png` · [Original PDF p. 1388 — check-p1388 no Drive](https://drive.google.com/file/d/1ZyQ6HROEmpdRfVjqfz52SfRqsVaFO8Ah/view?usp=drivesdk) `Imagens/computer-security/check-p1388.png`
 
 <!-- PDF_PAGE: 1389 -->
 
@@ -32760,7 +32760,7 @@ TCP header (see Figure F.1a), forming a TCP segment. The control
 
                                  Page 1389 of 1641
 
-[Original PDF p. 1389 — check-p1389](../figures/check-p1389.png)
+[Original PDF p. 1389 — check-p1389 no Drive](https://drive.google.com/file/d/1qCXx6CnJy_hvUirdtjDz_vpOzuVvhsnx/view?usp=drivesdk) `Imagens/computer-security/check-p1389.png`
 
 <!-- PDF_PAGE: 1390 -->
 
@@ -32793,7 +32793,7 @@ by adding the T C P header to the front end of the user data. The I P datagram i
 
 The encapsulation diagram shows application data becoming a TCP segment, IP datagram, and network-level packet.
 
-[Original PDF p. 1390 — asset-p1390-01](../figures/asset-p1390-01.png) · [Original PDF p. 1390 — check-p1390](../figures/check-p1390.png)
+[Original PDF p. 1390 — asset-p1390-01 no Drive](https://drive.google.com/file/d/1Qn2cKUY0iSw_ToAnnHP_8ZrQQ2SyGo7v/view?usp=drivesdk) `Imagens/computer-security/asset-p1390-01.png` · [Original PDF p. 1390 — check-p1390 no Drive](https://drive.google.com/file/d/1qqVCmMW9fCuqo3guRdzaqVsjJTzGMHuK/view?usp=drivesdk) `Imagens/computer-security/check-p1390.png`
 
 <!-- PDF_PAGE: 1391 -->
 
@@ -32836,7 +32836,7 @@ layer, the corresponding header is removed, and the remainder is
 
                                Page 1391 of 1641
 
-[Original PDF p. 1391 — check-p1391](../figures/check-p1391.png)
+[Original PDF p. 1391 — check-p1391 no Drive](https://drive.google.com/file/d/1F-5CwV_3dcCRUJX5-Es2f2VpoE5qRJY2/view?usp=drivesdk) `Imagens/computer-security/check-p1391.png`
 
 <!-- PDF_PAGE: 1392 -->
 
@@ -32850,7 +32850,7 @@ delivered to the destination process.
 
                              Page 1392 of 1641
 
-[Original PDF p. 1392 — check-p1392](../figures/check-p1392.png)
+[Original PDF p. 1392 — check-p1392 no Drive](https://drive.google.com/file/d/17ghVa2ZUHH4XiuE0cJYMGe6wvC1md0Xq/view?usp=drivesdk) `Imagens/computer-security/check-p1392.png`
 
 <!-- PDF_PAGE: 1393 -->
 
@@ -32887,7 +32887,7 @@ Table G.1 Radix-64 Encoding
 |---------------|----------------------|---------------|----------------------|---------------|----------------------|---------------|----------------------|
 |             0 | A                    |            16 | Q                    |            32 | g                    |            48 | w                    |
 
-[Original PDF p. 1394 — check-p1394](../figures/check-p1394.png)
+[Original PDF p. 1394 — check-p1394 no Drive](https://drive.google.com/file/d/1a1DyWt0og99oMu4ZltlkBeWRneRduENf/view?usp=drivesdk) `Imagens/computer-security/check-p1394.png`
 
 <!-- PDF_PAGE: 1395 -->
 
@@ -32933,7 +32933,7 @@ The extracted 6-bit decimal values are 8, 53, 50, and 17. Looking these up in Ta
 
 Radix-64 encodes three input bytes as four output characters in the illustrated process.
 
-[Original PDF p. 1396 — asset-p1396-01](../figures/asset-p1396-01.png) · [Original PDF p. 1396 — check-p1396](../figures/check-p1396.png)
+[Original PDF p. 1396 — asset-p1396-01 no Drive](https://drive.google.com/file/d/1eVlC7J8INlfDrQBwz4cjx_n4vLxEJc_o/view?usp=drivesdk) `Imagens/computer-security/asset-p1396-01.png` · [Original PDF p. 1396 — check-p1396 no Drive](https://drive.google.com/file/d/1zxm7BjFip1Qt-bncVrQhj4QmedOMrPPL/view?usp=drivesdk) `Imagens/computer-security/check-p1396.png`
 
 <!-- PDF_PAGE: 1397 -->
 
@@ -32967,7 +32967,7 @@ discussion of name servers and resolvers.
 
                                Page 1398 of 1641
 
-[Original PDF p. 1398 — check-p1398](../figures/check-p1398.png)
+[Original PDF p. 1398 — check-p1398 no Drive](https://drive.google.com/file/d/1n_eekJA8BkT0XmDf1Xv1G9RaczAQCAcv/view?usp=drivesdk) `Imagens/computer-security/check-p1398.png`
 
 <!-- PDF_PAGE: 1399 -->
 
@@ -33019,7 +33019,7 @@ Table H.1 Top-Level Internet Domains
 
 The DNS tree illustrates top-level domains and the hierarchy under organizational domains.
 
-[Original PDF p. 1400 — asset-p1400-01](../figures/asset-p1400-01.png) · [Original PDF p. 1400 — check-p1400](../figures/check-p1400.png)
+[Original PDF p. 1400 — asset-p1400-01 no Drive](https://drive.google.com/file/d/1_aR5XzFhtYrVcCeaMKQE4-zCocLLACVr/view?usp=drivesdk) `Imagens/computer-security/asset-p1400-01.png` · [Original PDF p. 1400 — check-p1400 no Drive](https://drive.google.com/file/d/1JlNSwcwPU-9ddvQN3PUFTd4a4jGR0Gi8/view?usp=drivesdk) `Imagens/computer-security/check-p1400.png`
 
 <!-- PDF_PAGE: 1401 -->
 
@@ -33050,7 +33050,7 @@ For example, the main host at MIT, with a domain name of mit.edu, has the IP add
 
 Page 1402 of 1641
 
-[Original PDF p. 1402 — check-p1402](../figures/check-p1402.png)
+[Original PDF p. 1402 — check-p1402 no Drive](https://drive.google.com/file/d/1pQ7RGcTku0pOVtFCsoRpClrQrw--mUfY/view?usp=drivesdk) `Imagens/computer-security/check-p1402.png`
 
 <!-- PDF_PAGE: 1403 -->
 
@@ -33091,7 +33091,7 @@ The D N S resource record is divided into 32-bit segments from 0 to 31 by the fo
 
 The DNS resource record identifies name, type, class, TTL, and record data.
 
-[Original PDF p. 1404 — asset-p1404-01](../figures/asset-p1404-01.png) · [Original PDF p. 1404 — check-p1404](../figures/check-p1404.png)
+[Original PDF p. 1404 — asset-p1404-01 no Drive](https://drive.google.com/file/d/11hMByrzi6GfjiXwZEiYCtjUNJUw1GzmZ/view?usp=drivesdk) `Imagens/computer-security/asset-p1404-01.png` · [Original PDF p. 1404 — check-p1404 no Drive](https://drive.google.com/file/d/1mxlE7D6yqK-LmXCGAbQQGl8SPJFb2glW/view?usp=drivesdk) `Imagens/computer-security/check-p1404.png`
 
 <!-- PDF_PAGE: 1405 -->
 
@@ -33120,7 +33120,7 @@ Note:
 
 The SRV RR type is defined in RFC 2782
 
-[Original PDF p. 1405 — check-p1405](../figures/check-p1405.png)
+[Original PDF p. 1405 — check-p1405 no Drive](https://drive.google.com/file/d/1yalRffHhkgMd0OTcRcNoAWQA4HQ4xyaa/view?usp=drivesdk) `Imagens/computer-security/check-p1405.png`
 
 <!-- PDF_PAGE: 1406 -->
 
@@ -33146,7 +33146,7 @@ Page 1406 of 1641
 
 DNS resolver and name-server relationships include caching and an upstream query.
 
-[Original PDF p. 1406 — asset-p1406-01](../figures/asset-p1406-01.png) · [Original PDF p. 1406 — check-p1406](../figures/check-p1406.png)
+[Original PDF p. 1406 — asset-p1406-01 no Drive](https://drive.google.com/file/d/1m1S75Gjf49cn6qsqHQ9TKkcRiBL7vngu/view?usp=drivesdk) `Imagens/computer-security/asset-p1406-01.png` · [Original PDF p. 1406 — check-p1406 no Drive](https://drive.google.com/file/d/1JDQXJCaInAuzychDX3wMVhPOgtA9aUgT/view?usp=drivesdk) `Imagens/computer-security/check-p1406.png`
 
 <!-- PDF_PAGE: 1407 -->
 
@@ -33204,7 +33204,7 @@ Table H.3 Internet Root Servers
 
                                   Page 1408 of 1641
 
-[Original PDF p. 1408 — check-p1408](../figures/check-p1408.png)
+[Original PDF p. 1408 — check-p1408 no Drive](https://drive.google.com/file/d/1NjMtXH_0MCOmXoFFLyOdxCNUuBSfNezl/view?usp=drivesdk) `Imagens/computer-security/check-p1408.png`
 
 <!-- PDF_PAGE: 1409 -->
 
@@ -33254,7 +33254,7 @@ M   WIDE Project               Tokyo, JP                202.12.27.33
 
                              Page 1409 of 1641
 
-[Original PDF p. 1409 — check-p1409](../figures/check-p1409.png)
+[Original PDF p. 1409 — check-p1409 no Drive](https://drive.google.com/file/d/1BLBdIOcmUcKuJhkWqIwxIeIbnLw1FtWc/view?usp=drivesdk) `Imagens/computer-security/check-p1409.png`
 
 <!-- PDF_PAGE: 1410 -->
 
@@ -33317,7 +33317,7 @@ the number of resource records in additional records section, R A refers to recu
 
 The DNS message layout separates the header, question, answer, authority, and additional record sections.
 
-[Original PDF p. 1412 — asset-p1412-01](../figures/asset-p1412-01.png) · [Original PDF p. 1412 — check-p1412](../figures/check-p1412.png)
+[Original PDF p. 1412 — asset-p1412-01 no Drive](https://drive.google.com/file/d/1UC6br2PealTIiAhz6nFYHrEmMKfIKLJU/view?usp=drivesdk) `Imagens/computer-security/asset-p1412-01.png` · [Original PDF p. 1412 — check-p1412 no Drive](https://drive.google.com/file/d/13i_dwCmOxfEpLBqLHtT2jFAhBuQwHSth/view?usp=drivesdk) `Imagens/computer-security/check-p1412.png`
 
 <!-- PDF_PAGE: 1413 -->
 
@@ -33358,7 +33358,7 @@ The header section is always present and consists of the following fields:
 
                                      Page 1413 of 1641
 
-[Original PDF p. 1413 — check-p1413](../figures/check-p1413.png)
+[Original PDF p. 1413 — check-p1413 no Drive](https://drive.google.com/file/d/1N9976hPVTdNr9RPYoEtdngQeAuz9EN8V/view?usp=drivesdk) `Imagens/computer-security/check-p1413.png`
 
 <!-- PDF_PAGE: 1414 -->
 
@@ -33390,7 +33390,7 @@ demonstrate the base rate fallacy.
 
                                Page 1415 of 1641
 
-[Original PDF p. 1415 — check-p1415](../figures/check-p1415.png)
+[Original PDF p. 1415 — check-p1415 no Drive](https://drive.google.com/file/d/1Bp_8zVQ4K76K7kUSmShF5SpFN1TjqSn9/view?usp=drivesdk) `Imagens/computer-security/check-p1415.png`
 
 <!-- PDF_PAGE: 1416 -->
 
@@ -33437,7 +33437,7 @@ Pr[𝐵|𝐴] = Pr[𝐵].
 
                                  Page 1416 of 1641
 
-[Original PDF p. 1416 — check-p1416](../figures/check-p1416.png)
+[Original PDF p. 1416 — check-p1416 no Drive](https://drive.google.com/file/d/14BoFGLp0yMb4Q9QhGRpF_tX8fS8iu2gM/view?usp=drivesdk) `Imagens/computer-security/check-p1416.png`
 
 <!-- PDF_PAGE: 1417 -->
 
@@ -33477,7 +33477,7 @@ Illustration of Total Probability and Bayes’ Theorem
 
                                  Page 1417 of 1641
 
-[Original PDF p. 1417 — check-p1417](../figures/check-p1417.png)
+[Original PDF p. 1417 — check-p1417 no Drive](https://drive.google.com/file/d/1UeKHFShysR9hpXbRa26VjxNAQg9OLOMT/view?usp=drivesdk) `Imagens/computer-security/check-p1417.png`
 
 <!-- PDF_PAGE: 1418 -->
 
@@ -33516,7 +33516,7 @@ similarly evident.
 
 The base-rate illustration uses event partitions and conditional probabilities to explain how diagnostic results change expected outcomes.
 
-[Original PDF p. 1418 — asset-p1418-01](../figures/asset-p1418-01.png) · [Original PDF p. 1418 — check-p1418](../figures/check-p1418.png)
+[Original PDF p. 1418 — asset-p1418-01 no Drive](https://drive.google.com/file/d/1zYWpkAf2qPwM3CIzkJ9fYM0uMAFBsM5P/view?usp=drivesdk) `Imagens/computer-security/asset-p1418-01.png` · [Original PDF p. 1418 — check-p1418 no Drive](https://drive.google.com/file/d/1zZ8X-tkRD_70c-tZaP142ZsGg9O98MvJ/view?usp=drivesdk) `Imagens/computer-security/check-p1418.png`
 
 <!-- PDF_PAGE: 1419 -->
 
@@ -33562,7 +33562,7 @@ result rates to 99.9%. That is, suppose we have Pr[positive/disease] =
 0.999 and Pr[negative/well] = 0.999. Plugging these numbers into the
                                   Page 1419 of 1641
 
-[Original PDF p. 1419 — check-p1419](../figures/check-p1419.png)
+[Original PDF p. 1419 — check-p1419 no Drive](https://drive.google.com/file/d/1YQYHZFMgPdV_vhu0M_sy91Py5ylo4pnT/view?usp=drivesdk) `Imagens/computer-security/check-p1419.png`
 
 <!-- PDF_PAGE: 1420 -->
 
@@ -33582,7 +33582,7 @@ unsatisfactory.
 
                                  Page 1420 of 1641
 
-[Original PDF p. 1420 — check-p1420](../figures/check-p1420.png)
+[Original PDF p. 1420 — check-p1420 no Drive](https://drive.google.com/file/d/13JgPxT5cHPGImIRP6xPC9okD-McPiMDA/view?usp=drivesdk) `Imagens/computer-security/check-p1420.png`
 
 <!-- PDF_PAGE: 1421 -->
 
@@ -33590,7 +33590,7 @@ unsatisfactory.
 
 Page 1421 of 1641
 
-[Original PDF p. 1421 — check-p1421](../figures/check-p1421.png)
+[Original PDF p. 1421 — check-p1421 no Drive](https://drive.google.com/file/d/1tmMP5S5jnLa8BKoPT_ouPqOTYL9pXqpB/view?usp=drivesdk) `Imagens/computer-security/check-p1421.png`
 
 <!-- PDF_PAGE: 1422 -->
 
@@ -33685,7 +33685,7 @@ Table J.1 NIST Evaluation Criteria for SHA-3
 
                                       Page 1426 of 1641
 
-[Original PDF p. 1426 — check-p1426](../figures/check-p1426.png)
+[Original PDF p. 1426 — check-p1426 no Drive](https://drive.google.com/file/d/1J2V_6wY3aHT3CEpOjj0DRIHVKXwvKWmh/view?usp=drivesdk) `Imagens/computer-security/check-p1426.png`
 
 <!-- PDF_PAGE: 1427 -->
 
@@ -33713,7 +33713,7 @@ Source: NISTIR 7620, Status Report on the First Round of the SHA-3 Cryptographic
 
 # PDF p. 1428
 
-[Original PDF p. 1428 — check-p1428](../figures/check-p1428.png)
+[Original PDF p. 1428 — check-p1428 no Drive](https://drive.google.com/file/d/16zLX0iHgOK9HeTFa3cUFXd1GcPdCYjpq/view?usp=drivesdk) `Imagens/computer-security/check-p1428.png`
 
 <!-- PDF_PAGE: 1429 -->
 
@@ -33752,7 +33752,7 @@ Figure J.2 shows the iterated structure of the sponge function. The sponge const
 
 The sponge function divides padded input and variable-length output into rate-sized portions.
 
-[Original PDF p. 1430 — asset-p1430-01](../figures/asset-p1430-01.png) · [Original PDF p. 1430 — check-p1430](../figures/check-p1430.png)
+[Original PDF p. 1430 — asset-p1430-01 no Drive](https://drive.google.com/file/d/1IgbJLFyIeoURLE_MEPSvW6GsCPC4Iaw9/view?usp=drivesdk) `Imagens/computer-security/asset-p1430-01.png` · [Original PDF p. 1430 — check-p1430 no Drive](https://drive.google.com/file/d/1leBSXBXrGmh7hWzjQa6DDA5coJwjhhOt/view?usp=drivesdk) `Imagens/computer-security/check-p1430.png`
 
 <!-- PDF_PAGE: 1431 -->
 
@@ -33784,7 +33784,7 @@ b
 
 The diagram distinguishes the SHA-3 sponge absorbing and squeezing phases.
 
-[Original PDF p. 1431 — asset-p1431-01](../figures/asset-p1431-01.png) · [Original PDF p. 1431 — check-p1431](../figures/check-p1431.png)
+[Original PDF p. 1431 — asset-p1431-01 no Drive](https://drive.google.com/file/d/13yTfT7IsaPsUnWiH9rr90pCc8VpHr3LG/view?usp=drivesdk) `Imagens/computer-security/asset-p1431-01.png` · [Original PDF p. 1431 — check-p1431 no Drive](https://drive.google.com/file/d/138vnFr2IJwMoGqxjhCNN9ey7M7LZsoRA/view?usp=drivesdk) `Imagens/computer-security/check-p1431.png`
 
 <!-- PDF_PAGE: 1432 -->
 
@@ -33854,7 +33854,7 @@ The absorbing step XORs an input portion into the state and applies f.
 
 The squeezing step applies f and appends a portion of state to output.
 
-[Original PDF p. 1432 — asset-p1432-01](../figures/asset-p1432-01.png) · [Original PDF p. 1432 — asset-p1432-02](../figures/asset-p1432-02.png) · [Original PDF p. 1432 — asset-p1432-03](../figures/asset-p1432-03.png) · [Original PDF p. 1432 — check-p1432](../figures/check-p1432.png)
+[Original PDF p. 1432 — asset-p1432-01 no Drive](https://drive.google.com/file/d/1j1Kfyu12fyoYCrN6AQpCckD6JJHfNeSS/view?usp=drivesdk) `Imagens/computer-security/asset-p1432-01.png` · [Original PDF p. 1432 — asset-p1432-02 no Drive](https://drive.google.com/file/d/1Ghgyi14e25Lj7UGWaAN1pG16V0I7i48v/view?usp=drivesdk) `Imagens/computer-security/asset-p1432-02.png` · [Original PDF p. 1432 — asset-p1432-03 no Drive](https://drive.google.com/file/d/1hba0cfZ-4wcFgvs7cbSHZkOJ3ZT7Dl9t/view?usp=drivesdk) `Imagens/computer-security/asset-p1432-03.png` · [Original PDF p. 1432 — check-p1432 no Drive](https://drive.google.com/file/d/1NeK3rf_tHM49lwMDI16zRlczOEKakYVC/view?usp=drivesdk) `Imagens/computer-security/check-p1432.png`
 
 <!-- PDF_PAGE: 1433 -->
 
@@ -33914,7 +33914,7 @@ Table J.2 SHA-3 Parameters
 | Collision resistance | 2¹¹² | 2¹²⁸ | 2¹⁹² | 2²⁵⁶ |
 | Second preimage resistance | 2²²⁴ | 2²⁵⁶ | 2³⁸⁴ | 2⁵¹² |
 
-[Original PDF p. 1433 — verified-table-1433](../figures/verified-table-1433.png) · [Original PDF p. 1433 — check-p1433](../figures/check-p1433.png)
+[Original PDF p. 1433 — verified-table-1433 no Drive](https://drive.google.com/file/d/1BZWPw5PgYjmOathBp0XfnVpixx67QpJG/view?usp=drivesdk) `Imagens/computer-security/verified-table-1433.png` · [Original PDF p. 1433 — check-p1433 no Drive](https://drive.google.com/file/d/166e7Baf7LSynjOwbUxT7WXu4TlKtoAUL/view?usp=drivesdk) `Imagens/computer-security/check-p1433.png`
 
 <!-- PDF_PAGE: 1434 -->
 
@@ -33934,7 +33934,7 @@ We now turn to a discussion of the iteration function Keccak-f.
 
                                 Page 1434 of 1641
 
-[Original PDF p. 1434 — check-p1434](../figures/check-p1434.png)
+[Original PDF p. 1434 — check-p1434 no Drive](https://drive.google.com/file/d/1HioR8re2VFbdA0ylbVDpuxSke2cSESIV/view?usp=drivesdk) `Imagens/computer-security/check-p1434.png`
 
 <!-- PDF_PAGE: 1435 -->
 
@@ -33985,7 +33985,7 @@ bits of s starting with row      and proceeding row by row.
 
 The SHA-3 state is indexed as a 5 × 5 matrix of 64-bit lanes, each with a bit index.
 
-[Original PDF p. 1435 — asset-p1435-01](../figures/asset-p1435-01.png) · [Original PDF p. 1435 — check-p1435](../figures/check-p1435.png)
+[Original PDF p. 1435 — asset-p1435-01 no Drive](https://drive.google.com/file/d/1BNLrqMdWNnFurV1m6B-3QHwmBWsVAlBJ/view?usp=drivesdk) `Imagens/computer-security/asset-p1435-01.png` · [Original PDF p. 1435 — check-p1435 no Drive](https://drive.google.com/file/d/11VpsMlNei5_1BupmeK5nbiLchae3NRiU/view?usp=drivesdk) `Imagens/computer-security/check-p1435.png`
 
 <!-- PDF_PAGE: 1436 -->
 
@@ -34005,7 +34005,7 @@ The application of the five steps can be expressed as the composition 104  of fu
 
 The round diagram shows theta, rho, pi, chi, and iota repeated through the permutation.
 
-[Original PDF p. 1436 — asset-p1436-01](../figures/asset-p1436-01.png) · [Original PDF p. 1436 — check-p1436](../figures/check-p1436.png)
+[Original PDF p. 1436 — asset-p1436-01 no Drive](https://drive.google.com/file/d/1sRa2dlLHh8ma8E4c9Xf2AbxELFKCsIVl/view?usp=drivesdk) `Imagens/computer-security/asset-p1436-01.png` · [Original PDF p. 1436 — check-p1436 no Drive](https://drive.google.com/file/d/1M1rEOgVzgP_9Z9BPuZFjJBpHfXU8TLLN/view?usp=drivesdk) `Imagens/computer-security/check-p1436.png`
 
 <!-- PDF_PAGE: 1437 -->
 
@@ -34025,7 +34025,7 @@ Table J.3 Step Functions in SHA-3
 
 We examine each of the step functions in turn.
 
-[Original PDF p. 1437 — check-p1437](../figures/check-p1437.png)
+[Original PDF p. 1437 — check-p1437 no Drive](https://drive.google.com/file/d/1B1B_fgiAter08yOgaaP9rkJuWVnBHFJK/view?usp=drivesdk) `Imagens/computer-security/check-p1437.png`
 
 <!-- PDF_PAGE: 1438 -->
 
@@ -34062,7 +34062,7 @@ Figure J.5 Theta and Chi Step Functions
 
 The θ and χ examples illustrate neighboring lanes, rotation, conjunction, and XOR.
 
-[Original PDF p. 1438 — asset-p1438-01](../figures/asset-p1438-01.png) · [Original PDF p. 1438 — check-p1438](../figures/check-p1438.png)
+[Original PDF p. 1438 — asset-p1438-01 no Drive](https://drive.google.com/file/d/1cVDQ_I4sidMCI2X-HsujTzy1TAd9Ljzi/view?usp=drivesdk) `Imagens/computer-security/asset-p1438-01.png` · [Original PDF p. 1438 — check-p1438 no Drive](https://drive.google.com/file/d/1i_XBORQsHuXiR6N6x6cDh1PD7UaziwfH/view?usp=drivesdk) `Imagens/computer-security/check-p1438.png`
 
 <!-- PDF_PAGE: 1439 -->
 
@@ -34098,7 +34098,7 @@ function would not provide diffusion of any significance.
 
                                  Page 1439 of 1641
 
-[Original PDF p. 1439 — check-p1439](../figures/check-p1439.png)
+[Original PDF p. 1439 — check-p1439 no Drive](https://drive.google.com/file/d/19BD9xQrsWaRNjbPy1ACJD_7KD-XoQV2I/view?usp=drivesdk) `Imagens/computer-security/check-p1439.png`
 
 <!-- PDF_PAGE: 1440 -->
 
@@ -34157,7 +34157,7 @@ The rotation offset is reduced modulo 64.
 
 A second inset shows the matrix recurrence for the coordinates.
 
-[Original PDF p. 1440 — asset-p1440-01](../figures/asset-p1440-01.png) · [Original PDF p. 1440 — asset-p1440-02](../figures/asset-p1440-02.png) · [Original PDF p. 1440 — asset-p1440-03](../figures/asset-p1440-03.png) · [Original PDF p. 1440 — asset-p1440-04](../figures/asset-p1440-04.png) · [Original PDF p. 1440 — check-p1440](../figures/check-p1440.png)
+[Original PDF p. 1440 — asset-p1440-01 no Drive](https://drive.google.com/file/d/1J7eMbXLzfDP_zMeLcHzQcMsCsXMjRRd0/view?usp=drivesdk) `Imagens/computer-security/asset-p1440-01.png` · [Original PDF p. 1440 — asset-p1440-02 no Drive](https://drive.google.com/file/d/1KtCdy5LNuJY4Ot_81VlUkutajaNWMJ-_/view?usp=drivesdk) `Imagens/computer-security/asset-p1440-02.png` · [Original PDF p. 1440 — asset-p1440-03 no Drive](https://drive.google.com/file/d/1rOBtPkyIUKHnkrVRh58DSyyx3waT_ZTH/view?usp=drivesdk) `Imagens/computer-security/asset-p1440-03.png` · [Original PDF p. 1440 — asset-p1440-04 no Drive](https://drive.google.com/file/d/1dwzK2BN2GA6DoxI9KDVz1mEV9fDFzYQT/view?usp=drivesdk) `Imagens/computer-security/asset-p1440-04.png` · [Original PDF p. 1440 — check-p1440 no Drive](https://drive.google.com/file/d/1aZZ7uGL3z30BhztnXBC6p4EISdJPfR2U/view?usp=drivesdk) `Imagens/computer-security/check-p1440.png`
 
 <!-- PDF_PAGE: 1441 -->
 
@@ -34225,7 +34225,7 @@ For the shown iteration, \(\bigl(\begin{smallmatrix}0&1\\2&3\end{smallmatrix}\bi
 
 The source example works a matrix recurrence modulo 5 and obtains the coordinate (1, 2).
 
-[Original PDF p. 1441 — asset-p1441-01](../figures/asset-p1441-01.png) · [Original PDF p. 1441 — check-p1441](../figures/check-p1441.png)
+[Original PDF p. 1441 — asset-p1441-01 no Drive](https://drive.google.com/file/d/1jDwTvuPz5Dq90jHSD_Hs0RSjp-haGPNm/view?usp=drivesdk) `Imagens/computer-security/asset-p1441-01.png` · [Original PDF p. 1441 — check-p1441 no Drive](https://drive.google.com/file/d/14BvhvJYlEYklmdVvFLZ-fiSRPjEPdAvO/view?usp=drivesdk) `Imagens/computer-security/check-p1441.png`
 
 <!-- PDF_PAGE: 1442 -->
 
@@ -34264,7 +34264,7 @@ diffusion between lanes would be very slow.
 
                                  Page 1442 of 1641
 
-[Original PDF p. 1442 — check-p1442](../figures/check-p1442.png)
+[Original PDF p. 1442 — check-p1442 no Drive](https://drive.google.com/file/d/1LmMEkniDd7-tcdrrfU3dOnqTuEsSM51U/view?usp=drivesdk) `Imagens/computer-security/check-p1442.png`
 
 <!-- PDF_PAGE: 1443 -->
 
@@ -34296,7 +34296,7 @@ Figure J.6 Pi Step Function
 
 The π step permutes lane positions. The figure shows the state before and after the permutation.
 
-[Original PDF p. 1443 — asset-p1443-01](../figures/asset-p1443-01.png) · [Original PDF p. 1443 — check-p1443](../figures/check-p1443.png)
+[Original PDF p. 1443 — asset-p1443-01 no Drive](https://drive.google.com/file/d/1oMa6kVAcQ-8G8ZJgRMOd2sbD0h50crhH/view?usp=drivesdk) `Imagens/computer-security/asset-p1443-01.png` · [Original PDF p. 1443 — check-p1443 no Drive](https://drive.google.com/file/d/1dnM7Nd-_TMfeOJgCaf5Fr9xeG6XLJ9B3/view?usp=drivesdk) `Imagens/computer-security/check-p1443.png`
 
 <!-- PDF_PAGE: 1444 -->
 
@@ -34313,7 +34313,7 @@ of the matrix.
 
                                 Page 1444 of 1641
 
-[Original PDF p. 1444 — check-p1444](../figures/check-p1444.png)
+[Original PDF p. 1444 — check-p1444 no Drive](https://drive.google.com/file/d/1QOsJeck-Z7DJ6fcmweqxnE4ntIpfynop/view?usp=drivesdk) `Imagens/computer-security/check-p1444.png`
 
 <!-- PDF_PAGE: 1445 -->
 
@@ -34341,7 +34341,7 @@ Without it, the SHA-3 round function would be linear.
 
                                  Page 1445 of 1641
 
-[Original PDF p. 1445 — check-p1445](../figures/check-p1445.png)
+[Original PDF p. 1445 — check-p1445 no Drive](https://drive.google.com/file/d/19ePoEbWNGV7ndc5JF1mMiPSdu8yXNbCL/view?usp=drivesdk) `Imagens/computer-security/check-p1445.png`
 
 <!-- PDF_PAGE: 1446 -->
 
@@ -34374,7 +34374,7 @@ Round Constants in SHA-3
 
                                    Page 1446 of 1641
 
-[Original PDF p. 1446 — check-p1446](../figures/check-p1446.png)
+[Original PDF p. 1446 — check-p1446 no Drive](https://drive.google.com/file/d/19eZTHgwgLwKigrZqC3iogNoEefcRlBxB/view?usp=drivesdk) `Imagens/computer-security/check-p1446.png`
 
 <!-- PDF_PAGE: 1447 -->
 
@@ -34434,7 +34434,7 @@ strategy for developing it.
 Acronyms
                               Page 1449 of 1641
 
-[Original PDF p. 1449 — check-p1449](../figures/check-p1449.png)
+[Original PDF p. 1449 — check-p1449 no Drive](https://drive.google.com/file/d/1NEEDYhoyFfRVdHemxoyVXmSCs-YOIA0K/view?usp=drivesdk) `Imagens/computer-security/check-p1449.png`
 
 <!-- PDF_PAGE: 1450 -->
 
@@ -35078,7 +35078,7 @@ DDoS-attack-Mirai-IoT-botnet
 
                                 Page 1463 of 1641
 
-[Original PDF p. 1463 — check-p1463](../figures/check-p1463.png)
+[Original PDF p. 1463 — check-p1463 no Drive](https://drive.google.com/file/d/12Vf6zXl0kV-o85TtLYDqoZuWN5BalNbx/view?usp=drivesdk) `Imagens/computer-security/check-p1463.png`
 
 <!-- PDF_PAGE: 1464 -->
 
@@ -35139,7 +35139,7 @@ BuildSecurityIn, Cigital, December 2005.
 
                                 Page 1464 of 1641
 
-[Original PDF p. 1464 — check-p1464](../figures/check-p1464.png)
+[Original PDF p. 1464 — check-p1464 no Drive](https://drive.google.com/file/d/1VJmziAcoAF2BP1tOIRtbI-iMDX9di4Ir/view?usp=drivesdk) `Imagens/computer-security/check-p1464.png`
 
 <!-- PDF_PAGE: 1465 -->
 
@@ -35450,7 +35450,7 @@ Publication SP 800-94, SP 800-94 rev 1 (draft), July 2012. National Institute of
 
                                      Page 1472 of 1641
 
-[Original PDF p. 1472 — check-p1472](../figures/check-p1472.png)
+[Original PDF p. 1472 — check-p1472 no Drive](https://drive.google.com/file/d/1W2Bv67iCGTEPwYsnX_rDuT0PdAuLYGGF/view?usp=drivesdk) `Imagens/computer-security/check-p1472.png`
 
 <!-- PDF_PAGE: 1473 -->
 
@@ -35510,7 +35510,7 @@ International Bank for Reconstruction and Development, 552: From Cichonski, P., 
 Computer Security Incident Handling Guide. NIST Special Publication 800-61, August 2012.
                                      Page 1473 of 1641
 
-[Original PDF p. 1473 — check-p1473](../figures/check-p1473.png)
+[Original PDF p. 1473 — check-p1473 no Drive](https://drive.google.com/file/d/1_vAu9Dg_X6wkrphOXhKIe8JTzfBXqC9q/view?usp=drivesdk) `Imagens/computer-security/check-p1473.png`
 
 <!-- PDF_PAGE: 1474 -->
 
@@ -35571,7 +35571,7 @@ Viktorus/Shutterstock
 
                                     Page 1474 of 1641
 
-[Original PDF p. 1474 — check-p1474](../figures/check-p1474.png)
+[Original PDF p. 1474 — check-p1474 no Drive](https://drive.google.com/file/d/1t67sskKskJktPSh4t8t2FjLAGc4IWbPo/view?usp=drivesdk) `Imagens/computer-security/check-p1474.png`
 
 <!-- PDF_PAGE: 1475 -->
 
@@ -35608,7 +35608,7 @@ Functions Corner.
 
                                      Page 1475 of 1641
 
-[Original PDF p. 1475 — check-p1475](../figures/check-p1475.png)
+[Original PDF p. 1475 — check-p1475 no Drive](https://drive.google.com/file/d/1JvonnPUC8FtVMU66GVm3g3E2VPDRSrgm/view?usp=drivesdk) `Imagens/computer-security/check-p1475.png`
 
 <!-- PDF_PAGE: 1476 -->
 
@@ -36020,7 +36020,7 @@ Context or system characterization, 480–482
 
                            Page 1501 of 1641
 
-[Original PDF p. 1501 — check-p1501](../figures/check-p1501.png)
+[Original PDF p. 1501 — check-p1501 no Drive](https://drive.google.com/file/d/1aIDzV6EMpdTzIFI-CwznFXg43AWrlIIz/view?usp=drivesdk) `Imagens/computer-security/check-p1501.png`
 
 <!-- PDF_PAGE: 1502 -->
 
@@ -36401,7 +36401,7 @@ Execute access, 111
 
                             Page 1517 of 1641
 
-[Original PDF p. 1517 — check-p1517](../figures/check-p1517.png)
+[Original PDF p. 1517 — check-p1517 no Drive](https://drive.google.com/file/d/1r6L26_IxWvtpxx2F0NpnVADuoFyFwDCc/view?usp=drivesdk) `Imagens/computer-security/check-p1517.png`
 
 <!-- PDF_PAGE: 1518 -->
 
@@ -37121,7 +37121,7 @@ One-time password (OTP), 68, 85–86
 
                            Page 1552 of 1641
 
-[Original PDF p. 1552 — check-p1552](../figures/check-p1552.png)
+[Original PDF p. 1552 — check-p1552 no Drive](https://drive.google.com/file/d/1sUCEWn2dE7iZeQUL98j7hjYDbrIJF26P/view?usp=drivesdk) `Imagens/computer-security/check-p1552.png`
 
 <!-- PDF_PAGE: 1553 -->
 
@@ -37959,7 +37959,7 @@ Zone distribution area (ZDA), 179
 
                            Page 1604 of 1641
 
-[Original PDF p. 1604 — check-p1604](../figures/check-p1604.png)
+[Original PDF p. 1604 — check-p1604 no Drive](https://drive.google.com/file/d/1Hfssolh_FiVH-ozfz6qvmF5IkkFt7zOt/view?usp=drivesdk) `Imagens/computer-security/check-p1604.png`
 
 <!-- PDF_PAGE: 1605 -->
 
@@ -38073,7 +38073,7 @@ anomaly detection Involves the collection of data relating to the behavior of
 legitimate users over a period of time. Then, statistical tests are applied to
                                  Page 1608 of 1641
 
-[Original PDF p. 1608 — check-p1608](../figures/check-p1608.png)
+[Original PDF p. 1608 — check-p1608 no Drive](https://drive.google.com/file/d/1T4ERNMbEGxYVHzO6RY8lzx3-FtL_4c8U/view?usp=drivesdk) `Imagens/computer-security/check-p1608.png`
 
 <!-- PDF_PAGE: 1609 -->
 
@@ -38127,7 +38127,7 @@ potential approaches to achieving an event in which system security is
 penetrated or compromised in a specified way.
                                   Page 1609 of 1641
 
-[Original PDF p. 1609 — check-p1609](../figures/check-p1609.png)
+[Original PDF p. 1609 — check-p1609 no Drive](https://drive.google.com/file/d/1HYv5F2dqP1kW5w-aEDt_A96JCEVZIHWv/view?usp=drivesdk) `Imagens/computer-security/check-p1609.png`
 
 <!-- PDF_PAGE: 1610 -->
 
@@ -38233,7 +38233,7 @@ Cloud computingA model for enabling ubiquitous, convenient, on-demand
 network access to a shared pool of configurable computing resources (e.g.,
                                   Page 1612 of 1641
 
-[Original PDF p. 1612 — check-p1612](../figures/check-p1612.png)
+[Original PDF p. 1612 — check-p1612 no Drive](https://drive.google.com/file/d/12Jftx0oV1_C7gNvWqErba1fkCsGGsduD/view?usp=drivesdk) `Imagens/computer-security/check-p1612.png`
 
 <!-- PDF_PAGE: 1613 -->
 
@@ -38287,7 +38287,7 @@ information.
 
                                 Page 1613 of 1641
 
-[Original PDF p. 1613 — check-p1613](../figures/check-p1613.png)
+[Original PDF p. 1613 — check-p1613 no Drive](https://drive.google.com/file/d/1M3qWSdHARF8ow7szoD54VihfpK_3TTXw/view?usp=drivesdk) `Imagens/computer-security/check-p1613.png`
 
 <!-- PDF_PAGE: 1614 -->
 
@@ -38477,7 +38477,7 @@ manage or control the underlying cloud infrastructure but has control over
 
                                  Page 1619 of 1641
 
-[Original PDF p. 1619 — check-p1619](../figures/check-p1619.png)
+[Original PDF p. 1619 — check-p1619 no Drive](https://drive.google.com/file/d/1cyfWW6jAHpMJxIXDdLEURYkkt_vgJ5xE/view?usp=drivesdk) `Imagens/computer-security/check-p1619.png`
 
 <!-- PDF_PAGE: 1620 -->
 
@@ -38531,7 +38531,7 @@ unauthorized access to a host system.
 
                                  Page 1620 of 1641
 
-[Original PDF p. 1620 — check-p1620](../figures/check-p1620.png)
+[Original PDF p. 1620 — check-p1620 no Drive](https://drive.google.com/file/d/1MdrwltBZx1KbnWGYLZqNONp5tBFPUsv5/view?usp=drivesdk) `Imagens/computer-security/check-p1620.png`
 
 <!-- PDF_PAGE: 1621 -->
 
@@ -38701,7 +38701,7 @@ fiduciary obligations. Premises security provides perimeter security, access
 
                                 Page 1625 of 1641
 
-[Original PDF p. 1625 — check-p1625](../figures/check-p1625.png)
+[Original PDF p. 1625 — check-p1625 no Drive](https://drive.google.com/file/d/1xITu1iZ_GTbf4UwuaBLDhxQDNt-RSuFl/view?usp=drivesdk) `Imagens/computer-security/check-p1625.png`
 
 <!-- PDF_PAGE: 1626 -->
 
@@ -38755,7 +38755,7 @@ decryption are performed using two different keys, one of which is referred to
 
                                  Page 1626 of 1641
 
-[Original PDF p. 1626 — check-p1626](../figures/check-p1626.png)
+[Original PDF p. 1626 — check-p1626 no Drive](https://drive.google.com/file/d/1qb939D9zzkmSBJlkVktaTWjPaQbLoJCH/view?usp=drivesdk) `Imagens/computer-security/check-p1626.png`
 
 <!-- PDF_PAGE: 1627 -->
 
@@ -38809,7 +38809,7 @@ Replay An attack in which a service already authorized and completed is forged
 by another, duplicate request in an attempt to repeat authorized
                                  Page 1627 of 1641
 
-[Original PDF p. 1627 — check-p1627](../figures/check-p1627.png)
+[Original PDF p. 1627 — check-p1627 no Drive](https://drive.google.com/file/d/1UTNbjM2jcp6AYDeYppjj6c1JqidXhwgM/view?usp=drivesdk) `Imagens/computer-security/check-p1627.png`
 
 <!-- PDF_PAGE: 1628 -->
 
@@ -38862,7 +38862,7 @@ specified in FIPS 180 in 1993, and subsequently revised and extended.secure
 hash functionA hash function with certain additional security properties to
                                  Page 1628 of 1641
 
-[Original PDF p. 1628 — check-p1628](../figures/check-p1628.png)
+[Original PDF p. 1628 — check-p1628 no Drive](https://drive.google.com/file/d/1pEA0JhEzHewZCJITmC93dJMkIBHYyIQd/view?usp=drivesdk) `Imagens/computer-security/check-p1628.png`
 
 <!-- PDF_PAGE: 1629 -->
 
@@ -38915,7 +38915,7 @@ event. A session is bound by use of a session secret that the subscriber’s
 software (a browser, application, or OS) can present to the RP or CSP in lieu of
                                  Page 1629 of 1641
 
-[Original PDF p. 1629 — check-p1629](../figures/check-p1629.png)
+[Original PDF p. 1629 — check-p1629 no Drive](https://drive.google.com/file/d/1q6s6A_aY33o9B3llK2lhGYtNqJTAbIqi/view?usp=drivesdk) `Imagens/computer-security/check-p1629.png`
 
 <!-- PDF_PAGE: 1630 -->
 
@@ -38968,7 +38968,7 @@ intended function in an unimpaired manner, free from deliberate or inadvertent
 unauthorized manipulation of the system.system resourceAnything that needs
                                 Page 1630 of 1641
 
-[Original PDF p. 1630 — check-p1630](../figures/check-p1630.png)
+[Original PDF p. 1630 — check-p1630 no Drive](https://drive.google.com/file/d/1UtwHW2AcHUwwPE5iTbVXDms7y766A0EF/view?usp=drivesdk) `Imagens/computer-security/check-p1630.png`
 
 <!-- PDF_PAGE: 1631 -->
 
@@ -39021,7 +39021,7 @@ functions and assurance that the security policy will be enforced and that can
 process a range of information sensitivities (i.e. classified, controlled
                                  Page 1631 of 1641
 
-[Original PDF p. 1631 — check-p1631](../figures/check-p1631.png)
+[Original PDF p. 1631 — check-p1631 no Drive](https://drive.google.com/file/d/1NVSN7QD6sVjk0048mS4WOQToY8f3betc/view?usp=drivesdk) `Imagens/computer-security/check-p1631.png`
 
 <!-- PDF_PAGE: 1632 -->
 
@@ -39075,7 +39075,7 @@ called a virtual machine (VM).
 
                                  Page 1632 of 1641
 
-[Original PDF p. 1632 — check-p1632](../figures/check-p1632.png)
+[Original PDF p. 1632 — check-p1632 no Drive](https://drive.google.com/file/d/1TQkl6xMtiNkMWRqx9tfoxknxeYXrOt5X/view?usp=drivesdk) `Imagens/computer-security/check-p1632.png`
 
 <!-- PDF_PAGE: 1633 -->
 
@@ -39153,7 +39153,7 @@ total number of groups possible on the system. 16 The “*” does not stand for
 
                                   Page 1634 of 1641
 
-[Original PDF p. 1634 — check-p1634](../figures/check-p1634.png)
+[Original PDF p. 1634 — check-p1634 no Drive](https://drive.google.com/file/d/1PkXiOlXGFVI7DLiv5c1nmEuaKDejJ53-/view?usp=drivesdk) `Imagens/computer-security/check-p1634.png`
 
 <!-- PDF_PAGE: 1635 -->
 
@@ -39204,7 +39204,7 @@ instant messaging systems developed and has a number of open source server
 
                                  Page 1635 of 1641
 
-[Original PDF p. 1635 — check-p1635](../figures/check-p1635.png)
+[Original PDF p. 1635 — check-p1635 no Drive](https://drive.google.com/file/d/1AQmAgizsh7bkoGQYm3CU98-aHfYIbKCr/view?usp=drivesdk) `Imagens/computer-security/check-p1635.png`
 
 <!-- PDF_PAGE: 1636 -->
 
@@ -39255,7 +39255,7 @@ because it is the classic C style and to avoid issues of word alignment in its
 
                                  Page 1636 of 1641
 
-[Original PDF p. 1636 — check-p1636](../figures/check-p1636.png)
+[Original PDF p. 1636 — check-p1636 no Drive](https://drive.google.com/file/d/1_BBMbxMwSNgRxk1kijAXaQvXsK0os6DB/view?usp=drivesdk) `Imagens/computer-security/check-p1636.png`
 
 <!-- PDF_PAGE: 1637 -->
 
@@ -39306,7 +39306,7 @@ used here for brevity in the example. A well-designed script should display a
 
                                  Page 1637 of 1641
 
-[Original PDF p. 1637 — check-p1637](../figures/check-p1637.png)
+[Original PDF p. 1637 — check-p1637 no Drive](https://drive.google.com/file/d/15pIsth4W2MGDNVGcIiJ6vOt5TXT2q7kw/view?usp=drivesdk) `Imagens/computer-security/check-p1637.png`
 
 <!-- PDF_PAGE: 1638 -->
 
@@ -39357,7 +39357,7 @@ security experts make a distinction between an audit trail and an audit log as
 
                                 Page 1638 of 1641
 
-[Original PDF p. 1638 — check-p1638](../figures/check-p1638.png)
+[Original PDF p. 1638 — check-p1638 no Drive](https://drive.google.com/file/d/1NouRPVgW-jvRvJF5ACU-ocquF7ylr5CG/view?usp=drivesdk) `Imagens/computer-security/check-p1638.png`
 
 <!-- PDF_PAGE: 1639 -->
 
@@ -39408,7 +39408,7 @@ as a security function. This is a different function than medium access control
 
                                 Page 1639 of 1641
 
-[Original PDF p. 1639 — check-p1639](../figures/check-p1639.png)
+[Original PDF p. 1639 — check-p1639 no Drive](https://drive.google.com/file/d/1WItpoRBa5gPfL1I0YMyK4HBWe099ZtPz/view?usp=drivesdk) `Imagens/computer-security/check-p1639.png`
 
 <!-- PDF_PAGE: 1640 -->
 
@@ -39453,7 +39453,7 @@ the composition of f and g and is denoted as F=g∘f�=�∘�.
 
                                 Page 1640 of 1641
 
-[Original PDF p. 1640 — check-p1640](../figures/check-p1640.png)
+[Original PDF p. 1640 — check-p1640 no Drive](https://drive.google.com/file/d/1Dt3LCqwJSnJ5KI6y9jE0b6-y4Gva4c_V/view?usp=drivesdk) `Imagens/computer-security/check-p1640.png`
 
 <!-- PDF_PAGE: 1641 -->
 
@@ -39461,4 +39461,4 @@ the composition of f and g and is denoted as F=g∘f�=�∘�.
 
 Page 1641 of 1641
 
-[Original PDF p. 1641 — check-p1641](../figures/check-p1641.png)
+[Original PDF p. 1641 — check-p1641 no Drive](https://drive.google.com/file/d/1nhcGkP_jVhzmAYQSiVX17-n5rRGESl1U/view?usp=drivesdk) `Imagens/computer-security/check-p1641.png`

@@ -171,7 +171,7 @@ static void Main(string[] args)
 
 The colors table redundantly assigns two distinct identifiers to the same RGB value, (0, 0, 255).
 
-[Original PDF p. 161 — asset-p0161-01](../figures/asset-p0161-01.png)
+[Original PDF p. 161 — asset-p0161-01 no Drive](https://drive.google.com/file/d/1SyGD-1aWFSd_9QSmcAvkoNoIbnhxmnBw/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0161-01.png`
 
 <!-- PDF_PAGE: 162 -->
 
@@ -547,7 +547,7 @@ independently, but only in the context of the aggregate pattern.
 
 Two people named Dianna Daniels need different IDs despite sharing the same name.
 
-[Original PDF p. 168 — asset-p0168-01](../figures/asset-p0168-01.png)
+[Original PDF p. 168 — asset-p0168-01 no Drive](https://drive.google.com/file/d/1bPgxQe4fykiD39mFxVRR7CYp0wbLLZUh/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0168-01.png`
 
 <!-- PDF_PAGE: 169 -->
 
@@ -774,7 +774,7 @@ entities belonging to the aggregate’s boundary—“If an agent didn’t open 
 
 One ticket can hold many messages; one message can hold many attachments.
 
-[Original PDF p. 173 — asset-p0173-01](../figures/asset-p0173-01.png)
+[Original PDF p. 173 — asset-p0173-01 no Drive](https://drive.google.com/file/d/1OCUvltKOmY2_KfZG8BZnBTtrBA61e_UG/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0173-01.png`
 
 <!-- PDF_PAGE: 174 -->
 
@@ -884,7 +884,7 @@ public class Ticket
 
 The ticket aggregate contains messages and attachments within a strong-consistency boundary, and refers to external customer, product and agent data.
 
-[Original PDF p. 175 — asset-p0175-01](../figures/asset-p0175-01.png)
+[Original PDF p. 175 — asset-p0175-01 no Drive](https://drive.google.com/file/d/15rrQ_FfFghGIY5hgFFgxY7pypwurluQ6/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0175-01.png`
 
 <!-- PDF_PAGE: 176 -->
 
@@ -936,7 +936,7 @@ public class Ticket
 
 The application layer accesses the Ticket aggregate root, which directs access to its messages and attachments.
 
-[Original PDF p. 177 — asset-p0177-01](../figures/asset-p0177-01.png)
+[Original PDF p. 177 — asset-p0177-01 no Drive](https://drive.google.com/file/d/1cUCd9d2rpOJSzS1XYOs-cOmUPbzkaRIw/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0177-01.png`
 
 <!-- PDF_PAGE: 178 -->
 
@@ -1031,7 +1031,7 @@ terminology that is used for the aggregate’s name, its data members, its
 
 An aggregate emits domain events to subscribers.
 
-[Original PDF p. 179 — asset-p0179-01](../figures/asset-p0179-01.png)
+[Original PDF p. 179 — asset-p0179-01 no Drive](https://drive.google.com/file/d/1rmwjSPvMmBiW0qlf76nGGoGFuVALsN2I/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0179-01.png`
 
 <!-- PDF_PAGE: 180 -->
 

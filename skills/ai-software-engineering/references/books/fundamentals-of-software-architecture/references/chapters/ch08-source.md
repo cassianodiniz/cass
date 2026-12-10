@@ -54,7 +54,7 @@ particular business function.
 
 Floor plan illustrates logical parts and allocations using bedrooms, closets and common spaces.
 
-[Original PDF p. 205 — asset-p0205-01](../figures/asset-p0205-01.png)
+[Original PDF p. 205 — asset-p0205-01 no Drive](https://drive.google.com/file/d/1Yui-_yJSrsCQrvsJnjvyCR4vRT-jEZIL/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0205-01.png`
 
 <!-- PDF_PAGE: 206 -->
 
@@ -70,7 +70,7 @@ Logical components in software architecture are usually manifested through a nam
 
 Order-processing components are grouped within the user interface, including placement, validation, fulfillment and customer tracking.
 
-[Original PDF p. 206 — asset-p0206-01](../figures/asset-p0206-01.png)
+[Original PDF p. 206 — asset-p0206-01 no Drive](https://drive.google.com/file/d/1nou_cemQ6fhrp8k8AzwT6r0hghsuR447/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0206-01.png`
 
 <!-- PDF_PAGE: 207 -->
 
@@ -94,7 +94,7 @@ blocks) and how they interact with one another. It also usually shows their
 
 Source folders correspond to components such as payment processing and order fulfillment within a larger application.
 
-[Original PDF p. 207 — asset-p0207-01](../figures/asset-p0207-01.png)
+[Original PDF p. 207 — asset-p0207-01 no Drive](https://drive.google.com/file/d/1XalyjH4CVWs0uunWiUHEzrEWemMFTNer/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0207-01.png`
 
 <!-- PDF_PAGE: 208 -->
 
@@ -114,7 +114,7 @@ logical architecture.
 
 A user triggers several components; dependencies connect the components to multiple data repositories.
 
-[Original PDF p. 208 — asset-p0208-01](../figures/asset-p0208-01.png)
+[Original PDF p. 208 — asset-p0208-01 no Drive](https://drive.google.com/file/d/1nxo3GB5u7f4tdlZUndR17NQGbeiGheTH/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0208-01.png`
 
 <!-- PDF_PAGE: 209 -->
 
@@ -141,7 +141,7 @@ practice, because a physical architecture doesn’t always show where the
 
 Distributed services share some storage while one message-fed service maintains its own data store.
 
-[Original PDF p. 210 — asset-p0210-01](../figures/asset-p0210-01.png)
+[Original PDF p. 210 — asset-p0210-01 no Drive](https://drive.google.com/file/d/1517ocPI-zmbaJ4rYBr7RNlrCAF2Lu4D0/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0210-01.png`
 
 <!-- PDF_PAGE: 211 -->
 
@@ -205,7 +205,7 @@ suppose you need to enable an order-entry system to allow users to pick
 
 Component design iterates from initial components and user stories to role analysis, architectural characteristics and refactoring.
 
-[Original PDF p. 212 — asset-p0212-01](../figures/asset-p0212-01.png)
+[Original PDF p. 212 — asset-p0212-01 no Drive](https://drive.google.com/file/d/1FPkcxHYJKWCglh85B7QmqTBjfBq90ebc/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0212-01.png`
 
 <!-- PDF_PAGE: 213 -->
 
@@ -268,7 +268,7 @@ caution against.
 
 Three logical buckets represent order placement, fulfillment and shipment.
 
-[Original PDF p. 214 — asset-p0214-01](../figures/asset-p0214-01.png)
+[Original PDF p. 214 — asset-p0214-01 no Drive](https://drive.google.com/file/d/1DrO4SBM8NXoomWmz1yIRAa3V7ZjhGhlN/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0214-01.png`
 
 <!-- PDF_PAGE: 215 -->
 
@@ -394,7 +394,7 @@ requirements to the logical components. This is an iterative process, since
 
 Entity-oriented managers group many actions for customers, items and orders.
 
-[Original PDF p. 220 — asset-p0220-01](../figures/asset-p0220-01.png)
+[Original PDF p. 220 — asset-p0220-01 no Drive](https://drive.google.com/file/d/1S2WqBywzhGTM0dToETVk8nUYETsa3zHy/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0220-01.png`
 
 <!-- PDF_PAGE: 221 -->
 
@@ -420,7 +420,7 @@ As a customer, I would like to have my order validated to make sure I have enter
 
 User stories and requirements are allocated to components.
 
-[Original PDF p. 221 — asset-p0221-01](../figures/asset-p0221-01.png)
+[Original PDF p. 221 — asset-p0221-01 no Drive](https://drive.google.com/file/d/1NKJ0zBSZ-ERUf7pt905mveC6Yh0rWpUk/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0221-01.png`
 
 <!-- PDF_PAGE: 222 -->
 
@@ -484,7 +484,7 @@ following requirements to the Order Placement component:
 
 A new requirement for email notifications motivates a dedicated component used by order placement, fulfillment and shipment.
 
-[Original PDF p. 224 — asset-p0224-01](../figures/asset-p0224-01.png)
+[Original PDF p. 224 — asset-p0224-01 no Drive](https://drive.google.com/file/d/1nVLn35EzUu2GrAkPQxa7gBe9MXesp-sx/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0224-01.png`
 
 <!-- PDF_PAGE: 225 -->
 
@@ -599,7 +599,7 @@ Figure 8-11. Components can be coupled even if they don't communicate directly
 
 Coupling can arise from communication or from changes that propagate even in the absence of direct communication.
 
-[Original PDF p. 229 — asset-p0229-01](../figures/asset-p0229-01.png)
+[Original PDF p. 229 — asset-p0229-01 no Drive](https://drive.google.com/file/d/1M90xcUONm1AMc7NvaP5quEHzHPI5Eyef/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0229-01.png`
 
 <!-- PDF_PAGE: 230 -->
 
@@ -630,7 +630,7 @@ denoted as CE.
 
 Afferent coupling is incoming communication to Customer Notification from placement and shipment.
 
-[Original PDF p. 231 — asset-p0231-01](../figures/asset-p0231-01.png)
+[Original PDF p. 231 — asset-p0231-01 no Drive](https://drive.google.com/file/d/1LxZR6uQlRWIMQJoV9GnLJDvIE9BjIdMQ/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0231-01.png`
 
 <!-- PDF_PAGE: 232 -->
 
@@ -659,7 +659,7 @@ error conditions.
 
 Efferent coupling is outgoing communication from Order Placement toward Order Fulfillment.
 
-[Original PDF p. 232 — asset-p0232-01](../figures/asset-p0232-01.png)
+[Original PDF p. 232 — asset-p0232-01 no Drive](https://drive.google.com/file/d/1YoasKF9cZGQa-gtW2M4WKjClYj_FgvwG/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0232-01.png`
 
 <!-- PDF_PAGE: 233 -->
 
@@ -724,7 +724,7 @@ what if that knowledge could be distributed to other components? If so, then
 
 Order Placement knows inventory, email notification, item pricing and supplier ordering details.
 
-[Original PDF p. 234 — asset-p0234-01](../figures/asset-p0234-01.png)
+[Original PDF p. 234 — asset-p0234-01 no Drive](https://drive.google.com/file/d/1--2DvXls3PA7njP3ki4kRN1ISu7q-b75/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0234-01.png`
 
 <!-- PDF_PAGE: 235 -->
 
@@ -778,7 +778,7 @@ as a generic solution.
 
 Inventory Management owns low-stock handling, reducing Order Placement's knowledge and coupling.
 
-[Original PDF p. 236 — asset-p0236-01](../figures/asset-p0236-01.png)
+[Original PDF p. 236 — asset-p0236-01 no Drive](https://drive.google.com/file/d/1Wo_OVMInMu0XjgBvww9FJKjEe7c-gcmn/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0236-01.png`
 
 <!-- PDF_PAGE: 237 -->
 
@@ -822,7 +822,7 @@ Video Streamer Streams a live auction to users.
 
 Auction actors and actions map to components for video, bid streaming, bid capture, auction session, payment and analytics tracking.
 
-[Original PDF p. 238 — asset-p0238-01](../figures/asset-p0238-01.png)
+[Original PDF p. 238 — asset-p0238-01 no Drive](https://drive.google.com/file/d/1JCrqlUS0SLXxgF9MXC5eTxB1nUfUFoh3/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0238-01.png`
 
 <!-- PDF_PAGE: 239 -->
 
@@ -881,7 +881,7 @@ trade-offs. As an architect, don't obsess over finding the 'one true design,'
 
 Splitting Auctioneer Capture from Bid Capture changes which actor actions, streams and tracking links reach each component.
 
-[Original PDF p. 241 — asset-p0241-01](../figures/asset-p0241-01.png)
+[Original PDF p. 241 — asset-p0241-01 no Drive](https://drive.google.com/file/d/1dTePDRTpisSKROYsEdWuM_g_xnV7O5u7/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0241-01.png`
 
 <!-- PDF_PAGE: 242 -->
 

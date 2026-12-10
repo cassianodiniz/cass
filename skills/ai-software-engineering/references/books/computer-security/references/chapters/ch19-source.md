@@ -90,7 +90,7 @@ Cybercrimes Cited in the Convention on Cybercrime
 
                                        Page 996 of 1641
 
-[Original PDF p. 996 — check-p0996](../figures/check-p0996.png)
+[Original PDF p. 996 — check-p0996 no Drive](https://drive.google.com/file/d/1n47xJ5ZiHoTZILVLmvdJ72Vo3y8Y5Sjo/view?usp=drivesdk) `Imagens/computer-security/check-p0996.png`
 
 <!-- PDF_PAGE: 997 -->
 
@@ -137,7 +137,7 @@ Article 8 Computer-related fraud
 
                                        Page 997 of 1641
 
-[Original PDF p. 997 — check-p0997](../figures/check-p0997.png)
+[Original PDF p. 997 — check-p0997 no Drive](https://drive.google.com/file/d/1BLGLgYvgPWYAxrXcvZFDivhn02SCHCuQ/view?usp=drivesdk) `Imagens/computer-security/check-p0997.png`
 
 <!-- PDF_PAGE: 998 -->
 
@@ -182,7 +182,7 @@ through 5, 7, 8, and 9.1.a and c. of this Convention.
 
                                     Page 998 of 1641
 
-[Original PDF p. 998 — check-p0998](../figures/check-p0998.png)
+[Original PDF p. 998 — check-p0998 no Drive](https://drive.google.com/file/d/1hSx19_vY9hB00amEP9DwQE6epnbyaIa1/view?usp=drivesdk) `Imagens/computer-security/check-p0998.png`
 
 <!-- PDF_PAGE: 999 -->
 
@@ -203,7 +203,7 @@ Table 19.2 CERT 2007 E-Crime Watch Survey Results
 | Phishing (someone posing as your company online in an attempt to gain personal data from your subscribers or employees) |                  46 |             5 |             35 |                   12 |
 | Theft of other (proprietary) info including customer                                                                    |                  40 |            23 |             16 |                    6 |
 
-[Original PDF p. 999 — check-p0999](../figures/check-p0999.png)
+[Original PDF p. 999 — check-p0999 no Drive](https://drive.google.com/file/d/10FkS4SwgKSgMygquCZGU7m7UU0H4k5_J/view?usp=drivesdk) `Imagens/computer-security/check-p0999.png`
 
 <!-- PDF_PAGE: 1000 -->
 
@@ -278,7 +278,7 @@ Copyright law protects the tangible or fixed expression of an idea, not the idea
 
 The figure distinguishes patents, trademarks, and copyrights as separate kinds of intellectual property.
 
-[Original PDF p. 1004 — asset-p1004-01](../figures/asset-p1004-01.png) · [Original PDF p. 1004 — check-p1004](../figures/check-p1004.png)
+[Original PDF p. 1004 — asset-p1004-01 no Drive](https://drive.google.com/file/d/1UBRZg0M5UrK9sEJaujh8NBaNqc-naTHr/view?usp=drivesdk) `Imagens/computer-security/asset-p1004-01.png` · [Original PDF p. 1004 — check-p1004 no Drive](https://drive.google.com/file/d/1Y3lle3gpCYnSDlhnEmQOcMu-z7RcZVvq/view?usp=drivesdk) `Imagens/computer-security/check-p1004.png`
 
 <!-- PDF_PAGE: 1005 -->
 
@@ -414,7 +414,7 @@ The system is accessed by parties in three roles. Rights holders are the content
 
 The digital-rights model separates content delivery, usage rules, payments, and license issuance.
 
-[Original PDF p. 1011 — asset-p1011-01](../figures/asset-p1011-01.png) · [Original PDF p. 1011 — check-p1011](../figures/check-p1011.png)
+[Original PDF p. 1011 — asset-p1011-01 no Drive](https://drive.google.com/file/d/1Np3WX4As-0ibJ9HDlgyUXLoq68jNq71x/view?usp=drivesdk) `Imagens/computer-security/asset-p1011-01.png` · [Original PDF p. 1011 — check-p1011 no Drive](https://drive.google.com/file/d/1mNW2j6F4Z9pyAAAFacEeCh1sKkndHYwH/view?usp=drivesdk) `Imagens/computer-security/check-p1011.png`
 
 <!-- PDF_PAGE: 1012 -->
 
@@ -450,7 +450,7 @@ the following:
 
 Digital-rights management has different roles, services, and functions such as protection, authorization, and billing.
 
-[Original PDF p. 1012 — asset-p1012-01](../figures/asset-p1012-01.png) · [Original PDF p. 1012 — check-p1012](../figures/check-p1012.png)
+[Original PDF p. 1012 — asset-p1012-01 no Drive](https://drive.google.com/file/d/1vDHl4njFaV3DN58jzrMNGz9Afp3qjSKo/view?usp=drivesdk) `Imagens/computer-security/asset-p1012-01.png` · [Original PDF p. 1012 — check-p1012 no Drive](https://drive.google.com/file/d/13KI6Uhf9DEF8a2FggRDN9Ahn_PQRkbYx/view?usp=drivesdk) `Imagens/computer-security/check-p1012.png`
 
 <!-- PDF_PAGE: 1013 -->
 
@@ -469,7 +469,7 @@ Delivery functions deal with the delivery of content to consumers.
 
                                 Page 1013 of 1641
 
-[Original PDF p. 1013 — check-p1013](../figures/check-p1013.png)
+[Original PDF p. 1013 — check-p1013 no Drive](https://drive.google.com/file/d/1c1uOOOZjSRgE88Xs4x0KNP0NJYu2iUwX/view?usp=drivesdk) `Imagens/computer-security/check-p1013.png`
 
 <!-- PDF_PAGE: 1014 -->
 
@@ -579,7 +579,7 @@ rather than the privacy of personal information concerning that individual.
 
 The privacy taxonomy distinguishes anonymity, pseudonymity, unlinkability, and unobservability.
 
-[Original PDF p. 1020 — asset-p1020-01](../figures/asset-p1020-01.png) · [Original PDF p. 1020 — check-p1020](../figures/check-p1020.png)
+[Original PDF p. 1020 — asset-p1020-01 no Drive](https://drive.google.com/file/d/1v4dtiq_kQqTcDnTLeL02XssoCKzwhumG/view?usp=drivesdk) `Imagens/computer-security/asset-p1020-01.png` · [Original PDF p. 1020 — check-p1020 no Drive](https://drive.google.com/file/d/1RYkmOIHJR0ZKtlInqxx-l0_7zysMEUl_/view?usp=drivesdk) `Imagens/computer-security/check-p1020.png`
 
 <!-- PDF_PAGE: 1021 -->
 
@@ -642,7 +642,7 @@ perceived benefits, and with what level of certainty can those benefits be
 
                                  Page 1022 of 1641
 
-[Original PDF p. 1022 — check-p1022](../figures/check-p1022.png)
+[Original PDF p. 1022 — check-p1022 no Drive](https://drive.google.com/file/d/1IUcl5dfhh7ArJ3ei0K6gDATnTEr3Y72E/view?usp=drivesdk) `Imagens/computer-security/check-p1022.png`
 
 <!-- PDF_PAGE: 1023 -->
 
@@ -676,7 +676,7 @@ intrusions permitted.
 
                                  Page 1023 of 1641
 
-[Original PDF p. 1023 — check-p1023](../figures/check-p1023.png)
+[Original PDF p. 1023 — check-p1023 no Drive](https://drive.google.com/file/d/13lC7Yo7FOYo4f9SngOCryP2zgK7SltQx/view?usp=drivesdk) `Imagens/computer-security/check-p1023.png`
 
 <!-- PDF_PAGE: 1024 -->
 
@@ -706,7 +706,7 @@ Figure 19.5 The Ethical Hierarchy
 
 The professional ethics model connects general human values, professional responsibility, and field-specific ethical obligations.
 
-[Original PDF p. 1026 — asset-p1026-01](../figures/asset-p1026-01.png) · [Original PDF p. 1026 — check-p1026](../figures/check-p1026.png)
+[Original PDF p. 1026 — asset-p1026-01 no Drive](https://drive.google.com/file/d/1fVNgXg06LA2u9Phixx8RMvoqHCdvltLj/view?usp=drivesdk) `Imagens/computer-security/asset-p1026-01.png` · [Original PDF p. 1026 — check-p1026 no Drive](https://drive.google.com/file/d/1OqwSieMPebSyGTo4AEOrJfWS1EczewqF/view?usp=drivesdk) `Imagens/computer-security/check-p1026.png`
 
 <!-- PDF_PAGE: 1027 -->
 
@@ -739,7 +739,7 @@ recommended by the consultant.
 
                                 Page 1028 of 1641
 
-[Original PDF p. 1028 — check-p1028](../figures/check-p1028.png)
+[Original PDF p. 1028 — check-p1028 no Drive](https://drive.google.com/file/d/1IeeuFvmXlhm14sgnUK_7zpJXhQfB4FOL/view?usp=drivesdk) `Imagens/computer-security/check-p1028.png`
 
 <!-- PDF_PAGE: 1029 -->
 
@@ -808,7 +808,7 @@ We illustrate the concept of a professional code of ethics for computer professi
 
 The original figure reproduces the ACM Code of Ethics categories and numbered items.
 
-[Original PDF p. 1030 — asset-p1030-01](../figures/asset-p1030-01.png) · [Original PDF p. 1030 — check-p1030](../figures/check-p1030.png)
+[Original PDF p. 1030 — asset-p1030-01 no Drive](https://drive.google.com/file/d/1_ZswoA8MMsJS24IONe5h9tkCFwcN6OwB/view?usp=drivesdk) `Imagens/computer-security/asset-p1030-01.png` · [Original PDF p. 1030 — check-p1030 no Drive](https://drive.google.com/file/d/15R43yLgdrDhmg4mY1RoKmyQu6WCyaCze/view?usp=drivesdk) `Imagens/computer-security/check-p1030.png`
 
 <!-- PDF_PAGE: 1031 -->
 
@@ -843,7 +843,7 @@ IEEE Code of Ethics text quoted from: https://www.ieee.org/about/corporate/gover
 
 The original figure reproduces the IEEE Code of Ethics categories and numbered items.
 
-[Original PDF p. 1031 — asset-p1031-01](../figures/asset-p1031-01.png) · [Original PDF p. 1031 — check-p1031](../figures/check-p1031.png)
+[Original PDF p. 1031 — asset-p1031-01 no Drive](https://drive.google.com/file/d/1N9E3qHpzpyCQ5DJKJdl-XSsyft79AMKu/view?usp=drivesdk) `Imagens/computer-security/asset-p1031-01.png` · [Original PDF p. 1031 — check-p1031 no Drive](https://drive.google.com/file/d/1mypmcZMAz2mtm8PP1J4DeDWIWRqU3f23/view?usp=drivesdk) `Imagens/computer-security/check-p1031.png`
 
 <!-- PDF_PAGE: 1032 -->
 
@@ -865,7 +865,7 @@ for work; (4) confidentiality of information; (5) public safety, health, and
 
 The original figure lists professional responsibilities from the cited computing ethics code.
 
-[Original PDF p. 1032 — asset-p1032-01](../figures/asset-p1032-01.png) · [Original PDF p. 1032 — check-p1032](../figures/check-p1032.png)
+[Original PDF p. 1032 — asset-p1032-01 no Drive](https://drive.google.com/file/d/1Gh8mzjeSI3tVmnMMRMwykDbXnYASbeLo/view?usp=drivesdk) `Imagens/computer-security/asset-p1032-01.png` · [Original PDF p. 1032 — check-p1032 no Drive](https://drive.google.com/file/d/1p0-OupJWWXzWkv6YpXBGEuST1Z3SpnXn/view?usp=drivesdk) `Imagens/computer-security/check-p1032.png`
 
 <!-- PDF_PAGE: 1033 -->
 
@@ -889,7 +889,7 @@ preceding subsection.
 
                                  Page 1033 of 1641
 
-[Original PDF p. 1033 — check-p1033](../figures/check-p1033.png)
+[Original PDF p. 1033 — check-p1033 no Drive](https://drive.google.com/file/d/1PWAjP46EAajYcOduufmMIkMMvc-LPOT9/view?usp=drivesdk) `Imagens/computer-security/check-p1033.png`
 
 <!-- PDF_PAGE: 1034 -->
 
@@ -944,7 +944,7 @@ Key Terms
 
                         Page 1036 of 1641
 
-[Original PDF p. 1036 — check-p1036](../figures/check-p1036.png)
+[Original PDF p. 1036 — check-p1036 no Drive](https://drive.google.com/file/d/1V1IX2JYfa5CJfpN03Woh-b-8APGrd2aJ/view?usp=drivesdk) `Imagens/computer-security/check-p1036.png`
 
 <!-- PDF_PAGE: 1037 -->
 
@@ -1008,7 +1008,7 @@ Information
 
                                 Page 1038 of 1641
 
-[Original PDF p. 1038 — check-p1038](../figures/check-p1038.png)
+[Original PDF p. 1038 — check-p1038 no Drive](https://drive.google.com/file/d/1lIqp2gy5I8LAmFu7mbbMo0TEJ5xBExxX/view?usp=drivesdk) `Imagens/computer-security/check-p1038.png`
 
 <!-- PDF_PAGE: 1039 -->
 
@@ -1055,7 +1055,7 @@ of establishing the existence and nature of personal data, and the main
 
                             Page 1039 of 1641
 
-[Original PDF p. 1039 — check-p1039](../figures/check-p1039.png)
+[Original PDF p. 1039 — check-p1039 no Drive](https://drive.google.com/file/d/1DV8cBQwDhdP4U9f8WKEaF0PtLWBz9mNA/view?usp=drivesdk) `Imagens/computer-security/check-p1039.png`
 
 <!-- PDF_PAGE: 1040 -->
 
@@ -1097,7 +1097,7 @@ information. Obtain a copy of the privacy policy for an organization to which
 
                                Page 1040 of 1641
 
-[Original PDF p. 1040 — check-p1040](../figures/check-p1040.png)
+[Original PDF p. 1040 — check-p1040 no Drive](https://drive.google.com/file/d/1JIbsIYq7fz659fq1T7QeqpRPdyoRkv4t/view?usp=drivesdk) `Imagens/computer-security/check-p1040.png`
 
 <!-- PDF_PAGE: 1041 -->
 
@@ -1150,7 +1150,7 @@ the code that address the theme.
 in the Student Support Files area of the Pearson Companion Website at
                                  Page 1041 of 1641
 
-[Original PDF p. 1041 — check-p1041](../figures/check-p1041.png)
+[Original PDF p. 1041 — check-p1041 no Drive](https://drive.google.com/file/d/1vdT7egt3O5ZT5uNR6nvKHKxzlhYzgzWr/view?usp=drivesdk) `Imagens/computer-security/check-p1041.png`
 
 <!-- PDF_PAGE: 1042 -->
 
@@ -1184,4 +1184,4 @@ through 19.8). Comment in each case on the differences.
 
                               Page 1042 of 1641
 
-[Original PDF p. 1042 — check-p1042](../figures/check-p1042.png)
+[Original PDF p. 1042 — check-p1042 no Drive](https://drive.google.com/file/d/1tpoGhOG_RDxhVlfnJaFHrjjbFgHj8DtJ/view?usp=drivesdk) `Imagens/computer-security/check-p1042.png`

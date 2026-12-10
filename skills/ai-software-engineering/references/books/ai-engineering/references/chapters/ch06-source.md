@@ -68,7 +68,7 @@ specifications of fancy-printer-A300.
 
 Open-domain question-answering pipeline retrieves Wikipedia material and uses a document reader to produce an answer.
 
-[Original PDF p. 496 — asset-p0496-01](../figures/asset-p0496-01.png)
+[Original PDF p. 496 — asset-p0496-01 no Drive](https://drive.google.com/file/d/1LGuMIAcy3FTmeqZJ9oZKxWfVRzEoPQHd/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0496-01.png`
 
 <!-- PDF_PAGE: 497 -->
 
@@ -112,7 +112,7 @@ processing data so that it can be quickly retrieved later. Sending a query to
 
 Basic RAG paths: a retriever selects relevant context from external memory, and the generator receives the query plus retrieved material.
 
-[Original PDF p. 499 — asset-p0499-01](../figures/asset-p0499-01.png)
+[Original PDF p. 499 — asset-p0499-01 no Drive](https://drive.google.com/file/d/1HGlEgSpzCzXKT1j4BRfuBpqaU5hM01wL/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0499-01.png`
 
 <!-- PDF_PAGE: 500 -->
 
@@ -312,7 +312,7 @@ are discussed in Chapter 3. As a reminder, an embedding is typically a
 
 Dense retrieval indexing splits and embeds external documents into a vector database; runtime embeds a query, retrieves candidates, and passes context to the generator.
 
-[Original PDF p. 508 — asset-p0508-01](../figures/asset-p0508-01.png)
+[Original PDF p. 508 — asset-p0508-01 no Drive](https://drive.google.com/file/d/1-m4USVvy5UcHHBeEXzjeCBWOw5v2PbLy/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0508-01.png`
 
 <!-- PDF_PAGE: 509 -->
 
@@ -691,7 +691,7 @@ resolution or incorporate other knowledge. For example, if the user asks
 
 Query rewriting uses a multi-turn reference to rewrite an elliptical follow-up into a standalone retrieval query.
 
-[Original PDF p. 525 — asset-p0525-01](../figures/asset-p0525-01.png)
+[Original PDF p. 525 — asset-p0525-01 no Drive](https://drive.google.com/file/d/1DD4UOpjlgvKgcPATYPnxbBVuMA5yAn_s/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0525-01.png`
 
 <!-- PDF_PAGE: 526 -->
 
@@ -791,7 +791,7 @@ Figure 6-5. Anthropic augments each chunk with a short context that situates thi
 
 Contextual retrieval generates chunk-specific context before embedding and lexical indexing, then retrieves against the contextualized chunks.
 
-[Original PDF p. 529 — asset-p0529-01](../figures/asset-p0529-01.png)
+[Original PDF p. 529 — asset-p0529-01 no Drive](https://drive.google.com/file/d/1aHuhPXz05OLH0SdWg8JHJ0zN3OZ7jpfe/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0529-01.png`
 
 <!-- PDF_PAGE: 530 -->
 
@@ -840,7 +840,7 @@ Figure 6-6. Multimodal RAG can augment a query with both text and images. (*The 
 
 Multimodal RAG example uses both text and image databases to answer a question grounded in a movie frame and text.
 
-[Original PDF p. 531 — asset-p0531-01](../figures/asset-p0531-01.png)
+[Original PDF p. 531 — asset-p0531-01 no Drive](https://drive.google.com/file/d/1D9rO1OxShOqkAuHewIQC2ZUWDcgn13bZ/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0531-01.png`
 
 <!-- PDF_PAGE: 532 -->
 
@@ -882,7 +882,7 @@ The workflow is as follows, visualized in Figure 6-7. To run this workflow, you
 
 > Original source layout: The source clips right-hand columns of the example sales table and the last SQL line. Keep visible table cells and the accompanying explanation of aggregating units for a product and time range.
 
-[Original PDF p. 533 — clipped-p0533](../figures/clipped-p0533.png)
+[Original PDF p. 533 — clipped-p0533 no Drive](https://drive.google.com/file/d/1jmA1egFL1-D63CoCPNS0zYPViSrtwYms/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0533.png`
 
 <!-- PDF_PAGE: 534 -->
 
@@ -908,7 +908,7 @@ For the text-to-SQL step, if there are many available tables whose schemas can't
 
 Structured-data RAG translates a question about products into SQL, executes against a table and gives the result to the generator.
 
-[Original PDF p. 534 — asset-p0534-01](../figures/asset-p0534-01.png)
+[Original PDF p. 534 — asset-p0534-01 no Drive](https://drive.google.com/file/d/1Jr9VhDY2sm88JXDOfQg3XPHha0zCSc4i/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0534-01.png`
 
 <!-- PDF_PAGE: 535 -->
 
@@ -996,7 +996,7 @@ might perform the following sequence of actions:
 
 SWE-agent architecture connects an LM to an environment through LM-friendly commands and feedback for navigating and editing a repository.
 
-[Original PDF p. 538 — asset-p0538-01](../figures/asset-p0538-01.png)
+[Original PDF p. 538 — asset-p0538-01 no Drive](https://drive.google.com/file/d/1IygJvWjMJkKDMWVzxfS_rEhjt4HJ73WM/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0538-01.png`
 
 <!-- PDF_PAGE: 539 -->
 
@@ -1212,7 +1212,7 @@ plan. As shown in “Break Complex Tasks into Simpler Subtasks”, intent
 
 Agent execution architecture connects a planner, tools, executor and evaluator. The evaluator can trigger replanning or finish.
 
-[Original PDF p. 549 — asset-p0549-01](../figures/asset-p0549-01.png)
+[Original PDF p. 549 — asset-p0549-01 no Drive](https://drive.google.com/file/d/1nZc69BqniE0UNCwg0zOuc6gnuBe6Agu5/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0549-01.png`
 
 <!-- PDF_PAGE: 550 -->
 
@@ -1559,7 +1559,7 @@ For example, given the user query 'How many kilograms are 40 pounds?', the agent
 
 Unit-conversion example declares two function tools with typed parameters and gives their definitions to the model with a user query.
 
-[Original PDF p. 561 — asset-p0561-01](../figures/asset-p0561-01.png)
+[Original PDF p. 561 — asset-p0561-01 no Drive](https://drive.google.com/file/d/12sFr9UbbjKablKp2mPE3ixM1riHXw8cm/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0561-01.png`
 
 <!-- PDF_PAGE: 562 -->
 
@@ -1700,7 +1700,7 @@ one type of control flow. Other types of control flows include the parallel, if
 5. generate response
 ```
 
-[Original PDF p. 564 — clipped-p0564](../figures/clipped-p0564.png)
+[Original PDF p. 564 — clipped-p0564 no Drive](https://drive.google.com/file/d/1lLO3moqejnCf8RIGfLbqS8ehGZ2pGonI/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0564.png`
 
 <!-- PDF_PAGE: 565 -->
 
@@ -1750,7 +1750,7 @@ In traditional software engineering, conditions for control flows are exact. Wit
 
 Planning patterns show sequential, parallel, conditional, and loop control flows applied to data and analysis tasks.
 
-[Original PDF p. 566 — asset-p0566-01](../figures/asset-p0566-01.png)
+[Original PDF p. 566 — asset-p0566-01 no Drive](https://drive.google.com/file/d/1h22baRVk0gea7QG6clFtvALR6-n8E450/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0566-01.png`
 
 <!-- PDF_PAGE: 567 -->
 
@@ -1833,7 +1833,7 @@ Thought N:   …
 Act N: Finish    [Response to query]
 ```
 
-[Original PDF p. 568 — clipped-p0568](../figures/clipped-p0568.png)
+[Original PDF p. 568 — clipped-p0568 no Drive](https://drive.google.com/file/d/1ViuH2VKr2xwVLdSoItHiBOFcrN3qOKQv/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0568.png`
 
 <!-- PDF_PAGE: 569 -->
 
@@ -1858,7 +1858,7 @@ evaluates the outcome and a self-reflection module that analyzes what went
 
 ReAct example interleaves search actions and observations while resolving the relationship among Apple Remote, Front Row and keyboard function keys.
 
-[Original PDF p. 570 — asset-p0570-01](../figures/asset-p0570-01.png)
+[Original PDF p. 570 — asset-p0570-01 no Drive](https://drive.google.com/file/d/1EXzJsfnBCJ6ayC4JCSl8DBPk0lXMB06-/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0570-01.png`
 
 <!-- PDF_PAGE: 571 -->
 
@@ -1887,7 +1887,7 @@ information.
 
 Reflexion examples use feedback on a task trajectory or unit tests to produce a revised action or program.
 
-[Original PDF p. 571 — asset-p0571-01](../figures/asset-p0571-01.png)
+[Original PDF p. 571 — asset-p0571-01 no Drive](https://drive.google.com/file/d/1Z_UqGhwvQC31-6bhv-Vl5KoLlr-hlV10/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0571-01.png`
 
 <!-- PDF_PAGE: 572 -->
 
@@ -1920,7 +1920,7 @@ Experiments by Lu et al. (2023) also demonstrate two points:
 
 Charts report frequencies of tool use by two Chameleon model variants on ScienceQA and TabMWP and distinguish calls from non-calls.
 
-[Original PDF p. 573 — asset-p0573-01](../figures/asset-p0573-01.png)
+[Original PDF p. 573 — asset-p0573-01 no Drive](https://drive.google.com/file/d/1QoDUWuoAclpDmlUzwqcH-67xAMNf_yDL/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0573-01.png`
 
 <!-- PDF_PAGE: 574 -->
 
@@ -1944,7 +1944,7 @@ Figure 6-15. A tool transition tree by Lu et al. (2023). Adapted from an origina
 
 Observed tool-transition graph connects query generation, text or image interpretation, knowledge retrieval, solution generation and answering.
 
-[Original PDF p. 575 — asset-p0575-01](../figures/asset-p0575-01.png)
+[Original PDF p. 575 — asset-p0575-01 no Drive](https://drive.google.com/file/d/1CMRHpmYqyGYJMuJGbN9d53DkRQW61LMf/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0575-01.png`
 
 <!-- PDF_PAGE: 576 -->
 
@@ -2121,7 +2121,7 @@ are just a few of them:
 
 Agent memory diagram distinguishes immediate context, external long-term memory accessed via a retriever, and model knowledge acquired through training.
 
-[Original PDF p. 584 — asset-p0584-01](../figures/asset-p0584-01.png)
+[Original PDF p. 584 — asset-p0584-01 no Drive](https://drive.google.com/file/d/1fMNaYDQkUmRwmuuP50IS-ma_ah-UwYLH/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0584-01.png`
 
 <!-- PDF_PAGE: 585 -->
 

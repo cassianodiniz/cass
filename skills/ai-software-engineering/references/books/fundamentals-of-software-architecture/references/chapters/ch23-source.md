@@ -44,7 +44,7 @@ Figure 23-1 provides an example.
 
 A component view expands the Recipes component's internal code and shows the Local deployment and database.
 
-[Original PDF p. 756 — asset-p0756-01](../figures/asset-p0756-01.png)
+[Original PDF p. 756 — asset-p0756-01 no Drive](https://drive.google.com/file/d/1yQihEjcVFa0bIzPjMIOI_x6_CCugPOq-/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0756-01.png`
 
 <!-- PDF_PAGE: 757 -->
 
@@ -197,7 +197,7 @@ enterprise ecosystems. The goal of this technical standard is to be “as small
 
 The Silicon Sandwiches C4 example marks web and mobile containers and relationships among purchase, promotion, recipes, delivery and inventory components.
 
-[Original PDF p. 764 — asset-p0764-01](../figures/asset-p0764-01.png)
+[Original PDF p. 764 — asset-p0764-01 no Drive](https://drive.google.com/file/d/1fZD5Q9sR2Vnx9iVsETHWgiYx39bbBT2m/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0764-01.png`
 
 <!-- PDF_PAGE: 765 -->
 
@@ -262,7 +262,7 @@ Be careful about using color to indicate critical differences, however; people w
 
 Auction diagram communicates endpoint protocols, service topology, data ownership and message channel connections.
 
-[Original PDF p. 767 — asset-p0767-01](../figures/asset-p0767-01.png)
+[Original PDF p. 767 — asset-p0767-01 no Drive](https://drive.google.com/file/d/1JqcmZ33Q0UpyagLnsXFz8QQEIJsF-Z7B/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0767-01.png`
 
 <!-- PDF_PAGE: 768 -->
 

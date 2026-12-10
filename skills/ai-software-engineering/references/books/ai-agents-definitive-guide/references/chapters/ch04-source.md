@@ -54,7 +54,7 @@ Figure 4-1. Overview of a decoder-only architecture, where y + L represents the 
 
 Decoder-only architecture: input feeds h-times causal attention, linear, attention, FFN, and add and norm in a decoder-only layer. Repeated layers produce output y + L. The diagram also shows output fed back into input.
 
-[Original figure 1 from PDF p. 151](../figures/page-0151-figure-1.png)
+[Original figure 1 from PDF p. 151 no Drive](https://drive.google.com/file/d/1FKsgROBjnqUjaEwSPG2dfNyGltl7Qlp9/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0151-figure-1.png`
 
 <!-- PDF_PAGE: 152 -->
 
@@ -180,7 +180,7 @@ Figure 4-2. Abstracted encoder-only architecture.
 
 Encoder-only architecture: input feeds h-times bidirectional attention head, linear, attention, FFN, and add and norm. Repeated encoder-only layers lead to output.
 
-[Original figure 1 from PDF p. 160](../figures/page-0160-figure-1.png)
+[Original figure 1 from PDF p. 160 no Drive](https://drive.google.com/file/d/1Ae9aZ5YOYJOROJU-TdREXUkPkXQwj1h7/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0160-figure-1.png`
 
 <!-- PDF_PAGE: 161 -->
 
@@ -220,7 +220,7 @@ So, even though encoder-only models once seemed overshadowed by the rise of deco
 
 Throughput plotted in tokens per second against sequence length from 512 to 8,192. Legend: BERT base/large, RoBERTa base/large, NeoBERT, ModernBERT base/large. NeoBERT and both ModernBERT curves decline over the displayed range, with NeoBERT above both by the right end.
 
-[Original figure 1 from PDF p. 163](../figures/page-0163-figure-1.png)
+[Original figure 1 from PDF p. 163 no Drive](https://drive.google.com/file/d/1Lp6hYC9dLXxRN-a1EWWnNCpUDlbs3eYx/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0163-figure-1.png`
 
 <!-- PDF_PAGE: 164 -->
 
@@ -248,7 +248,7 @@ from vllm import LLM, SamplingParams llm = LLM( model="answerdotai/ModernBERT-ba
 
 Rotary positional embeddings rotate query/key coordinates according to position m and per-pair angular frequencies. The diagram shows an example for d = 2 and expansion across coordinate pairs and positions.
 
-[Original figure 1 from PDF p. 165](../figures/page-0165-figure-1.png)
+[Original figure 1 from PDF p. 165 no Drive](https://drive.google.com/file/d/1W6s5wOEqWV3-qukkjvTGKOH1dqzm3kgQ/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0165-figure-1.png`
 
 <!-- PDF_PAGE: 166 -->
 
@@ -278,7 +278,7 @@ The gating mechanism itself can vary. Common approaches include top-k routing , 
 
 Mixture of experts replaces a transformer FFN with a gate and weighted outputs from selected experts. Expert 1 and 2 are activated in the illustration, whereas Expert 3 and Expert n are inactive. The probabilities drawn from left to right are 0.5, 0.4, 0.7, and 0.3; these are illustration labels.
 
-[Original figure 1 from PDF p. 167](../figures/page-0167-figure-1.png)
+[Original figure 1 from PDF p. 167 no Drive](https://drive.google.com/file/d/1Tj2qHhsnqAXnABPgtAlpqzDC1d-P8RwW/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0167-figure-1.png`
 
 <!-- PDF_PAGE: 168 -->
 
@@ -421,7 +421,7 @@ EXA\_PROMPT = """Role: Research assistant. You can search for all recent info on
 
 A supervisor can route to analyst, doc_writer, exa_search, note_taker, patent_research, or __end__, with return links from the roles.
 
-[Original figure 1 from PDF p. 174](../figures/page-0174-figure-1.png)
+[Original figure 1 from PDF p. 174 no Drive](https://drive.google.com/file/d/1wwCNRNg95Fdnt6vlzNqJbpjrXSiu75-0/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0174-figure-1.png`
 
 <!-- PDF_PAGE: 175 -->
 

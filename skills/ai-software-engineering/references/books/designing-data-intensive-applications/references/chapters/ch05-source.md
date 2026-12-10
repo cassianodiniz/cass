@@ -18,7 +18,7 @@ The major difference between a thing that might go wrong and a thing that cannot
 
 Illustrated replication map lists leader-based, multi-leader and leaderless approaches.
 
-[Original PDF p. 204 — asset-p0204-01](../figures/asset-p0204-01.png)
+[Original PDF p. 204 — asset-p0204-01 no Drive](https://drive.google.com/file/d/1fqM1vUVjxtsvJ8kSOai1jofJqFTcQf0G/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0204-01.png`
 
 <!-- PDF_PAGE: 205 -->
 
@@ -120,7 +120,7 @@ system: the user's client, the leader, and two followers. Time flows from left t
 
 A leader accepts writes and ships changes to followers; client reads can be sent to a follower.
 
-[Original PDF p. 207 — asset-p0207-01](../figures/asset-p0207-01.png)
+[Original PDF p. 207 — asset-p0207-01 no Drive](https://drive.google.com/file/d/1eHNs1g5io4kiY6Rrw_xD4-ovY8Rer_BP/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0207-01.png`
 
 <!-- PDF_PAGE: 208 -->
 
@@ -157,7 +157,7 @@ means that one of the followers is synchronous, and the others are
 
 The leader replies after acknowledging a synchronous follower; another follower applies the change asynchronously.
 
-[Original PDF p. 208 — asset-p0208-01](../figures/asset-p0208-01.png)
+[Original PDF p. 208 — asset-p0208-01 no Drive](https://drive.google.com/file/d/1Pt7WihNqCUGsD1BdbyAaqgGgn-pi3cCr/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0208-01.png`
 
 <!-- PDF_PAGE: 209 -->
 
@@ -454,7 +454,7 @@ a few:
 
 A user reads from a lagging follower after submitting a comment to the leader, and cannot yet see the comment.
 
-[Original PDF p. 219 — asset-p0219-01](../figures/asset-p0219-01.png)
+[Original PDF p. 219 — asset-p0219-01 no Drive](https://drive.google.com/file/d/1Vi6ySICpwdyW_5e1lW2PPmfdDtVYKPqm/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0219-01.png`
 
 <!-- PDF_PAGE: 220 -->
 
@@ -509,7 +509,7 @@ Mrs. Cake
 
 A user moves from an up-to-date follower to a lagging one and the result goes backward in time.
 
-[Original PDF p. 222 — asset-p0222-01](../figures/asset-p0222-01.png)
+[Original PDF p. 222 — asset-p0222-01 no Drive](https://drive.google.com/file/d/1SNQ7IRWgqgoX7vkkD3aztvyYs08h7xzv/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0222-01.png`
 
 <!-- PDF_PAGE: 223 -->
 
@@ -543,7 +543,7 @@ consistent prefix reads [23]. This guarantee says that if a sequence of writes
 
 Independent partitions replicate a question and its answer at different speeds, so an observer sees the answer first.
 
-[Original PDF p. 223 — asset-p0223-01](../figures/asset-p0223-01.png)
+[Original PDF p. 223 — asset-p0223-01 no Drive](https://drive.google.com/file/d/1DwFa_idPi02ZV93gnPYfr0zDL9ixrSyx/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0223-01.png`
 
 <!-- PDF_PAGE: 224 -->
 
@@ -634,7 +634,7 @@ Tolerance of datacenter outages
 
 Multi-leader replication accepts writes in both datacenters, with conflict resolution at each end.
 
-[Original PDF p. 226 — asset-p0226-01](../figures/asset-p0226-01.png)
+[Original PDF p. 226 — asset-p0226-01 no Drive](https://drive.google.com/file/d/13i715p0B5ckrW_wAY4Du4K-0_nXeUse3/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0226-01.png`
 
 <!-- PDF_PAGE: 227 -->
 
@@ -700,7 +700,7 @@ Figure 5-7. A write conflict caused by two leaders concurrently updating the sam
 
 Two leaders concurrently assign different titles to the same page, then each receives the other change as a conflict.
 
-[Original PDF p. 229 — asset-p0229-01](../figures/asset-p0229-01.png)
+[Original PDF p. 229 — asset-p0229-01 no Drive](https://drive.google.com/file/d/1dK-beSSDeuap0gdMkyULrLe9rtXSCfqm/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0229-01.png`
 
 <!-- PDF_PAGE: 230 -->
 
@@ -772,7 +772,7 @@ Figure 5-8. Three example topologies in which multi-leader replication can be se
 
 Circular, star and all-to-all multi-leader replication topologies differ in which leaders forward changes.
 
-[Original PDF p. 234 — asset-p0234-01](../figures/asset-p0234-01.png)
+[Original PDF p. 234 — asset-p0234-01 no Drive](https://drive.google.com/file/d/1hJSHEUUcV2s91eYtY2ao-Yhqhtaf0uCF/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0234-01.png`
 
 <!-- PDF_PAGE: 235 -->
 
@@ -810,7 +810,7 @@ aware of these issues, carefully reading the documentation, and thoroughly
 
 A dependent update can arrive ahead of the preceding insert at a third node, illustrating causality under multi-leader replication.
 
-[Original PDF p. 236 — asset-p0236-01](../figures/asset-p0236-01.png)
+[Original PDF p. 236 — asset-p0236-01 no Drive](https://drive.google.com/file/d/1Ne-Al3FVJExto32WjpLMBG5Eprcueq9k/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0236-01.png`
 
 <!-- PDF_PAGE: 237 -->
 
@@ -884,7 +884,7 @@ to every replica. After an unavailable node comes back online, how does it
 
 Leaderless reads find the latest object version across replicas and repair an older replica when it is reachable again.
 
-[Original PDF p. 238 — asset-p0238-01](../figures/asset-p0238-01.png)
+[Original PDF p. 238 — asset-p0238-01 no Drive](https://drive.google.com/file/d/1umruNtTwduwInkzcv2rYYoFM0kjaOC93/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0238-01.png`
 
 <!-- PDF_PAGE: 239 -->
 
@@ -961,7 +961,7 @@ If you have n replicas, and you choose w and r such that w + r &gt; n , you can 
 
 For n = 5, w = 3 and r = 3, a read quorum intersects the write quorum.
 
-[Original PDF p. 241 — asset-p0241-01](../figures/asset-p0241-01.png)
+[Original PDF p. 241 — asset-p0241-01 no Drive](https://drive.google.com/file/d/11qTZdr0UgPk9CKcHa_H5G7qWMGETDxcR/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0241-01.png`
 
 <!-- PDF_PAGE: 242 -->
 
@@ -1113,7 +1113,7 @@ If each node simply overwrote the value for a key whenever it received a write r
 
 Concurrent writes may reach three replicas in different orders, prompting version tracking.
 
-[Original PDF p. 247 — asset-p0247-01](../figures/asset-p0247-01.png)
+[Original PDF p. 247 — asset-p0247-01 no Drive](https://drive.google.com/file/d/1wD1HIxWTlDYjY_qHBs2OdSKBg9jOzaWW/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0247-01.png`
 
 <!-- PDF_PAGE: 248 -->
 
@@ -1194,7 +1194,7 @@ A shopping-cart trace tracks sibling values and the client-supplied version for 
 
 Directed dependencies in the shopping-cart history show which operations follow and which are concurrent.
 
-[Original PDF p. 252 — asset-p0252-01](../figures/asset-p0252-01.png) · [Original PDF p. 252 — asset-p0252-02](../figures/asset-p0252-02.png)
+[Original PDF p. 252 — asset-p0252-01 no Drive](https://drive.google.com/file/d/1GbQu2cQq4VVGlH976sXnuFP64F2ZwBTI/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0252-01.png` · [Original PDF p. 252 — asset-p0252-02 no Drive](https://drive.google.com/file/d/1QYvu64Qev-L_FcOQ7tJ3JpNQdJCZi34O/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0252-02.png`
 
 <!-- PDF_PAGE: 253 -->
 

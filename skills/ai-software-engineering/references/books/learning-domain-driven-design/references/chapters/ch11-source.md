@@ -112,7 +112,7 @@ Finally, for the same reason as a core subdomain, a generic subdomain can turn i
 
 Subdomain classification can change through opportunity, commoditization, simplification and reduction of integration costs.
 
-[Original PDF p. 315 — asset-p0315-01](../figures/asset-p0315-01.png)
+[Original PDF p. 315 — asset-p0315-01 no Drive](https://drive.google.com/file/d/14YTp5ME_TBQA5cm7eEy8m1no8pa4jMiP/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0315-01.png`
 
 <!-- PDF_PAGE: 316 -->
 
@@ -367,7 +367,7 @@ The eighth column ends at a clipping boundary in the English PDF. The last headi
 }
 ```
 
-[Original PDF p. 323 — table-p0323](../figures/table-p0323.png)
+[Original PDF p. 323 — table-p0323 no Drive](https://drive.google.com/file/d/1s1XPmQAL080y9GnccX3JFti-aHkYHnf7/view?usp=drivesdk) `Imagens/learning-domain-driven-design/table-p0323.png`
 
 <!-- PDF_PAGE: 324 -->
 
@@ -415,7 +415,7 @@ Moreover, the organization's development centers are often located in different 
 
 Organizational change partitions responsibility for Billing and Clearing away from the old team.
 
-[Original PDF p. 325 — asset-p0325-01](../figures/asset-p0325-01.png)
+[Original PDF p. 325 — asset-p0325-01 no Drive](https://drive.google.com/file/d/1IaUPyTdwSaM0AzZnruSYxilUbNRfI716/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0325-01.png`
 
 <!-- PDF_PAGE: 326 -->
 
@@ -528,7 +528,7 @@ our effort where it matters most from a business strategy perspective.
 
 Intent analysis grows beside case routing, then separates into its own generic subdomain as boundaries are optimized.
 
-[Original PDF p. 333 — asset-p0333-01](../figures/asset-p0333-01.png)
+[Original PDF p. 333 — asset-p0333-01 no Drive](https://drive.google.com/file/d/1NKcXDr8VBlN_EkpvWafapYwY8sgizNTJ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0333-01.png`
 
 <!-- PDF_PAGE: 334 -->
 

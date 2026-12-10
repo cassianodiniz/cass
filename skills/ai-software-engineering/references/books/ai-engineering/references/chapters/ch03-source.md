@@ -96,7 +96,7 @@ The bad news is that despite the increased interest in evaluation, it lags behin
 
 Publications on LLM evaluation rise from near zero in 2020 to more than 30 at the right edge in 2023.
 
-[Original PDF p. 237 — asset-p0237-01](../figures/asset-p0237-01.png)
+[Original PDF p. 237 — asset-p0237-01 no Drive](https://drive.google.com/file/d/1fGyl4I2mmmlDinQsi3RC7vE8kFtZs5vX/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0237-01.png`
 
 <!-- PDF_PAGE: 238 -->
 
@@ -126,7 +126,7 @@ areas in the AI space, the number of tools for evaluation is small compared
 
 Cumulative evaluation repositories rise over the plotted years and steepen near 2023 and 2024.
 
-[Original PDF p. 238 — asset-p0238-01](../figures/asset-p0238-01.png)
+[Original PDF p. 238 — asset-p0238-01 no Drive](https://drive.google.com/file/d/1d3YP8ylQk-7Ezz4Kb6h625CuKaOnzVo4/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0238-01.png`
 
 <!-- PDF_PAGE: 239 -->
 
@@ -162,7 +162,7 @@ Foundation models evolved out of language models. Many foundation models still h
 
 Repository categories include evals, agents, interfaces, prompting, inference, orchestration, and modeling or training, with the latter largest in the illustration.
 
-[Original PDF p. 240 — asset-p0240-01](../figures/asset-p0240-01.png)
+[Original PDF p. 240 — asset-p0240-01 no Drive](https://drive.google.com/file/d/1cAPl4aZxt6xtrOK-vcMJ4wqJCEr8B2Oe/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0240-01.png`
 
 <!-- PDF_PAGE: 241 -->
 
@@ -240,7 +240,7 @@ compared to four). This is similar to how, if you can perfectly predict what I w
 
 Two layouts illustrate equal-size partitions of an image into two or four numbered regions.
 
-[Original PDF p. 243 — asset-p0243-01](../figures/asset-p0243-01.png)
+[Original PDF p. 243 — asset-p0243-01 no Drive](https://drive.google.com/file/d/1KozVRB5Bm35BgWNBNDJkmO8kBh7e-MJS/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0243-01.png`
 
 <!-- PDF_PAGE: 244 -->
 
@@ -382,7 +382,7 @@ Table 3-1. Larger GPT-2 models consistently give lower perplexity on different d
 
 > Original source layout: Table 3-1 is truncated on the right. LAMBADA perplexity, LAMBADA accuracy and CBT-CN accuracy columns are fully visible.
 
-[Original PDF p. 250 — clipped-p0250](../figures/clipped-p0250.png)
+[Original PDF p. 250 — clipped-p0250 no Drive](https://drive.google.com/file/d/1vygrZ9il9uEhoecWWiG32M0s3anUkrvt/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0250.png`
 
 <!-- PDF_PAGE: 251 -->
 
@@ -452,7 +452,7 @@ Linear transcription of the printed perplexity equation:
 
 The sequence is shown as `[x₁, x₂, …, xₙ]` and the conditional token probability is defined relative to all preceding tokens. The middle denominator in the source has a typographical encoding artifact at the ellipsis; the same sequence appears clearly in the first expression.
 
-[Original PDF p. 252 — check-p252](../figures/check-p252.png)
+[Original PDF p. 252 — check-p252 no Drive](https://drive.google.com/file/d/11I1t5JjkPVTPo_47NC9ZlZHqLUavjlOJ/view?usp=drivesdk) `Imagens/ai-engineering/check-p252.png`
 
 <!-- PDF_PAGE: 253 -->
 
@@ -554,7 +554,7 @@ def check(candidate):
       assert candidate([1.0, 2.0, 3.9, 4.0, 5.0,
 ```
 
-[Original PDF p. 255 — clipped-p0255](../figures/clipped-p0255.png)
+[Original PDF p. 255 — clipped-p0255 no Drive](https://drive.google.com/file/d/17vRkGeuVl4eUJr6QBE4_r98BCg685XJw/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0255.png`
 
 <!-- PDF_PAGE: 256 -->
 
@@ -573,7 +573,7 @@ When evaluating a model, for each problem a number of code samples, denoted as k
 
 > Original source layout: Right ends of the unit test assertions are clipped. The sample is an illustration of functional correctness; keep visible assertions and the pass@k argument without repairing the code.
 
-[Original PDF p. 256 — clipped-p0256](../figures/clipped-p0256.png)
+[Original PDF p. 256 — clipped-p0256 no Drive](https://drive.google.com/file/d/168E6WC7YDrHSempufvVcR5VBwjDvBXWQ/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0256.png`
 
 <!-- PDF_PAGE: 257 -->
 
@@ -761,7 +761,7 @@ Lexical similarity measures whether two texts look similar, not whether they hav
 
 Image caption evaluation example: an answer naming Big Ben receives a low CIDEr score because the human reference captions omit that name.
 
-[Original PDF p. 264 — asset-p0264-01](../figures/asset-p0264-01.png)
+[Original PDF p. 264 — asset-p0264-01 no Drive](https://drive.google.com/file/d/1fLrDS3EzynxDAL5mWDjY6E5v1fHIzQDn/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0264-01.png`
 
 <!-- PDF_PAGE: 265 -->
 
@@ -883,7 +883,7 @@ Figure 3-6. CLIP's architecture (Radford et al., 2021).
 
 Language and vision encoders and their projection matrices map text and image into a common embedding space for cosine similarity.
 
-[Original PDF p. 270 — asset-p0270-01](../figures/asset-p0270-01.png)
+[Original PDF p. 270 — asset-p0270-01 no Drive](https://drive.google.com/file/d/1iCr20mp-SdrU0aXdnkCBrY_1eiza4I5f/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0270-01.png`
 
 <!-- PDF_PAGE: 271 -->
 
@@ -974,7 +974,7 @@ There are many ways you can use AI to make judgments. For example, you can use A
 
 AI-as-a-judge example gives a paragraph 4.5/5 and explains strengths in clarity, evidence and conciseness, plus a suggestion about flow.
 
-[Original PDF p. 274 — asset-p0274-01](../figures/asset-p0274-01.png)
+[Original PDF p. 274 — asset-p0274-01 no Drive](https://drive.google.com/file/d/15t2Jbwkhwg45qrRrRT3syRt95Tw4-4xa/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0274-01.png`
 
 <!-- PDF_PAGE: 275 -->
 
@@ -1177,7 +1177,7 @@ generated answer and the ground truth answer.
 
 Question and answer substitute into a criteria template and a judge model returns a score.
 
-[Original PDF p. 281 — asset-p0281-01](../figures/asset-p0281-01.png)
+[Original PDF p. 281 — asset-p0281-01 no Drive](https://drive.google.com/file/d/1g7MZ_VToamyb6PXTQtK0IzIa2WAUuBQ-/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0281-01.png`
 
 <!-- PDF_PAGE: 282 -->
 
@@ -1285,7 +1285,7 @@ d  context.
 - Score 2: …
 ```
 
-[Original PDF p. 284 — check-p284](../figures/check-p284.png)
+[Original PDF p. 284 — check-p284 no Drive](https://drive.google.com/file/d/13n_zjzVQ_K_BTGhwLgkLNyxXbdfJs4Dj/view?usp=drivesdk) `Imagens/ai-engineering/check-p284.png`
 
 <!-- PDF_PAGE: 285 -->
 
@@ -1354,7 +1354,7 @@ ormation, even if most of
 the context is unrelated.
 ```
 
-[Original PDF p. 285 — check-p285](../figures/check-p285.png)
+[Original PDF p. 285 — check-p285 no Drive](https://drive.google.com/file/d/1LnzZoK3a2auPZs6jBj2H4tHFnMi6NPDb/view?usp=drivesdk) `Imagens/ai-engineering/check-p285.png`
 
 <!-- PDF_PAGE: 286 -->
 
@@ -1570,7 +1570,7 @@ Despite its limitations, the AI as a judge approach is versatile and powerful. U
 
 Pairwise evaluation example presents responses from BLOOM and LLaMA and has PandaLM compare them and offer a reference response.
 
-[Original PDF p. 295 — asset-p0295-01](../figures/asset-p0295-01.png)
+[Original PDF p. 295 — asset-p0295-01 no Drive](https://drive.google.com/file/d/1Rl9xKre7zTFLfvzgO1b7LPO4YPs_S77-/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0295-01.png`
 
 <!-- PDF_PAGE: 296 -->
 
@@ -1612,7 +1612,7 @@ instead. Imagine asking the model “Is there a link between cell phone
 
 Side-by-side comparison UI asks the user which response to prefer for a Python dictionary-to-JSON task.
 
-[Original PDF p. 297 — asset-p0297-01](../figures/asset-p0297-01.png)
+[Original PDF p. 297 — asset-p0297-01 no Drive](https://drive.google.com/file/d/135GcdY3WZmDHEaPaKDc-t5y_psc8v21g/view?usp=drivesdk) `Imagens/ai-engineering/asset-p0297-01.png`
 
 <!-- PDF_PAGE: 298 -->
 
@@ -1683,7 +1683,7 @@ Given comparative signals, a rating algorithm is then used to compute a ranking 
 
 > Original source layout: Table 3-6 preserves the visible model pair labels, 1,000 matches per pair, and A >> B percentages. The original is clipped at the right.
 
-[Original PDF p. 300 — clipped-p0300](../figures/clipped-p0300.png)
+[Original PDF p. 300 — clipped-p0300 no Drive](https://drive.google.com/file/d/1M4V2-l-Daf14ez21lO7Tgg8LZlyFlVaS/view?usp=drivesdk) `Imagens/ai-engineering/clipped-p0300.png`
 
 <!-- PDF_PAGE: 301 -->
 

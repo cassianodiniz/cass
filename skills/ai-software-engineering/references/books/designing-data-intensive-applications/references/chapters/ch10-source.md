@@ -18,7 +18,7 @@ A system cannot be successful if it is too strongly influenced by a single perso
 
 Illustrated batch processing landscape features MapReduce, sorting and large-scale dataflow.
 
-[Original PDF p. 513 — asset-p0513-01](../figures/asset-p0513-01.png)
+[Original PDF p. 513 — asset-p0513-01 no Drive](https://drive.google.com/file/d/1eG6C8dyzCVo8hhsmMA424fJ71jm5Yc4b/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0513-01.png`
 
 <!-- PDF_PAGE: 514 -->
 
@@ -615,7 +615,7 @@ The key-value pairs must be sorted, but the dataset is likely too large to be so
 
 Map tasks partition intermediate outputs and send them to reducers, where matching partitions are merged.
 
-[Original PDF p. 529 — asset-p0529-01](../figures/asset-p0529-01.png)
+[Original PDF p. 529 — asset-p0529-01 no Drive](https://drive.google.com/file/d/1oaTDrgKVEWWbyvJpwV-9h9p_GLAwuxgT/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0529-01.png`
 
 <!-- PDF_PAGE: 530 -->
 
@@ -733,7 +733,7 @@ example, extracted from a database backup using an ETL process—see
 
 User activity depends on profile attributes such as date of birth, motivating a join with the user database by user ID.
 
-[Original PDF p. 533 — asset-p0533-01](../figures/asset-p0533-01.png)
+[Original PDF p. 533 — asset-p0533-01 no Drive](https://drive.google.com/file/d/1_vy4QjSF66GJ0hlxYg_VvE4EB3CvMkRl/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0533-01.png`
 
 <!-- PDF_PAGE: 534 -->
 
@@ -773,7 +773,7 @@ the first value is expected to be the date-of-birth record from the user
 
 A sort-merge join sends clickstream events and table records to the same reducer partition per user ID.
 
-[Original PDF p. 534 — asset-p0534-01](../figures/asset-p0534-01.png)
+[Original PDF p. 534 — asset-p0534-01 no Drive](https://drive.google.com/file/d/1qQhwLkRdlenckIPeQnDuxEP_PNXpYoCK/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0534-01.png`
 
 <!-- PDF_PAGE: 535 -->
 

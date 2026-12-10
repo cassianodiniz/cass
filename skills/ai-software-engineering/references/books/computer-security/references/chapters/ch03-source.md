@@ -14,7 +14,7 @@
 
 Chapter 3 title graphic, User Authentication.
 
-[Original PDF p. 131 — asset-p0131-01](../figures/asset-p0131-01.png) · [Original PDF p. 131 — check-p0131](../figures/check-p0131.png)
+[Original PDF p. 131 — asset-p0131-01 no Drive](https://drive.google.com/file/d/1PdWwwhohUPKyWcATSArFyz1uLcg0Q1JE/view?usp=drivesdk) `Imagens/computer-security/asset-p0131-01.png` · [Original PDF p. 131 — check-p0131 no Drive](https://drive.google.com/file/d/1BOt-AQYCWnzJr0PD6BL0Ye2FPUMolT9f/view?usp=drivesdk) `Imagens/computer-security/check-p0131.png`
 
 <!-- PDF_PAGE: 132 -->
 
@@ -64,7 +64,7 @@ A Model for Digital User Authentication
 
                                       Page 132 of 1641
 
-[Original PDF p. 132 — check-p0132](../figures/check-p0132.png)
+[Original PDF p. 132 — check-p0132 no Drive](https://drive.google.com/file/d/12oVWJuViaLkisnVVZJI-FM2I2WXhsWD9/view?usp=drivesdk) `Imagens/computer-security/check-p0132.png`
 
 <!-- PDF_PAGE: 133 -->
 
@@ -84,7 +84,7 @@ Once a user is registered as a subscriber, the actual authentication process can
 
 The digital authentication model distinguishes registration authority, credential service provider, subscriber, verifier, and relying party.
 
-[Original PDF p. 133 — asset-p0133-01](../figures/asset-p0133-01.png) · [Original PDF p. 133 — check-p0133](../figures/check-p0133.png)
+[Original PDF p. 133 — asset-p0133-01 no Drive](https://drive.google.com/file/d/1vM3-qkuiVfQkRFcgd_8Xtb6aMCW5QCMm/view?usp=drivesdk) `Imagens/computer-security/asset-p0133-01.png` · [Original PDF p. 133 — check-p0133 no Drive](https://drive.google.com/file/d/1y-j9yrgfqJSIdnF5LxnJ4Rq6wl9XNUJf/view?usp=drivesdk) `Imagens/computer-security/check-p0133.png`
 
 <!-- PDF_PAGE: 134 -->
 
@@ -146,7 +146,7 @@ more common than biometrics. MFA adoption was usually part of a broader security
 
 Two successive checks illustrate the distinction between authentication factors and their combined pass/fail outcomes.
 
-[Original PDF p. 135 — asset-p0135-01](../figures/asset-p0135-01.png) · [Original PDF p. 135 — check-p0135](../figures/check-p0135.png)
+[Original PDF p. 135 — asset-p0135-01 no Drive](https://drive.google.com/file/d/1Gxf7Ex3ZNQw3Pq5yIh4eg2TZvBQ9kscQ/view?usp=drivesdk) `Imagens/computer-security/asset-p0135-01.png` · [Original PDF p. 135 — check-p0135 no Drive](https://drive.google.com/file/d/1jYnxwnsmnLvV7RcrLYm5jnBgh6RlhlPt/view?usp=drivesdk) `Imagens/computer-security/check-p0135.png`
 
 <!-- PDF_PAGE: 136 -->
 
@@ -170,7 +170,7 @@ degree of confidence in the identity proofing and authentication processes. The 
 
                                       Page 136 of 1641
 
-[Original PDF p. 136 — check-p0136](../figures/check-p0136.png)
+[Original PDF p. 136 — check-p0136 no Drive](https://drive.google.com/file/d/1KUIIsH0y2_5Es8TeqVby3VCnbrK5rqu1/view?usp=drivesdk) `Imagens/computer-security/check-p0136.png`
 
 <!-- PDF_PAGE: 137 -->
 
@@ -226,7 +226,7 @@ services require that a user provide not only a name or identifier (ID) but also
 
                                       Page 137 of 1641
 
-[Original PDF p. 137 — check-p0137](../figures/check-p0137.png)
+[Original PDF p. 137 — check-p0137 no Drive](https://drive.google.com/file/d/1-ZuwbpU0NaizCLgTnKqWh_YCKXfGmPRs/view?usp=drivesdk) `Imagens/computer-security/check-p0137.png`
 
 <!-- PDF_PAGE: 138 -->
 
@@ -291,7 +291,7 @@ Figure 3.3 UNIX Password Scheme
 
 The enrollment side stores a password hash alongside an independent salt and user identifier.
 
-[Original PDF p. 141 — asset-p0141-01](../figures/asset-p0141-01.png) · [Original PDF p. 141 — check-p0141](../figures/check-p0141.png)
+[Original PDF p. 141 — asset-p0141-01 no Drive](https://drive.google.com/file/d/146sOAg02mH63er6F7yPGG5lD2DxtP6Yz/view?usp=drivesdk) `Imagens/computer-security/asset-p0141-01.png` · [Original PDF p. 141 — check-p0141 no Drive](https://drive.google.com/file/d/1SZHHc4c9KcIW8fiCXzCMXB6WRIa_j3Uu/view?usp=drivesdk) `Imagens/computer-security/check-p0141.png`
 
 <!-- PDF_PAGE: 142 -->
 
@@ -332,7 +332,7 @@ program, called a password cracker, on that machine. The attacker should be able
 
 The verification side selects the salt by user ID, hashes the supplied password, and compares the output.
 
-[Original PDF p. 142 — asset-p0142-01](../figures/asset-p0142-01.png) · [Original PDF p. 142 — check-p0142](../figures/check-p0142.png)
+[Original PDF p. 142 — asset-p0142-01 no Drive](https://drive.google.com/file/d/1_Oy4d8G8I4Vswmw6zz9Punx-EWHGsk2Q/view?usp=drivesdk) `Imagens/computer-security/asset-p0142-01.png` · [Original PDF p. 142 — check-p0142 no Drive](https://drive.google.com/file/d/1X24ZXQ11w3-6lT9mDOnIEmcUEg-7UHFK/view?usp=drivesdk) `Imagens/computer-security/check-p0142.png`
 
 <!-- PDF_PAGE: 143 -->
 
@@ -382,7 +382,7 @@ Figure 3.4 The Percentage of Passwords Guessed after a Given Number of Guesses
 
 The curve compares the percentage of passwords guessed with an increasing count of guesses. Use it as a historical risk illustration.
 
-[Original PDF p. 146 — asset-p0146-01](../figures/asset-p0146-01.png) · [Original PDF p. 146 — check-p0146](../figures/check-p0146.png)
+[Original PDF p. 146 — asset-p0146-01 no Drive](https://drive.google.com/file/d/1gdVGjwNDb4XXqMJuzn4IoWUuow8bvTgm/view?usp=drivesdk) `Imagens/computer-security/asset-p0146-01.png` · [Original PDF p. 146 — check-p0146 no Drive](https://drive.google.com/file/d/1sijgcTGqyJB_Be_q4dQgKWqkQ5ql8z-7/view?usp=drivesdk) `Imagens/computer-security/check-p0146.png`
 
 <!-- PDF_PAGE: 147 -->
 
@@ -487,7 +487,7 @@ Table 3.2 Types of Cards Used as Tokens
 
                                        Page 150 of 1641
 
-[Original PDF p. 150 — check-p0150](../figures/check-p0150.png)
+[Original PDF p. 150 — check-p0150 no Drive](https://drive.google.com/file/d/17KhZcmRUQ09iAeBilRyJC2zbvi0NtkmN/view?usp=drivesdk) `Imagens/computer-security/check-p0150.png`
 
 <!-- PDF_PAGE: 151 -->
 
@@ -526,7 +526,7 @@ identification number (PIN). A typical application is a gift card. The memory ca
 
                                       Page 151 of 1641
 
-[Original PDF p. 151 — check-p0151](../figures/check-p0151.png)
+[Original PDF p. 151 — check-p0151 no Drive](https://drive.google.com/file/d/1BPJKTjC2xwXY8xcFNJr1agCCSdGHOLQG/view?usp=drivesdk) `Imagens/computer-security/check-p0151.png`
 
 <!-- PDF_PAGE: 152 -->
 
@@ -561,7 +561,7 @@ dimensions that are not mutually exclusive:
 
                                       Page 152 of 1641
 
-[Original PDF p. 152 — check-p0152](../figures/check-p0152.png)
+[Original PDF p. 152 — check-p0152 no Drive](https://drive.google.com/file/d/1i3Np_7D-LAybeNjKoV3rl-P5alR29vxF/view?usp=drivesdk) `Imagens/computer-security/check-p0152.png`
 
 <!-- PDF_PAGE: 153 -->
 
@@ -599,7 +599,7 @@ One of the more recent and most advanced eID deployments is the German eID card 
 
 A smart-card session separates activation, protocol negotiation, command data, and response data.
 
-[Original PDF p. 154 — asset-p0154-01](../figures/asset-p0154-01.png) · [Original PDF p. 154 — check-p0154](../figures/check-p0154.png)
+[Original PDF p. 154 — asset-p0154-01 no Drive](https://drive.google.com/file/d/1AkDFlPevq_ws8tXpEGlxqvW2PuUjC8DM/view?usp=drivesdk) `Imagens/computer-security/asset-p0154-01.png` · [Original PDF p. 154 — check-p0154 no Drive](https://drive.google.com/file/d/119XSApxiU7WoxsWgbxqbKwcy6VazKlIn/view?usp=drivesdk) `Imagens/computer-security/check-p0154.png`
 
 <!-- PDF_PAGE: 155 -->
 
@@ -625,7 +625,7 @@ Table 3.3 Electronic Functions and Data for eID Cards
 | ePass (mandatory) | Authorized offline inspection systems read the data.                 | CAN or MRZ      | Face image; two fingerprint images (optional); MRZ data | Offline biometric identity verification reserved for government access |
 |                   | Online applications read the data or access functions as authorized. | eID PIN         | Family and given names; artistic name and doctoral      | Identification; age verification; community ID                         |
 
-[Original PDF p. 155 — check-p0155](../figures/check-p0155.png)
+[Original PDF p. 155 — check-p0155 no Drive](https://drive.google.com/file/d/1Z9rIC52eBeCtvdd9xGSljskIIKhACXJ3/view?usp=drivesdk) `Imagens/computer-security/check-p0155.png`
 
 <!-- PDF_PAGE: 156 -->
 
@@ -677,7 +677,7 @@ requires authentication. The website sends back a redirect message that forwards
 
                                         Page 156 of 1641
 
-[Original PDF p. 156 — check-p0156](../figures/check-p0156.png)
+[Original PDF p. 156 — check-p0156 no Drive](https://drive.google.com/file/d/1-il4Jynsslira2J5PwOBRoSgKKaEiDF_/view?usp=drivesdk) `Imagens/computer-security/check-p0156.png`
 
 <!-- PDF_PAGE: 157 -->
 
@@ -718,7 +718,7 @@ back of the card or the six-digit card access number (CAN) printed on the front 
 
 The eID service authenticates the user and returns a response the relying application can verify.
 
-[Original PDF p. 157 — asset-p0157-01](../figures/asset-p0157-01.png) · [Original PDF p. 157 — check-p0157](../figures/check-p0157.png)
+[Original PDF p. 157 — asset-p0157-01 no Drive](https://drive.google.com/file/d/1Uuk_9zKPXdQJFDYLAPFIwZ02vNrBqqwj/view?usp=drivesdk) `Imagens/computer-security/asset-p0157-01.png` · [Original PDF p. 157 — check-p0157 no Drive](https://drive.google.com/file/d/1kmyVUYVOHn-cxwxIOspNYATRx-U-7oQS/view?usp=drivesdk) `Imagens/computer-security/check-p0157.png`
 
 <!-- PDF_PAGE: 158 -->
 
@@ -741,7 +741,7 @@ or hash function to cryptographically combine the secret key and the time or non
 
                                       Page 158 of 1641
 
-[Original PDF p. 158 — check-p0158](../figures/check-p0158.png)
+[Original PDF p. 158 — check-p0158 no Drive](https://drive.google.com/file/d/1C2wEzQGU1CtgGpokWSb3mM0_VX88PBco/view?usp=drivesdk) `Imagens/computer-security/check-p0158.png`
 
 <!-- PDF_PAGE: 159 -->
 
@@ -806,7 +806,7 @@ $$\mathrm{TOTP}(\mathrm{Key},T)=\mathrm{Truncate}(\mathrm{HMAC\text{-}SHA\text{-
 
 The textbook example uses Time0 = 0 and Step = 30 seconds by default. It reports six as the default digit count.
 
-[Original PDF p. 159 — check-p0159](../figures/check-p0159.png)
+[Original PDF p. 159 — check-p0159 no Drive](https://drive.google.com/file/d/1C0tEFQCNQBh3yN0OJpVAVh3PAS-_CAHo/view?usp=drivesdk) `Imagens/computer-security/check-p0159.png`
 
 <!-- PDF_PAGE: 160 -->
 
@@ -848,7 +848,7 @@ mobile coverage to receive the SMS or voice message. This method does not work i
 
                                       Page 161 of 1641
 
-[Original PDF p. 161 — check-p0161](../figures/check-p0161.png)
+[Original PDF p. 161 — check-p0161 no Drive](https://drive.google.com/file/d/1Pd5-C7sP5JRt6Az_Hun9WesvfscLKQhC/view?usp=drivesdk) `Imagens/computer-security/check-p0161.png`
 
 <!-- PDF_PAGE: 162 -->
 
@@ -904,7 +904,7 @@ Android phone, despite the security protections Android provides for apps. This 
 
                                        Page 162 of 1641
 
-[Original PDF p. 162 — check-p0162](../figures/check-p0162.png)
+[Original PDF p. 162 — check-p0162 no Drive](https://drive.google.com/file/d/1aZDsSs7n0_nVcDzK88j0DXuGgDzdFKTK/view?usp=drivesdk) `Imagens/computer-security/check-p0162.png`
 
 <!-- PDF_PAGE: 163 -->
 
@@ -949,7 +949,7 @@ fingerprint sensor, we see growing use of biometric authentication with these de
 
                                        Page 163 of 1641
 
-[Original PDF p. 163 — check-p0163](../figures/check-p0163.png)
+[Original PDF p. 163 — check-p0163 no Drive](https://drive.google.com/file/d/1t9Fb-mHpXt0mVHYK6fE7XZDKgFcTximi/view?usp=drivesdk) `Imagens/computer-security/check-p0163.png`
 
 <!-- PDF_PAGE: 164 -->
 
@@ -983,7 +983,7 @@ Figure 3.7 Cost versus Accuracy of Various Biometric Characteristics in User Aut
 
 The figure compares biometric methods on qualitative cost and accuracy axes.
 
-[Original PDF p. 165 — asset-p0165-01](../figures/asset-p0165-01.png) · [Original PDF p. 165 — check-p0165](../figures/check-p0165.png)
+[Original PDF p. 165 — asset-p0165-01 no Drive](https://drive.google.com/file/d/1NrPfrL372-cXLEFBGsDSi4ohOCgDTJUs/view?usp=drivesdk) `Imagens/computer-security/asset-p0165-01.png` · [Original PDF p. 165 — check-p0165 no Drive](https://drive.google.com/file/d/1wcQX2ng4EMC53klRGdjSdhqQQx1IqzAb/view?usp=drivesdk) `Imagens/computer-security/check-p0165.png`
 
 <!-- PDF_PAGE: 166 -->
 
@@ -1031,7 +1031,7 @@ cannot expect that there will be an exact match between the two templates. Rathe
 
 Enrollment, verification, and identification differ in how the biometric template is created and compared.
 
-[Original PDF p. 167 — asset-p0167-01](../figures/asset-p0167-01.png) · [Original PDF p. 167 — check-p0167](../figures/check-p0167.png)
+[Original PDF p. 167 — asset-p0167-01 no Drive](https://drive.google.com/file/d/1bMSSKU86i-1wyAlcdYasUmpJGz5_ghm7/view?usp=drivesdk) `Imagens/computer-security/asset-p0167-01.png` · [Original PDF p. 167 — check-p0167 no Drive](https://drive.google.com/file/d/14nYULIC3hSERX3Zxo5WnyVMg92OH6Z4T/view?usp=drivesdk) `Imagens/computer-security/check-p0167.png`
 
 <!-- PDF_PAGE: 168 -->
 
@@ -1071,7 +1071,7 @@ Figure 3.9 Profiles of a Biometric Characteristic of an Imposter and an Authoriz
 
                                         Page 168 of 1641
 
-[Original PDF p. 168 — check-p0168](../figures/check-p0168.png)
+[Original PDF p. 168 — check-p0168 no Drive](https://drive.google.com/file/d/1MjqXAX2SLSVNL2tGgV5pWUoOXvtXfEuU/view?usp=drivesdk) `Imagens/computer-security/check-p0168.png`
 
 <!-- PDF_PAGE: 169 -->
 
@@ -1087,7 +1087,7 @@ Figure 3.10 Idealized Biometric Measurement Operating Characteristic Curves (log
 
 The distributions overlap, so the biometric threshold trades off false matches and false nonmatches.
 
-[Original PDF p. 169 — asset-p0169-01](../figures/asset-p0169-01.png) · [Original PDF p. 169 — check-p0169](../figures/check-p0169.png)
+[Original PDF p. 169 — asset-p0169-01 no Drive](https://drive.google.com/file/d/1vrV9gJkrlh3k0t3hq20CLO9E2u6ykcx9/view?usp=drivesdk) `Imagens/computer-security/asset-p0169-01.png` · [Original PDF p. 169 — check-p0169 no Drive](https://drive.google.com/file/d/1wqn_ym2mRZSKniJh4fX8bFKn5Mx65vQc/view?usp=drivesdk) `Imagens/computer-security/check-p0169.png`
 
 <!-- PDF_PAGE: 170 -->
 
@@ -1111,7 +1111,7 @@ The biometric operating curves show how changing the decision threshold changes 
 
 The plotted biometric modalities are face, fingerprint, voice, hand, and iris.
 
-[Original PDF p. 170 — asset-p0170-01](../figures/asset-p0170-01.png) · [Original PDF p. 170 — asset-p0170-02](../figures/asset-p0170-02.png) · [Original PDF p. 170 — check-p0170](../figures/check-p0170.png)
+[Original PDF p. 170 — asset-p0170-01 no Drive](https://drive.google.com/file/d/1tiLvlcIAt6IybRpcm1slHf7-y4EFzRuK/view?usp=drivesdk) `Imagens/computer-security/asset-p0170-01.png` · [Original PDF p. 170 — asset-p0170-02 no Drive](https://drive.google.com/file/d/1kTsjm9AfXq4YhSyCAyh53zKgsAsqBgAs/view?usp=drivesdk) `Imagens/computer-security/asset-p0170-02.png` · [Original PDF p. 170 — check-p0170 no Drive](https://drive.google.com/file/d/1fvLHEd12aknkt8Dsfq6wbvTwLEEHrcnM/view?usp=drivesdk) `Imagens/computer-security/check-p0170.png`
 
 <!-- PDF_PAGE: 171 -->
 
@@ -1141,7 +1141,7 @@ Source : Based on [OGOR03].
 
 The figure compares illustrative remote authentication flows for passwords, tokens, and biometric factors.
 
-[Original PDF p. 172 — asset-p0172-01](../figures/asset-p0172-01.png) · [Original PDF p. 172 — check-p0172](../figures/check-p0172.png)
+[Original PDF p. 172 — asset-p0172-01 no Drive](https://drive.google.com/file/d/13JFjeuQRx99ceJ38f49bFv0eLZ7U6gFl/view?usp=drivesdk) `Imagens/computer-security/asset-p0172-01.png` · [Original PDF p. 172 — check-p0172 no Drive](https://drive.google.com/file/d/1alEescy3pl79Htb5ZMgXKZJiCyaDjs5I/view?usp=drivesdk) `Imagens/computer-security/check-p0172.png`
 
 <!-- PDF_PAGE: 173 -->
 
@@ -1198,7 +1198,7 @@ Table 3.4 Some Potential Attacks, Susceptible Authenticators, and Typical Defens
 | Eavesdropping, theft, and copying | Biometric        | Copying (spoofing) biometric                  | Copy detection at capture device and capture device authentication                                                         |
 |                                   | Password         | Replay stolen password response               | Challenge-response protocol                                                                                                |
 
-[Original PDF p. 177 — check-p0177](../figures/check-p0177.png)
+[Original PDF p. 177 — check-p0177 no Drive](https://drive.google.com/file/d/14wlssZXQ0HM-F5kpxpnoiACWpEhhyW4Q/view?usp=drivesdk) `Imagens/computer-security/check-p0177.png`
 
 <!-- PDF_PAGE: 178 -->
 
@@ -1256,7 +1256,7 @@ biometric parameter so as to generate the desired template. Dynamic biometrics a
 
                                        Page 178 of 1641
 
-[Original PDF p. 178 — check-p0178](../figures/check-p0178.png)
+[Original PDF p. 178 — check-p0178 no Drive](https://drive.google.com/file/d/1EI-7EJCGAnIxiSLe75kPiWzslSkKAH3W/view?usp=drivesdk) `Imagens/computer-security/check-p0178.png`
 
 <!-- PDF_PAGE: 179 -->
 
@@ -1290,7 +1290,7 @@ the UAE via seven international airports, three land ports, and seven sea ports.
 
                                        Page 179 of 1641
 
-[Original PDF p. 179 — check-p0179](../figures/check-p0179.png)
+[Original PDF p. 179 — check-p0179 no Drive](https://drive.google.com/file/d/1LKqWlaOsR6oFe6LfGlk0IiQN6fN2BPOV/view?usp=drivesdk) `Imagens/computer-security/check-p0179.png`
 
 <!-- PDF_PAGE: 180 -->
 
@@ -1338,7 +1338,7 @@ database.
 
                                        Page 180 of 1641
 
-[Original PDF p. 180 — check-p0180](../figures/check-p0180.png)
+[Original PDF p. 180 — check-p0180 no Drive](https://drive.google.com/file/d/18R2HEl2XscWfG1ApT1BYAG7sPDWBxl5d/view?usp=drivesdk) `Imagens/computer-security/check-p0180.png`
 
 <!-- PDF_PAGE: 181 -->
 
@@ -1356,7 +1356,7 @@ As with any security system, adversaries are always looking for countermeasures.
 
 The iris system connects enrollment workstations, matching engines, and the iris database.
 
-[Original PDF p. 181 — asset-p0181-01](../figures/asset-p0181-01.png) · [Original PDF p. 181 — check-p0181](../figures/check-p0181.png)
+[Original PDF p. 181 — asset-p0181-01 no Drive](https://drive.google.com/file/d/10f3VzawMpEno2Rzfb74MAmipAakk4JcZ/view?usp=drivesdk) `Imagens/computer-security/asset-p0181-01.png` · [Original PDF p. 181 — check-p0181 no Drive](https://drive.google.com/file/d/1WLoDHp3O17Tst5mlJzlbISZrGvyQgNOE/view?usp=drivesdk) `Imagens/computer-security/check-p0181.png`
 
 <!-- PDF_PAGE: 182 -->
 
@@ -1511,4 +1511,4 @@ g. g. 12345678
 
                                    Page 187 of 1641
 
-[Original PDF p. 187 — check-p0187](../figures/check-p0187.png)
+[Original PDF p. 187 — check-p0187 no Drive](https://drive.google.com/file/d/1c-h32-z9JoUcF7kGc0G6bUKKtm2HFPhZ/view?usp=drivesdk) `Imagens/computer-security/check-p0187.png`

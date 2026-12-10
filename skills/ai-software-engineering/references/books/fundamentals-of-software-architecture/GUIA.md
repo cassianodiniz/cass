@@ -4,7 +4,7 @@ Mark Richards e Neal Ford. *A Modern Engineering Approach*. O’Reilly Media · 
 
 Execute `python3 scripts/search_book.py "<pergunta>" --json --comprehensive --graph` para localizar passagens e relações. Abra a página indicada e cite título, capítulo e página física. Use o PDF em inglês para verificar detalhes de fórmulas, tabelas e exemplos.
 
-Consulte o [original em inglês](references/source/fundamentals-of-software-architecture-en.pdf), o [índice de seções](references/INDEX.md), o [grafo](graphify-out/graph.html) e a [revisão de cobertura](reports/source-coverage.md).
+Consulte o [original em inglês no Drive](https://drive.google.com/file/d/1I-8gzXTY3TYQ2pKcP2GGSsIprlW8Yy_n/view?usp=drivesdk), o [índice de seções](references/INDEX.md), o [grafo](graphify-out/graph.html) e a [revisão de cobertura](reports/source-coverage.md).
 
 ## Chapter Index
 

@@ -8,12 +8,14 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from localizar_midia import find_drive_folders, resolve_media
+
 
 LIBRARY = Path(__file__).resolve().parents[1]
 CATALOG = LIBRARY / 'references' / 'library.json'
 
 
-def describe(entry):
+def describe(entry, drive_folders):
     root = (LIBRARY / entry['root']).resolve()
     if not root.is_relative_to(LIBRARY):
         raise ValueError(f"Fonte fora da biblioteca: {entry['id']}")
@@ -21,6 +23,8 @@ def describe(entry):
     index = trusted_path(root, entry['index'])
     runtime = trusted_path(root, 'scripts/search_book.py')
     pdf = trusted_path(root, entry.get('pdf_rel', f'references/source/{entry["id"]}-pt-br.pdf'))
+    if pdf is None and entry.get('drive_pdf'):
+        pdf = resolve_media(entry['drive_pdf'], drive_folders)
     return {
         **entry,
         'guide': str(guide) if guide else None,
@@ -49,7 +53,7 @@ def local_references(root, references):
 
 def combine(entry, queries, limit):
     if not entry['searchable']:
-        return {**entry, 'status': 'pdf_only' if entry['pdf'] else 'unavailable', 'results': []}
+        return {**entry, 'status': 'pdf_only' if entry['pdf'] or entry.get('drive_pdf_url') else 'unavailable', 'results': []}
 
     root = (LIBRARY / entry['root']).resolve()
     hits = {}
@@ -105,8 +109,10 @@ def main():
     parser.add_argument('--list', action='store_true')
     args = parser.parse_args()
     try:
-        entries = [describe(entry) for entry in catalog if not args.source or entry['id'] in args.source]
-    except ValueError as exc:
+        drive_folders = find_drive_folders()
+        entries = [describe(entry, drive_folders) for entry in catalog
+                   if not args.source or entry['id'] in args.source]
+    except (ValueError, OSError) as exc:
         parser.error(str(exc))
     if args.list:
         print(json.dumps(entries, ensure_ascii=False, indent=2))

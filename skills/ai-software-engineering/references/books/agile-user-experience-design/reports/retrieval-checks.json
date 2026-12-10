@@ -1,0 +1,93 @@
+{
+  "original_pdf_available": false,
+  "checks": [
+    {
+      "query": "Kanban",
+      "hits": 9,
+      "chapters": [
+        "ch01",
+        "ch03",
+        "ch04",
+        "ch05",
+        "index",
+        "index-source"
+      ],
+      "relations": 6,
+      "retrieval_mode": "alias-map",
+      "graph_status": "ok"
+    },
+    {
+      "query": "quadro Kanban",
+      "hits": 9,
+      "chapters": [
+        "ch01",
+        "ch03",
+        "ch04",
+        "ch05",
+        "index",
+        "index-source"
+      ],
+      "relations": 6,
+      "retrieval_mode": "alias-map",
+      "graph_status": "ok"
+    },
+    {
+      "query": "user research acceptance criteria",
+      "hits": 17,
+      "chapters": [
+        "ch01",
+        "ch02",
+        "ch03",
+        "ch04",
+        "ch05",
+        "ch06",
+        "front",
+        "front-source",
+        "index",
+        "index-source"
+      ],
+      "relations": 6,
+      "retrieval_mode": "alias-map",
+      "graph_status": "ok"
+    },
+    {
+      "query": "a completed box to the right",
+      "hits": 2,
+      "chapters": [
+        "ch01"
+      ],
+      "relations": 0,
+      "retrieval_mode": "fts5",
+      "graph_status": "no_match"
+    },
+    {
+      "query": "communication",
+      "hits": 18,
+      "chapters": [
+        "ch01",
+        "ch02",
+        "ch03",
+        "ch04",
+        "ch05",
+        "ch06",
+        "front",
+        "front-source",
+        "index",
+        "index-source"
+      ],
+      "relations": 6,
+      "retrieval_mode": "alias-map",
+      "graph_status": "ok"
+    },
+    {
+      "query": "stack of sheets is visibly labeled",
+      "hits": 1,
+      "chapters": [
+        "ch02"
+      ],
+      "relations": 0,
+      "retrieval_mode": "fts5",
+      "graph_status": "no_match"
+    }
+  ]
+}

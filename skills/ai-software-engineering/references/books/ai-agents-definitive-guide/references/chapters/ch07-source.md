@@ -20,7 +20,7 @@ Figure 7-1. The agent deployment lifecycle: from MVP to production through conti
 
 Fast MVP → alpha testing → observe and evaluate behavior, UI, failures → decide readiness. If not ready, iterate on MVP. If ready, test in production-like conditions with logging/monitoring, then integrate and scale.
 
-[Original figure 1 from PDF p. 255](../figures/page-0255-figure-1.png)
+[Original figure 1 from PDF p. 255 no Drive](https://drive.google.com/file/d/1XFNAw7JVFdSM9ENDaUYLMrUJ5eoG_qk6/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0255-figure-1.png`
 
 <!-- PDF_PAGE: 256 -->
 
@@ -80,7 +80,7 @@ Let me be very frank with you: monitoring isn't optional in production. It's how
 
 Diagnostic lab MVP → real interactions (users, models, tools) → observed behavior (latency, cost, drift) → refine prompts, routing, architecture → diagnostic lab.
 
-[Original figure 1 from PDF p. 260](../figures/page-0260-figure-1.png)
+[Original figure 1 from PDF p. 260 no Drive](https://drive.google.com/file/d/1eOx6jU79iUkc-4CDMTKNejNjboRL4i-x/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0260-figure-1.png`
 
 <!-- PDF_PAGE: 261 -->
 
@@ -108,7 +108,7 @@ Figure 7-3. Illustrative loop showing how you can monitor behavior and system im
 
 Live system → monitor cost, latency, traces and logs → collect user prompts, agent outputs and feedback → adjust prompts, routing, fallbacks and budgets → redeploy.
 
-[Original figure 1 from PDF p. 262](../figures/page-0262-figure-1.png)
+[Original figure 1 from PDF p. 262 no Drive](https://drive.google.com/file/d/1stTBCDZAVnE8DU65EWwYaV_Nfn9XX7Ev/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0262-figure-1.png`
 
 <!-- PDF_PAGE: 263 -->
 
@@ -241,7 +241,7 @@ Figure 7-4. Flow of conversation compaction: summarize the middle, preserve inst
 
 History compaction: keep the system prompt and recent turns, summarize pruned older content, and combine them into rebuilt history.
 
-[Original figure 1 from PDF p. 268](../figures/page-0268-figure-1.png)
+[Original figure 1 from PDF p. 268 no Drive](https://drive.google.com/file/d/1Qmzi961_B4O_sft8Z-E_dOT5Y0b9qLEK/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0268-figure-1.png`
 
 <!-- PDF_PAGE: 269 -->
 
@@ -379,7 +379,7 @@ Before you wire up these tiers, you need one concept that's easy to underestimat
 
 Support ticket fallback: strict constrained decoding first, Instructor Pydantic validation with retries second, logic extraction and mapping third. A success yields a validated ticket; failure of tier 3 logs the error and returns a safe default.
 
-[Original figure 1 from PDF p. 276](../figures/page-0276-figure-1.png)
+[Original figure 1 from PDF p. 276 no Drive](https://drive.google.com/file/d/1cGYunAns2NDSwKKIvrHkjOJgVnCaQnKU/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0276-figure-1.png`
 
 <!-- PDF_PAGE: 277 -->
 
@@ -614,7 +614,7 @@ Table 7-6. Structured output drift and latency comparison
 | minimax/minimax-m2.5 | 1 | Tier 3 – degraded canonicalized | p0 frustrated | 7… |
 | minimax/minimax-m2.5 | 2 | Tier 3 – degraded canonicalized | p1 frustrated | 2… |
 
-The supplied PDF clips the table on the right. The displayed leading glyphs in the last column are fragments. The full header, units, cell values and columns beyond the clipping boundary are unavailable in this edition. [Original table as rendered in the supplied PDF](../figures/table-7-6-p0288-original.png).
+The supplied PDF clips the table on the right. The displayed leading glyphs in the last column are fragments. The full header, units, cell values and columns beyond the clipping boundary are unavailable in this edition. [Original table as rendered in the supplied PDF no Drive](https://drive.google.com/file/d/1_0K-hNMwbnQgrTG22kZiI12wjiiDXMwd/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/table-7-6-p0288-original.png`.
 
 This table makes it very clear how different models in your pipeline can degrade your previously working system. However, this is not the only problem you might be facing. Table 7-7 illustrates how models agree or disagree on priority and sentiment; note that the only model that isn't consistent across runs for the priority is MiniMax.
 
@@ -811,7 +811,7 @@ Figure 7-6. The inference lifecycle transitions from initial weight loading to s
 
 Inference lifecycle: download model weights and load into VRAM; the first request performs kernel compilation and KV allocation; warm requests are steady-state serving.
 
-[Original figure 1 from PDF p. 299](../figures/page-0299-figure-1.png)
+[Original figure 1 from PDF p. 299 no Drive](https://drive.google.com/file/d/1vJN_4WYQgJ96nE6EXSFOc1tD2y0XVKTW/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0299-figure-1.png`
 
 <!-- PDF_PAGE: 300 -->
 

@@ -86,7 +86,7 @@ as randomization, crops up frequently in the design of algorithms. In essence,
 
                                  Page 1352 of 1641
 
-[Original PDF p. 1352 — check-p1352](../figures/check-p1352.png)
+[Original PDF p. 1352 — check-p1352 no Drive](https://drive.google.com/file/d/1-rZgbVjFLTpIJyQnbtaVo-QXV3jNk4kR/view?usp=drivesdk) `Imagens/computer-security/check-p1352.png`
 
 <!-- PDF_PAGE: 1353 -->
 
@@ -101,7 +101,7 @@ desired level of confidence.
 
                                 Page 1353 of 1641
 
-[Original PDF p. 1353 — check-p1353](../figures/check-p1353.png)
+[Original PDF p. 1353 — check-p1353 no Drive](https://drive.google.com/file/d/1itQokBsvbNBFcxboKUGweOexqnCrTyk5/view?usp=drivesdk) `Imagens/computer-security/check-p1353.png`
 
 <!-- PDF_PAGE: 1354 -->
 
@@ -190,7 +190,7 @@ The generated term Xₙ is bounded by the modulus.
 
 The inset prints the 2³¹ bound used in the generator discussion.
 
-[Original PDF p. 1356 — asset-p1356-01](../figures/asset-p1356-01.png) · [Original PDF p. 1356 — asset-p1356-02](../figures/asset-p1356-02.png) · [Original PDF p. 1356 — asset-p1356-03](../figures/asset-p1356-03.png) · [Original PDF p. 1356 — check-p1356](../figures/check-p1356.png)
+[Original PDF p. 1356 — asset-p1356-01 no Drive](https://drive.google.com/file/d/1MBJGhtkMakiavQ9uAdsfrgvYt83FDDrt/view?usp=drivesdk) `Imagens/computer-security/asset-p1356-01.png` · [Original PDF p. 1356 — asset-p1356-02 no Drive](https://drive.google.com/file/d/1-Gted0CHQewhDXJZCmz8d4Qr-G63gGda/view?usp=drivesdk) `Imagens/computer-security/asset-p1356-02.png` · [Original PDF p. 1356 — asset-p1356-03 no Drive](https://drive.google.com/file/d/1tfCtLLWGptjxIAvRurbsmZbEBcI2Qw1b/view?usp=drivesdk) `Imagens/computer-security/asset-p1356-03.png` · [Original PDF p. 1356 — check-p1356 no Drive](https://drive.google.com/file/d/1TgHYebdiw5HhKbnbY4V7Dv-BdlUmkweD/view?usp=drivesdk) `Imagens/computer-security/check-p1356.png`
 
 <!-- PDF_PAGE: 1357 -->
 
@@ -246,7 +246,7 @@ The terms X₀, X₁, and X₂ are listed in the generator example.
 
 The inset contains X₃ in the next step of the example.
 
-[Original PDF p. 1357 — asset-p1357-01](../figures/asset-p1357-01.png) · [Original PDF p. 1357 — asset-p1357-02](../figures/asset-p1357-02.png) · [Original PDF p. 1357 — check-p1357](../figures/check-p1357.png)
+[Original PDF p. 1357 — asset-p1357-01 no Drive](https://drive.google.com/file/d/16LEwD_pigwjDUTST_mhQO2fWTDk6j9yv/view?usp=drivesdk) `Imagens/computer-security/asset-p1357-01.png` · [Original PDF p. 1357 — asset-p1357-02 no Drive](https://drive.google.com/file/d/1LeJYmjs25kcyVgEJWmRuNhIcKyiM0c7O/view?usp=drivesdk) `Imagens/computer-security/asset-p1357-02.png` · [Original PDF p. 1357 — check-p1357 no Drive](https://drive.google.com/file/d/1-UF6GD4eYERBlF2-kN-k0_e1k6qvE5Xc/view?usp=drivesdk) `Imagens/computer-security/check-p1357.png`
 
 <!-- PDF_PAGE: 1358 -->
 
@@ -260,7 +260,7 @@ random number (mod m).
 
                               Page 1358 of 1641
 
-[Original PDF p. 1358 — check-p1358](../figures/check-p1358.png)
+[Original PDF p. 1358 — check-p1358 no Drive](https://drive.google.com/file/d/1DENu10FO7qO6-aE9r7o_nw9YyOhyuhTa/view?usp=drivesdk) `Imagens/computer-security/check-p1358.png`
 
 <!-- PDF_PAGE: 1359 -->
 
@@ -295,7 +295,7 @@ knowledge of one or more earlier session keys.
 
 The image lists the state sequence from X₀ to Xₙ₋₁.
 
-[Original PDF p. 1359 — asset-p1359-01](../figures/asset-p1359-01.png) · [Original PDF p. 1359 — check-p1359](../figures/check-p1359.png)
+[Original PDF p. 1359 — asset-p1359-01 no Drive](https://drive.google.com/file/d/1qwTnsufu-ueCLSrBNN1nSiNCIqwQtR8i/view?usp=drivesdk) `Imagens/computer-security/asset-p1359-01.png` · [Original PDF p. 1359 — check-p1359 no Drive](https://drive.google.com/file/d/1fEQfJcRWceKOTlnDAmf9_6I8isOryLMp/view?usp=drivesdk) `Imagens/computer-security/check-p1359.png`
 
 <!-- PDF_PAGE: 1360 -->
 
@@ -318,7 +318,7 @@ full period PRNG rather than a simple counter.
 
 The counter-based generator encrypts each successive counter under its key.
 
-[Original PDF p. 1360 — asset-p1360-01](../figures/asset-p1360-01.png) · [Original PDF p. 1360 — check-p1360](../figures/check-p1360.png)
+[Original PDF p. 1360 — asset-p1360-01 no Drive](https://drive.google.com/file/d/1d45Eo7uDzAXCPFbN8sSUMqigAy9JugrH/view?usp=drivesdk) `Imagens/computer-security/asset-p1360-01.png` · [Original PDF p. 1360 — check-p1360 no Drive](https://drive.google.com/file/d/1P0NYbmYn_bn9FJCe9vHiLXmqYifRaleh/view?usp=drivesdk) `Imagens/computer-security/check-p1360.png`
 
 <!-- PDF_PAGE: 1361 -->
 
@@ -376,7 +376,7 @@ DES encryptions. The scheme is driven by two pseudorandom inputs, the date
 
 The historical EDE generator diagram connects three encryption steps, the date-time value, output, and updated state.
 
-[Original PDF p. 1362 — asset-p1362-01](../figures/asset-p1362-01.png) · [Original PDF p. 1362 — check-p1362](../figures/check-p1362.png)
+[Original PDF p. 1362 — asset-p1362-01 no Drive](https://drive.google.com/file/d/19OuWxjc4OEnmdzBDV4BC_M3jEovMTSG9/view?usp=drivesdk) `Imagens/computer-security/asset-p1362-01.png` · [Original PDF p. 1362 — check-p1362 no Drive](https://drive.google.com/file/d/1HXZ8PtwiG8LwzabWJDa6FEnUrnjIzVOx/view?usp=drivesdk) `Imagens/computer-security/check-p1362.png`
 
 <!-- PDF_PAGE: 1363 -->
 
@@ -394,7 +394,7 @@ V𝑖+1 .
 
                                 Page 1363 of 1641
 
-[Original PDF p. 1363 — check-p1363](../figures/check-p1363.png)
+[Original PDF p. 1363 — check-p1363 no Drive](https://drive.google.com/file/d/1DEMUMxCUYLqXl0FfQIb1uPsK1SKnhJFN/view?usp=drivesdk) `Imagens/computer-security/check-p1363.png`
 
 <!-- PDF_PAGE: 1364 -->
 
@@ -430,7 +430,7 @@ example of BBS operation. Here, 𝑛 = 192649 = 383 × 503 and the seed 𝑠 =
 
                                    Page 1364 of 1641
 
-[Original PDF p. 1364 — check-p1364](../figures/check-p1364.png)
+[Original PDF p. 1364 — check-p1364 no Drive](https://drive.google.com/file/d/1Nu-ONVfOZHRXWsZYcFMMISYlUQTKF0Z5/view?usp=drivesdk) `Imagens/computer-security/check-p1364.png`
 
 <!-- PDF_PAGE: 1365 -->
 
@@ -477,7 +477,7 @@ that can even allow you to state that the next bit will be 1 (or 0) with probabi
 
                                  Page 1365 of 1641
 
-[Original PDF p. 1365 — check-p1365](../figures/check-p1365.png)
+[Original PDF p. 1365 — check-p1365 no Drive](https://drive.google.com/file/d/15Me846wC2Dl6R5VfdbziSV80oV14XaIp/view?usp=drivesdk) `Imagens/computer-security/check-p1365.png`
 
 <!-- PDF_PAGE: 1366 -->
 
@@ -492,7 +492,7 @@ need to determine its two prime factors p and q.
 
                                  Page 1366 of 1641
 
-[Original PDF p. 1366 — check-p1366](../figures/check-p1366.png)
+[Original PDF p. 1366 — check-p1366 no Drive](https://drive.google.com/file/d/1yLV5AxxUd8D76Q41rEtJDmWIfu8M1PxN/view?usp=drivesdk) `Imagens/computer-security/check-p1366.png`
 
 <!-- PDF_PAGE: 1367 -->
 

@@ -57,7 +57,7 @@ Publication SP 800-94, SP 800-94 rev 1 (draft), July 2012. National Institute of
 
                                      Page 1472 of 1641
 
-[Original PDF p. 1472 — check-p1472](../figures/check-p1472.png)
+[Original PDF p. 1472 — check-p1472 no Drive](https://drive.google.com/file/d/1W2Bv67iCGTEPwYsnX_rDuT0PdAuLYGGF/view?usp=drivesdk) `Imagens/computer-security/check-p1472.png`
 
 <!-- PDF_PAGE: 1473 -->
 
@@ -117,7 +117,7 @@ International Bank for Reconstruction and Development, 552: From Cichonski, P., 
 Computer Security Incident Handling Guide. NIST Special Publication 800-61, August 2012.
                                      Page 1473 of 1641
 
-[Original PDF p. 1473 — check-p1473](../figures/check-p1473.png)
+[Original PDF p. 1473 — check-p1473 no Drive](https://drive.google.com/file/d/1_vAu9Dg_X6wkrphOXhKIe8JTzfBXqC9q/view?usp=drivesdk) `Imagens/computer-security/check-p1473.png`
 
 <!-- PDF_PAGE: 1474 -->
 
@@ -178,7 +178,7 @@ Viktorus/Shutterstock
 
                                     Page 1474 of 1641
 
-[Original PDF p. 1474 — check-p1474](../figures/check-p1474.png)
+[Original PDF p. 1474 — check-p1474 no Drive](https://drive.google.com/file/d/1t67sskKskJktPSh4t8t2FjLAGc4IWbPo/view?usp=drivesdk) `Imagens/computer-security/check-p1474.png`
 
 <!-- PDF_PAGE: 1475 -->
 
@@ -215,4 +215,4 @@ Functions Corner.
 
                                      Page 1475 of 1641
 
-[Original PDF p. 1475 — check-p1475](../figures/check-p1475.png)
+[Original PDF p. 1475 — check-p1475 no Drive](https://drive.google.com/file/d/1JvonnPUC8FtVMU66GVm3g3E2VPDRSrgm/view?usp=drivesdk) `Imagens/computer-security/check-p1475.png`

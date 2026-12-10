@@ -78,7 +78,7 @@ Portfolio aggregates Money, uses Bank in evaluate, and Bank converts Money using
 
 Preface’s green lizard icon identifying a practical tip.
 
-[Original PDF p. 163 — asset-33-p0163](../figures/asset-33-p0163.png)
+[Original PDF p. 163 — asset-33-p0163 no Drive](https://drive.google.com/file/d/1qiSxh7hqowqz3OSVHIQkEs9gLTRMaHDK/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-33-p0163.png`
 
 <!-- PDF_PAGE: 164 -->
 
@@ -802,7 +802,7 @@ JavaScript illustration of a stale one-argument test invocation after evaluate s
 
 Preface’s green lizard icon identifying a practical tip.
 
-[Original PDF p. 176 — asset-34-p0176](../figures/asset-34-p0176.png)
+[Original PDF p. 176 — asset-34-p0176 no Drive](https://drive.google.com/file/d/1F_EWBNnCEKP1Aw_Oyvt2hggvKV-Pqnx7/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-34-p0176.png`
 
 <!-- PDF_PAGE: 177 -->
 
@@ -1153,7 +1153,7 @@ After fixing all calls to evaluate in this way, the tests are pristine green. Th
 
 Python illustration: a bound method supplies self, the old positional argument fills bank, and currency is missing.
 
-[Original PDF p. 182 — asset-35-p0182](../figures/asset-35-p0182.png)
+[Original PDF p. 182 — asset-35-p0182 no Drive](https://drive.google.com/file/d/1tUXukCdwNtLUDnQF3E750BrYufsxMWHV/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-35-p0182.png`
 
 <!-- PDF_PAGE: 183 -->
 

@@ -37,7 +37,7 @@ FORMATO DE SAÍDA — JSON puro, sem markdown, sem cerca de código:
  "posicao": "<resposta direta da sua fonte, 2-4 frases>",
  "afirmacoes": [
    {"afirmacao": "<uma tese verificável, não um procedimento>",
-    "fundamento": "<capítulo 4, p. 90 | seção X | ID do requisito>",
+    "fundamento": "<capítulo 4, p. 62 | seção X | ID do requisito>",
     "confianca": "alta|media|baixa"}
  ],
  "condicoes": ["<quando o método da sua fonte NÃO se aplica, segundo ela mesma>"]}
@@ -67,7 +67,7 @@ Sua ÚNICA tarefa: a SUA fonte contradiz essa afirmação?
 Responda JSON puro:
 {"veredito": "CONTRADIZ|CONFIRMA|SILENTE",
  "citacao": "<trecho ou regra da SUA fonte que sustenta o veredito>",
- "fundamento": "<capítulo/página ou seção>",
+ "fundamento": "<capítulo e página ou ID do requisito>",
  "nota": "<opcional, 1 frase>"}
 
 - CONTRADIZ e CONFIRMA EXIGEM citação da sua fonte. Sem citação, o veredito é SILENTE.

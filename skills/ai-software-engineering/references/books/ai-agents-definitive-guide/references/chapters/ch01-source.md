@@ -20,7 +20,7 @@ In this book, I'll use the terms AI agents, agents, and LLM agents interchangeab
 
 Task received → Reasoning → Acting (selects a tool call) → Observing (tool returns result) → Reasoning (adapts plan from feedback). Goal achieved → Responding. A standalone LLM stops after one pass of text generation.
 
-[Original figure 1 from PDF p. 23](../figures/page-0023-figure-1.png)
+[Original figure 1 from PDF p. 23 no Drive](https://drive.google.com/file/d/1o0SCGGhtxFn4uwqJr3C8WAp1lkuoOTfq/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0023-figure-1.png`
 
 <!-- PDF_PAGE: 24 -->
 
@@ -106,7 +106,7 @@ An FSM is ideal when behavior alternates among a few stable modes and when recov
 
 Start to Calling tool: task assigned, inputs present, build request. Valid tool result goes to Success and is parsed and stored. An invalid result goes to Error and is captured. With retry budget left, adjust args and try Calling tool again. An exhausted retry budget ends gracefully. Success goes to End when done and finalizes the answer.
 
-[Original figure 1 from PDF p. 29](../figures/page-0029-figure-1.png)
+[Original figure 1 from PDF p. 29 no Drive](https://drive.google.com/file/d/1t_rgyPZC1X5aNoT-JGr7y1xKDCmBRXbA/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0029-figure-1.png`
 
 <!-- PDF_PAGE: 30 -->
 
@@ -138,7 +138,7 @@ LangGraph already speaks the language of state machines and hierarchy. You imple
 
 The hierarchical machine enters its history-marked superstate from Start. A ready plan with tool calls moves PLAN to ACT and invokes tools. REFLECT attaches the observation and either revises the plan when gaps are found or exits the superstate after approval.
 
-[Original figure 1 from PDF p. 31](../figures/page-0031-figure-1.png)
+[Original figure 1 from PDF p. 31 no Drive](https://drive.google.com/file/d/1raeke2P42pq5igT4Qvz8f4C5EI-zekVz/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0031-figure-1.png`
 
 <!-- PDF_PAGE: 32 -->
 
@@ -260,7 +260,7 @@ llm = ChatOpenAI(model="gpt-5-mini") response = llm.invoke("What are AI agents?"
 
 The LLM agent core exchanges information with memory modules, planning modules, tools, and the user request. Examples of tools include RAG, search, and code interpreter. Planning modules list self-critics, chain of thoughts, and tree of thoughts.
 
-[Original figure 1 from PDF p. 37](../figures/page-0037-figure-1.png)
+[Original figure 1 from PDF p. 37 no Drive](https://drive.google.com/file/d/1YUm0pvjg_zv1ytHT83GdtJhyORz1djES/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0037-figure-1.png`
 
 <!-- PDF_PAGE: 38 -->
 
@@ -367,7 +367,7 @@ Functions that encode the agent's logic. They take the current state, perform co
 
 Stateful flow: a reason node, tool node, and response share state with messages, memory, and intermediate results that persist to the next turn. Stateless flow: turn 2 hits a separate LLM call and nothing carries over from response 1.
 
-[Original figure 1 from PDF p. 42](../figures/page-0042-figure-1.png)
+[Original figure 1 from PDF p. 42 no Drive](https://drive.google.com/file/d/1DEJKjYW4-xMqTIW5p79PCNKXbbCdf2Zk/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0042-figure-1.png`
 
 <!-- PDF_PAGE: 43 -->
 
@@ -572,7 +572,7 @@ Agents can simulate flexibility within frameworks such as LangGraph using reflec
 
 Orchestrated autonomy defines steps and checks state between them, terminating on goal or recursion limit. The fully autonomous agent cycles with its own choice of steps.
 
-[Original figure 1 from PDF p. 52](../figures/page-0052-figure-1.png)
+[Original figure 1 from PDF p. 52 no Drive](https://drive.google.com/file/d/1PwqkmXvjtzk6PZnG1KDlnU13-X7qm1py/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0052-figure-1.png`
 
 <!-- PDF_PAGE: 53 -->
 

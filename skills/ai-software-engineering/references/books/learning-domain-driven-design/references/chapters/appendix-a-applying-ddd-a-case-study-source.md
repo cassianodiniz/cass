@@ -52,7 +52,7 @@ possible. As a result, right after the company was founded, the first version
 
 The case study maps product, marketing strategy, creative material, campaigns and sales to profits and optimization.
 
-[Original PDF p. 499 — asset-p0499-01](../figures/asset-p0499-01.png)
+[Original PDF p. 499 — asset-p0499-01 no Drive](https://drive.google.com/file/d/1agCr7FfJ31xsnB35-jkmkj8EeamCkJ0v/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0499-01.png`
 
 <!-- PDF_PAGE: 500 -->
 
@@ -111,7 +111,7 @@ Figure A-2. Our early understanding of domain-driven design
 
 The case originally mapped its ubiquitous language to an anemic domain model.
 
-[Original PDF p. 502 — asset-p0502-01](../figures/asset-p0502-01.png)
+[Original PDF p. 502 — asset-p0502-01 no Drive](https://drive.google.com/file/d/1dCvnvAQqBLSJVbl2aUwGgZ096IJBXwjJ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0502-01.png`
 
 <!-- PDF_PAGE: 503 -->
 
@@ -248,7 +248,7 @@ project.
 
 The improved case model protects ubiquitous language with bounded contexts and implements complex behavior in a domain model.
 
-[Original PDF p. 506 — asset-p0506-01](../figures/asset-p0506-01.png)
+[Original PDF p. 506 — asset-p0506-01 no Drive](https://drive.google.com/file/d/1Z_5V-FS87rz_8PWtBcQ_30IgCA5z_WKY/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0506-01.png`
 
 <!-- PDF_PAGE: 507 -->
 
@@ -268,7 +268,7 @@ Since we didn't make any money out of the way we move data around, and there wer
 
 Customer events reach event crunchers that feed Marketing, CRM and Analysis.
 
-[Original PDF p. 507 — asset-p0507-01](../figures/asset-p0507-01.png)
+[Original PDF p. 507 — asset-p0507-01 no Drive](https://drive.google.com/file/d/1AUUO9ccY1x8tSDT2AlMlQbvXcKJdTj34/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0507-01.png`
 
 <!-- PDF_PAGE: 508 -->
 
@@ -301,7 +301,7 @@ this process. They wanted to try out different percentages, tie percentages to
 
 The original application architecture treats infrastructure, active record, service and presentation as separate layers.
 
-[Original PDF p. 510 — asset-p0510-01](../figures/asset-p0510-01.png)
+[Original PDF p. 510 — asset-p0510-01 no Drive](https://drive.google.com/file/d/1wxq9GPHRYH48JH8nvBejdq31Dv4e3pyV/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0510-01.png`
 
 <!-- PDF_PAGE: 511 -->
 
@@ -359,7 +359,7 @@ However, things took quite an unexpected turn for our next project.
 
 Implementation choices follow from subdomains inside language boundaries: core uses domain modeling, supporting uses simpler patterns, and generic suggests buy or adopt.
 
-[Original PDF p. 512 — asset-p0512-01](../figures/asset-p0512-01.png)
+[Original PDF p. 512 — asset-p0512-01 no Drive](https://drive.google.com/file/d/1RKvSe3Clt_1ZZIJAJ8-Xye3vvfEsmorQ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0512-01.png`
 
 <!-- PDF_PAGE: 513 -->
 
@@ -381,7 +381,7 @@ Figure A-7. A microservices-based implementation of the marketing hub bounded co
 
 The case shows multiple microservices communicating through different direct and indirect paths.
 
-[Original PDF p. 513 — asset-p0513-01](../figures/asset-p0513-01.png)
+[Original PDF p. 513 — asset-p0513-01 no Drive](https://drive.google.com/file/d/1cdovB23vCAICEoZVyIHzRvUVa-WtNirZ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0513-01.png`
 
 <!-- PDF_PAGE: 514 -->
 

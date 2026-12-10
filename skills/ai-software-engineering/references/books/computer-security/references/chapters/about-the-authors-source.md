@@ -20,7 +20,7 @@ He created and maintains the Computer Science Student Resource Site at Computer 
 
 Original QR code in the authors section.
 
-[Original PDF p. 21 — asset-p0021-01](../figures/asset-p0021-01.png) · [Original PDF p. 21 — asset-p0021-02](../figures/asset-p0021-02.png) · [Original PDF p. 21 — check-p0021](../figures/check-p0021.png)
+[Original PDF p. 21 — asset-p0021-01 no Drive](https://drive.google.com/file/d/1WKJ6iQ_Xa8-UKIwSSkrI0bxPRo1zZ2_a/view?usp=drivesdk) `Imagens/computer-security/asset-p0021-01.png` · [Original PDF p. 21 — asset-p0021-02 no Drive](https://drive.google.com/file/d/1xxYtrtIGqvlqbabmiRjyo5FhGQGeK0tm/view?usp=drivesdk) `Imagens/computer-security/asset-p0021-02.png` · [Original PDF p. 21 — check-p0021 no Drive](https://drive.google.com/file/d/1zpT44anCUFNPoOD9RfgR5bT7Lo5fNe5e/view?usp=drivesdk) `Imagens/computer-security/check-p0021.png`
 
 <!-- PDF_PAGE: 22 -->
 

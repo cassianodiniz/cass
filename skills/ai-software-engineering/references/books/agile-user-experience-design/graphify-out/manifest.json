@@ -1,0 +1,50 @@
+{
+  "references/chapters/ch01-source.md": {
+    "mtime": 1796788110.2346065,
+    "seen": 1796788336.07056,
+    "ast_hash": "5ce0d89906677b79d167ad9999216ff7",
+    "semantic_hash": "5ce0d89906677b79d167ad9999216ff7"
+  },
+  "references/chapters/ch02-source.md": {
+    "mtime": 1796788110.234716,
+    "seen": 1796788336.0705621,
+    "ast_hash": "e48b62422d9370a5d392725ca17ec15d",
+    "semantic_hash": "e48b62422d9370a5d392725ca17ec15d"
+  },
+  "references/chapters/ch03-source.md": {
+    "mtime": 1796788110.2348332,
+    "seen": 1796788336.070563,
+    "ast_hash": "146b27636c4766ee88d4c06c2144c67c",
+    "semantic_hash": "146b27636c4766ee88d4c06c2144c67c"
+  },
+  "references/chapters/ch04-source.md": {
+    "mtime": 1796788110.234945,
+    "seen": 1796788336.070564,
+    "ast_hash": "e2535e9352a04aaf804197099918c22f",
+    "semantic_hash": "e2535e9352a04aaf804197099918c22f"
+  },
+  "references/chapters/ch05-source.md": {
+    "mtime": 1796788110.235035,
+    "seen": 1796788336.070564,
+    "ast_hash": "a3f3ab72d5c223c97a0ba3d874d39ce3",
+    "semantic_hash": "a3f3ab72d5c223c97a0ba3d874d39ce3"
+  },
+  "references/chapters/ch06-source.md": {
+    "mtime": 1796788110.2351098,
+    "seen": 1796788336.070564,
+    "ast_hash": "1ea32a4f9c68cbe5e4cd8162438b90de",
+    "semantic_hash": "1ea32a4f9c68cbe5e4cd8162438b90de"
+  },
+  "references/chapters/front-source.md": {
+    "mtime": 1796788110.2344606,
+    "seen": 1796788336.0705652,
+    "ast_hash": "2a421fcca50aa862064e6a830fe5eff4",
+    "semantic_hash": "2a421fcca50aa862064e6a830fe5eff4"
+  },
+  "references/chapters/index-source.md": {
+    "mtime": 1796788110.235229,
+    "seen": 1796788336.0705652,
+    "ast_hash": "574ff534ccbe6c107dd609dd0875a9e3",
+    "semantic_hash": "574ff534ccbe6c107dd609dd0875a9e3"
+  }
+}

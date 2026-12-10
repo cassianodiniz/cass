@@ -112,7 +112,7 @@ IESG. The RFCs are the working notes of the Internet research and
 
                                 Page 1327 of 1641
 
-[Original PDF p. 1327 — check-p1327](../figures/check-p1327.png)
+[Original PDF p. 1327 — check-p1327 no Drive](https://drive.google.com/file/d/1MzRDX98IJtWe4uXhaEGwJ75btYp4heIQ/view?usp=drivesdk) `Imagens/computer-security/check-p1327.png`
 
 <!-- PDF_PAGE: 1328 -->
 
@@ -157,7 +157,7 @@ Table C.1 IETF Areas
 
                                Page 1328 of 1641
 
-[Original PDF p. 1328 — check-p1328](../figures/check-p1328.png)
+[Original PDF p. 1328 — check-p1328 no Drive](https://drive.google.com/file/d/1gUSvDGTtkZ3gavHdl5Xr8m_x50bx2MZb/view?usp=drivesdk) `Imagens/computer-security/check-p1328.png`
 
 <!-- PDF_PAGE: 1329 -->
 
@@ -180,7 +180,7 @@ Transport      Transport layer          Differentiated services
 
                     Page 1329 of 1641
 
-[Original PDF p. 1329 — check-p1329](../figures/check-p1329.png)
+[Original PDF p. 1329 — check-p1329 no Drive](https://drive.google.com/file/d/1mkW41qi-wAwXwDeTS3Z_rc15Tzz0jnxS/view?usp=drivesdk) `Imagens/computer-security/check-p1329.png`
 
 <!-- PDF_PAGE: 1330 -->
 
@@ -216,7 +216,7 @@ The brown boxes in the diagram represent temporary states, which should be occup
 
 The standards-process diagram distinguishes proposed, draft, Internet standard, best current practice, experimental, informational, and historic states as presented in this edition.
 
-[Original PDF p. 1331 — asset-p1331-01](../figures/asset-p1331-01.png) · [Original PDF p. 1331 — check-p1331](../figures/check-p1331.png)
+[Original PDF p. 1331 — asset-p1331-01 no Drive](https://drive.google.com/file/d/1ANG-SaiX267vxOr6OmOYlrY-6MY9lGdR/view?usp=drivesdk) `Imagens/computer-security/asset-p1331-01.png` · [Original PDF p. 1331 — check-p1331 no Drive](https://drive.google.com/file/d/1vwjvqMikmsYbwpRo7upsVDiG__0NZchR/view?usp=drivesdk) `Imagens/computer-security/check-p1331.png`
 
 <!-- PDF_PAGE: 1332 -->
 
@@ -257,7 +257,7 @@ Finally, an Informational Specification is published for the general information
 
 Page 1335 of 1641
 
-[Original PDF p. 1335 — check-p1335](../figures/check-p1335.png)
+[Original PDF p. 1335 — check-p1335 no Drive](https://drive.google.com/file/d/1KlmUmaUxNADXFE6MAogmRhwL5Ogq4hSv/view?usp=drivesdk) `Imagens/computer-security/check-p1335.png`
 
 <!-- PDF_PAGE: 1336 -->
 
@@ -288,7 +288,7 @@ them are widely used in industry. AES and DES are prime examples.
 
                               Page 1337 of 1641
 
-[Original PDF p. 1337 — check-p1337](../figures/check-p1337.png)
+[Original PDF p. 1337 — check-p1337 no Drive](https://drive.google.com/file/d/1o4x9Z9FQkXrc6PjYCQ8ntckc9DdDnaW2/view?usp=drivesdk) `Imagens/computer-security/check-p1337.png`
 
 <!-- PDF_PAGE: 1338 -->
 

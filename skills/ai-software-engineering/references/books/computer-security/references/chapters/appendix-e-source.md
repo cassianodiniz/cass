@@ -18,7 +18,7 @@ In this section, we look at several MACs based on the use of a block cipher.
 
                                Page 1369 of 1641
 
-[Original PDF p. 1369 — check-p1369](../figures/check-p1369.png)
+[Original PDF p. 1369 — check-p1369 no Drive](https://drive.google.com/file/d/19GwrX7DgLO_TNGJJU75mkZeXF7GFlW-Z/view?usp=drivesdk) `Imagens/computer-security/check-p1369.png`
 
 <!-- PDF_PAGE: 1370 -->
 
@@ -49,7 +49,7 @@ or 168 bits. CMAC is calculated as follows (see Figure E.1):
 
                                  Page 1370 of 1641
 
-[Original PDF p. 1370 — check-p1370](../figures/check-p1370.png)
+[Original PDF p. 1370 — check-p1370 no Drive](https://drive.google.com/file/d/1O3v9RS0LsMiRXBNLH2vVw-SRjwj3hdIC/view?usp=drivesdk) `Imagens/computer-security/check-p1370.png`
 
 <!-- PDF_PAGE: 1371 -->
 
@@ -87,7 +87,7 @@ The inset contains X₃ in the next step of the example.
 
 CMAC differs in its treatment of a complete final block and a padded final block.
 
-[Original PDF p. 1371 — asset-p1357-02](../figures/asset-p1357-02.png) · [Original PDF p. 1371 — asset-p1371-01](../figures/asset-p1371-01.png) · [Original PDF p. 1371 — check-p1371](../figures/check-p1371.png)
+[Original PDF p. 1371 — asset-p1357-02 no Drive](https://drive.google.com/file/d/1LeJYmjs25kcyVgEJWmRuNhIcKyiM0c7O/view?usp=drivesdk) `Imagens/computer-security/asset-p1357-02.png` · [Original PDF p. 1371 — asset-p1371-01 no Drive](https://drive.google.com/file/d/1w_a3JgojNsovNUzdSRtyTIbTKREmQmBp/view?usp=drivesdk) `Imagens/computer-security/asset-p1371-01.png` · [Original PDF p. 1371 — check-p1371 no Drive](https://drive.google.com/file/d/1bJGJOz8WaHnIcMRGKqMCGpqd9qSDFDrw/view?usp=drivesdk) `Imagens/computer-security/check-p1371.png`
 
 <!-- PDF_PAGE: 1372 -->
 
@@ -102,7 +102,7 @@ manner from the first subkey.
 
                                 Page 1372 of 1641
 
-[Original PDF p. 1372 — check-p1372](../figures/check-p1372.png)
+[Original PDF p. 1372 — check-p1372 no Drive](https://drive.google.com/file/d/1dTAbF42tM1EFQ2yxcUBkhP1151Xa5RUY/view?usp=drivesdk) `Imagens/computer-security/check-p1372.png`
 
 <!-- PDF_PAGE: 1373 -->
 
@@ -138,7 +138,7 @@ For encryption, a sequence of counters is generated that must be independent of 
 
 CCM combines authentication of formatted inputs with counter-mode protection of plaintext and tag.
 
-[Original PDF p. 1375 — asset-p1375-01](../figures/asset-p1375-01.png) · [Original PDF p. 1375 — check-p1375](../figures/check-p1375.png)
+[Original PDF p. 1375 — asset-p1375-01 no Drive](https://drive.google.com/file/d/1clqhqMOPhmRwtsws8mnPfgS6I9n9nAUs/view?usp=drivesdk) `Imagens/computer-security/asset-p1375-01.png` · [Original PDF p. 1375 — check-p1375 no Drive](https://drive.google.com/file/d/1Kwh3n8AowDAnTi-SY6fYYH7HQOAdqM1x/view?usp=drivesdk) `Imagens/computer-security/check-p1375.png`
 
 <!-- PDF_PAGE: 1376 -->
 
@@ -185,7 +185,7 @@ parallel, because the computations are independent of one another.
 
 The GCM component diagram shows GHASH and the counter-based GCTR transform.
 
-[Original PDF p. 1377 — asset-p1377-01](../figures/asset-p1377-01.png) · [Original PDF p. 1377 — check-p1377](../figures/check-p1377.png)
+[Original PDF p. 1377 — asset-p1377-01 no Drive](https://drive.google.com/file/d/1RmrxJB5QFwxz6p1Im0HWXqayWBLSJp5g/view?usp=drivesdk) `Imagens/computer-security/asset-p1377-01.png` · [Original PDF p. 1377 — check-p1377 no Drive](https://drive.google.com/file/d/18c8W-qt_TPjSUYKR9he3U7vROcgqDx0r/view?usp=drivesdk) `Imagens/computer-security/check-p1377.png`
 
 <!-- PDF_PAGE: 1378 -->
 
@@ -236,7 +236,7 @@ representation of the nonnegative integer x. The steps are as follows:
 
                                     Page 1378 of 1641
 
-[Original PDF p. 1378 — check-p1378](../figures/check-p1378.png)
+[Original PDF p. 1378 — check-p1378 no Drive](https://drive.google.com/file/d/1ZrvxwqHTsbDVB9NxKtrRgAnpidUXPMyf/view?usp=drivesdk) `Imagens/computer-security/check-p1378.png`
 
 <!-- PDF_PAGE: 1379 -->
 
@@ -271,7 +271,7 @@ data denoted by A, 0 superscript v, a ciphertext denoted by C, 0 superscript u,
 
 The GCM authenticated-encryption figure combines associated data, ciphertext, GHASH, GCTR, and a tag.
 
-[Original PDF p. 1379 — asset-p1379-01](../figures/asset-p1379-01.png) · [Original PDF p. 1379 — check-p1379](../figures/check-p1379.png)
+[Original PDF p. 1379 — asset-p1379-01 no Drive](https://drive.google.com/file/d/1pa5T0zhejlRDIJ9Al8GXLmOWYGoR_4ka/view?usp=drivesdk) `Imagens/computer-security/asset-p1379-01.png` · [Original PDF p. 1379 — check-p1379 no Drive](https://drive.google.com/file/d/1g-_9tj2tVr5kPO_xSJGjFV3T_ZN-1iCk/view?usp=drivesdk) `Imagens/computer-security/check-p1379.png`
 
 <!-- PDF_PAGE: 1380 -->
 
@@ -305,4 +305,4 @@ operation for high-speed packet networks.
 
                                   Page 1380 of 1641
 
-[Original PDF p. 1380 — check-p1380](../figures/check-p1380.png)
+[Original PDF p. 1380 — check-p1380 no Drive](https://drive.google.com/file/d/1Q4aB9XUUKZLfzRtwzDmz09t1-cMdYXa_/view?usp=drivesdk) `Imagens/computer-security/check-p1380.png`

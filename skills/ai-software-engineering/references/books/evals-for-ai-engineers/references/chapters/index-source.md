@@ -452,7 +452,7 @@ Together
 Gulf of Specification, The Gulf of Specification (Between
 the Developer and the LLM Agent), Putting It Together
 
-[Original PDF p. 356 — page-p0356](../figures/page-p0356.png)
+[Original PDF p. 356 — page-p0356 no Drive](https://drive.google.com/file/d/1glt5dTVK5qp_9FEi1YeBh5xo_0KTfyf-/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0356.png`
 
 <!-- PDF_PAGE: 357 -->
 

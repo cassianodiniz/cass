@@ -14,7 +14,7 @@
 
 Illustrated map of data-model territory, including relational, document, key-value and graph areas.
 
-[Original PDF p. 49 — asset-p0049-01](../figures/asset-p0049-01.png)
+[Original PDF p. 49 — asset-p0049-01 no Drive](https://drive.google.com/file/d/17XH3LJo-DvXUtjNrxMMs5mj_V2YvIXW3/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0049-01.png`
 
 <!-- PDF_PAGE: 50 -->
 
@@ -158,7 +158,7 @@ Example 2-1. Representing a LinkedIn profile as a JSON document
 
 Profile fields spread across a normalized users table and relation tables for regions, industries, positions, education and contact links.
 
-[Original PDF p. 55 — asset-p0055-01](../figures/asset-p0055-01.png)
+[Original PDF p. 55 — asset-p0055-01 no Drive](https://drive.google.com/file/d/1AptxSUe0DB9iqeRqLHglW0PRSkMxdtVD/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0055-01.png`
 
 <!-- PDF_PAGE: 56 -->
 
@@ -191,7 +191,7 @@ Figure 2-2. One-to-many relationships forming a tree structure.
 
 The same profile is a hierarchical document with lists of positions and education and repeated child fields.
 
-[Original PDF p. 56 — asset-p0056-01](../figures/asset-p0056-01.png)
+[Original PDF p. 56 — asset-p0056-01 no Drive](https://drive.google.com/file/d/1UrsOS0OtSphDvBPacSmwUwxSx1Q-iNJ6/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0056-01.png`
 
 <!-- PDF_PAGE: 57 -->
 
@@ -288,7 +288,7 @@ Figure 2-3. The company name is not just a string, but a link to a company entit
 
 A shared organization record enriches a job entry with a company card, motivating references instead of copying organization data.
 
-[Original PDF p. 59 — asset-p0059-01](../figures/asset-p0059-01.png)
+[Original PDF p. 59 — asset-p0059-01 no Drive](https://drive.google.com/file/d/160fq8_i1l71AOWPE5eLX3PVzPgkJlxUG/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0059-01.png`
 
 <!-- PDF_PAGE: 60 -->
 
@@ -312,7 +312,7 @@ model , which has some remarkable similarities to the JSON model used by
 
 Two profiles share organizations and schools and may connect via a recommendation, illustrating many-to-many relationships.
 
-[Original PDF p. 60 — asset-p0060-01](../figures/asset-p0060-01.png)
+[Original PDF p. 60 — asset-p0060-01 no Drive](https://drive.google.com/file/d/1hE3TO4U6bx24mGxNQRczN4UsuKW4RdUk/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0060-01.png`
 
 <!-- PDF_PAGE: 61 -->
 
@@ -895,7 +895,7 @@ In the property graph model, each vertex consists of:
 
 A property graph connects Lucy and Alain to places through labeled birth and residence edges and models location containment.
 
-[Original PDF p. 78 — asset-p0078-01](../figures/asset-p0078-01.png)
+[Original PDF p. 78 — asset-p0078-01 no Drive](https://drive.google.com/file/d/14pfIo7dkhr0SazrvMbWpwdVm1P3Venld/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0078-01.png`
 
 <!-- PDF_PAGE: 79 -->
 
@@ -1437,7 +1437,7 @@ look at a broad variety of different models. We didn’t have space to go into
 
 Recursive rules materialize location containment from direct edges to indirect ancestors.
 
-[Original PDF p. 94 — asset-p0094-01](../figures/asset-p0094-01.png)
+[Original PDF p. 94 — asset-p0094-01 no Drive](https://drive.google.com/file/d/1xxn6QRimq_g5bO03CUE-dit_ctpD2wii/view?usp=drivesdk) `Imagens/designing-data-intensive-applications/asset-p0094-01.png`
 
 <!-- PDF_PAGE: 95 -->
 

@@ -1,6 +1,6 @@
 # Learning Test-Driven Development — Original chapter and section index
 
-- [Original English PDF](source/learning-test-driven-development-en.pdf)
+- [Original English PDF no Drive](https://drive.google.com/file/d/1DJ9XeHPYTcNVOeNvqepRx8qSjiysL-vS/view?usp=drivesdk)
 - [Full source by page](source/full-text.md)
 
 

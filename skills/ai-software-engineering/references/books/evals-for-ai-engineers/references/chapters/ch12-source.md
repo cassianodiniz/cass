@@ -306,7 +306,7 @@ To take advantage of caching:
 
 Shared constant prefix across requests permits a prompt cache hit; changing the beginning of each request makes the complete prefix differ.
 
-[Original PDF p. 298 — figure-p0298-01](../figures/figure-p0298-01.png)
+[Original PDF p. 298 — figure-p0298-01 no Drive](https://drive.google.com/file/d/1vke0_2C5R54ejsgPJ4FFfqUv1oX-RFYk/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0298-01.png`
 
 <!-- PDF_PAGE: 299 -->
 
@@ -400,7 +400,7 @@ The oracle does not need to be perfect. It is simply our best current system. Th
 
 Model cascade routes confident answers from a cheaper proxy to the response and routes low-confidence cases to a more expensive oracle.
 
-[Original PDF p. 301 — figure-p0301-01](../figures/figure-p0301-01.png)
+[Original PDF p. 301 — figure-p0301-01 no Drive](https://drive.google.com/file/d/1Z4zrsWQQNYd6RI_wK_uHrYiCq78tD4QQ/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0301-01.png`
 
 <!-- PDF_PAGE: 302 -->
 
@@ -477,7 +477,7 @@ where the model is about 90% confident in true.
 
 Log probability confidence example: True −0.10 and False −2.30; exponentiation gives 0.905 and 0.100; normalization rounds to 90% True and 10% False.
 
-[Original PDF p. 304 — figure-p0304-01](../figures/figure-p0304-01.png)
+[Original PDF p. 304 — figure-p0304-01 no Drive](https://drive.google.com/file/d/1ikeSYf5E9WWrzNHWpkp3fO3zo7RsyhMx/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/figure-p0304-01.png`
 
 <!-- PDF_PAGE: 305 -->
 
@@ -690,7 +690,7 @@ Table 12-1. Decision framework for choosing an improvement strategy
 
 > Source layout: The rightmost “Best for” column of Table 12-1 is clipped horizontally in the supplied PDF. The visible text is retained as fragments; the first three columns are complete.
 
-[Original PDF p. 313 — page-p0313](../figures/page-p0313.png)
+[Original PDF p. 313 — page-p0313 no Drive](https://drive.google.com/file/d/1ku47uvelkViC1URJOvb7sZxdeRuKZG8W/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0313.png`
 
 <!-- PDF_PAGE: 314 -->
 
@@ -740,7 +740,7 @@ appeared. But the practice of systematically understanding
 
 > Source layout: Table 12-1 continues here. The “Best for” column is still clipped at the right margin in the supplied PDF.
 
-[Original PDF p. 314 — page-p0314](../figures/page-p0314.png)
+[Original PDF p. 314 — page-p0314 no Drive](https://drive.google.com/file/d/1MayR34X7d4G9OSi_uXOuXGgjPwzssw53/view?usp=drivesdk) `Imagens/evals-for-ai-engineers/page-p0314.png`
 
 <!-- PDF_PAGE: 315 -->
 

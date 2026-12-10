@@ -48,7 +48,7 @@ occurrence are well-known and documented. Table 10.1 provides a brief
 
                               Page 542 of 1641
 
-[Original PDF p. 542 — check-p0542](../figures/check-p0542.png)
+[Original PDF p. 542 — check-p0542 no Drive](https://drive.google.com/file/d/1_UbwE80s5Bm4nY3EHzH4FDL0uT83tc0b/view?usp=drivesdk) `Imagens/computer-security/check-p0542.png`
 
 <!-- PDF_PAGE: 543 -->
 
@@ -94,7 +94,7 @@ history of some of the more notable incidents in the history of buffer
 
                               Page 543 of 1641
 
-[Original PDF p. 543 — check-p0543](../figures/check-p0543.png)
+[Original PDF p. 543 — check-p0543 no Drive](https://drive.google.com/file/d/11GqcOGuPB4FReJ64H6dsTN8K1seMR-ms/view?usp=drivesdk) `Imagens/computer-security/check-p0543.png`
 
 <!-- PDF_PAGE: 544 -->
 
@@ -148,7 +148,7 @@ Figure 10.2.42 This will typically be the case for local variables in a C functi
 
                                  Page 545 of 1641
 
-[Original PDF p. 545 — check-p0545](../figures/check-p0545.png)
+[Original PDF p. 545 — check-p0545 no Drive](https://drive.google.com/file/d/1bORLPPHLCZDuoXbY8qNs_je01ahBhvxW/view?usp=drivesdk) `Imagens/computer-security/check-p0545.png`
 
 <!-- PDF_PAGE: 546 -->
 
@@ -491,7 +491,7 @@ case. This may be seen in the large legacy body of potentially unsafe code in th
 
                                  Page 575 of 1641
 
-[Original PDF p. 575 — check-p0575](../figures/check-p0575.png)
+[Original PDF p. 575 — check-p0575 no Drive](https://drive.google.com/file/d/1lArU8EFDgiQDOnja1wMrWl6wgMwE76jg/view?usp=drivesdk) `Imagens/computer-security/check-p0575.png`
 
 <!-- PDF_PAGE: 576 -->
 
@@ -542,7 +542,7 @@ information about the size of the buffer and, hence, is unable to check for
 possible overflow. These examples emphasize both the need to always verify
                                   Page 576 of 1641
 
-[Original PDF p. 576 — check-p0576](../figures/check-p0576.png)
+[Original PDF p. 576 — check-p0576 no Drive](https://drive.google.com/file/d/1E1rUlIe2p60eRN3Fp7rf6xhGOiKMv20m/view?usp=drivesdk) `Imagens/computer-security/check-p0576.png`
 
 <!-- PDF_PAGE: 577 -->
 
@@ -614,7 +614,7 @@ short read_chunk(FILE fil, char *to)
 }
 ```
 
-[Original PDF p. 577 — check-p0577](../figures/check-p0577.png)
+[Original PDF p. 577 — check-p0577 no Drive](https://drive.google.com/file/d/184vY8GMvL6FNWiWQbi_LKo8X_7_uFRBQ/view?usp=drivesdk) `Imagens/computer-security/check-p0577.png`
 
 <!-- PDF_PAGE: 578 -->
 
@@ -665,7 +665,7 @@ that the canary value be unpredictable, and it should be different on different
 
                                   Page 578 of 1641
 
-[Original PDF p. 578 — check-p0578](../figures/check-p0578.png)
+[Original PDF p. 578 — check-p0578 no Drive](https://drive.google.com/file/d/1sHP8Uyi-Si0MDn_KqDvoMqOTTMiFnqMG/view?usp=drivesdk) `Imagens/computer-security/check-p0578.png`
 
 <!-- PDF_PAGE: 579 -->
 
@@ -700,7 +700,7 @@ recompiled to take advantage of these extensions.
 
                                   Page 579 of 1641
 
-[Original PDF p. 579 — check-p0579](../figures/check-p0579.png)
+[Original PDF p. 579 — check-p0579 no Drive](https://drive.google.com/file/d/1JrZ0CRatisyXfbl9yheUm2Z-RKOlyfAI/view?usp=drivesdk) `Imagens/computer-security/check-p0579.png`
 
 <!-- PDF_PAGE: 580 -->
 
@@ -770,7 +770,7 @@ Guard Pages
 
                                  Page 581 of 1641
 
-[Original PDF p. 581 — check-p0581](../figures/check-p0581.png)
+[Original PDF p. 581 — check-p0581 no Drive](https://drive.google.com/file/d/15uQigPah6541H6cerpDaYlH2pelMcqsc/view?usp=drivesdk) `Imagens/computer-security/check-p0581.png`
 
 <!-- PDF_PAGE: 582 -->
 
@@ -922,7 +922,7 @@ stack smashing
 
                         Page 594 of 1641
 
-[Original PDF p. 594 — check-p0594](../figures/check-p0594.png)
+[Original PDF p. 594 — check-p0594 no Drive](https://drive.google.com/file/d/1iaZL7cWghWBTcGjQUoE9jQt2eA4drWAC/view?usp=drivesdk) `Imagens/computer-security/check-p0594.png`
 
 <!-- PDF_PAGE: 595 -->
 

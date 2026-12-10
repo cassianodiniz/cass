@@ -44,7 +44,7 @@ In its classic form, the layered architecture consists of three layers: the pres
 
 Presentation depends on business logic, which depends on data access in the three-layer diagram.
 
-[Original PDF p. 222 — asset-p0222-01](../figures/asset-p0222-01.png)
+[Original PDF p. 222 — asset-p0222-01 no Drive](https://drive.google.com/file/d/1xhGbo6B9TnW-93ZubrNnZnv93uMXjp-i/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0222-01.png`
 
 <!-- PDF_PAGE: 223 -->
 
@@ -72,7 +72,7 @@ Figure 8-2. Presentation layer
 
 Web UI, CLI and REST API are examples of presentation interfaces.
 
-[Original PDF p. 223 — asset-p0223-01](../figures/asset-p0223-01.png)
+[Original PDF p. 223 — asset-p0223-01 no Drive](https://drive.google.com/file/d/1PtEOl8TAJETzwiJfRzZUMtLe1Xc0FVOF/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0223-01.png`
 
 <!-- PDF_PAGE: 224 -->
 
@@ -92,7 +92,7 @@ Figure 8-3. Business logic layer
 
 Entities, rules and processes make up the business logic layer.
 
-[Original PDF p. 224 — asset-p0224-01](../figures/asset-p0224-01.png)
+[Original PDF p. 224 — asset-p0224-01 no Drive](https://drive.google.com/file/d/19ML_YrfADoeDqMWnbsg8tqk8UnvHjmsz/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0224-01.png`
 
 <!-- PDF_PAGE: 225 -->
 
@@ -112,7 +112,7 @@ Figure 8-4. Data access layer
 
 The data access layer encapsulates database, message bus and object storage.
 
-[Original PDF p. 225 — asset-p0225-01](../figures/asset-p0225-01.png)
+[Original PDF p. 225 — asset-p0225-01 no Drive](https://drive.google.com/file/d/1eFKs4VsVXNS0Wu1gX-3BqzWRplw4pKHO/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0225-01.png`
 
 <!-- PDF_PAGE: 226 -->
 
@@ -132,7 +132,7 @@ Figure 8-5. Layered architecture
 
 The layered stack maps presentation interfaces to business logic and data access components.
 
-[Original PDF p. 226 — asset-p0226-01](../figures/asset-p0226-01.png)
+[Original PDF p. 226 — asset-p0226-01 no Drive](https://drive.google.com/file/d/1adVckiY9lSXa8eISLjXSdtLGgvgcF05W/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0226-01.png`
 
 <!-- PDF_PAGE: 227 -->
 
@@ -230,7 +230,7 @@ interface CampaignManagementService
 
 A service layer exposes actions between presentation and business logic.
 
-[Original PDF p. 229 — asset-p0229-01](../figures/asset-p0229-01.png)
+[Original PDF p. 229 — asset-p0229-01 no Drive](https://drive.google.com/file/d/1dgp5Xo4unurhyHU4Ay34XzwCc7cXasig/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0229-01.png`
 
 <!-- PDF_PAGE: 230 -->
 
@@ -385,7 +385,7 @@ The system depicts the integration between physical services involved in a web-b
 
 The browser, reverse proxy, application server and database server illustrate deployment tiers.
 
-[Original PDF p. 234 — asset-p0234-01](../figures/asset-p0234-01.png)
+[Original PDF p. 234 — asset-p0234-01 no Drive](https://drive.google.com/file/d/1eGAs196eFl3YxdGu28loU_lkHsEZ89US/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0234-01.png`
 
 <!-- PDF_PAGE: 235 -->
 
@@ -415,7 +415,7 @@ Figure 8-8. Presentation and data access layers combined into an infrastructure 
 
 The infrastructure layer includes database, UI framework, external provider and message bus.
 
-[Original PDF p. 236 — asset-p0236-01](../figures/asset-p0236-01.png)
+[Original PDF p. 236 — asset-p0236-01 no Drive](https://drive.google.com/file/d/1Dd_Nvi6_BwP-NHOWtlqSyR4YS3HRosfa/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0236-01.png`
 
 <!-- PDF_PAGE: 237 -->
 
@@ -435,7 +435,7 @@ Instead of being sandwiched between the technological concerns, now the business
 
 Dependency inversion points from infrastructure toward business logic.
 
-[Original PDF p. 237 — asset-p0237-01](../figures/asset-p0237-01.png)
+[Original PDF p. 237 — asset-p0237-01 no Drive](https://drive.google.com/file/d/1IfUssJvN0C8-rP2YqMp9AbQZbUm6YdWZ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0237-01.png`
 
 <!-- PDF_PAGE: 238 -->
 
@@ -455,7 +455,7 @@ Why is this pattern called ports &amp; adapters? To answer this question, let's 
 
 Infrastructure depends on the application layer, and the application layer depends on business logic.
 
-[Original PDF p. 238 — asset-p0238-01](../figures/asset-p0238-01.png)
+[Original PDF p. 238 — asset-p0238-01 no Drive](https://drive.google.com/file/d/1yqXVCb-VKQjnEioyb-3Aml7jsqLqalYV/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0238-01.png`
 
 <!-- PDF_PAGE: 239 -->
 
@@ -490,7 +490,7 @@ namespace App.BusinessLogicLayer
 
 Adapters connect outside infrastructure to business logic through ports.
 
-[Original PDF p. 239 — asset-p0239-01](../figures/asset-p0239-01.png)
+[Original PDF p. 239 — asset-p0239-01 no Drive](https://drive.google.com/file/d/1fByoAIjvhABtRQy4Gr-T3NQfuPcfIsCZ/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0239-01.png`
 
 <!-- PDF_PAGE: 240 -->
 
@@ -599,7 +599,7 @@ Synchronous projections fetch changes to the OLTP data through the catchup subsc
 
 In CQRS, commands use the command execution model while queries use read models built by a projection engine.
 
-[Original PDF p. 246 — asset-p0246-01](../figures/asset-p0246-01.png)
+[Original PDF p. 246 — asset-p0246-01 no Drive](https://drive.google.com/file/d/1jVQlgq3DE-AttDVCphglgKelP5S_QDvf/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0246-01.png`
 
 <!-- PDF_PAGE: 247 -->
 
@@ -639,7 +639,7 @@ The projection engine pulls committed changes after its last checkpoint.
 
 The projection sequence reads the checkpoint, retrieves changes, updates projections and advances the checkpoint.
 
-[Original PDF p. 247 — asset-p0247-01](../figures/asset-p0247-01.png) · [Original PDF p. 247 — asset-p0247-02](../figures/asset-p0247-02.png)
+[Original PDF p. 247 — asset-p0247-01 no Drive](https://drive.google.com/file/d/1uda9A_yyuNrt-gTIu_ys-aUNPsk_rheR/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0247-01.png` · [Original PDF p. 247 — asset-p0247-02 no Drive](https://drive.google.com/file/d/17YwcxG1yBc2IQ32tU_0_toe_o9T5_Va7/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0247-02.png`
 
 <!-- PDF_PAGE: 248 -->
 
@@ -681,7 +681,7 @@ read models, as shown in Figure 8-16.
 
 Checkpoint values accompany individual rows and indicate the order in which records changed.
 
-[Original PDF p. 248 — asset-p0248-01](../figures/asset-p0248-01.png)
+[Original PDF p. 248 — asset-p0248-01 no Drive](https://drive.google.com/file/d/1VEIzg19TyJHyDltxB-A4IMjD6tbZdGpi/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0248-01.png`
 
 <!-- PDF_PAGE: 249 -->
 
@@ -693,7 +693,7 @@ Checkpoint values accompany individual rows and indicate the order in which reco
 
 Several read models are independently generated by consumers subscribing to published changesets.
 
-[Original PDF p. 249 — asset-p0249-01](../figures/asset-p0249-01.png)
+[Original PDF p. 249 — asset-p0249-01 no Drive](https://drive.google.com/file/d/1IIuJncTh9DasF-dU32lWijjaLz3Hdw4z/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0249-01.png`
 
 <!-- PDF_PAGE: 250 -->
 
@@ -745,7 +745,7 @@ into physical boundaries of finer-grained bounded contexts.
 
 Marketing and Sales boundaries each contain several subdomain components.
 
-[Original PDF p. 253 — asset-p0253-01](../figures/asset-p0253-01.png)
+[Original PDF p. 253 — asset-p0253-01 no Drive](https://drive.google.com/file/d/1CEQEht7-jm2yvxRDZeAabmqbtWp1wR-A/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0253-01.png`
 
 <!-- PDF_PAGE: 254 -->
 
@@ -759,7 +759,7 @@ Figure 8-18. Architectural slices
 
 Different subdomains within Marketing use CQRS, layered, or ports-and-adapters architecture according to their needs.
 
-[Original PDF p. 254 — asset-p0254-01](../figures/asset-p0254-01.png)
+[Original PDF p. 254 — asset-p0254-01 no Drive](https://drive.google.com/file/d/1cT7OSquZd-50BZolKGqEIB-rA-Z226kW/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0254-01.png`
 
 <!-- PDF_PAGE: 255 -->
 

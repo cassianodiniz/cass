@@ -11,7 +11,8 @@
       ],
       "status": "non_content",
       "resolution_file": "../references/pages/page-0001.md",
-      "notes": "Verified cover or publisher logo. Bibliographic text retained, with the original PDF preserved."
+      "notes": "Verified cover or publisher logo. Bibliographic text retained, with the original PDF preserved.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 4,
@@ -22,7 +23,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0004.md",
       "status": "non_content",
-      "notes": "Verified cover or publisher logo. Bibliographic text retained, with the original PDF preserved."
+      "notes": "Verified cover or publisher logo. Bibliographic text retained, with the original PDF preserved.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -34,7 +36,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0023.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -46,7 +49,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0029.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -58,7 +62,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0031.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -70,7 +75,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0037.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 39,
@@ -81,7 +87,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0039.md",
       "status": "recovered",
-      "notes": "Verified missing code, labels, prose or sidebar against the original PDF and restored the lines."
+      "notes": "Verified missing code, labels, prose or sidebar against the original PDF and restored the lines.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -93,7 +100,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0042.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -105,7 +113,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0052.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -117,7 +126,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0057.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -129,7 +139,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0066.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -141,7 +152,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0068.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -153,7 +165,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0085.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -165,7 +178,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0086.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -177,7 +191,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0092.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -189,7 +204,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0094.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -201,7 +217,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0104.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -213,7 +230,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0105.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -225,7 +243,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0109.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 112,
@@ -236,7 +255,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0112.md",
       "status": "recovered",
-      "notes": "Reconstructed the displayed equation from the original PDF."
+      "notes": "Reconstructed the displayed equation from the original PDF.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 113,
@@ -247,7 +267,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0113.md",
       "status": "recovered",
-      "notes": "Reconstructed the displayed equation from the original PDF."
+      "notes": "Reconstructed the displayed equation from the original PDF.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -259,7 +280,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0114.md",
-      "notes": "Checked the original figure and decoded the equation from the PDF, with image and text retained."
+      "notes": "Checked the original figure and decoded the equation from the PDF, with image and text retained.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 115,
@@ -270,7 +292,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0115.md",
       "status": "recovered",
-      "notes": "Reconstructed the displayed equation from the original PDF."
+      "notes": "Reconstructed the displayed equation from the original PDF.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 119,
@@ -281,7 +304,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0119.md",
       "status": "recovered",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -293,7 +317,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0133.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 134,
@@ -304,7 +329,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0134.md",
       "status": "recovered",
-      "notes": "Reconstructed the displayed equation from the original PDF."
+      "notes": "Reconstructed the displayed equation from the original PDF.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -316,7 +342,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0135.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -328,7 +355,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0136.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -340,7 +368,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0137.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -352,7 +381,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0138.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -364,7 +394,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0151.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 152,
@@ -375,7 +406,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0152.md",
       "status": "recovered",
-      "notes": "Reconstructed the displayed equation from the original PDF."
+      "notes": "Reconstructed the displayed equation from the original PDF.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -387,7 +419,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0160.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -399,7 +432,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0163.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -411,7 +445,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0165.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -423,7 +458,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0167.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -435,7 +471,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0174.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -447,7 +484,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0186.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 189,
@@ -458,7 +496,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0189.md",
       "status": "recovered",
-      "notes": "Reconstructed the displayed equation from the original PDF."
+      "notes": "Reconstructed the displayed equation from the original PDF.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 190,
@@ -469,7 +508,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0190.md",
       "status": "recovered",
-      "notes": "Compared table cells and caption against the original; restored the caption and accompanying callout."
+      "notes": "Compared table cells and caption against the original; restored the caption and accompanying callout.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -481,7 +521,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0203.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -493,7 +534,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0210.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -505,7 +547,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0215.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -517,7 +560,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0216.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -529,7 +573,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0224.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 233,
@@ -540,7 +585,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0233.md",
       "status": "recovered",
-      "notes": "Verified missing code, labels, prose or sidebar against the original PDF and restored the lines."
+      "notes": "Verified missing code, labels, prose or sidebar against the original PDF and restored the lines.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -552,7 +598,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0236.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -564,7 +611,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0237.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -576,7 +624,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0242.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -588,7 +637,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0255.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 260,
@@ -599,7 +649,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0260.md",
       "status": "recovered",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -611,7 +662,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0262.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 268,
@@ -622,7 +674,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0268.md",
       "status": "recovered",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -634,7 +687,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0276.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 288,
@@ -645,7 +699,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0288.md",
       "status": "recovered",
-      "notes": "Recovered four complete columns and the visible first glyph of each clipped cell. The supplied PDF does not contain the remainder of the clipped table."
+      "notes": "Recovered four complete columns and the visible first glyph of each clipped cell. The supplied PDF does not contain the remainder of the clipped table.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 299,
@@ -656,7 +711,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0299.md",
       "status": "recovered",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 304,
@@ -667,7 +723,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0304.md",
       "status": "recovered",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -679,7 +736,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0309.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -691,7 +749,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0312.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -703,7 +762,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0313.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -715,7 +775,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0323.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -727,7 +788,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0333.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -739,7 +801,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0349.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 366,
@@ -750,7 +813,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0366.md",
       "status": "recovered",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -762,7 +826,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0382.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -774,7 +839,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0386.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -786,7 +852,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0402.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -798,7 +865,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0412.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 428,
@@ -809,7 +877,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0428.md",
       "status": "recovered",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -821,7 +890,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0432.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -833,7 +903,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0434.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 435,
@@ -844,7 +915,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0435.md",
       "status": "recovered",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 436,
@@ -855,7 +927,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0436.md",
       "status": "recovered",
-      "notes": "Reconstructed the displayed equation from the original PDF."
+      "notes": "Reconstructed the displayed equation from the original PDF.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 447,
@@ -866,7 +939,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0447.md",
       "status": "recovered",
-      "notes": "Verified missing code, labels, prose or sidebar against the original PDF and restored the lines."
+      "notes": "Verified missing code, labels, prose or sidebar against the original PDF and restored the lines.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -878,7 +952,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0453.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -890,7 +965,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0461.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -902,7 +978,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0466.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -914,7 +991,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0471.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "source_file": "../references/source/ai-agents-definitive-guide-en.pdf",
@@ -926,7 +1004,8 @@
       ],
       "status": "recovered",
       "resolution_file": "../references/pages/page-0474.md",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     },
     {
       "page": 477,
@@ -937,7 +1016,8 @@
       "filename": "ai-agents-definitive-guide-en.pdf",
       "resolution_file": "../references/pages/page-0477.md",
       "status": "recovered",
-      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships."
+      "notes": "Visually reviewed the original. Retained source figure and searchable labels and relationships.",
+      "drive_source": "ai-agents-definitive-guide-en.pdf"
     }
   ]
 }

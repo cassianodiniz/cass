@@ -244,7 +244,7 @@ In this book, I'll use the terms AI agents, agents, and LLM agents interchangeab
 
 Task received → Reasoning → Acting (selects a tool call) → Observing (tool returns result) → Reasoning (adapts plan from feedback). Goal achieved → Responding. A standalone LLM stops after one pass of text generation.
 
-[Original figure 1 from PDF p. 23](../figures/page-0023-figure-1.png)
+[Original figure 1 from PDF p. 23 no Drive](https://drive.google.com/file/d/1o0SCGGhtxFn4uwqJr3C8WAp1lkuoOTfq/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0023-figure-1.png`
 
 <!-- PDF_PAGE: 24 -->
 
@@ -330,7 +330,7 @@ An FSM is ideal when behavior alternates among a few stable modes and when recov
 
 Start to Calling tool: task assigned, inputs present, build request. Valid tool result goes to Success and is parsed and stored. An invalid result goes to Error and is captured. With retry budget left, adjust args and try Calling tool again. An exhausted retry budget ends gracefully. Success goes to End when done and finalizes the answer.
 
-[Original figure 1 from PDF p. 29](../figures/page-0029-figure-1.png)
+[Original figure 1 from PDF p. 29 no Drive](https://drive.google.com/file/d/1t_rgyPZC1X5aNoT-JGr7y1xKDCmBRXbA/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0029-figure-1.png`
 
 <!-- PDF_PAGE: 30 -->
 
@@ -362,7 +362,7 @@ LangGraph already speaks the language of state machines and hierarchy. You imple
 
 The hierarchical machine enters its history-marked superstate from Start. A ready plan with tool calls moves PLAN to ACT and invokes tools. REFLECT attaches the observation and either revises the plan when gaps are found or exits the superstate after approval.
 
-[Original figure 1 from PDF p. 31](../figures/page-0031-figure-1.png)
+[Original figure 1 from PDF p. 31 no Drive](https://drive.google.com/file/d/1raeke2P42pq5igT4Qvz8f4C5EI-zekVz/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0031-figure-1.png`
 
 <!-- PDF_PAGE: 32 -->
 
@@ -484,7 +484,7 @@ llm = ChatOpenAI(model="gpt-5-mini") response = llm.invoke("What are AI agents?"
 
 The LLM agent core exchanges information with memory modules, planning modules, tools, and the user request. Examples of tools include RAG, search, and code interpreter. Planning modules list self-critics, chain of thoughts, and tree of thoughts.
 
-[Original figure 1 from PDF p. 37](../figures/page-0037-figure-1.png)
+[Original figure 1 from PDF p. 37 no Drive](https://drive.google.com/file/d/1YUm0pvjg_zv1ytHT83GdtJhyORz1djES/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0037-figure-1.png`
 
 <!-- PDF_PAGE: 38 -->
 
@@ -591,7 +591,7 @@ Functions that encode the agent's logic. They take the current state, perform co
 
 Stateful flow: a reason node, tool node, and response share state with messages, memory, and intermediate results that persist to the next turn. Stateless flow: turn 2 hits a separate LLM call and nothing carries over from response 1.
 
-[Original figure 1 from PDF p. 42](../figures/page-0042-figure-1.png)
+[Original figure 1 from PDF p. 42 no Drive](https://drive.google.com/file/d/1DEJKjYW4-xMqTIW5p79PCNKXbbCdf2Zk/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0042-figure-1.png`
 
 <!-- PDF_PAGE: 43 -->
 
@@ -796,7 +796,7 @@ Agents can simulate flexibility within frameworks such as LangGraph using reflec
 
 Orchestrated autonomy defines steps and checks state between them, terminating on goal or recursion limit. The fully autonomous agent cycles with its own choice of steps.
 
-[Original figure 1 from PDF p. 52](../figures/page-0052-figure-1.png)
+[Original figure 1 from PDF p. 52 no Drive](https://drive.google.com/file/d/1PwqkmXvjtzk6PZnG1KDlnU13-X7qm1py/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0052-figure-1.png`
 
 <!-- PDF_PAGE: 53 -->
 
@@ -851,7 +851,7 @@ Figure 2-1. Single-step (left) versus ReAct (right) agent workflows. The single-
 
 The single-step path calls the LLM, parses and executes tool calls, and returns the result. The ReAct path combines prompt and memory, calls the LLM, parses and executes calls, then either returns a solved result or appends observations to memory and repeats.
 
-[Original figure 1 from PDF p. 57](../figures/page-0057-figure-1.png)
+[Original figure 1 from PDF p. 57 no Drive](https://drive.google.com/file/d/1Fn9LWRUGcYEOJZDpEhBnbWEYhGxyvcY4/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0057-figure-1.png`
 
 <!-- PDF_PAGE: 58 -->
 
@@ -1037,7 +1037,7 @@ Figure 2-2. Control-flow diagram comparing CoT and ToT.
 
 The first flow is __start__ → Agent → __end__. The branching/planning comparison shows __start__ → Propose agent → Reflect agent → Research agent → Draft agent → __end__.
 
-[Original figure 1 from PDF p. 66](../figures/page-0066-figure-1.png)
+[Original figure 1 from PDF p. 66 no Drive](https://drive.google.com/file/d/12g1pjLq_PVCoph5493iGwTVDVW7JH1d_/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0066-figure-1.png`
 
 <!-- PDF_PAGE: 67 -->
 
@@ -1076,7 +1076,7 @@ The process begins at \_\_start\_\_ ; this hands control to the agent, and then 
 
 __start__ → Agent. The end branch terminates; the continue branch calls Tools and returns to Agent.
 
-[Original figure 1 from PDF p. 68](../figures/page-0068-figure-1.png)
+[Original figure 1 from PDF p. 68 no Drive](https://drive.google.com/file/d/1PfBzzsMNJ3G-vHO4vOWh5Xl71cN-coa0/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0068-figure-1.png`
 
 <!-- PDF_PAGE: 69 -->
 
@@ -1477,7 +1477,7 @@ To make the idea of supervisors and subagents concrete, let's walk through an ex
 
 Single agent: LLM interacts directly with tools. Supervisor: one LLM coordinates multiple LLM agents with tools. Hierarchical: the upper supervisor delegates through intermediate teams with their own agents.
 
-[Original figure 1 from PDF p. 85](../figures/page-0085-figure-1.png)
+[Original figure 1 from PDF p. 85 no Drive](https://drive.google.com/file/d/1xuaSNkkr4OSU-Pi68YpLjlf_fplhrdwY/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0085-figure-1.png`
 
 <!-- PDF_PAGE: 86 -->
 
@@ -1499,7 +1499,7 @@ I'll leave out the details of how to create tools, since you already learned thi
 
 The top supervisor chooses research_team, writing_team, or __end__, with return arrows from both teams. The research supervisor can route to exa_search, patent_research, search, web_scraper, or __end__.
 
-[Original figure 1 from PDF p. 86](../figures/page-0086-figure-1.png) · [Original figure 2 from PDF p. 86](../figures/page-0086-figure-2.png)
+[Original figure 1 from PDF p. 86 no Drive](https://drive.google.com/file/d/15Qhs19jZUFnUy3s6ME_WZbPmSPijF4hE/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0086-figure-1.png` · [Original figure 2 from PDF p. 86 no Drive](https://drive.google.com/file/d/18ladWPYyLY5CW8TcDvcFlv3tuJpjrE1E/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0086-figure-2.png`
 
 <!-- PDF_PAGE: 87 -->
 
@@ -1639,7 +1639,7 @@ super_builder = StateGraph(State) super_builder.add_node("supervisor", teams_sup
 
 The writing supervisor can route to chart_generator, doc_writer, note_taker, or __end__. The tool roles return to the supervisor.
 
-[Original figure 1 from PDF p. 92](../figures/page-0092-figure-1.png)
+[Original figure 1 from PDF p. 92 no Drive](https://drive.google.com/file/d/1_icQy63wRr-XjlEe_KRei223at_HCtZC/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0092-figure-1.png`
 
 <!-- PDF_PAGE: 93 -->
 
@@ -1671,7 +1671,7 @@ Figure 2-8. Handoff flow between a swarm of agents.
 
 __start__ can route to research_assistant or writer_assistant. The assistants can hand off in both directions.
 
-[Original figure 1 from PDF p. 94](../figures/page-0094-figure-1.png)
+[Original figure 1 from PDF p. 94 no Drive](https://drive.google.com/file/d/1_X-8znatH3YLtBxL_MIuA1c3FG032uq7/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0094-figure-1.png`
 
 <!-- PDF_PAGE: 95 -->
 
@@ -1833,7 +1833,7 @@ Figure 3-1. Rollout timeline showing initialization, sequential actions, reward 
 
 A rollout starts with initialization, advances through actions 1–3, and assigns reward. The trajectory records messages, actions, and tool calls.
 
-[Original figure 1 from PDF p. 104](../figures/page-0104-figure-1.png)
+[Original figure 1 from PDF p. 104 no Drive](https://drive.google.com/file/d/1w6SEpG38VbP9hlLyINqJn0kUhav-4U1B/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0104-figure-1.png`
 
 <!-- PDF_PAGE: 105 -->
 
@@ -1849,7 +1849,7 @@ When you collect multiple trajectories, you get rollouts. Each rollout is one co
 
 A prompt or environment feeds the agent. Action and evaluation produce a trajectory record. Rollouts are compared for reward, which feeds the policy update and loops back to the prompt/environment.
 
-[Original figure 1 from PDF p. 105](../figures/page-0105-figure-1.png)
+[Original figure 1 from PDF p. 105 no Drive](https://drive.google.com/file/d/1juW8UyLwNznJm3sOHeY_XxqWdfwxO2wu/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0105-figure-1.png`
 
 <!-- PDF_PAGE: 106 -->
 
@@ -1920,7 +1920,7 @@ The process begins by sampling prompts and generating multiple completions from 
 
 GRPO mechanics: sample prompts, generate completions, compute rewards, and compare relatively. The estimated KL divergence between policy and reference policy is subtracted before the mean GRPO loss.
 
-[Original figure 1 from PDF p. 109](../figures/page-0109-figure-1.png)
+[Original figure 1 from PDF p. 109 no Drive](https://drive.google.com/file/d/1Vp1eBrKVBPAnWHFKrz9dOFaj6zDlNr0B/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0109-figure-1.png`
 
 <!-- PDF_PAGE: 110 -->
 
@@ -2045,7 +2045,7 @@ where | oi | denotes the number of tokens in the response. This length normaliza
 
 GSPO computes sequence rewards and relative comparisons on full sequences. The KL comparison is also over the full sequence. Clipping and optimization operate on sequence likelihood.
 
-[Original figure 1 from PDF p. 114](../figures/page-0114-figure-1.png)
+[Original figure 1 from PDF p. 114 no Drive](https://drive.google.com/file/d/1VAcEQND9FUmOc8VGy06F2GB3ufOkkpOw/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0114-figure-1.png`
 
 <!-- PDF_PAGE: 115 -->
 
@@ -2135,7 +2135,7 @@ Let me give you a concrete coding example to understand how simple RULER actuall
 
 N agent rollouts → deduplicate shared prefix → rank trajectories → GRPO within group → policy update → repeat.
 
-[Original figure 1 from PDF p. 119](../figures/page-0119-figure-1.png)
+[Original figure 1 from PDF p. 119 no Drive](https://drive.google.com/file/d/1DJbA5b1Qbfh0OLgNbZ6oQfukxSAF6UgC/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0119-figure-1.png`
 
 <!-- PDF_PAGE: 120 -->
 
@@ -2411,7 +2411,7 @@ MCTS builds on this concept by building a search tree through four recurring ste
 
 Repeated sampling draws n answers independently from the same prompt. Sequential sampling refines an initial answer n times.
 
-[Original figure 1 from PDF p. 133](../figures/page-0133-figure-1.png)
+[Original figure 1 from PDF p. 133 no Drive](https://drive.google.com/file/d/1HQHoa8NOdntYuDZbuC1cMFXikb1qLUnU/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0133-figure-1.png`
 
 <!-- PDF_PAGE: 134 -->
 
@@ -2457,7 +2457,7 @@ This flexibility is essential for your agents, because even a single prompt can 
 
 MCTS phases: selection, expansion, evaluation, simulation, and backpropagation. The evaluation panel maps a state via an LLM to a value. Backpropagation returns simulated output along visited nodes.
 
-[Original figure 1 from PDF p. 135](../figures/page-0135-figure-1.png)
+[Original figure 1 from PDF p. 135 no Drive](https://drive.google.com/file/d/1fFugveIrj6Q9rGdjFbdYfGIzcLWkiHtc/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0135-figure-1.png`
 
 <!-- PDF_PAGE: 136 -->
 
@@ -2475,7 +2475,7 @@ have not yet been explored, enabling principled decision making with limited dat
 
 Standard MCTS uses a fixed branching factor of three in this example. Adaptive branching MCTS expands different nodes when appropriate.
 
-[Original figure 1 from PDF p. 136](../figures/page-0136-figure-1.png)
+[Original figure 1 from PDF p. 136 no Drive](https://drive.google.com/file/d/19Q_0NG_SmtpWG_tkBTMkDmVXh5cARTmF/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0136-figure-1.png`
 
 <!-- PDF_PAGE: 137 -->
 
@@ -2491,7 +2491,7 @@ The second variant, AB-MCTS-A (node aggregation), is simpler and closer to stand
 
 AB-MCTS-M: root N can generate via a₀ or choose subtrees N₁, N₂, N₃ with root rewards 0.8, 0, and 0.2. Their colored regions identify separate subtree predictive distributions. The displayed descendants include GEN and rewards 0.8, 1.0, and 0.3.
 
-[Original figure 1 from PDF p. 137](../figures/page-0137-figure-1.png)
+[Original figure 1 from PDF p. 137 no Drive](https://drive.google.com/file/d/1Cveus-QTVzkkZCjmSyktyrEwjJ0nKgNS/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0137-figure-1.png`
 
 <!-- PDF_PAGE: 138 -->
 
@@ -2505,7 +2505,7 @@ Both AB-MCTS variants rely on Bayesian updating to guide the search. The LLM gen
 
 AB-MCTS-A: N chooses GEN or CONT. CONT exposes a₁, a₂, a₃ with rewards 0.8, 0, and 0.2. Descendant CONT branches can extend the search, while GEN creates a new candidate.
 
-[Original figure 1 from PDF p. 138](../figures/page-0138-figure-1.png)
+[Original figure 1 from PDF p. 138 no Drive](https://drive.google.com/file/d/1AwB6VeMbZp4pUxmOqFIB367M-BSnXnTH/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0138-figure-1.png`
 
 <!-- PDF_PAGE: 139 -->
 
@@ -2699,7 +2699,7 @@ Figure 4-1. Overview of a decoder-only architecture, where y + L represents the 
 
 Decoder-only architecture: input feeds h-times causal attention, linear, attention, FFN, and add and norm in a decoder-only layer. Repeated layers produce output y + L. The diagram also shows output fed back into input.
 
-[Original figure 1 from PDF p. 151](../figures/page-0151-figure-1.png)
+[Original figure 1 from PDF p. 151 no Drive](https://drive.google.com/file/d/1FKsgROBjnqUjaEwSPG2dfNyGltl7Qlp9/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0151-figure-1.png`
 
 <!-- PDF_PAGE: 152 -->
 
@@ -2825,7 +2825,7 @@ Figure 4-2. Abstracted encoder-only architecture.
 
 Encoder-only architecture: input feeds h-times bidirectional attention head, linear, attention, FFN, and add and norm. Repeated encoder-only layers lead to output.
 
-[Original figure 1 from PDF p. 160](../figures/page-0160-figure-1.png)
+[Original figure 1 from PDF p. 160 no Drive](https://drive.google.com/file/d/1Ae9aZ5YOYJOROJU-TdREXUkPkXQwj1h7/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0160-figure-1.png`
 
 <!-- PDF_PAGE: 161 -->
 
@@ -2865,7 +2865,7 @@ So, even though encoder-only models once seemed overshadowed by the rise of deco
 
 Throughput plotted in tokens per second against sequence length from 512 to 8,192. Legend: BERT base/large, RoBERTa base/large, NeoBERT, ModernBERT base/large. NeoBERT and both ModernBERT curves decline over the displayed range, with NeoBERT above both by the right end.
 
-[Original figure 1 from PDF p. 163](../figures/page-0163-figure-1.png)
+[Original figure 1 from PDF p. 163 no Drive](https://drive.google.com/file/d/1Lp6hYC9dLXxRN-a1EWWnNCpUDlbs3eYx/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0163-figure-1.png`
 
 <!-- PDF_PAGE: 164 -->
 
@@ -2893,7 +2893,7 @@ from vllm import LLM, SamplingParams llm = LLM( model="answerdotai/ModernBERT-ba
 
 Rotary positional embeddings rotate query/key coordinates according to position m and per-pair angular frequencies. The diagram shows an example for d = 2 and expansion across coordinate pairs and positions.
 
-[Original figure 1 from PDF p. 165](../figures/page-0165-figure-1.png)
+[Original figure 1 from PDF p. 165 no Drive](https://drive.google.com/file/d/1W6s5wOEqWV3-qukkjvTGKOH1dqzm3kgQ/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0165-figure-1.png`
 
 <!-- PDF_PAGE: 166 -->
 
@@ -2923,7 +2923,7 @@ The gating mechanism itself can vary. Common approaches include top-k routing , 
 
 Mixture of experts replaces a transformer FFN with a gate and weighted outputs from selected experts. Expert 1 and 2 are activated in the illustration, whereas Expert 3 and Expert n are inactive. The probabilities drawn from left to right are 0.5, 0.4, 0.7, and 0.3; these are illustration labels.
 
-[Original figure 1 from PDF p. 167](../figures/page-0167-figure-1.png)
+[Original figure 1 from PDF p. 167 no Drive](https://drive.google.com/file/d/1Tj2qHhsnqAXnABPgtAlpqzDC1d-P8RwW/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0167-figure-1.png`
 
 <!-- PDF_PAGE: 168 -->
 
@@ -3066,7 +3066,7 @@ EXA\_PROMPT = """Role: Research assistant. You can search for all recent info on
 
 A supervisor can route to analyst, doc_writer, exa_search, note_taker, patent_research, or __end__, with return links from the roles.
 
-[Original figure 1 from PDF p. 174](../figures/page-0174-figure-1.png)
+[Original figure 1 from PDF p. 174 no Drive](https://drive.google.com/file/d/1wwCNRNg95Fdnt6vlzNqJbpjrXSiu75-0/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0174-figure-1.png`
 
 <!-- PDF_PAGE: 175 -->
 
@@ -3236,7 +3236,7 @@ Figure 5-1. AI agent lifecycle with explicit control points.
 
 Production lifecycle sequence: setup supplies task specification, criteria, policies, and constraints. Onboarding loads logic and handbook. Execution requests tools from the MCP server and receives results/artifacts. Validation checks outputs/artifacts and returns pass/fail reasons before delivery or controlled failure.
 
-[Original figure 1 from PDF p. 186](../figures/page-0186-figure-1.png)
+[Original figure 1 from PDF p. 186 no Drive](https://drive.google.com/file/d/17TWyq8AEND4y2hRDCODCigYtYHFOhv5N/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0186-figure-1.png`
 
 <!-- PDF_PAGE: 187 -->
 
@@ -3587,7 +3587,7 @@ If you implement these layers, you end up with a system that fails deliberately 
 
 The Instructor inner loop validates schema and retries with error feedback, then passes a structured object. The outer LangGraph/Pydantic loop advances graph state to node execution and a typed boundary gate; a violation can retry or time travel, and validated data can be persisted.
 
-[Original figure 1 from PDF p. 203](../figures/page-0203-figure-1.png)
+[Original figure 1 from PDF p. 203 no Drive](https://drive.google.com/file/d/115m14HP7lRlULVFaY6erA4I9gyjfOIRK/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0203-figure-1.png`
 
 <!-- PDF_PAGE: 204 -->
 
@@ -3737,7 +3737,7 @@ In a traditional setup, you might give an agent a send\_email tool. In an MCP-ba
 
 Tool discovery: MCP servers expose file-management and Composio tools over stdio or streamable HTTP. MultiServerMCPClient and ClientSession connect to a LangChain MCP adapter with typed Pydantic I/O, and the agent binds tools.
 
-[Original figure 1 from PDF p. 210](../figures/page-0210-figure-1.png)
+[Original figure 1 from PDF p. 210 no Drive](https://drive.google.com/file/d/1YxVVNToDfIJoHHf5V43QOnDHq_RZvmeC/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0210-figure-1.png`
 
 <!-- PDF_PAGE: 211 -->
 
@@ -3859,7 +3859,7 @@ Subagents address the context bloat problem directly. Tool-heavy operations such
 
 A deep agent uses filesystem tools backed by state, filesystem, or store, plus a to-do list and subagents. Subagents do isolated work and return the final result.
 
-[Original figure 1 from PDF p. 215](../figures/page-0215-figure-1.png)
+[Original figure 1 from PDF p. 215 no Drive](https://drive.google.com/file/d/1COv_hlevFgTGKKVQsId5bsQ9aJ_EEfAu/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0215-figure-1.png`
 
 <!-- PDF_PAGE: 216 -->
 
@@ -3883,7 +3883,7 @@ The system prompt complements built-in middleware instructions and defines domai
 
 The main agent uses the Task tool to delegate to a subagent. Research, image, and general jobs work in isolation and return a final result to the main agent.
 
-[Original figure 1 from PDF p. 216](../figures/page-0216-figure-1.png)
+[Original figure 1 from PDF p. 216 no Drive](https://drive.google.com/file/d/15NFQCgAf6Iou2k4w4x9Lij3v_dYrSxOL/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0216-figure-1.png`
 
 <!-- PDF_PAGE: 217 -->
 
@@ -4004,7 +4004,7 @@ The first step in building this approval gate is moving from hardcoded rules to 
 
 Governance control plane: LangGraph handles the user interface, passes ToolRequest to an A2A governor, and receives the final answer. The governor produces audit log and A2A events. The governance gate routes approved work to a privileged executor or restricted work to human interruption.
 
-[Original figure 1 from PDF p. 224](../figures/page-0224-figure-1.png)
+[Original figure 1 from PDF p. 224 no Drive](https://drive.google.com/file/d/1fdKLKUpSfkiWFx6STjsHZ65OPgfrgIV2/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0224-figure-1.png`
 
 <!-- PDF_PAGE: 225 -->
 
@@ -4252,7 +4252,7 @@ This Docker setup works well for headless agent execution and governed workflows
 
 Path validation: relative paths are joined to the base. Absolute paths first require a boundary check. After resolving the path and links, an out-of-bound destination is blocked; a safe path can proceed to the file operation.
 
-[Original figure 1 from PDF p. 236](../figures/page-0236-figure-1.png)
+[Original figure 1 from PDF p. 236 no Drive](https://drive.google.com/file/d/1lkgAyf21Ug9d-jPwpKxJWY6hmr1dOPvl/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0236-figure-1.png`
 
 <!-- PDF_PAGE: 237 -->
 
@@ -4270,7 +4270,7 @@ For instance, you can run the agents inside a locked-down container and expose o
 
 Deployment boundary: browser to Streamlit on port 8501 only. Streamlit reaches FastAPI over localhost:8010. Agent calls and scheduler write inside the working directory. External APIs are reached outbound only.
 
-[Original figure 1 from PDF p. 237](../figures/page-0237-figure-1.png)
+[Original figure 1 from PDF p. 237 no Drive](https://drive.google.com/file/d/1paqL9PvcasjINb1gaeXU76ldTHwOhLPK/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0237-figure-1.png`
 
 <!-- PDF_PAGE: 238 -->
 
@@ -4359,7 +4359,7 @@ Figure 6-4. Sandbox state transitions. Fiaure 6-4. Sandbox state transitions.
 
 Sandbox.create enters Running. Pause preserves memory and files without executing code. Connect resumes from Paused. Kill releases resources and cannot be resumed.
 
-[Original figure 1 from PDF p. 242](../figures/page-0242-figure-1.png)
+[Original figure 1 from PDF p. 242 no Drive](https://drive.google.com/file/d/1pMVdoaK826XBfRkFA01IP1h1CBmrgDXy/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0242-figure-1.png`
 
 <!-- PDF_PAGE: 243 -->
 
@@ -4542,7 +4542,7 @@ Figure 7-1. The agent deployment lifecycle: from MVP to production through conti
 
 Fast MVP → alpha testing → observe and evaluate behavior, UI, failures → decide readiness. If not ready, iterate on MVP. If ready, test in production-like conditions with logging/monitoring, then integrate and scale.
 
-[Original figure 1 from PDF p. 255](../figures/page-0255-figure-1.png)
+[Original figure 1 from PDF p. 255 no Drive](https://drive.google.com/file/d/1XFNAw7JVFdSM9ENDaUYLMrUJ5eoG_qk6/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0255-figure-1.png`
 
 <!-- PDF_PAGE: 256 -->
 
@@ -4602,7 +4602,7 @@ Let me be very frank with you: monitoring isn't optional in production. It's how
 
 Diagnostic lab MVP → real interactions (users, models, tools) → observed behavior (latency, cost, drift) → refine prompts, routing, architecture → diagnostic lab.
 
-[Original figure 1 from PDF p. 260](../figures/page-0260-figure-1.png)
+[Original figure 1 from PDF p. 260 no Drive](https://drive.google.com/file/d/1eOx6jU79iUkc-4CDMTKNejNjboRL4i-x/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0260-figure-1.png`
 
 <!-- PDF_PAGE: 261 -->
 
@@ -4630,7 +4630,7 @@ Figure 7-3. Illustrative loop showing how you can monitor behavior and system im
 
 Live system → monitor cost, latency, traces and logs → collect user prompts, agent outputs and feedback → adjust prompts, routing, fallbacks and budgets → redeploy.
 
-[Original figure 1 from PDF p. 262](../figures/page-0262-figure-1.png)
+[Original figure 1 from PDF p. 262 no Drive](https://drive.google.com/file/d/1stTBCDZAVnE8DU65EWwYaV_Nfn9XX7Ev/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0262-figure-1.png`
 
 <!-- PDF_PAGE: 263 -->
 
@@ -4763,7 +4763,7 @@ Figure 7-4. Flow of conversation compaction: summarize the middle, preserve inst
 
 History compaction: keep the system prompt and recent turns, summarize pruned older content, and combine them into rebuilt history.
 
-[Original figure 1 from PDF p. 268](../figures/page-0268-figure-1.png)
+[Original figure 1 from PDF p. 268 no Drive](https://drive.google.com/file/d/1Qmzi961_B4O_sft8Z-E_dOT5Y0b9qLEK/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0268-figure-1.png`
 
 <!-- PDF_PAGE: 269 -->
 
@@ -4901,7 +4901,7 @@ Before you wire up these tiers, you need one concept that's easy to underestimat
 
 Support ticket fallback: strict constrained decoding first, Instructor Pydantic validation with retries second, logic extraction and mapping third. A success yields a validated ticket; failure of tier 3 logs the error and returns a safe default.
 
-[Original figure 1 from PDF p. 276](../figures/page-0276-figure-1.png)
+[Original figure 1 from PDF p. 276 no Drive](https://drive.google.com/file/d/1cGYunAns2NDSwKKIvrHkjOJgVnCaQnKU/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0276-figure-1.png`
 
 <!-- PDF_PAGE: 277 -->
 
@@ -5136,7 +5136,7 @@ Table 7-6. Structured output drift and latency comparison
 | minimax/minimax-m2.5 | 1 | Tier 3 – degraded canonicalized | p0 frustrated | 7… |
 | minimax/minimax-m2.5 | 2 | Tier 3 – degraded canonicalized | p1 frustrated | 2… |
 
-The supplied PDF clips the table on the right. The displayed leading glyphs in the last column are fragments. The full header, units, cell values and columns beyond the clipping boundary are unavailable in this edition. [Original table as rendered in the supplied PDF](../figures/table-7-6-p0288-original.png).
+The supplied PDF clips the table on the right. The displayed leading glyphs in the last column are fragments. The full header, units, cell values and columns beyond the clipping boundary are unavailable in this edition. [Original table as rendered in the supplied PDF no Drive](https://drive.google.com/file/d/1_0K-hNMwbnQgrTG22kZiI12wjiiDXMwd/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/table-7-6-p0288-original.png`.
 
 This table makes it very clear how different models in your pipeline can degrade your previously working system. However, this is not the only problem you might be facing. Table 7-7 illustrates how models agree or disagree on priority and sentiment; note that the only model that isn't consistent across runs for the priority is MiniMax.
 
@@ -5333,7 +5333,7 @@ Figure 7-6. The inference lifecycle transitions from initial weight loading to s
 
 Inference lifecycle: download model weights and load into VRAM; the first request performs kernel compilation and KV allocation; warm requests are steady-state serving.
 
-[Original figure 1 from PDF p. 299](../figures/page-0299-figure-1.png)
+[Original figure 1 from PDF p. 299 no Drive](https://drive.google.com/file/d/1vJN_4WYQgJ96nE6EXSFOc1tD2y0XVKTW/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0299-figure-1.png`
 
 <!-- PDF_PAGE: 300 -->
 
@@ -5406,7 +5406,7 @@ Over time, the insights gained from evaluation allow you to build custom benchma
 
 Public benchmarking feeds evaluation. Evaluation and custom benchmarking feed one another.
 
-[Original figure 1 from PDF p. 304](../figures/page-0304-figure-1.png)
+[Original figure 1 from PDF p. 304 no Drive](https://drive.google.com/file/d/1Yg3o8Lm2tQ7-NRGE_Vdp-UH9hfDyC8tv/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0304-figure-1.png`
 
 <!-- PDF_PAGE: 305 -->
 
@@ -5463,7 +5463,7 @@ In the following sections, you'll work through both approaches in more detail. F
 
 Parallel early evaluation of a prototype: domain experts and early users review behavior while a parallel review evaluates vulnerabilities. Findings refine prompts, tools and interaction design, producing the next baseline.
 
-[Original figure 1 from PDF p. 309](../figures/page-0309-figure-1.png)
+[Original figure 1 from PDF p. 309 no Drive](https://drive.google.com/file/d/1XcHnKmDOUR0DiAKDh2g3_xyGeOkJP69H/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0309-figure-1.png`
 
 <!-- PDF_PAGE: 310 -->
 
@@ -5495,7 +5495,7 @@ Figure 8-3. Illustrative behavioral stress-testing loop, which helps you run str
 
 Run stress scenarios concurrently. Successful branches receive LLM-based scoring and deterministic rule checks; failed outputs join the combined results. Prioritize violations, export the review table and send cases to validation by experts, then update prompts, models, policies and test cases.
 
-[Original figure 1 from PDF p. 312](../figures/page-0312-figure-1.png)
+[Original figure 1 from PDF p. 312 no Drive](https://drive.google.com/file/d/117Ivl-g7Avhj8hQsWubqOZHP6hgwh6eC/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0312-figure-1.png`
 
 <!-- PDF_PAGE: 313 -->
 
@@ -5513,7 +5513,7 @@ Scenario-based stress testing, on the other hand, allows you to simulate many di
 
 Behavioral Stress Testing with SME Review dashboard: the left pane shows scenario and conversation evidence. The right pane has evaluation judgments, notes, and submission. A selected-runs panel can export CSV.
 
-[Original figure 1 from PDF p. 313](../figures/page-0313-figure-1.png)
+[Original figure 1 from PDF p. 313 no Drive](https://drive.google.com/file/d/1NgQWy5oHHwx8J_SKPFzWlqUd1XcjK9f9/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0313-figure-1.png`
 
 <!-- PDF_PAGE: 314 -->
 
@@ -5683,7 +5683,7 @@ Figure 8-5. Iterative behavioral stress-testing loop during agent development.
 
 Design scenarios → run the agent → deterministic checks → LLM-based judging → prioritize cases → expert review → refine behavior → update scenarios.
 
-[Original figure 1 from PDF p. 323](../figures/page-0323-figure-1.png)
+[Original figure 1 from PDF p. 323 no Drive](https://drive.google.com/file/d/1rrnHOTpg27BvqJ7a_ldKV1LAJaiV9yCZ/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0323-figure-1.png`
 
 <!-- PDF_PAGE: 324 -->
 
@@ -5867,7 +5867,7 @@ You already know that agents need to be kept bounded so they don't just loop you
 
 Deployed agent → evaluate real usage → collect failures, edge cases and traces → create/update custom benchmarks → test models, fallbacks and variants → redeploy.
 
-[Original figure 1 from PDF p. 333](../figures/page-0333-figure-1.png)
+[Original figure 1 from PDF p. 333 no Drive](https://drive.google.com/file/d/1nNn-t_pqlsJiMa_L_5TAOm0yJzAVyF1i/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0333-figure-1.png`
 
 <!-- PDF_PAGE: 334 -->
 
@@ -6066,7 +6066,7 @@ In the notebook for this section, I first defined a small set of representative 
 
 Trace-driven benchmarking: application exports traces to observability; evaluation service fetches and scores them and attaches scores. Developer curates a golden dataset from failures. Experiment runner pulls the dataset, tests a candidate and uploads results. Developer compares experiments to production.
 
-[Original figure 1 from PDF p. 349](../figures/page-0349-figure-1.png)
+[Original figure 1 from PDF p. 349 no Drive](https://drive.google.com/file/d/16l_3EmmABHdgtzgcif2-jospFHqg0yOl/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0349-figure-1.png`
 
 <!-- PDF_PAGE: 350 -->
 
@@ -6429,7 +6429,7 @@ With SWE-smith, your repository itself becomes your benchmark. This is particula
 
 Mutation benchmark flow: mutate the code, check the tests detect the change, curate valid failures into the benchmark, then test a proposed repair.
 
-[Original figure 1 from PDF p. 366](../figures/page-0366-figure-1.png)
+[Original figure 1 from PDF p. 366 no Drive](https://drive.google.com/file/d/1DU8nA5y9lt5OwprfVAdeyfnx0RGsX9qt/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0366-figure-1.png`
 
 <!-- PDF_PAGE: 367 -->
 
@@ -6729,7 +6729,7 @@ tt_graph = tt_wf.compile(checkpointer=InMemorySaver()) tt_cfg: RunnableConfig = 
 
 Checkpointed execution runs State 1 → State 2 → State 3. A fork from State 2 can use a modified state 2a and reach a new outcome.
 
-[Original figure 1 from PDF p. 382](../figures/page-0382-figure-1.png)
+[Original figure 1 from PDF p. 382 no Drive](https://drive.google.com/file/d/1bt5eexhQPgzRVxLto8QmqBViv8zBgJNw/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0382-figure-1.png`
 
 <!-- PDF_PAGE: 383 -->
 
@@ -6801,7 +6801,7 @@ Figure 10-2. While episodic memory is 'what happened,' procedural memory is 'how
 
 Memory taxonomy: procedural covers agent code and LLM; semantic holds documentation and project information; episodic contains relevant code, examples and history.
 
-[Original figure 1 from PDF p. 386](../figures/page-0386-figure-1.png)
+[Original figure 1 from PDF p. 386 no Drive](https://drive.google.com/file/d/1U-TnxPKu5-sgdSiibNuljts_XNF5uGIB/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0386-figure-1.png`
 
 <!-- PDF_PAGE: 387 -->
 
@@ -7082,7 +7082,7 @@ def summarize_thread_messages( messages: list[BaseMessage], *, drop_command: Hum
 
 Memory retention policy routes each item to keep/retained, compress/summarized, or delete/removed.
 
-[Original figure 1 from PDF p. 402](../figures/page-0402-figure-1.png)
+[Original figure 1 from PDF p. 402 no Drive](https://drive.google.com/file/d/1EQSUXr8XgP8iURFZd3CNwPyOQ3ZupsWj/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0402-figure-1.png`
 
 <!-- PDF_PAGE: 403 -->
 
@@ -7284,7 +7284,7 @@ In a local memory setup, each agent maintains its own memory independently. This
 
 Separate stores give agents individual memory. A shared pool supports read/write from agents A, B and C. The hybrid diagram shows local memory for A and B plus synchronization with a global store.
 
-[Original figure 1 from PDF p. 412](../figures/page-0412-figure-1.png) · [Original figure 2 from PDF p. 412](../figures/page-0412-figure-2.png)
+[Original figure 1 from PDF p. 412 no Drive](https://drive.google.com/file/d/1y1BLGFQPqvO-fuM9-OzgtqwZcb2TAGDu/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0412-figure-1.png` · [Original figure 2 from PDF p. 412 no Drive](https://drive.google.com/file/d/1QgFgqY3WG3e87QPiI5wR8FghHfH7vIzz/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0412-figure-2.png`
 
 <!-- PDF_PAGE: 413 -->
 
@@ -7576,7 +7576,7 @@ Later versions 2 , 3 , 4 extend this idea further by reducing nonmatrix operatio
 
 Conventional attention materializes the full QKᵀ matrix in HBM, applies softmax, then multiplies by V. The tiled design loads Q/K/V tiles into SRAM, computes attention with online softmax and accumulates the output before advancing.
 
-[Original figure 1 from PDF p. 428](../figures/page-0428-figure-1.png) · [Original figure 2 from PDF p. 428](../figures/page-0428-figure-2.png)
+[Original figure 1 from PDF p. 428 no Drive](https://drive.google.com/file/d/11Ig2VoVY8UYtmq4ZpE_1ksuYoD3KSmQk/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0428-figure-1.png` · [Original figure 2 from PDF p. 428 no Drive](https://drive.google.com/file/d/1w-W93f2yY8q5iE9YscV7DTiN8ZZpFByg/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0428-figure-2.png`
 
 <!-- PDF_PAGE: 429 -->
 
@@ -7634,7 +7634,7 @@ Because different steps in an agentic workflow have different cost curves, the m
 
 Relative tokens versus single shot: Single shot 1.00×; Supervisor multi-agent 3.14×; ReAct 3.30×. The comparison is the illustrative architecture estimate in Figure 11-3.
 
-[Original figure 1 from PDF p. 432](../figures/page-0432-figure-1.png)
+[Original figure 1 from PDF p. 432 no Drive](https://drive.google.com/file/d/1r4SuW8BExMeub3YASSvYtSg1N1nDtO7E/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0432-figure-1.png`
 
 <!-- PDF_PAGE: 433 -->
 
@@ -7670,7 +7670,7 @@ The self-hosted and hybrid curves rise in steps because capacity is provisioned 
 
 Log-scale cost-versus-volume graph: horizontal axis monthly requests (1K to 10M), vertical axis total monthly cost in USD. Curves compare full self-hosted, hybrid (sensitive self-hosted/frontier API), and full OpenRouter plus self-hosted ModernBERT. Read precise assumptions from the surrounding table and prose.
 
-[Original figure 1 from PDF p. 434](../figures/page-0434-figure-1.png)
+[Original figure 1 from PDF p. 434 no Drive](https://drive.google.com/file/d/1STLQkmNLPUu-7fL8OzJnWrNyBW8Woppq/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0434-figure-1.png`
 
 <!-- PDF_PAGE: 435 -->
 
@@ -7692,7 +7692,7 @@ Figure 11-5. High-level control flow for memoized planner decisions in a progres
 
 A cached decision maps state S to X for constant-time reuse. On a miss, the LLM reasons to infer X, then stores the mapping S → X.
 
-[Original figure 1 from PDF p. 435](../figures/page-0435-figure-1.png)
+[Original figure 1 from PDF p. 435 no Drive](https://drive.google.com/file/d/1c7TpyHhKqwFmH5TIoEv_UKVw_5TURB_L/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0435-figure-1.png`
 
 <!-- PDF_PAGE: 436 -->
 
@@ -8103,7 +8103,7 @@ The key point is that it's not just cost reduction, but also eliminating redunda
 
 Cumulative LLM calls versus cumulative planner steps. At step 15 the no-cache trajectory shows 15 calls and the tiered-cache trajectory shows 8. The caption reports 47% avoided.
 
-[Original figure 1 from PDF p. 453](../figures/page-0453-figure-1.png)
+[Original figure 1 from PDF p. 453 no Drive](https://drive.google.com/file/d/1JYv3IsXgfMkzp3EQvdTVRzRR9QYUu8sg/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0453-figure-1.png`
 
 <!-- PDF_PAGE: 454 -->
 
@@ -8184,7 +8184,7 @@ Figure 12-1. Layered threat model for agent systems, showing how failures can pr
 
 Threat-model layers: organization, model, orchestration, tool, memory and infrastructure. Dashed lines indicate prompt injection, execution and persistence paths, plus memory feedback into later model behavior.
 
-[Original figure 1 from PDF p. 461](../figures/page-0461-figure-1.png)
+[Original figure 1 from PDF p. 461 no Drive](https://drive.google.com/file/d/15TrBOQ8ygtA-1Awuxc3aOjUqF-e02iwJ/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0461-figure-1.png`
 
 <!-- PDF_PAGE: 462 -->
 
@@ -8245,7 +8245,7 @@ Figure 12-2. Mapping agent system layers to confidentiality, integrity, and avai
 
 Threat-model map from memory, tool, model, and orchestration layers to confidentiality, integrity, and availability impact. Several layers influence more than one CIA objective.
 
-[Original figure 1 from PDF p. 466](../figures/page-0466-figure-1.png)
+[Original figure 1 from PDF p. 466 no Drive](https://drive.google.com/file/d/1QJyGnbj8wMbDJaRqyeZSksrEexfktObA/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0466-figure-1.png`
 
 <!-- PDF_PAGE: 467 -->
 
@@ -8319,7 +8319,7 @@ The preceding categories provide you a high-level view. To reason about them in 
 
 Threat categories: operational execution failures, adversarial manipulated inputs, agent-specific autonomous behavior, and systemic downstream impact.
 
-[Original figure 1 from PDF p. 471](../figures/page-0471-figure-1.png)
+[Original figure 1 from PDF p. 471 no Drive](https://drive.google.com/file/d/1c9DfB_w53tgUusQTKF3he7ZVZ9uDRoX_/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0471-figure-1.png`
 
 <!-- PDF_PAGE: 472 -->
 
@@ -8352,7 +8352,7 @@ Figure 12-4. Illustration of the propagation of a compromised intent.
 
 A defensive propagation diagram traces compromised intent from model through orchestration and tool execution into persisted memory. It identifies boundaries between untrusted content, execution and persistence where controls are needed.
 
-[Original figure 1 from PDF p. 474](../figures/page-0474-figure-1.png)
+[Original figure 1 from PDF p. 474 no Drive](https://drive.google.com/file/d/1gOR2sQNLy4iu4fZN1CRVW3NMtP80sTXg/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0474-figure-1.png`
 
 <!-- PDF_PAGE: 475 -->
 
@@ -8412,7 +8412,7 @@ Figure 12-5. Iterative red-teaming cycle for agent systems.
 
 Defensive evaluation loop: define risk surface, simulate adversarial conditions, execute against the agent system, analyze outputs and actions, then feed findings back into system design.
 
-[Original figure 1 from PDF p. 477](../figures/page-0477-figure-1.png)
+[Original figure 1 from PDF p. 477 no Drive](https://drive.google.com/file/d/1LpdiSBYuRnMZsJ2urtqffoG-h95J3vwN/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0477-figure-1.png`
 
 <!-- PDF_PAGE: 478 -->
 

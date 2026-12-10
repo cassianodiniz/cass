@@ -30,7 +30,7 @@ The core system is formally defined as the minimal functionality required to run
 
 The microkernel topology connects optional plug-in components to a core system.
 
-[Original PDF p. 357 — asset-p0357-01](../figures/asset-p0357-01.png)
+[Original PDF p. 357 — asset-p0357-01 no Drive](https://drive.google.com/file/d/1pnyUXiu-EanIuuy_f6dqbbPZN38boes5/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0357-01.png`
 
 <!-- PDF_PAGE: 358 -->
 
@@ -102,7 +102,7 @@ public void assessDevice(String deviceID) {
 }
 ```
 
-[Original PDF p. 359 — clipped-p0359](../figures/clipped-p0359.png)
+[Original PDF p. 359 — clipped-p0359 no Drive](https://drive.google.com/file/d/1ufjAC9urdSwVtqxUSj0SA6o96fUnfeat/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0359.png`
 
 <!-- PDF_PAGE: 360 -->
 
@@ -135,7 +135,7 @@ Figure 13-2. Variations of the microkernel architecture core system
 
 Microkernel core can be organized in technical layers or as domain components.
 
-[Original PDF p. 361 — asset-p0361-01](../figures/asset-p0361-01.png)
+[Original PDF p. 361 — asset-p0361-01 no Drive](https://drive.google.com/file/d/1d3SY62J_PCw_Nhqjfa8v6vC2hPZhbY-q/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0361-01.png`
 
 <!-- PDF_PAGE: 362 -->
 
@@ -153,7 +153,7 @@ The core system's Presentation layer can be embedded within the core system or i
 
 Presentation can be embedded in the core or separately deployed, with an independently extensible presentation system as an option.
 
-[Original PDF p. 363 — asset-p0363-01](../figures/asset-p0363-01.png)
+[Original PDF p. 363 — asset-p0363-01 no Drive](https://drive.google.com/file/d/1Y0WNrGXYKi-DgNI-uDQ5xX6KoPekaiJl/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0363-01.png`
 
 <!-- PDF_PAGE: 364 -->
 
@@ -215,7 +215,7 @@ separate from other plug-ins). The third node describes the domain (in this
 
 The core loads assessment plug-ins as shared libraries named for different devices.
 
-[Original PDF p. 365 — asset-p0365-01](../figures/asset-p0365-01.png)
+[Original PDF p. 365 — asset-p0365-01 no Drive](https://drive.google.com/file/d/1pb3WnR9VKhGwYyw29U01VlTISj9H--k8/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0365-01.png`
 
 <!-- PDF_PAGE: 366 -->
 
@@ -244,7 +244,7 @@ scalability, note that this topology (illustrated in Figure 13-6) is still only 
 
 Plug-ins can be represented as distinct packages behind the same core.
 
-[Original PDF p. 366 — asset-p0366-01](../figures/asset-p0366-01.png)
+[Original PDF p. 366 — asset-p0366-01 no Drive](https://drive.google.com/file/d/11ZjWvSA4eFok2o-m1NTAuNkUH4u9DlDa/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0366-01.png`
 
 <!-- PDF_PAGE: 367 -->
 
@@ -275,7 +275,7 @@ user that the assessment is complete.
 
 Plug-in components can be independently deployed and invoked over REST.
 
-[Original PDF p. 367 — asset-p0367-01](../figures/asset-p0367-01.png)
+[Original PDF p. 367 — asset-p0367-01 no Drive](https://drive.google.com/file/d/1vS-z69RAGauSANPt3xw6O8O0cJ-Wt9qy/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0367-01.png`
 
 <!-- PDF_PAGE: 368 -->
 
@@ -314,7 +314,7 @@ Eclipse IDE or linter tools) have very little core functionality. For example,
 
 The microkernel style exists on a spectrum according to how much functionality and volatility remain in the core.
 
-[Original PDF p. 368 — asset-p0368-01](../figures/asset-p0368-01.png)
+[Original PDF p. 368 — asset-p0368-01 no Drive](https://drive.google.com/file/d/1xSZm8CDA0PlWspindfHM5GUe8O_HGzDU/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0368-01.png`
 
 <!-- PDF_PAGE: 369 -->
 
@@ -404,7 +404,7 @@ registry.put("iPhone6s", "iphone6s.queue");
 }
 ```
 
-[Original PDF p. 370 — clipped-p0370](../figures/clipped-p0370.png)
+[Original PDF p. 370 — clipped-p0370 no Drive](https://drive.google.com/file/d/1OJ5OvqQA5xPiGVHQzO-FKKftjbwm-jgP/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0370.png`
 
 <!-- PDF_PAGE: 371 -->
 
@@ -516,7 +516,7 @@ represents a few coarse-grained options. The first option is to deploy the
 
 A core and its plug-ins can use a central database and individual plug-in stores.
 
-[Original PDF p. 373 — asset-p0373-01](../figures/asset-p0373-01.png)
+[Original PDF p. 373 — asset-p0373-01 no Drive](https://drive.google.com/file/d/1S1XSRg1yV0I62XxGNt-mctJcM0lUNarh/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0373-01.png`
 
 <!-- PDF_PAGE: 374 -->
 
@@ -642,7 +642,7 @@ in components. If done right, this reduces the overall testing scope of
 
 Microkernel rating chart gives four stars for simplicity and three for modularity and all four engineering qualities.
 
-[Original PDF p. 379 — asset-p0379-01](../figures/asset-p0379-01.png)
+[Original PDF p. 379 — asset-p0379-01 no Drive](https://drive.google.com/file/d/1zcd5eEJICdAT8YLj_FJw99V1GTB19alL/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0379-01.png`
 
 <!-- PDF_PAGE: 380 -->
 

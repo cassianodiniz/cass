@@ -41,7 +41,7 @@ Figure 15.1 IT Security Management Controls and Implementation
 
 Controls follow prioritization, risk response, option evaluation, selection, implementation, and monitoring.
 
-[Original PDF p. 832 — asset-p0832-01](../figures/asset-p0832-01.png) · [Original PDF p. 832 — check-p0832](../figures/check-p0832.png)
+[Original PDF p. 832 — asset-p0832-01 no Drive](https://drive.google.com/file/d/1jqt3QVxRpTjhfLVztLZlUcWxZsA0FJlS/view?usp=drivesdk) `Imagens/computer-security/asset-p0832-01.png` · [Original PDF p. 832 — check-p0832 no Drive](https://drive.google.com/file/d/1ZCrjsAE5P_b52P-eLnOXG5V08j4Q9aZg/view?usp=drivesdk) `Imagens/computer-security/check-p0832.png`
 
 <!-- PDF_PAGE: 833 -->
 
@@ -88,7 +88,7 @@ Requirements for Federal Information and Information Systems, March 2006),
 
 The control architecture groups preventive, detection/recovery, and supporting functions.
 
-[Original PDF p. 834 — asset-p0834-01](../figures/asset-p0834-01.png) · [Original PDF p. 834 — check-p0834](../figures/check-p0834.png)
+[Original PDF p. 834 — asset-p0834-01 no Drive](https://drive.google.com/file/d/1sZwQlfUS8uNZlQyyHyrdfxd0VoYceHHz/view?usp=drivesdk) `Imagens/computer-security/asset-p0834-01.png` · [Original PDF p. 834 — check-p0834 no Drive](https://drive.google.com/file/d/1vTaNtm9s-6XcHOUjX8WsRSPmYCinkxV_/view?usp=drivesdk) `Imagens/computer-security/check-p0834.png`
 
 <!-- PDF_PAGE: 835 -->
 
@@ -114,7 +114,7 @@ Table 15.1 NIST SP 800-53 Security and Privacy Control Families
 
                                   Page 835 of 1641
 
-[Original PDF p. 835 — check-p0835](../figures/check-p0835.png)
+[Original PDF p. 835 — check-p0835 no Drive](https://drive.google.com/file/d/1-wv98fxaccuTyUgUplGisCXI6nK1BLl6/view?usp=drivesdk) `Imagens/computer-security/check-p0835.png`
 
 <!-- PDF_PAGE: 836 -->
 
@@ -159,7 +159,7 @@ Table 15.2
 | Asset Management                     | To identify organizational assets and define appropriate protection responsibilities; to ensure that information receives an appropriate level of protection in accordance with its importance to the organization; to prevent unauthorized disclosure, modification, removal or destruction of information stored on media.                                  |
 | Access Control                       | To limit access to information and information processing facilities; to ensure authorized user access and to prevent unauthorized access to systems and services; to make users accountable for safeguarding their authentication information; to prevent unauthorized access to systems and applications.                                                   |
 
-[Original PDF p. 837 — check-p0837](../figures/check-p0837.png)
+[Original PDF p. 837 — check-p0837 no Drive](https://drive.google.com/file/d/124-9rZ4_JlxZYCD47D5KfpN9fqNHghX7/view?usp=drivesdk) `Imagens/computer-security/check-p0837.png`
 
 <!-- PDF_PAGE: 838 -->
 
@@ -198,7 +198,7 @@ Audit and Accountability Policy and Procedures, Event Logging, Content of Audit 
 
 ## Assessment, Authorization, and Monitoring
 
-[Original PDF p. 839 — check-p0839](../figures/check-p0839.png)
+[Original PDF p. 839 — check-p0839 no Drive](https://drive.google.com/file/d/1lArLmwDHvmuCWra5dvi_tSCRfq3O52Bq/view?usp=drivesdk) `Imagens/computer-security/check-p0839.png`
 
 <!-- PDF_PAGE: 840 -->
 
@@ -308,7 +308,7 @@ Authenticity, Component Disposal
 
                                    Page 843 of 1641
 
-[Original PDF p. 843 — check-p0843](../figures/check-p0843.png)
+[Original PDF p. 843 — check-p0843 no Drive](https://drive.google.com/file/d/1qbLDdHfSmQ5mCQcsLz4EgWlMRbx9qFLZ/view?usp=drivesdk) `Imagens/computer-security/check-p0843.png`
 
 <!-- PDF_PAGE: 844 -->
 
@@ -360,7 +360,7 @@ controls may be in addition to those controls already selected in the baseline o
 
                                  Page 844 of 1641
 
-[Original PDF p. 844 — check-p0844](../figures/check-p0844.png)
+[Original PDF p. 844 — check-p0844 no Drive](https://drive.google.com/file/d/1xhs5M9HgM_4BF0h8JDisPswqBMS07v_v/view?usp=drivesdk) `Imagens/computer-security/check-p0844.png`
 
 <!-- PDF_PAGE: 845 -->
 
@@ -402,7 +402,7 @@ implementing a given control is justified by the reduction in level of risk to
 
 New controls can reduce flaws, target a specific threat, or reduce the magnitude of impact and leave residual risk.
 
-[Original PDF p. 845 — asset-p0845-01](../figures/asset-p0845-01.png) · [Original PDF p. 845 — check-p0845](../figures/check-p0845.png)
+[Original PDF p. 845 — asset-p0845-01 no Drive](https://drive.google.com/file/d/1NjqqDn_MoSK3pGRboTrALfjNXEa9h4eL/view?usp=drivesdk) `Imagens/computer-security/asset-p0845-01.png` · [Original PDF p. 845 — check-p0845 no Drive](https://drive.google.com/file/d/1nOm38-9yX-kaXGkAoiKLOijtLYTwZjTd/view?usp=drivesdk) `Imagens/computer-security/check-p0845.png`
 
 <!-- PDF_PAGE: 846 -->
 
@@ -436,7 +436,7 @@ selection of controls and resulting residual risk.
 
                                  Page 846 of 1641
 
-[Original PDF p. 846 — check-p0846](../figures/check-p0846.png)
+[Original PDF p. 846 — check-p0846 no Drive](https://drive.google.com/file/d/1KcJfStL9hf9fX6io1lqvJJQDC4jt3nR_/view?usp=drivesdk) `Imagens/computer-security/check-p0846.png`
 
 <!-- PDF_PAGE: 847 -->
 
@@ -476,7 +476,7 @@ Table 15.4 Implementation Plan
 
                                  Page 847 of 1641
 
-[Original PDF p. 847 — check-p0847](../figures/check-p0847.png)
+[Original PDF p. 847 — check-p0847 no Drive](https://drive.google.com/file/d/1SCwltsgHnhyDo1idN1ZfDT0EVoW8MtYo/view?usp=drivesdk) `Imagens/computer-security/check-p0847.png`
 
 <!-- PDF_PAGE: 848 -->
 
@@ -532,7 +532,7 @@ further in Chapter 17, where we explore policies related to personnel security.
 
                                  Page 851 of 1641
 
-[Original PDF p. 851 — check-p0851](../figures/check-p0851.png)
+[Original PDF p. 851 — check-p0851 no Drive](https://drive.google.com/file/d/1ZfIdDWy15eY6zHXS8GyqeFahYnPjFoo9/view?usp=drivesdk) `Imagens/computer-security/check-p0851.png`
 
 <!-- PDF_PAGE: 852 -->
 
@@ -620,7 +620,7 @@ factors.
 
                                 Page 857 of 1641
 
-[Original PDF p. 857 — check-p0857](../figures/check-p0857.png)
+[Original PDF p. 857 — check-p0857 no Drive](https://drive.google.com/file/d/1DA88koWN_kutHfMMpu0a7V9dGTcF4u3K/view?usp=drivesdk) `Imagens/computer-security/check-p0857.png`
 
 <!-- PDF_PAGE: 858 -->
 
@@ -669,7 +669,7 @@ because the key applications they run have not been updated or validated to run
 
                                  Page 858 of 1641
 
-[Original PDF p. 858 — check-p0858](../figures/check-p0858.png)
+[Original PDF p. 858 — check-p0858 no Drive](https://drive.google.com/file/d/1BrycXwsPa9Y0PAH2Do3GDrsuUGGj-Vpi/view?usp=drivesdk) `Imagens/computer-security/check-p0858.png`
 
 <!-- PDF_PAGE: 859 -->
 
@@ -720,7 +720,7 @@ limited amount that can be done on the local site. The use of the generally
 
                                    Page 859 of 1641
 
-[Original PDF p. 859 — check-p0859](../figures/check-p0859.png)
+[Original PDF p. 859 — check-p0859 no Drive](https://drive.google.com/file/d/1xlxqv707qs1ItNyCpwgHBj-VfBHZNsMR/view?usp=drivesdk) `Imagens/computer-security/check-p0859.png`
 
 <!-- PDF_PAGE: 860 -->
 
@@ -767,7 +767,7 @@ Table 15.5 Silver Star Mines—Implementation Plan
 
                                  Page 860 of 1641
 
-[Original PDF p. 860 — check-p0860](../figures/check-p0860.png)
+[Original PDF p. 860 — check-p0860 no Drive](https://drive.google.com/file/d/1iASXxRl5Lm5UahyVEFt5BHWAJ3pEgnuT/view?usp=drivesdk) `Imagens/computer-security/check-p0860.png`
 
 <!-- PDF_PAGE: 861 -->
 
@@ -816,7 +816,7 @@ Scroll right to view entire table
 
                           Page 863 of 1641
 
-[Original PDF p. 863 — check-p0863](../figures/check-p0863.png)
+[Original PDF p. 863 — check-p0863 no Drive](https://drive.google.com/file/d/1uGmbRZ1UpYmi4G81wFwdTUNglvjK44hn/view?usp=drivesdk) `Imagens/computer-security/check-p0863.png`
 
 <!-- PDF_PAGE: 864 -->
 
@@ -883,7 +883,7 @@ Problems
 
                                Page 865 of 1641
 
-[Original PDF p. 865 — check-p0865](../figures/check-p0865.png)
+[Original PDF p. 865 — check-p0865 no Drive](https://drive.google.com/file/d/111ryyfz3Vj5VItY2JQTTQ1q7we9ZviKp/view?usp=drivesdk) `Imagens/computer-security/check-p0865.png`
 
 <!-- PDF_PAGE: 866 -->
 

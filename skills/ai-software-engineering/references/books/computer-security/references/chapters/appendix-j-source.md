@@ -93,7 +93,7 @@ Table J.1 NIST Evaluation Criteria for SHA-3
 
                                       Page 1426 of 1641
 
-[Original PDF p. 1426 — check-p1426](../figures/check-p1426.png)
+[Original PDF p. 1426 — check-p1426 no Drive](https://drive.google.com/file/d/1J2V_6wY3aHT3CEpOjj0DRIHVKXwvKWmh/view?usp=drivesdk) `Imagens/computer-security/check-p1426.png`
 
 <!-- PDF_PAGE: 1427 -->
 
@@ -121,7 +121,7 @@ Source: NISTIR 7620, Status Report on the First Round of the SHA-3 Cryptographic
 
 # PDF p. 1428
 
-[Original PDF p. 1428 — check-p1428](../figures/check-p1428.png)
+[Original PDF p. 1428 — check-p1428 no Drive](https://drive.google.com/file/d/16zLX0iHgOK9HeTFa3cUFXd1GcPdCYjpq/view?usp=drivesdk) `Imagens/computer-security/check-p1428.png`
 
 <!-- PDF_PAGE: 1429 -->
 
@@ -160,7 +160,7 @@ Figure J.2 shows the iterated structure of the sponge function. The sponge const
 
 The sponge function divides padded input and variable-length output into rate-sized portions.
 
-[Original PDF p. 1430 — asset-p1430-01](../figures/asset-p1430-01.png) · [Original PDF p. 1430 — check-p1430](../figures/check-p1430.png)
+[Original PDF p. 1430 — asset-p1430-01 no Drive](https://drive.google.com/file/d/1IgbJLFyIeoURLE_MEPSvW6GsCPC4Iaw9/view?usp=drivesdk) `Imagens/computer-security/asset-p1430-01.png` · [Original PDF p. 1430 — check-p1430 no Drive](https://drive.google.com/file/d/1leBSXBXrGmh7hWzjQa6DDA5coJwjhhOt/view?usp=drivesdk) `Imagens/computer-security/check-p1430.png`
 
 <!-- PDF_PAGE: 1431 -->
 
@@ -192,7 +192,7 @@ b
 
 The diagram distinguishes the SHA-3 sponge absorbing and squeezing phases.
 
-[Original PDF p. 1431 — asset-p1431-01](../figures/asset-p1431-01.png) · [Original PDF p. 1431 — check-p1431](../figures/check-p1431.png)
+[Original PDF p. 1431 — asset-p1431-01 no Drive](https://drive.google.com/file/d/13yTfT7IsaPsUnWiH9rr90pCc8VpHr3LG/view?usp=drivesdk) `Imagens/computer-security/asset-p1431-01.png` · [Original PDF p. 1431 — check-p1431 no Drive](https://drive.google.com/file/d/138vnFr2IJwMoGqxjhCNN9ey7M7LZsoRA/view?usp=drivesdk) `Imagens/computer-security/check-p1431.png`
 
 <!-- PDF_PAGE: 1432 -->
 
@@ -262,7 +262,7 @@ The absorbing step XORs an input portion into the state and applies f.
 
 The squeezing step applies f and appends a portion of state to output.
 
-[Original PDF p. 1432 — asset-p1432-01](../figures/asset-p1432-01.png) · [Original PDF p. 1432 — asset-p1432-02](../figures/asset-p1432-02.png) · [Original PDF p. 1432 — asset-p1432-03](../figures/asset-p1432-03.png) · [Original PDF p. 1432 — check-p1432](../figures/check-p1432.png)
+[Original PDF p. 1432 — asset-p1432-01 no Drive](https://drive.google.com/file/d/1j1Kfyu12fyoYCrN6AQpCckD6JJHfNeSS/view?usp=drivesdk) `Imagens/computer-security/asset-p1432-01.png` · [Original PDF p. 1432 — asset-p1432-02 no Drive](https://drive.google.com/file/d/1Ghgyi14e25Lj7UGWaAN1pG16V0I7i48v/view?usp=drivesdk) `Imagens/computer-security/asset-p1432-02.png` · [Original PDF p. 1432 — asset-p1432-03 no Drive](https://drive.google.com/file/d/1hba0cfZ-4wcFgvs7cbSHZkOJ3ZT7Dl9t/view?usp=drivesdk) `Imagens/computer-security/asset-p1432-03.png` · [Original PDF p. 1432 — check-p1432 no Drive](https://drive.google.com/file/d/1NeK3rf_tHM49lwMDI16zRlczOEKakYVC/view?usp=drivesdk) `Imagens/computer-security/check-p1432.png`
 
 <!-- PDF_PAGE: 1433 -->
 
@@ -322,7 +322,7 @@ Table J.2 SHA-3 Parameters
 | Collision resistance | 2¹¹² | 2¹²⁸ | 2¹⁹² | 2²⁵⁶ |
 | Second preimage resistance | 2²²⁴ | 2²⁵⁶ | 2³⁸⁴ | 2⁵¹² |
 
-[Original PDF p. 1433 — verified-table-1433](../figures/verified-table-1433.png) · [Original PDF p. 1433 — check-p1433](../figures/check-p1433.png)
+[Original PDF p. 1433 — verified-table-1433 no Drive](https://drive.google.com/file/d/1BZWPw5PgYjmOathBp0XfnVpixx67QpJG/view?usp=drivesdk) `Imagens/computer-security/verified-table-1433.png` · [Original PDF p. 1433 — check-p1433 no Drive](https://drive.google.com/file/d/166e7Baf7LSynjOwbUxT7WXu4TlKtoAUL/view?usp=drivesdk) `Imagens/computer-security/check-p1433.png`
 
 <!-- PDF_PAGE: 1434 -->
 
@@ -342,7 +342,7 @@ We now turn to a discussion of the iteration function Keccak-f.
 
                                 Page 1434 of 1641
 
-[Original PDF p. 1434 — check-p1434](../figures/check-p1434.png)
+[Original PDF p. 1434 — check-p1434 no Drive](https://drive.google.com/file/d/1HioR8re2VFbdA0ylbVDpuxSke2cSESIV/view?usp=drivesdk) `Imagens/computer-security/check-p1434.png`
 
 <!-- PDF_PAGE: 1435 -->
 
@@ -393,7 +393,7 @@ bits of s starting with row      and proceeding row by row.
 
 The SHA-3 state is indexed as a 5 × 5 matrix of 64-bit lanes, each with a bit index.
 
-[Original PDF p. 1435 — asset-p1435-01](../figures/asset-p1435-01.png) · [Original PDF p. 1435 — check-p1435](../figures/check-p1435.png)
+[Original PDF p. 1435 — asset-p1435-01 no Drive](https://drive.google.com/file/d/1BNLrqMdWNnFurV1m6B-3QHwmBWsVAlBJ/view?usp=drivesdk) `Imagens/computer-security/asset-p1435-01.png` · [Original PDF p. 1435 — check-p1435 no Drive](https://drive.google.com/file/d/11VpsMlNei5_1BupmeK5nbiLchae3NRiU/view?usp=drivesdk) `Imagens/computer-security/check-p1435.png`
 
 <!-- PDF_PAGE: 1436 -->
 
@@ -413,7 +413,7 @@ The application of the five steps can be expressed as the composition 104  of fu
 
 The round diagram shows theta, rho, pi, chi, and iota repeated through the permutation.
 
-[Original PDF p. 1436 — asset-p1436-01](../figures/asset-p1436-01.png) · [Original PDF p. 1436 — check-p1436](../figures/check-p1436.png)
+[Original PDF p. 1436 — asset-p1436-01 no Drive](https://drive.google.com/file/d/1sRa2dlLHh8ma8E4c9Xf2AbxELFKCsIVl/view?usp=drivesdk) `Imagens/computer-security/asset-p1436-01.png` · [Original PDF p. 1436 — check-p1436 no Drive](https://drive.google.com/file/d/1M1rEOgVzgP_9Z9BPuZFjJBpHfXU8TLLN/view?usp=drivesdk) `Imagens/computer-security/check-p1436.png`
 
 <!-- PDF_PAGE: 1437 -->
 
@@ -433,7 +433,7 @@ Table J.3 Step Functions in SHA-3
 
 We examine each of the step functions in turn.
 
-[Original PDF p. 1437 — check-p1437](../figures/check-p1437.png)
+[Original PDF p. 1437 — check-p1437 no Drive](https://drive.google.com/file/d/1B1B_fgiAter08yOgaaP9rkJuWVnBHFJK/view?usp=drivesdk) `Imagens/computer-security/check-p1437.png`
 
 <!-- PDF_PAGE: 1438 -->
 
@@ -470,7 +470,7 @@ Figure J.5 Theta and Chi Step Functions
 
 The θ and χ examples illustrate neighboring lanes, rotation, conjunction, and XOR.
 
-[Original PDF p. 1438 — asset-p1438-01](../figures/asset-p1438-01.png) · [Original PDF p. 1438 — check-p1438](../figures/check-p1438.png)
+[Original PDF p. 1438 — asset-p1438-01 no Drive](https://drive.google.com/file/d/1cVDQ_I4sidMCI2X-HsujTzy1TAd9Ljzi/view?usp=drivesdk) `Imagens/computer-security/asset-p1438-01.png` · [Original PDF p. 1438 — check-p1438 no Drive](https://drive.google.com/file/d/1i_XBORQsHuXiR6N6x6cDh1PD7UaziwfH/view?usp=drivesdk) `Imagens/computer-security/check-p1438.png`
 
 <!-- PDF_PAGE: 1439 -->
 
@@ -506,7 +506,7 @@ function would not provide diffusion of any significance.
 
                                  Page 1439 of 1641
 
-[Original PDF p. 1439 — check-p1439](../figures/check-p1439.png)
+[Original PDF p. 1439 — check-p1439 no Drive](https://drive.google.com/file/d/19BD9xQrsWaRNjbPy1ACJD_7KD-XoQV2I/view?usp=drivesdk) `Imagens/computer-security/check-p1439.png`
 
 <!-- PDF_PAGE: 1440 -->
 
@@ -565,7 +565,7 @@ The rotation offset is reduced modulo 64.
 
 A second inset shows the matrix recurrence for the coordinates.
 
-[Original PDF p. 1440 — asset-p1440-01](../figures/asset-p1440-01.png) · [Original PDF p. 1440 — asset-p1440-02](../figures/asset-p1440-02.png) · [Original PDF p. 1440 — asset-p1440-03](../figures/asset-p1440-03.png) · [Original PDF p. 1440 — asset-p1440-04](../figures/asset-p1440-04.png) · [Original PDF p. 1440 — check-p1440](../figures/check-p1440.png)
+[Original PDF p. 1440 — asset-p1440-01 no Drive](https://drive.google.com/file/d/1J7eMbXLzfDP_zMeLcHzQcMsCsXMjRRd0/view?usp=drivesdk) `Imagens/computer-security/asset-p1440-01.png` · [Original PDF p. 1440 — asset-p1440-02 no Drive](https://drive.google.com/file/d/1KtCdy5LNuJY4Ot_81VlUkutajaNWMJ-_/view?usp=drivesdk) `Imagens/computer-security/asset-p1440-02.png` · [Original PDF p. 1440 — asset-p1440-03 no Drive](https://drive.google.com/file/d/1rOBtPkyIUKHnkrVRh58DSyyx3waT_ZTH/view?usp=drivesdk) `Imagens/computer-security/asset-p1440-03.png` · [Original PDF p. 1440 — asset-p1440-04 no Drive](https://drive.google.com/file/d/1dwzK2BN2GA6DoxI9KDVz1mEV9fDFzYQT/view?usp=drivesdk) `Imagens/computer-security/asset-p1440-04.png` · [Original PDF p. 1440 — check-p1440 no Drive](https://drive.google.com/file/d/1aZZ7uGL3z30BhztnXBC6p4EISdJPfR2U/view?usp=drivesdk) `Imagens/computer-security/check-p1440.png`
 
 <!-- PDF_PAGE: 1441 -->
 
@@ -633,7 +633,7 @@ For the shown iteration, \(\bigl(\begin{smallmatrix}0&1\\2&3\end{smallmatrix}\bi
 
 The source example works a matrix recurrence modulo 5 and obtains the coordinate (1, 2).
 
-[Original PDF p. 1441 — asset-p1441-01](../figures/asset-p1441-01.png) · [Original PDF p. 1441 — check-p1441](../figures/check-p1441.png)
+[Original PDF p. 1441 — asset-p1441-01 no Drive](https://drive.google.com/file/d/1jDwTvuPz5Dq90jHSD_Hs0RSjp-haGPNm/view?usp=drivesdk) `Imagens/computer-security/asset-p1441-01.png` · [Original PDF p. 1441 — check-p1441 no Drive](https://drive.google.com/file/d/14BvhvJYlEYklmdVvFLZ-fiSRPjEPdAvO/view?usp=drivesdk) `Imagens/computer-security/check-p1441.png`
 
 <!-- PDF_PAGE: 1442 -->
 
@@ -672,7 +672,7 @@ diffusion between lanes would be very slow.
 
                                  Page 1442 of 1641
 
-[Original PDF p. 1442 — check-p1442](../figures/check-p1442.png)
+[Original PDF p. 1442 — check-p1442 no Drive](https://drive.google.com/file/d/1LmMEkniDd7-tcdrrfU3dOnqTuEsSM51U/view?usp=drivesdk) `Imagens/computer-security/check-p1442.png`
 
 <!-- PDF_PAGE: 1443 -->
 
@@ -704,7 +704,7 @@ Figure J.6 Pi Step Function
 
 The π step permutes lane positions. The figure shows the state before and after the permutation.
 
-[Original PDF p. 1443 — asset-p1443-01](../figures/asset-p1443-01.png) · [Original PDF p. 1443 — check-p1443](../figures/check-p1443.png)
+[Original PDF p. 1443 — asset-p1443-01 no Drive](https://drive.google.com/file/d/1oMa6kVAcQ-8G8ZJgRMOd2sbD0h50crhH/view?usp=drivesdk) `Imagens/computer-security/asset-p1443-01.png` · [Original PDF p. 1443 — check-p1443 no Drive](https://drive.google.com/file/d/1dnM7Nd-_TMfeOJgCaf5Fr9xeG6XLJ9B3/view?usp=drivesdk) `Imagens/computer-security/check-p1443.png`
 
 <!-- PDF_PAGE: 1444 -->
 
@@ -721,7 +721,7 @@ of the matrix.
 
                                 Page 1444 of 1641
 
-[Original PDF p. 1444 — check-p1444](../figures/check-p1444.png)
+[Original PDF p. 1444 — check-p1444 no Drive](https://drive.google.com/file/d/1QOsJeck-Z7DJ6fcmweqxnE4ntIpfynop/view?usp=drivesdk) `Imagens/computer-security/check-p1444.png`
 
 <!-- PDF_PAGE: 1445 -->
 
@@ -749,7 +749,7 @@ Without it, the SHA-3 round function would be linear.
 
                                  Page 1445 of 1641
 
-[Original PDF p. 1445 — check-p1445](../figures/check-p1445.png)
+[Original PDF p. 1445 — check-p1445 no Drive](https://drive.google.com/file/d/19ePoEbWNGV7ndc5JF1mMiPSdu8yXNbCL/view?usp=drivesdk) `Imagens/computer-security/check-p1445.png`
 
 <!-- PDF_PAGE: 1446 -->
 
@@ -782,7 +782,7 @@ Round Constants in SHA-3
 
                                    Page 1446 of 1641
 
-[Original PDF p. 1446 — check-p1446](../figures/check-p1446.png)
+[Original PDF p. 1446 — check-p1446 no Drive](https://drive.google.com/file/d/19eZTHgwgLwKigrZqC3iogNoEefcRlBxB/view?usp=drivesdk) `Imagens/computer-security/check-p1446.png`
 
 <!-- PDF_PAGE: 1447 -->
 
@@ -842,7 +842,7 @@ strategy for developing it.
 Acronyms
                               Page 1449 of 1641
 
-[Original PDF p. 1449 — check-p1449](../figures/check-p1449.png)
+[Original PDF p. 1449 — check-p1449 no Drive](https://drive.google.com/file/d/1NEEDYhoyFfRVdHemxoyVXmSCs-YOIA0K/view?usp=drivesdk) `Imagens/computer-security/check-p1449.png`
 
 <!-- PDF_PAGE: 1450 -->
 

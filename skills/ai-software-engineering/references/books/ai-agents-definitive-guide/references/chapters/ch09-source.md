@@ -112,7 +112,7 @@ In the notebook for this section, I first defined a small set of representative 
 
 Trace-driven benchmarking: application exports traces to observability; evaluation service fetches and scores them and attaches scores. Developer curates a golden dataset from failures. Experiment runner pulls the dataset, tests a candidate and uploads results. Developer compares experiments to production.
 
-[Original figure 1 from PDF p. 349](../figures/page-0349-figure-1.png)
+[Original figure 1 from PDF p. 349 no Drive](https://drive.google.com/file/d/16l_3EmmABHdgtzgcif2-jospFHqg0yOl/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0349-figure-1.png`
 
 <!-- PDF_PAGE: 350 -->
 
@@ -475,7 +475,7 @@ With SWE-smith, your repository itself becomes your benchmark. This is particula
 
 Mutation benchmark flow: mutate the code, check the tests detect the change, curate valid failures into the benchmark, then test a proposed repair.
 
-[Original figure 1 from PDF p. 366](../figures/page-0366-figure-1.png)
+[Original figure 1 from PDF p. 366 no Drive](https://drive.google.com/file/d/1DU8nA5y9lt5OwprfVAdeyfnx0RGsX9qt/view?usp=drivesdk) `Imagens/ai-agents-definitive-guide/page-0366-figure-1.png`
 
 <!-- PDF_PAGE: 367 -->
 

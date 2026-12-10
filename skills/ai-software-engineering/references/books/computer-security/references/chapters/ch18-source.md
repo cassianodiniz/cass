@@ -91,7 +91,7 @@ analysis of audit data.
 
                                      Page 943 of 1641
 
-[Original PDF p. 943 — check-p0943](../figures/check-p0943.png)
+[Original PDF p. 943 — check-p0943 no Drive](https://drive.google.com/file/d/12YhOb5eKUe_jmQsKMP7lFKZwAUpSAfmQ/view?usp=drivesdk) `Imagens/computer-security/check-p0943.png`
 
 <!-- PDF_PAGE: 944 -->
 
@@ -109,7 +109,7 @@ breakdown of security auditing.
 
                                 Page 944 of 1641
 
-[Original PDF p. 944 — check-p0944](../figures/check-p0944.png)
+[Original PDF p. 944 — check-p0944 no Drive](https://drive.google.com/file/d/1hWTIDnRHzKClZRtMh2UR7QsDsHjJZ4mZ/view?usp=drivesdk) `Imagens/computer-security/check-p0944.png`
 
 <!-- PDF_PAGE: 945 -->
 
@@ -146,7 +146,7 @@ As was the case with intrusion detection, a distributed auditing function in whi
 
 The audit model separates event discrimination, recording, alarm processing, analysis, audit trail examination, and archive.
 
-[Original PDF p. 946 — asset-p0946-01](../figures/asset-p0946-01.png) · [Original PDF p. 946 — check-p0946](../figures/check-p0946.png)
+[Original PDF p. 946 — asset-p0946-01 no Drive](https://drive.google.com/file/d/1dRHuFdXqrgDRoI8Xaz2bJf5AAnR9t8AK/view?usp=drivesdk) `Imagens/computer-security/asset-p0946-01.png` · [Original PDF p. 946 — check-p0946 no Drive](https://drive.google.com/file/d/1HF_4_0H-PwQLOEzaU0da5xZBmdJNTt86/view?usp=drivesdk) `Imagens/computer-security/check-p0946.png`
 
 <!-- PDF_PAGE: 947 -->
 
@@ -169,7 +169,7 @@ Figure 18.2 Distributed Audit Trail Model (X.816)
 
 Distributed audit trails are dispatched from multiple hosts to a collector.
 
-[Original PDF p. 947 — asset-p0947-01](../figures/asset-p0947-01.png) · [Original PDF p. 947 — check-p0947](../figures/check-p0947.png)
+[Original PDF p. 947 — asset-p0947-01 no Drive](https://drive.google.com/file/d/1f78PwKXBbFqGpoQXLV7rMqXQUfs5zqBz/view?usp=drivesdk) `Imagens/computer-security/asset-p0947-01.png` · [Original PDF p. 947 — check-p0947 no Drive](https://drive.google.com/file/d/1P5QgUZc4BiUtr6oVn5hOLtM2yaaucupB/view?usp=drivesdk) `Imagens/computer-security/check-p0947.png`
 
 <!-- PDF_PAGE: 948 -->
 
@@ -193,7 +193,7 @@ Distributed audit trails are dispatched from multiple hosts to a collector.
 
 Security audit functions include audit data generation, selection, storage, alarms, analysis, and human review.
 
-[Original PDF p. 949 — asset-p0949-01](../figures/asset-p0949-01.png) · [Original PDF p. 949 — check-p0949](../figures/check-p0949.png)
+[Original PDF p. 949 — asset-p0949-01 no Drive](https://drive.google.com/file/d/1qCe13weLgkNjvLhs5tYbLOUmTkLlpn4G/view?usp=drivesdk) `Imagens/computer-security/asset-p0949-01.png` · [Original PDF p. 949 — check-p0949 no Drive](https://drive.google.com/file/d/1Dn7T-QYZaTpqZBiQ-4ZCUVVnq31lY7av/view?usp=drivesdk) `Imagens/computer-security/check-p0949.png`
 
 <!-- PDF_PAGE: 950 -->
 
@@ -246,7 +246,7 @@ This section surveys issues related to audit trails.
 
                                  Page 952 of 1641
 
-[Original PDF p. 952 — check-p0952](../figures/check-p0952.png)
+[Original PDF p. 952 — check-p0952 no Drive](https://drive.google.com/file/d/1FZesakbkNi6ivXw1r0n6ymBZwzgh_NG7/view?usp=drivesdk) `Imagens/computer-security/check-p0952.png`
 
 <!-- PDF_PAGE: 953 -->
 
@@ -319,7 +319,7 @@ Another useful list of auditable events (see Table 18.3) is contained in ISO
 
                                       Page 954 of 1641
 
-[Original PDF p. 954 — check-p0954](../figures/check-p0954.png)
+[Original PDF p. 954 — check-p0954 no Drive](https://drive.google.com/file/d/1ADsnQYtEhw48Ew4xoV-ASUDDeQFSV-vF/view?usp=drivesdk) `Imagens/computer-security/check-p0954.png`
 
 <!-- PDF_PAGE: 955 -->
 
@@ -375,7 +375,7 @@ system-level audit trail should capture data, such as login attempts, both
 
                                       Page 955 of 1641
 
-[Original PDF p. 955 — check-p0955](../figures/check-p0955.png)
+[Original PDF p. 955 — check-p0955 no Drive](https://drive.google.com/file/d/1HkN430nEXWR5wS4BdHAgE32ZHNsMF3p1/view?usp=drivesdk) `Imagens/computer-security/check-p0955.png`
 
 <!-- PDF_PAGE: 956 -->
 
@@ -460,7 +460,7 @@ Apr 9    12:43:53    host1    AA06441: to=<user1@host
 1>, delay=00:00:01, stat=Sent
 ```
 
-[Original PDF p. 956 — check-p0956](../figures/check-p0956.png)
+[Original PDF p. 956 — check-p0956 no Drive](https://drive.google.com/file/d/1YmFXrRuC8P8C19IbHeH047ya1tey2JZH/view?usp=drivesdk) `Imagens/computer-security/check-p0956.png`
 
 <!-- PDF_PAGE: 957 -->
 
@@ -523,7 +523,7 @@ col       user2    ttyp2    0.09 secs Fri Apr 8 16:00
 man       user2    ttyp2    0.14 secs Fri Apr 8 15:57
 ```
 
-[Original PDF p. 957 — check-p0957](../figures/check-p0957.png)
+[Original PDF p. 957 — check-p0957 no Drive](https://drive.google.com/file/d/15ro6UAXzYZ_duLN_ak2R4tE1xPpl3UEB/view?usp=drivesdk) `Imagens/computer-security/check-p0957.png`
 
 <!-- PDF_PAGE: 958 -->
 
@@ -562,7 +562,7 @@ and analysis. Examples are card-key systems and alarm systems. NIST SP 800-
 
                                  Page 958 of 1641
 
-[Original PDF p. 958 — check-p0958](../figures/check-p0958.png)
+[Original PDF p. 958 — check-p0958 no Drive](https://drive.google.com/file/d/15SwEaW0PPNn38mVX-CM71lwE3Yec-D_y/view?usp=drivesdk) `Imagens/computer-security/check-p0958.png`
 
 <!-- PDF_PAGE: 959 -->
 
@@ -622,7 +622,7 @@ Table 18.4 Windows Event Schema Elements
 | Channel into which the rendered event is published          | Level of severity for an event                                                                                       |
 | Complex data for a parameter supplied by the event provider | FormattedString WPP debug tracing field used in debug events in debug channels                                       |
 
-[Original PDF p. 961 — check-p0961](../figures/check-p0961.png)
+[Original PDF p. 961 — check-p0961 no Drive](https://drive.google.com/file/d/18GLrC9gowqEs2-1Nro7dgqgjbq7r-ukW/view?usp=drivesdk) `Imagens/computer-security/check-p0961.png`
 
 <!-- PDF_PAGE: 962 -->
 
@@ -798,7 +798,7 @@ Table 18.5 UNIX Syslog Facilities and Severity Levels
 | emerg      | Most severe messages, such as immediate system shutdown |
 | alert      | System conditions requiring immediate attention         |
 
-[Original PDF p. 968 — check-p0968](../figures/check-p0968.png)
+[Original PDF p. 968 — check-p0968 no Drive](https://drive.google.com/file/d/1a4_vJgeqi13oM6-mnYbY1wuRAKt0wcV3/view?usp=drivesdk) `Imagens/computer-security/check-p0968.png`
 
 <!-- PDF_PAGE: 969 -->
 
@@ -825,7 +825,7 @@ crit             Critical system conditions, such as failing hardware or softwar
 
                                     Page 969 of 1641
 
-[Original PDF p. 969 — check-p0969](../figures/check-p0969.png)
+[Original PDF p. 969 — check-p0969 no Drive](https://drive.google.com/file/d/145r9twETptPQrnVK_vgKP-cb21fLfcPg/view?usp=drivesdk) `Imagens/computer-security/check-p0969.png`
 
 <!-- PDF_PAGE: 970 -->
 
@@ -886,7 +886,7 @@ contents are mapped into the process’s virtual address space. Thus, if changes
 
                                   Page 971 of 1641
 
-[Original PDF p. 971 — check-p0971](../figures/check-p0971.png)
+[Original PDF p. 971 — check-p0971 no Drive](https://drive.google.com/file/d/1J63CPe3p0n-g0j8aDmSagpvefi8YcqGk/view?usp=drivesdk) `Imagens/computer-security/check-p0971.png`
 
 <!-- PDF_PAGE: 972 -->
 
@@ -916,7 +916,7 @@ Figure 18.7 The Use of an Interposable Library
 
 Library interposition illustrates how an audit wrapper can observe a selected application call.
 
-[Original PDF p. 972 — asset-p0972-01](../figures/asset-p0972-01.png) · [Original PDF p. 972 — check-p0972](../figures/check-p0972.png)
+[Original PDF p. 972 — asset-p0972-01 no Drive](https://drive.google.com/file/d/1Ff0Terar9Lj6OicIZxHio0W2PkCGy6K5/view?usp=drivesdk) `Imagens/computer-security/asset-p0972-01.png` · [Original PDF p. 972 — check-p0972 no Drive](https://drive.google.com/file/d/11y6ePBmefRKIyvmej2WiexnD3_yqJ2Qd/view?usp=drivesdk) `Imagens/computer-security/check-p0972.png`
 
 <!-- PDF_PAGE: 973 -->
 
@@ -1016,7 +1016,7 @@ The sequence of events is as follows:
 
 The audit instrumentation model connects application execution, the kernel module, the monitoring daemon, and audit libraries.
 
-[Original PDF p. 976 — asset-p0976-01](../figures/asset-p0976-01.png) · [Original PDF p. 976 — check-p0976](../figures/check-p0976.png)
+[Original PDF p. 976 — asset-p0976-01 no Drive](https://drive.google.com/file/d/1FxM1ji8F7HxwWa0FK2impVTJn-dzOJg8/view?usp=drivesdk) `Imagens/computer-security/asset-p0976-01.png` · [Original PDF p. 976 — check-p0976 no Drive](https://drive.google.com/file/d/1Gm57KyjBO2nbcoM546bVSPrAMlke87Uq/view?usp=drivesdk) `Imagens/computer-security/check-p0976.png`
 
 <!-- PDF_PAGE: 977 -->
 
@@ -1033,7 +1033,7 @@ technique described earlier.
 
                                  Page 977 of 1641
 
-[Original PDF p. 977 — check-p0977](../figures/check-p0977.png)
+[Original PDF p. 977 — check-p0977 no Drive](https://drive.google.com/file/d/1QdD_qBY-HwUBMslO_M8hqbrsR3KhFxoD/view?usp=drivesdk) `Imagens/computer-security/check-p0977.png`
 
 <!-- PDF_PAGE: 978 -->
 
@@ -1051,7 +1051,7 @@ analysis.
 
                                  Page 978 of 1641
 
-[Original PDF p. 978 — check-p0978](../figures/check-p0978.png)
+[Original PDF p. 978 — check-p0978 no Drive](https://drive.google.com/file/d/1a6FqUNrQc-pqE4Jnhr_Q6UPvO-xAdAql/view?usp=drivesdk) `Imagens/computer-security/check-p0978.png`
 
 <!-- PDF_PAGE: 979 -->
 
@@ -1091,7 +1091,7 @@ To perform effective reviews and analysis, administrators should have solid unde
 
                                 Page 980 of 1641
 
-[Original PDF p. 980 — check-p0980](../figures/check-p0980.png)
+[Original PDF p. 980 — check-p0980 no Drive](https://drive.google.com/file/d/1DGVhsrzBUHPDIlIUsb7iOUEwo2b_Azjp/view?usp=drivesdk) `Imagens/computer-security/check-p0980.png`
 
 <!-- PDF_PAGE: 981 -->
 
@@ -1177,7 +1177,7 @@ IP address of the default gateway, addresses of DNS servers, domain name, etc.)
 for the client stations. The DHCP server assigns clients IP addresses within a
                                    Page 983 of 1641
 
-[Original PDF p. 983 — check-p0983](../figures/check-p0983.png)
+[Original PDF p. 983 — check-p0983 no Drive](https://drive.google.com/file/d/13ydseQQwDDOnthLhjpj2-zrV64Uw2vf1/view?usp=drivesdk) `Imagens/computer-security/check-p0983.png`
 
 <!-- PDF_PAGE: 984 -->
 
@@ -1222,7 +1222,7 @@ before remote host.
 
                                   Page 984 of 1641
 
-[Original PDF p. 984 — check-p0984](../figures/check-p0984.png)
+[Original PDF p. 984 — check-p0984 no Drive](https://drive.google.com/file/d/1R4IgtnkrHSR2bibcilrBFBKiqWz2QGg1/view?usp=drivesdk) `Imagens/computer-security/check-p0984.png`
 
 <!-- PDF_PAGE: 985 -->
 
@@ -1333,7 +1333,7 @@ Table 18.6 Suggested List of Events to Be Audited
 
                                 Page 990 of 1641
 
-[Original PDF p. 990 — check-p0990](../figures/check-p0990.png)
+[Original PDF p. 990 — check-p0990 no Drive](https://drive.google.com/file/d/1a2F5U_XFS5ipdk7FT_BCmMdgXac9iz24/view?usp=drivesdk) `Imagens/computer-security/check-p0990.png`
 
 <!-- PDF_PAGE: 991 -->
 
@@ -1393,7 +1393,7 @@ OS operations                                                                   
 
                                       Page 991 of 1641
 
-[Original PDF p. 991 — check-p0991](../figures/check-p0991.png)
+[Original PDF p. 991 — check-p0991 no Drive](https://drive.google.com/file/d/1-aIue6HPq5O3FnbzKZPErjppaIDx_M8f/view?usp=drivesdk) `Imagens/computer-security/check-p0991.png`
 
 <!-- PDF_PAGE: 992 -->
 
@@ -1438,7 +1438,7 @@ Successful program access                     •       permissions       addres
 
                                    Page 992 of 1641
 
-[Original PDF p. 992 — check-p0992](../figures/check-p0992.png)
+[Original PDF p. 992 — check-p0992 no Drive](https://drive.google.com/file/d/1NezPHtzqMyUNrvN3LznBf9m1ZJL9hqEe/view?usp=drivesdk) `Imagens/computer-security/check-p0992.png`
 
 <!-- PDF_PAGE: 993 -->
 

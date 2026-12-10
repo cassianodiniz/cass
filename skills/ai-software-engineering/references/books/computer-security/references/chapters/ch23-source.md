@@ -81,7 +81,7 @@ Step 3. This step is given below the image of Step 1. The workstation prompts th
 
 The Kerberos diagram distinguishes the authentication server, ticket granting server, client, and application server.
 
-[Original PDF p. 1201 — asset-p1201-01](../figures/asset-p1201-01.png) · [Original PDF p. 1201 — check-p1201](../figures/check-p1201.png)
+[Original PDF p. 1201 — asset-p1201-01 no Drive](https://drive.google.com/file/d/1vExqQYPKqrf5bo-40MoF_d3AojoNL3E4/view?usp=drivesdk) `Imagens/computer-security/asset-p1201-01.png` · [Original PDF p. 1201 — check-p1201 no Drive](https://drive.google.com/file/d/1B7_OXY7E22AC-5yP4KPulmiU42QM2idZ/view?usp=drivesdk) `Imagens/computer-security/check-p1201.png`
 
 <!-- PDF_PAGE: 1202 -->
 
@@ -124,7 +124,7 @@ sends a message to the AS that includes the user’s ID and a request
 
                              Page 1202 of 1641
 
-[Original PDF p. 1202 — check-p1202](../figures/check-p1202.png)
+[Original PDF p. 1202 — check-p1202 no Drive](https://drive.google.com/file/d/19Sh00-Et1u16Hq2XGhOrbzivuoO4fGB4/view?usp=drivesdk) `Imagens/computer-security/check-p1202.png`
 
 <!-- PDF_PAGE: 1203 -->
 
@@ -166,7 +166,7 @@ user and the second course is a security risk. Therefore, the AS
 supplies a ticket good not for a specific application service, but for a
                              Page 1203 of 1641
 
-[Original PDF p. 1203 — check-p1203](../figures/check-p1203.png)
+[Original PDF p. 1203 — check-p1203 no Drive](https://drive.google.com/file/d/1ysOMJ1EOmdm7HJt5yedA5jbrkOv71jSe/view?usp=drivesdk) `Imagens/computer-security/check-p1203.png`
 
 <!-- PDF_PAGE: 1204 -->
 
@@ -209,7 +209,7 @@ the incoming information to authenticate the user.
 
                              Page 1204 of 1641
 
-[Original PDF p. 1204 — check-p1204](../figures/check-p1204.png)
+[Original PDF p. 1204 — check-p1204 no Drive](https://drive.google.com/file/d/1KuOo1Rwh_jU4b4wvGWh-Y_SE0RtA7Lok/view?usp=drivesdk) `Imagens/computer-security/check-p1204.png`
 
 <!-- PDF_PAGE: 1205 -->
 
@@ -251,7 +251,7 @@ prove anyone’s identity, but is a way to distribute keys securely. It is
 the authenticator that proves the client’s identity. Because the
                              Page 1205 of 1641
 
-[Original PDF p. 1205 — check-p1205](../figures/check-p1205.png)
+[Original PDF p. 1205 — check-p1205 no Drive](https://drive.google.com/file/d/1SopJ20jpCZzFcNovZw1gpHM-mujsC3fd/view?usp=drivesdk) `Imagens/computer-security/check-p1205.png`
 
 <!-- PDF_PAGE: 1206 -->
 
@@ -291,7 +291,7 @@ between the two or to exchange a new session key for that purpose.
 
                              Page 1206 of 1641
 
-[Original PDF p. 1206 — check-p1206](../figures/check-p1206.png)
+[Original PDF p. 1206 — check-p1206 no Drive](https://drive.google.com/file/d/1aqntDcNnlUiTtg4QQ5e9-n-yzteqGvHN/view?usp=drivesdk) `Imagens/computer-security/check-p1206.png`
 
 <!-- PDF_PAGE: 1207 -->
 
@@ -328,7 +328,7 @@ The two Kerberos servers are registered with each other.
 
 The two-realm Kerberos example illustrates ticket requests across trusted realms.
 
-[Original PDF p. 1208 — asset-p1208-01](../figures/asset-p1208-01.png) · [Original PDF p. 1208 — check-p1208](../figures/check-p1208.png)
+[Original PDF p. 1208 — asset-p1208-01 no Drive](https://drive.google.com/file/d/1cq-jwLADEdTPe3gEEzfE-XJ-255jtRFv/view?usp=drivesdk) `Imagens/computer-security/asset-p1208-01.png` · [Original PDF p. 1208 — check-p1208 no Drive](https://drive.google.com/file/d/1V0rgRGFLglB7ZboOMt67ChM31pFK-uEm/view?usp=drivesdk) `Imagens/computer-security/check-p1208.png`
 
 <!-- PDF_PAGE: 1209 -->
 
@@ -396,7 +396,7 @@ Part (b) Certificate revocation list: The list is represented as a stack with th
 
 The X.509 figure shows certificate and revocation-list fields, including the certificate validity interval and signature.
 
-[Original PDF p. 1213 — asset-p1213-01](../figures/asset-p1213-01.png) · [Original PDF p. 1213 — check-p1213](../figures/check-p1213.png)
+[Original PDF p. 1213 — asset-p1213-01 no Drive](https://drive.google.com/file/d/18V_LzLiuyFWhdvkB00c_ACZyIUjl7Wsi/view?usp=drivesdk) `Imagens/computer-security/asset-p1213-01.png` · [Original PDF p. 1213 — check-p1213 no Drive](https://drive.google.com/file/d/1QNZhXpvRRkggxA8bAz9Id_ovKavLgADw/view?usp=drivesdk) `Imagens/computer-security/check-p1213.png`
 
 <!-- PDF_PAGE: 1214 -->
 
@@ -451,7 +451,7 @@ applications actually do this. The recent Heartbleed Open SSL bug, which has
 
                                  Page 1215 of 1641
 
-[Original PDF p. 1215 — check-p1215](../figures/check-p1215.png)
+[Original PDF p. 1215 — check-p1215 no Drive](https://drive.google.com/file/d/1Dam1X6radjkWuTVXa0kxPjThuNeoXK-J/view?usp=drivesdk) `Imagens/computer-security/check-p1215.png`
 
 <!-- PDF_PAGE: 1216 -->
 
@@ -488,7 +488,7 @@ alternative likely soon.
 
                                 Page 1216 of 1641
 
-[Original PDF p. 1216 — check-p1216](../figures/check-p1216.png)
+[Original PDF p. 1216 — check-p1216 no Drive](https://drive.google.com/file/d/1qPfK6JoUkP5FH8CUupqvDBvaFjvxqFmX/view?usp=drivesdk) `Imagens/computer-security/check-p1216.png`
 
 <!-- PDF_PAGE: 1217 -->
 
@@ -532,7 +532,7 @@ labeled Cross-Certification points to the third block labeled Certificate
 
 The PKIX figure connects end entities, registration authority, certificate authority, repository, and CRL issuer.
 
-[Original PDF p. 1218 — asset-p1218-01](../figures/asset-p1218-01.png) · [Original PDF p. 1218 — check-p1218](../figures/check-p1218.png)
+[Original PDF p. 1218 — asset-p1218-01 no Drive](https://drive.google.com/file/d/1yzT0CagiTgVc1c94bRXtzQcI0dDbl9Sa/view?usp=drivesdk) `Imagens/computer-security/asset-p1218-01.png` · [Original PDF p. 1218 — check-p1218 no Drive](https://drive.google.com/file/d/1sPfsz4I8UuM7f8KbpE36TwGMr_3EbIVJ/view?usp=drivesdk) `Imagens/computer-security/check-p1218.png`
 
 <!-- PDF_PAGE: 1219 -->
 
@@ -553,7 +553,7 @@ a certificate, and Cross certification between CAs.
 
                                 Page 1219 of 1641
 
-[Original PDF p. 1219 — check-p1219](../figures/check-p1219.png)
+[Original PDF p. 1219 — check-p1219 no Drive](https://drive.google.com/file/d/1DauoXfohMhOc2F9-P-NJjx1YMVbwTYLQ/view?usp=drivesdk) `Imagens/computer-security/check-p1219.png`
 
 <!-- PDF_PAGE: 1220 -->
 
@@ -581,7 +581,7 @@ Key Terms
 
                          Page 1220 of 1641
 
-[Original PDF p. 1220 — check-p1220](../figures/check-p1220.png)
+[Original PDF p. 1220 — check-p1220 no Drive](https://drive.google.com/file/d/1NuSZcMevX9BZCLg2XIXSvyvhwoZz4kWc/view?usp=drivesdk) `Imagens/computer-security/check-p1220.png`
 
 <!-- PDF_PAGE: 1221 -->
 
@@ -653,7 +653,7 @@ Certificate:
 
                                 Page 1222 of 1641
 
-[Original PDF p. 1222 — check-p1222](../figures/check-p1222.png)
+[Original PDF p. 1222 — check-p1222 no Drive](https://drive.google.com/file/d/1TdVgvGnzablRWb_9_TpCXuaOmGEYfbiZ/view?usp=drivesdk) `Imagens/computer-security/check-p1222.png`
 
 <!-- PDF_PAGE: 1223 -->
 

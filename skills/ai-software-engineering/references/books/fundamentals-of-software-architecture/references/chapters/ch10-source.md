@@ -56,7 +56,7 @@ layers into a single deployment, including the Database layer. This variant
 
 Typical layered style presents presentation, business, persistence and database layers.
 
-[Original PDF p. 285 — asset-p0285-01](../figures/asset-p0285-01.png)
+[Original PDF p. 285 — asset-p0285-01 no Drive](https://drive.google.com/file/d/1oe--yms8VojTaF7NePtzuOqeUyjuzAqo/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0285-01.png`
 
 <!-- PDF_PAGE: 286 -->
 
@@ -88,7 +88,7 @@ concerned about how to format customer data for display on a screen or
 
 Three deployment layouts group the same logical layers into different physical tiers.
 
-[Original PDF p. 286 — asset-p0286-01](../figures/asset-p0286-01.png)
+[Original PDF p. 286 — asset-p0286-01 no Drive](https://drive.google.com/file/d/1H0vBtYYTeaVJDJkywhHmbNLUe6zjUuGU/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0286-01.png`
 
 <!-- PDF_PAGE: 287 -->
 
@@ -167,7 +167,7 @@ is independent of the other layers, with little or no knowledge of their inner
 
 Closed layers require requests to traverse each intermediate layer in sequence.
 
-[Original PDF p. 289 — asset-p0289-01](../figures/asset-p0289-01.png)
+[Original PDF p. 289 — asset-p0289-01 no Drive](https://drive.google.com/file/d/1TmPvZsJq5QtPwAk16gp3x0zgtQHpm53n/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0289-01.png`
 
 <!-- PDF_PAGE: 290 -->
 
@@ -227,7 +227,7 @@ otherwise, the Business layer would be forced to go through the Services
 
 A presentation component can accidentally depend on shared business behavior if it is placed directly within the business layer without a distinct layer policy.
 
-[Original PDF p. 291 — asset-p0291-01](../figures/asset-p0291-01.png)
+[Original PDF p. 291 — asset-p0291-01 no Drive](https://drive.google.com/file/d/1HTXuaiMG-RMlOAJkZUs2m-Wo8kI8Elas/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0291-01.png`
 
 <!-- PDF_PAGE: 292 -->
 
@@ -255,7 +255,7 @@ communicate which layers in the architecture are open and closed (and
 
 An open service layer exposes shared behavior while closed presentation, business and persistence layers preserve access rules.
 
-[Original PDF p. 292 — asset-p0292-01](../figures/asset-p0292-01.png)
+[Original PDF p. 292 — asset-p0292-01 no Drive](https://drive.google.com/file/d/16nBTxrNEcslKOMOjgi5sJD-GmDBbfOZm/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0292-01.png`
 
 <!-- PDF_PAGE: 293 -->
 
@@ -367,7 +367,7 @@ layeredArchitecture()
 .whereLayer("Persistence").mayOnlyBeAccessedB
 ```
 
-[Original PDF p. 295 — clipped-p0295](../figures/clipped-p0295.png)
+[Original PDF p. 295 — clipped-p0295 no Drive](https://drive.google.com/file/d/1Do-Y8xmUNKIbA1d2sHsa57Nq_-kcsUfN/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/clipped-p0295.png`
 
 <!-- PDF_PAGE: 296 -->
 
@@ -485,7 +485,7 @@ as distributed architecture styles; they’re simpler, easier to understand, and
 
 The layered style rating chart gives five stars for simplicity, two for testability and one for modularity, scalability, elasticity and fault tolerance.
 
-[Original PDF p. 299 — asset-p0299-01](../figures/asset-p0299-01.png)
+[Original PDF p. 299 — asset-p0299-01 no Drive](https://drive.google.com/file/d/1zIhwjsRnf-GFfJ_v-MiFTqMWXgrFt13X/view?usp=drivesdk) `Imagens/fundamentals-of-software-architecture/asset-p0299-01.png`
 
 <!-- PDF_PAGE: 300 -->
 

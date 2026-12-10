@@ -32,7 +32,7 @@ discussion of name servers and resolvers.
 
                                Page 1398 of 1641
 
-[Original PDF p. 1398 — check-p1398](../figures/check-p1398.png)
+[Original PDF p. 1398 — check-p1398 no Drive](https://drive.google.com/file/d/1n_eekJA8BkT0XmDf1Xv1G9RaczAQCAcv/view?usp=drivesdk) `Imagens/computer-security/check-p1398.png`
 
 <!-- PDF_PAGE: 1399 -->
 
@@ -84,7 +84,7 @@ Table H.1 Top-Level Internet Domains
 
 The DNS tree illustrates top-level domains and the hierarchy under organizational domains.
 
-[Original PDF p. 1400 — asset-p1400-01](../figures/asset-p1400-01.png) · [Original PDF p. 1400 — check-p1400](../figures/check-p1400.png)
+[Original PDF p. 1400 — asset-p1400-01 no Drive](https://drive.google.com/file/d/1_aR5XzFhtYrVcCeaMKQE4-zCocLLACVr/view?usp=drivesdk) `Imagens/computer-security/asset-p1400-01.png` · [Original PDF p. 1400 — check-p1400 no Drive](https://drive.google.com/file/d/1JlNSwcwPU-9ddvQN3PUFTd4a4jGR0Gi8/view?usp=drivesdk) `Imagens/computer-security/check-p1400.png`
 
 <!-- PDF_PAGE: 1401 -->
 
@@ -115,7 +115,7 @@ For example, the main host at MIT, with a domain name of mit.edu, has the IP add
 
 Page 1402 of 1641
 
-[Original PDF p. 1402 — check-p1402](../figures/check-p1402.png)
+[Original PDF p. 1402 — check-p1402 no Drive](https://drive.google.com/file/d/1pQ7RGcTku0pOVtFCsoRpClrQrw--mUfY/view?usp=drivesdk) `Imagens/computer-security/check-p1402.png`
 
 <!-- PDF_PAGE: 1403 -->
 
@@ -156,7 +156,7 @@ The D N S resource record is divided into 32-bit segments from 0 to 31 by the fo
 
 The DNS resource record identifies name, type, class, TTL, and record data.
 
-[Original PDF p. 1404 — asset-p1404-01](../figures/asset-p1404-01.png) · [Original PDF p. 1404 — check-p1404](../figures/check-p1404.png)
+[Original PDF p. 1404 — asset-p1404-01 no Drive](https://drive.google.com/file/d/11hMByrzi6GfjiXwZEiYCtjUNJUw1GzmZ/view?usp=drivesdk) `Imagens/computer-security/asset-p1404-01.png` · [Original PDF p. 1404 — check-p1404 no Drive](https://drive.google.com/file/d/1mxlE7D6yqK-LmXCGAbQQGl8SPJFb2glW/view?usp=drivesdk) `Imagens/computer-security/check-p1404.png`
 
 <!-- PDF_PAGE: 1405 -->
 
@@ -185,7 +185,7 @@ Note:
 
 The SRV RR type is defined in RFC 2782
 
-[Original PDF p. 1405 — check-p1405](../figures/check-p1405.png)
+[Original PDF p. 1405 — check-p1405 no Drive](https://drive.google.com/file/d/1yalRffHhkgMd0OTcRcNoAWQA4HQ4xyaa/view?usp=drivesdk) `Imagens/computer-security/check-p1405.png`
 
 <!-- PDF_PAGE: 1406 -->
 
@@ -211,7 +211,7 @@ Page 1406 of 1641
 
 DNS resolver and name-server relationships include caching and an upstream query.
 
-[Original PDF p. 1406 — asset-p1406-01](../figures/asset-p1406-01.png) · [Original PDF p. 1406 — check-p1406](../figures/check-p1406.png)
+[Original PDF p. 1406 — asset-p1406-01 no Drive](https://drive.google.com/file/d/1m1S75Gjf49cn6qsqHQ9TKkcRiBL7vngu/view?usp=drivesdk) `Imagens/computer-security/asset-p1406-01.png` · [Original PDF p. 1406 — check-p1406 no Drive](https://drive.google.com/file/d/1JDQXJCaInAuzychDX3wMVhPOgtA9aUgT/view?usp=drivesdk) `Imagens/computer-security/check-p1406.png`
 
 <!-- PDF_PAGE: 1407 -->
 
@@ -269,7 +269,7 @@ Table H.3 Internet Root Servers
 
                                   Page 1408 of 1641
 
-[Original PDF p. 1408 — check-p1408](../figures/check-p1408.png)
+[Original PDF p. 1408 — check-p1408 no Drive](https://drive.google.com/file/d/1NjMtXH_0MCOmXoFFLyOdxCNUuBSfNezl/view?usp=drivesdk) `Imagens/computer-security/check-p1408.png`
 
 <!-- PDF_PAGE: 1409 -->
 
@@ -319,7 +319,7 @@ M   WIDE Project               Tokyo, JP                202.12.27.33
 
                              Page 1409 of 1641
 
-[Original PDF p. 1409 — check-p1409](../figures/check-p1409.png)
+[Original PDF p. 1409 — check-p1409 no Drive](https://drive.google.com/file/d/1BLBdIOcmUcKuJhkWqIwxIeIbnLw1FtWc/view?usp=drivesdk) `Imagens/computer-security/check-p1409.png`
 
 <!-- PDF_PAGE: 1410 -->
 
@@ -382,7 +382,7 @@ the number of resource records in additional records section, R A refers to recu
 
 The DNS message layout separates the header, question, answer, authority, and additional record sections.
 
-[Original PDF p. 1412 — asset-p1412-01](../figures/asset-p1412-01.png) · [Original PDF p. 1412 — check-p1412](../figures/check-p1412.png)
+[Original PDF p. 1412 — asset-p1412-01 no Drive](https://drive.google.com/file/d/1UC6br2PealTIiAhz6nFYHrEmMKfIKLJU/view?usp=drivesdk) `Imagens/computer-security/asset-p1412-01.png` · [Original PDF p. 1412 — check-p1412 no Drive](https://drive.google.com/file/d/13i_dwCmOxfEpLBqLHtT2jFAhBuQwHSth/view?usp=drivesdk) `Imagens/computer-security/check-p1412.png`
 
 <!-- PDF_PAGE: 1413 -->
 
@@ -423,7 +423,7 @@ The header section is always present and consists of the following fields:
 
                                      Page 1413 of 1641
 
-[Original PDF p. 1413 — check-p1413](../figures/check-p1413.png)
+[Original PDF p. 1413 — check-p1413 no Drive](https://drive.google.com/file/d/1N9976hPVTdNr9RPYoEtdngQeAuz9EN8V/view?usp=drivesdk) `Imagens/computer-security/check-p1413.png`
 
 <!-- PDF_PAGE: 1414 -->
 

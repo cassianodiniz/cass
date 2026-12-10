@@ -18,7 +18,7 @@ Saleem Siddiqui Foreword by Dr. Konstantin Läufer
 
 Original cover illustration and title typography. Bibliographic page; the entire PDF preserves it.
 
-[Original PDF p. 1 — asset-01-p0001](../figures/asset-01-p0001.png)
+[Original PDF p. 1 — asset-01-p0001 no Drive](https://drive.google.com/file/d/14DQ_DSZBK1Lf56gSCA8_y3kXamZ7c6PV/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-01-p0001.png`
 
 <!-- PDF_PAGE: 2 -->
 
@@ -66,7 +66,7 @@ facebook.com/oreilly
 
 Back-cover description. The book teaches TDD in Go, JavaScript and Python, with refactoring, redesign, continuous integration and practical examples. The source image retains the publisher’s full text.
 
-[Original PDF p. 2 — asset-02-p0002](../figures/asset-02-p0002.png)
+[Original PDF p. 2 — asset-02-p0002 no Drive](https://drive.google.com/file/d/1blEn4NZKEy5xb7PDavTFMQSyQe3QRU0c/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-02-p0002.png`
 
 <!-- PDF_PAGE: 3 -->
 
@@ -158,7 +158,7 @@ Dedication line to Ammi, including the Arabic-script word printed alongside the 
 
 Dedication line to Apa, including the Arabic-script word printed alongside the name.
 
-[Original PDF p. 5 — asset-03-p0005](../figures/asset-03-p0005.png) · [Original PDF p. 5 — asset-04-p0005](../figures/asset-04-p0005.png)
+[Original PDF p. 5 — asset-03-p0005 no Drive](https://drive.google.com/file/d/1GC3mO3gM0N1ZgoybXrSHsajoU3lrSl-S/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-03-p0005.png` · [Original PDF p. 5 — asset-04-p0005 no Drive](https://drive.google.com/file/d/1oz668Y6_JEapxd9rLNO6BVp9W9vpSXhR/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-04-p0005.png`
 
 <!-- PDF_PAGE: 6 -->
 
@@ -547,7 +547,7 @@ By way of equipment and technical prowess, you should:
 
 Audience chart: from early-in-career developers through mid-career, seasoned and industry experts; first-time programmers and Kent Beck sit outside the highlighted range.
 
-[Original PDF p. 20 — asset-05-p0020](../figures/asset-05-p0020.png)
+[Original PDF p. 20 — asset-05-p0020 no Drive](https://drive.google.com/file/d/1Qkmqjc-sy3Ojg0IdotPO7pgDRa4ql_4c/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-05-p0020.png`
 
 <!-- PDF_PAGE: 21 -->
 
@@ -590,7 +590,7 @@ Figure P-2. Flowchart on how to read this book Figure P-2. Flowchart on how to r
 
 Reading path: Ch. 0 setup; Part I Ch. 1–3; Part II Ch. 4 then the language-specific Ch. 5 (Go), 6 (JavaScript), or 7 (Python); Part III Ch. 8–11; Part IV Ch. 12–14.
 
-[Original PDF p. 22 — asset-07-p0022](../figures/asset-07-p0022.png)
+[Original PDF p. 22 — asset-07-p0022 no Drive](https://drive.google.com/file/d/1e5nQYf9VhxGeytWiI9bqtZKO-i-DMfUM/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-07-p0022.png`
 
 <!-- PDF_PAGE: 23 -->
 
@@ -774,7 +774,7 @@ Figure P-3. TDD humor: don't cross a bridge you haven't built yet! (Source: http
 
 Test-driven development comic. The characters joke about specifying a failing condition before building the bridge. The source image shows the speech bubbles.
 
-[Original PDF p. 28 — asset-12-p0028](../figures/asset-12-p0028.png)
+[Original PDF p. 28 — asset-12-p0028 no Drive](https://drive.google.com/file/d/1fWjQnrsJ-rD6agyL7HlEl0wPA5YKQN91/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-12-p0028.png`
 
 <!-- PDF_PAGE: 29 -->
 
@@ -830,7 +830,7 @@ I hope this book serves as both a practical guide and a source of inspiration to
 
 Historical survey graphic, % interested among developers not using each language: Python 30.0%, JavaScript 18.5%, Go 17.9%, TypeScript 17.0%, Rust 14.6%, Kotlin 12.6%, Java 8.8%, C++ 8.6%.
 
-[Original PDF p. 30 — asset-13-p0030](../figures/asset-13-p0030.png)
+[Original PDF p. 30 — asset-13-p0030 no Drive](https://drive.google.com/file/d/1umIt9nSCUfgyCxRJP6uCc6wgSOPYOFYJ/view?usp=drivesdk) `Imagens/learning-test-driven-development/asset-13-p0030.png`
 
 <!-- PDF_PAGE: 31 -->
 

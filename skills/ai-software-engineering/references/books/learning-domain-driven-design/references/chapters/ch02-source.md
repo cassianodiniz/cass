@@ -50,7 +50,7 @@ Figure 2-1. Knowledge sharing flow in a software project
 
 Domain knowledge moves through an analyst, requirements and developers before clients receive working code.
 
-[Original PDF p. 59 — asset-p0059-01](../figures/asset-p0059-01.png)
+[Original PDF p. 59 — asset-p0059-01 no Drive](https://drive.google.com/file/d/1tNZDfz0w9zOBxCccJIZOFLmIDZDA8ZoR/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0059-01.png`
 
 <!-- PDF_PAGE: 60 -->
 
@@ -66,7 +66,7 @@ Such a software development process resembles the children's game Telephone:  th
 
 Discovery turns domain knowledge into a mental model; design and implementation turn it into a solution model and code.
 
-[Original PDF p. 60 — asset-p0060-01](../figures/asset-p0060-01.png)
+[Original PDF p. 60 — asset-p0060-01 no Drive](https://drive.google.com/file/d/149ASxbrFYOcaOfYsDGINzRzalvxahKxv/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0060-01.png`
 
 <!-- PDF_PAGE: 61 -->
 
@@ -183,7 +183,7 @@ None of these maps represents all the details of our planet. Instead, each map c
 
 Different maps summarize different geographical information for different purposes.
 
-[Original PDF p. 68 — asset-p0068-01](../figures/asset-p0068-01.png)
+[Original PDF p. 68 — asset-p0068-01 no Drive](https://drive.google.com/file/d/1nZl4ZAPfB7yH0y07bhgbp5SmQYhm0gh-/view?usp=drivesdk) `Imagens/learning-domain-driven-design/asset-p0068-01.png`
 
 <!-- PDF_PAGE: 69 -->
 

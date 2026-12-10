@@ -1,0 +1,814 @@
+{
+  "toc": [
+    [
+      1,
+      "Title page",
+      2
+    ],
+    [
+      1,
+      "Copyright",
+      10
+    ],
+    [
+      1,
+      "Dedication",
+      13
+    ],
+    [
+      1,
+      "Acknowledgments",
+      14
+    ],
+    [
+      1,
+      "About the Editors",
+      15
+    ],
+    [
+      1,
+      "List of Contributors",
+      17
+    ],
+    [
+      1,
+      "Foreword",
+      19
+    ],
+    [
+      1,
+      "Section 1: Overview of Eye Tracking and Visual Search",
+      21
+    ],
+    [
+      2,
+      "1. Introduction to Eye Tracking",
+      22
+    ],
+    [
+      3,
+      "Abstract",
+      22
+    ],
+    [
+      3,
+      "What is eye tracking?",
+      22
+    ],
+    [
+      3,
+      "How eye tracking works",
+      23
+    ],
+    [
+      3,
+      "What eye trackers can and cannot tell us",
+      26
+    ],
+    [
+      3,
+      "Eye tracking past and present",
+      29
+    ],
+    [
+      3,
+      "Eye tracking can empower your design team",
+      42
+    ],
+    [
+      3,
+      "Conclusion",
+      52
+    ],
+    [
+      3,
+      "Acknowledgments",
+      52
+    ],
+    [
+      3,
+      "References",
+      52
+    ],
+    [
+      2,
+      "2. Visual Search",
+      54
+    ],
+    [
+      3,
+      "Abstract",
+      54
+    ],
+    [
+      3,
+      "Introduction",
+      54
+    ],
+    [
+      3,
+      "How do we visually search for information on web pages?",
+      55
+    ],
+    [
+      3,
+      "What does visual search look like?",
+      57
+    ],
+    [
+      3,
+      "Are there different types of visual search?",
+      63
+    ],
+    [
+      3,
+      "Visual search behavior of serps",
+      64
+    ],
+    [
+      3,
+      "Can images of faces impact our search behavior more than other types of images?",
+      66
+    ],
+    [
+      3,
+      "What is banner blindness, and why is it important?",
+      68
+    ],
+    [
+      3,
+      "The road ahead for designing visual search experiences",
+      71
+    ],
+    [
+      3,
+      "References",
+      73
+    ],
+    [
+      1,
+      "Section 2: Evaluating the User Experience",
+      77
+    ],
+    [
+      2,
+      "3. Usability Testing",
+      78
+    ],
+    [
+      3,
+      "Abstract",
+      78
+    ],
+    [
+      3,
+      "Introduction",
+      78
+    ],
+    [
+      3,
+      "Incorporating eye tracking in usability testing",
+      80
+    ],
+    [
+      3,
+      "Eye-tracking data provides a comprehensive picture of users’ experience and can help inform the design",
+      85
+    ],
+    [
+      3,
+      "Communicating usability results more effectively with clients",
+      101
+    ],
+    [
+      3,
+      "Considerations and drawbacks with eye tracking in usability studies",
+      107
+    ],
+    [
+      3,
+      "Conclusion",
+      113
+    ],
+    [
+      3,
+      "Acknowledgments",
+      114
+    ],
+    [
+      3,
+      "References",
+      114
+    ],
+    [
+      2,
+      "4. Physiological Response Measurements",
+      119
+    ],
+    [
+      3,
+      "Abstract",
+      119
+    ],
+    [
+      3,
+      "Introduction",
+      119
+    ],
+    [
+      3,
+      "Dimensions of physiological response measures",
+      121
+    ],
+    [
+      3,
+      "Practicality of incorporating biometrics",
+      129
+    ],
+    [
+      3,
+      "Physiological response measurement in ux",
+      129
+    ],
+    [
+      3,
+      "Measuring valence",
+      150
+    ],
+    [
+      3,
+      "Conclusion",
+      151
+    ],
+    [
+      3,
+      "Acknowledgments",
+      152
+    ],
+    [
+      3,
+      "References",
+      152
+    ],
+    [
+      1,
+      "Section 3: Eye Tracking for Specific Applications",
+      155
+    ],
+    [
+      2,
+      "5. Forms and Surveys",
+      156
+    ],
+    [
+      3,
+      "Abstract",
+      156
+    ],
+    [
+      3,
+      "Introduction",
+      156
+    ],
+    [
+      3,
+      "Forms and surveys have a lot in common",
+      157
+    ],
+    [
+      3,
+      "Some examples of what we can learn from eye tracking forms and surveys",
+      159
+    ],
+    [
+      3,
+      "When Eye Tracking of Forms and Surveys Works (and When It Does Not)",
+      177
+    ],
+    [
+      3,
+      "Conclusion",
+      189
+    ],
+    [
+      3,
+      "Acknowledgments",
+      190
+    ],
+    [
+      3,
+      "References",
+      190
+    ],
+    [
+      2,
+      "6. Information Architecture and Web Navigation",
+      192
+    ],
+    [
+      3,
+      "Abstract",
+      192
+    ],
+    [
+      3,
+      "Introduction",
+      192
+    ],
+    [
+      3,
+      "Eye tracking to evaluate navigation in context",
+      194
+    ],
+    [
+      3,
+      "Why users should not spend much time looking at navigation",
+      197
+    ],
+    [
+      3,
+      "Subnavigation",
+      200
+    ],
+    [
+      3,
+      "Breadcrumb navigation",
+      204
+    ],
+    [
+      3,
+      "Contextual navigation",
+      205
+    ],
+    [
+      3,
+      "Utility navigation",
+      207
+    ],
+    [
+      3,
+      "Dynamic menus",
+      213
+    ],
+    [
+      3,
+      "Evaluating the visual hierarchy of navigational elements",
+      216
+    ],
+    [
+      3,
+      "Conclusion",
+      221
+    ],
+    [
+      3,
+      "References",
+      222
+    ],
+    [
+      2,
+      "7. Web Content",
+      223
+    ],
+    [
+      3,
+      "Abstract",
+      223
+    ],
+    [
+      3,
+      "Hunting and gathering: information foraging and information scent",
+      223
+    ],
+    [
+      3,
+      "How many words do users see?",
+      224
+    ],
+    [
+      3,
+      "How do users read online?",
+      227
+    ],
+    [
+      3,
+      "Writing for the way we read",
+      232
+    ],
+    [
+      3,
+      "Designing effective web content",
+      234
+    ],
+    [
+      3,
+      "Conclusion",
+      248
+    ],
+    [
+      3,
+      "References",
+      248
+    ],
+    [
+      2,
+      "8. E-commerce Websites",
+      253
+    ],
+    [
+      3,
+      "Abstract",
+      253
+    ],
+    [
+      3,
+      "Introduction",
+      253
+    ],
+    [
+      3,
+      "Measuring interactions",
+      264
+    ],
+    [
+      3,
+      "Conceptual models for designing, analyzing, and interpreting eye tracking",
+      268
+    ],
+    [
+      3,
+      "User types and models",
+      273
+    ],
+    [
+      3,
+      "Design of eye-tracking studies for e-commerce",
+      274
+    ],
+    [
+      3,
+      "So how does this help me sell socks?",
+      284
+    ],
+    [
+      3,
+      "Conclusion",
+      289
+    ],
+    [
+      3,
+      "References",
+      289
+    ],
+    [
+      2,
+      "9. Social Media",
+      291
+    ],
+    [
+      3,
+      "Abstract",
+      291
+    ],
+    [
+      3,
+      "Introduction",
+      291
+    ],
+    [
+      3,
+      "Facebook",
+      296
+    ],
+    [
+      3,
+      "Google +",
+      326
+    ],
+    [
+      3,
+      "Youtube",
+      329
+    ],
+    [
+      3,
+      "Linkedin",
+      332
+    ],
+    [
+      3,
+      "The future for social media",
+      336
+    ],
+    [
+      3,
+      "Ten things every community manager should know",
+      337
+    ],
+    [
+      3,
+      "Conclusion",
+      339
+    ],
+    [
+      3,
+      "References",
+      340
+    ],
+    [
+      2,
+      "10. Mobile",
+      343
+    ],
+    [
+      3,
+      "Abstract",
+      343
+    ],
+    [
+      3,
+      "Introduction",
+      343
+    ],
+    [
+      3,
+      "What can eye tracking tell us about mobile design?",
+      346
+    ],
+    [
+      3,
+      "The mobile user experience",
+      347
+    ],
+    [
+      3,
+      "Mobile device eye tracking in action",
+      351
+    ],
+    [
+      3,
+      "The technology behind eye tracking mobile device usage",
+      371
+    ],
+    [
+      3,
+      "Conclusion",
+      381
+    ],
+    [
+      3,
+      "References",
+      382
+    ],
+    [
+      2,
+      "11. Gaming",
+      385
+    ],
+    [
+      3,
+      "Abstract",
+      385
+    ],
+    [
+      3,
+      "Introduction",
+      385
+    ],
+    [
+      3,
+      "Relevant game design elements for ux eye tracking and challenges",
+      390
+    ],
+    [
+      3,
+      "Common eye-tracking research questions and analysis techniques in video games",
+      399
+    ],
+    [
+      3,
+      "Conclusion",
+      405
+    ],
+    [
+      3,
+      "References",
+      407
+    ],
+    [
+      1,
+      "Section 4: Eye Tracking with Unique Populations",
+      409
+    ],
+    [
+      2,
+      "12. Older Adults",
+      410
+    ],
+    [
+      3,
+      "Abstract",
+      410
+    ],
+    [
+      3,
+      "Introduction",
+      410
+    ],
+    [
+      3,
+      "Website navigation and search behavior of older adults",
+      414
+    ],
+    [
+      3,
+      "Conducting ux research with older adults",
+      423
+    ],
+    [
+      3,
+      "Conclusion",
+      425
+    ],
+    [
+      3,
+      "References",
+      425
+    ],
+    [
+      2,
+      "13. Low Literacy Users",
+      432
+    ],
+    [
+      3,
+      "Abstract",
+      432
+    ],
+    [
+      3,
+      "Introduction",
+      432
+    ],
+    [
+      3,
+      "The impact of literacy on web use",
+      433
+    ],
+    [
+      3,
+      "Conclusion",
+      451
+    ],
+    [
+      3,
+      "References",
+      451
+    ],
+    [
+      1,
+      "Section 5: Conclusion",
+      455
+    ],
+    [
+      2,
+      "14. The Future of Eye Tracking and User Experience",
+      456
+    ],
+    [
+      3,
+      "Abstract",
+      456
+    ],
+    [
+      3,
+      "Integrating eye tracking into user-centered design methodology",
+      457
+    ],
+    [
+      3,
+      "The future of the eye-tracking technology",
+      462
+    ],
+    [
+      3,
+      "Taking the next step",
+      467
+    ],
+    [
+      3,
+      "References",
+      468
+    ],
+    [
+      1,
+      "Glossary",
+      470
+    ],
+    [
+      1,
+      "Index",
+      476
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Introduction to Eye Tracking",
+      "page": 22,
+      "focus": "Use a técnica para descobrir para onde os usuários olharam e em que sequência.",
+      "practice": "Escolha entre visualizações de trajetória e agregação conforme a pergunta. Interprete fixações com contexto de tarefa e valide a qualidade da captura."
+    },
+    {
+      "id": "ch02",
+      "title": "Visual Search",
+      "page": 54,
+      "focus": "Compare formas de busca visual e a relevância de elementos que parecem anúncios.",
+      "practice": "Compare acerto e maneira de buscar em tarefas reais. Verifique se rótulos e posições ajudam o reconhecimento e se o conteúdo importante está sendo tratado como promoção."
+    },
+    {
+      "id": "ch03",
+      "title": "Usability Testing",
+      "page": 78,
+      "focus": "Combine eye tracking com tarefas, observação e medidas de usabilidade.",
+      "practice": "Defina antes quais decisões dependem da evidência ocular. Use a gravação para esclarecer hesitações e confirme as causas com observação e comentários do participante."
+    },
+    {
+      "id": "ch04",
+      "title": "Physiological Response Measurements",
+      "page": 119,
+      "focus": "Compare gaze, dilatação pupilar, condutância da pele, EEG e outras medidas.",
+      "practice": "Alinhe o tempo dos sinais e do estímulo. Mudanças fisiológicas devem ser interpretadas com controles do estudo e com medidas que distingam explicações alternativas."
+    },
+    {
+      "id": "ch05",
+      "title": "Forms and Surveys",
+      "page": 156,
+      "focus": "Estude ordem, instruções e mensagens em formulários e questionários.",
+      "practice": "Observe como os participantes localizam o campo, leem a instrução e escolhem a resposta. Triangule com erros, tempo e entrevistas quando a trajetória permitir mais de uma explicação."
+    },
+    {
+      "id": "ch06",
+      "title": "Information Architecture and Web Navigation",
+      "page": 192,
+      "focus": "Compare arquitetura da informação, mecanismos de navegação e caminhos de tarefa.",
+      "practice": "Use testes comparativos com a mesma tarefa para ligar a atenção a rótulos, agrupamentos e controles. Separe facilidade de encontrar o caminho de velocidade ou sucesso total."
+    },
+    {
+      "id": "ch07",
+      "title": "Web Content",
+      "page": 223,
+      "focus": "Observe leitura, varredura e trechos que exigem esforço ao usar conteúdo web.",
+      "practice": "Coloque a informação necessária onde a tarefa leva o usuário a olhar. Compare fixações, compreensão e respostas para investigar se a leitura prolongada é interesse ou dificuldade."
+    },
+    {
+      "id": "ch08",
+      "title": "E-commerce Websites",
+      "page": 253,
+      "focus": "Interprete atenção em listagens, páginas de produto e etapas transacionais.",
+      "practice": "Defina áreas de interesse para componentes que competem por atenção. Compare exposição e interação com o resultado da compra ou da tarefa."
+    },
+    {
+      "id": "ch09",
+      "title": "Social Media",
+      "page": 291,
+      "focus": "Avalie padrões de atenção e de navegação em experiências sociais.",
+      "practice": "Diferencie feed, navegação e itens de relacionamento antes de agregar olhares. Considere o objetivo de cada tarefa e a experiência anterior do usuário."
+    },
+    {
+      "id": "ch10",
+      "title": "Mobile",
+      "page": 343,
+      "focus": "Escolha arranjo de gravação e métricas para telas, gestos e posturas móveis.",
+      "practice": "Considere tamanho da tela, alcance da mão, tipo de tracker e movimentos naturais. Meça atenção em áreas realmente visíveis e combine o dado com a sequência da interação."
+    },
+    {
+      "id": "ch11",
+      "title": "Gaming",
+      "page": 385,
+      "focus": "Separe menu, cutscene, overlay e gameplay ao interpretar o olhar.",
+      "practice": "Use AOIs fixas quando as posições se mantêm. Em gameplay, sincronize estímulo e contexto de cada sessão antes de agregar."
+    },
+    {
+      "id": "ch12",
+      "title": "Older Adults",
+      "page": 410,
+      "focus": "Estude adaptação e desempenho de pessoas mais velhas em tarefas reais.",
+      "practice": "Registre seleção de participantes, faixa etária, contexto e sucesso da tarefa. Use a análise para descobrir barreiras de leitura, contraste e controle, sem atribuir todos os resultados à idade."
+    },
+    {
+      "id": "ch13",
+      "title": "Low Literacy Users",
+      "page": 432,
+      "focus": "Inclua participantes com baixa literacia e avalie os obstáculos de leitura e navegação.",
+      "practice": "Use tarefas e linguagem adequadas ao público. Compare o que os usuários conseguem encontrar e compreender e examine o percurso onde a atenção se prolonga."
+    },
+    {
+      "id": "ch14",
+      "title": "The Future of Eye Tracking and User Experience",
+      "page": 456,
+      "focus": "Entenda as hipóteses da edição sobre o futuro do eye tracking em pesquisa de UX.",
+      "practice": "Trate os exemplos tecnológicos como cenários da época da publicação. Compare oportunidades de equipamento mais leve e captação cotidiana com os limites dos dados observáveis."
+    }
+  ]
+}
