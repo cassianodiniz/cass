@@ -1,4 +1,0 @@
-interface:
-  display_name: "AI Software Engineering"
-  short_description: "Conselho técnico para software e IA"
-  default_prompt: "Use $ai-software-engineering para comparar as fontes técnicas sobre esta decisão."

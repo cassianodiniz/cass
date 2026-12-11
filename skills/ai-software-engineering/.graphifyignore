@@ -1,7 +1,0 @@
-# As relações semânticas preservadas apontam para as fontes por capítulo.
-# As cópias por página, edições completas e saídas de revisão têm seus próprios índices.
-references/books/*/references/pages/
-references/books/*/references/source/
-references/books/*/reports/
-references/books/*/evals/
-references/books/*/graphify-out/
